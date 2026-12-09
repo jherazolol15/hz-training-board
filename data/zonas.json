@@ -1,0 +1,4098 @@
+{
+ "franjas": [
+  {
+   "id": "Z1",
+   "nombre": "Zona 1 · Inicio de juego",
+   "x": [
+    0,
+    33
+   ],
+   "ofensivo": {
+    "objetivo": "Sacar el balón limpio desde nuestra área hacia la elaboración.",
+    "adn": [
+     "Fácil: pases simples y seguros",
+     "Rápido: uno o dos toques, sin conducciones de riesgo",
+     "Al libre: el balón va al compañero sin marca"
+    ]
+   },
+   "defensivo": {
+    "objetivo": "Evitar finalización",
+    "adn": [
+     "Defender el arco por encima de todo",
+     "Evitar antes que robar: de cerca, que el rival se ponga de espaldas",
+     "Cuadrante: anticipar e interceptar",
+     "Concentración máxima para evitar el peligro",
+     "Pase atrás del rival: achique de la línea"
+    ]
+   }
+  },
+  {
+   "id": "Z2A",
+   "nombre": "Zona 2A · Elaboración (campo propio)",
+   "x": [
+    33,
+    52.5
+   ],
+   "ofensivo": {
+    "objetivo": "Elaborar con ritmo y llevar el balón lejos de la presión.",
+    "adn": [
+     "Buscar el lado opuesto",
+     "Ritmo de juego: el balón no se detiene",
+     "Alejar el balón de la zona de presión rival"
+    ]
+   },
+   "defensivo": {
+    "objetivo": "Concentración",
+    "adn": [
+     "Todos pasan la línea del balón",
+     "Invitar a los pasillos laterales y duplicar marcas",
+     "Si hay barrida, se termina la jugada",
+     "Fuertes en los duelos, buenas coberturas, temporizar",
+     "Permutas defensivas: ocupar espacios y replegar"
+    ]
+   }
+  },
+  {
+   "id": "Z2B",
+   "nombre": "Zona 2B · Elaboración (campo rival)",
+   "x": [
+    52.5,
+    72
+   ],
+   "ofensivo": {
+    "objetivo": "Acelerar el ataque y preparar la llegada a zona de finalización.",
+    "adn": [
+     "Acelerar el ataque",
+     "Conducir para atraer y fijar",
+     "Ubicarse a espaldas del rival o en el pasillo central",
+     "Amplitud con lateral o extremo",
+     "Desdoble: el rectángulo del carril exterior"
+    ]
+   },
+   "defensivo": {
+    "objetivo": "Presión colectiva",
+    "adn": [
+     "Aplicar los mecanismos colectivos de presión",
+     "Zona de faltas: evitar la progresión, falta táctica si hace falta",
+     "Identificar al rival a marcar: receptores y cambios de marca"
+    ]
+   }
+  },
+  {
+   "id": "Z3",
+   "nombre": "Zona 3 · Finalización",
+   "x": [
+    72,
+    105
+   ],
+   "ofensivo": {
+    "objetivo": "Finalizar la jugada creando ocasiones claras.",
+    "adn": [
+     "Libertad en la toma de decisión",
+     "Duelo 1v1",
+     "Ocupar las 5 posiciones de remate: primer palo, segundo palo, punto penal, frontal y borde del área",
+     "Desmarques y rupturas",
+     "Centros y remates",
+     "Aparecer, llegar, no estar",
+     "Finalizar la jugada"
+    ]
+   },
+   "defensivo": {
+    "objetivo": "Presión colectiva",
+    "adn": [
+     "No pasar de largo",
+     "Orientar la presión",
+     "Robar y no salir de esta zona (presión tras pérdida)",
+     "La defensa inicia con los delanteros"
+    ]
+   }
+  }
+ ],
+ "carriles": [
+  {
+   "id": "EI",
+   "nombre": "Exterior izquierdo",
+   "y": [
+    0,
+    13.84
+   ],
+   "tipo": "ext"
+  },
+  {
+   "id": "II",
+   "nombre": "Interior izquierdo",
+   "y": [
+    13.84,
+    24.84
+   ],
+   "tipo": "int"
+  },
+  {
+   "id": "C",
+   "nombre": "Central",
+   "y": [
+    24.84,
+    43.16
+   ],
+   "tipo": "cen"
+  },
+  {
+   "id": "ID",
+   "nombre": "Interior derecho",
+   "y": [
+    43.16,
+    54.16
+   ],
+   "tipo": "int"
+  },
+  {
+   "id": "ED",
+   "nombre": "Exterior derecho",
+   "y": [
+    54.16,
+    68
+   ],
+   "tipo": "ext"
+  }
+ ],
+ "contenido": {
+  "Z1-ext": {
+   "of": {
+    "objetivo": "Sacar el balón por fuera con pases fáciles y rápidos al compañero libre, sin quedar encerrados contra la banda.",
+    "debe": [
+     "El lateral se abre pegado a la línea y perfilado hacia adentro antes de recibir.",
+     "Recibir con el pie lejano al rival para tener salida hacia adelante y hacia adentro.",
+     "Tener siempre tres opciones cerca: central por detrás, interior por dentro y extremo por delante.",
+     "Si la banda se cierra, devolver al central o al portero y cambiar de lado.",
+     "Pase firme y raso al pie del libre; nada de balones divididos.",
+     "El extremo fija alto y abierto para alejar al lateral rival."
+    ],
+    "noDebe": [
+     "Conducir hacia la línea con un rival encima (banda = trampa).",
+     "Recibir de espaldas a la jugada y pegado a la línea.",
+     "Rifar el balón en largo sin un compañero ganando la segunda.",
+     "Quedarse a la altura del extremo dejando un hueco sin apoyo."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Abrirse a la altura del área, perfilado, y jugar al libre: interior, extremo o central."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Conducir unos metros para atraer al extremo rival y soltar al lateral."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Bajar al carril interior a la espalda del extremo rival para dar la línea de pase."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Fijar arriba y abierto; si el lateral está presionado, bajar como apoyo de cara."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Recibir abierto y perfilado; con espacio, conducir hacia la 2A."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Dar el pase firme al lateral y quedarse como apoyo de seguridad."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "El pivote del lado se acerca al carril interior para dar la salida por dentro."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Fijar al lateral rival alto; ofrecer apoyo de espaldas solo si está libre."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Abrirse alto o bajo según la presión; perfil hacia adentro siempre."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "El central de banda abre a la altura del área y conduce si nadie salta."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "El interior del lado baja al carril interior como apoyo del carrilero."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Dar amplitud y recibir perfilado para jugar hacia adentro o hacia arriba."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Central de banda abierto: atraer al extremo rival y soltar al carrilero."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "El pivote del lado se ofrece en el carril interior para el tercer hombre."
+      }
+     ]
+    },
+    "movimientos": [
+     "desmarque-apoyo",
+     "tercer-hombre",
+     "pared",
+     "conducir-fijar",
+     "buscar-opuesto"
+    ],
+    "riesgo": "medio",
+    "consigna": "Abierto, perfilado y al libre: la banda es para salir."
+   },
+   "def": {
+    "objetivo": "Proteger el área desde la banda: impedir el centro limpio y el 1v1 hacia dentro sin perder la línea.",
+    "debe": [
+     "El lateral defiende de cerca al extremo, perfilado para cerrarle el camino hacia el área.",
+     "Orientar al rival hacia la línea de fondo, lejos del arco.",
+     "El volante del lado dobla la marca para que el lateral no quede en 1v1 aislado.",
+     "Si el centro sale, el lateral lejano cierra el segundo palo.",
+     "Estorbar el golpeo: piernas cerca, sin lanzarse al piso.",
+     "Ante el pase atrás del rival, achique de todo el bloque."
+    ],
+    "noDebe": [
+     "Tirarse al piso dentro o cerca del área (penal o rival libre).",
+     "Dejar perfilar al extremo hacia su pierna buena hacia dentro.",
+     "Quedar mirando el balón y perder al hombre que llega al segundo palo.",
+     "Saltar a robar cuando lo que toca es evitar."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Defender al extremo de cerca, cerrar dentro y orientarlo a la línea."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Volver a doblar por dentro al lateral; tapar el pase atrás."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Bajar a cerrar el desdoble del lateral rival; no se queda colgado arriba."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Duelo 1v1 sin lanzarse; cerrar la pierna hacia el área."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Seguir al lateral rival que se proyecta y ayudar en la doble marca."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Cubrir el carril interior para que no haya pase atrás limpio."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Defender al extremo con la ayuda del central de banda detrás."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cobertura del carrilero; si sale, el DC y el otro central bascular."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Interior del lado cierra el pase hacia dentro y el borde del área."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Bajar a línea de cinco y defender al extremo de cerca."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cobertura del carrilero y control del primer palo."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Cerrar la frontal del área y el pase atrás."
+      }
+     ]
+    },
+    "movimientos": [
+     "basculacion",
+     "cobertura-permuta",
+     "vigilancia",
+     "achique",
+     "temporizacion"
+    ],
+    "riesgo": "medio",
+    "consigna": "Fuera sí, dentro no: cerrar camino al arco y estorbar el centro."
+   },
+   "tad": {
+    "objetivo": "Si perdemos en nuestra banda de salida, cerrar ya el camino al arco y ganar tiempo para reorganizar.",
+    "debe": [
+     "El que pierde presiona de inmediato al poseedor para que no levante la cabeza.",
+     "Los centrales se cierran al área y el portero sale de la línea.",
+     "El volante más cercano tapa el pase hacia el centro del área.",
+     "Si no se roba al instante, temporizar y orientar hacia fuera.",
+     "Falta táctica lejos del área si el rival queda de cara y con ventaja."
+    ],
+    "noDebe": [
+     "Lamentarse ni detenerse tras la pérdida.",
+     "Lanzarse al piso dentro del área.",
+     "Abrir la línea de defensa persiguiendo el balón a la banda.",
+     "Dejar libre el carril central para el pase atrás."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Presión inmediata o, si lo superan, carrera de vuelta por dentro."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cerrarse al primer palo y hablar para ordenar la línea."
+      },
+      {
+       "puesto": "6",
+       "deber": "Tapar el pase interior y proteger el borde del área."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Primer defensor tras la pérdida; orientar a fuera."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Uno tapa el pase atrás, el otro protege la frontal."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cerrar el área, no salir a la banda."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Presión inmediata; si lo superan, el central de banda lo releva."
+      },
+      {
+       "puesto": "DC",
+       "deber": "Ordenar la línea y proteger el punto penal."
+      },
+      {
+       "puesto": "6",
+       "deber": "Cerrar el carril central y el pase atrás."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Presionar o temporizar para dar tiempo a la línea."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Salir solo si hay cobertura; si no, cerrar el área."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Tapar el pase a la frontal."
+      }
+     ]
+    },
+    "movimientos": [
+     "contrapresion",
+     "temporizacion",
+     "repliegue-intensivo",
+     "cobertura-permuta"
+    ],
+    "riesgo": "alto",
+    "consigna": "Pérdida en salida: presión ya, cerrar el área y ganar tiempo."
+   },
+   "tda": {
+    "objetivo": "Tras robar en nuestra banda, asegurar el primer pase o lanzar el contraataque por fuera si hay ventaja.",
+    "debe": [
+     "Primer pase de seguridad hacia dentro o atrás, lejos de la línea.",
+     "Si hay espacio, pase vertical al extremo o al 9 descolgado.",
+     "El extremo descolgado ofrece descarga o aguanta el balón para que suba el bloque.",
+     "El lateral que roba conduce hacia dentro para salir de la zona de presión.",
+     "Todos se abren y dan amplitud al instante: cambio de chip."
+    ],
+    "noDebe": [
+     "Despejar a la nada cuando hay un compañero libre.",
+     "Conducir pegado a la línea con rivales cerrando.",
+     "Quedarse quieto celebrando el robo.",
+     "Forzar un pase vertical imposible que devuelve la pelota."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Pase de seguridad o conducir hacia adentro para salir."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Descolgado: ofrecerse para la descarga o atacar el espacio a la espalda."
+      },
+      {
+       "puesto": "9",
+       "deber": "Fijar a los centrales y ofrecer el pase largo al pie."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Primer pase al pivote o al extremo descolgado."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Aguantar el balón o girar si tiene espacio."
+      },
+      {
+       "puesto": "10",
+       "deber": "Acercarse para recibir la descarga y lanzar."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Salir conduciendo o jugar al interior libre."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Uno da apoyo de espaldas, el otro ataca la espalda de la defensa."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Pase seguro hacia dentro o largo a la punta."
+      },
+      {
+       "puesto": "10",
+       "deber": "Recibir entre líneas para el contraataque."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Descolgados: descarga y ruptura."
+      }
+     ]
+    },
+    "movimientos": [
+     "salida-tras-robo",
+     "desmarque-ruptura",
+     "pivot-9",
+     "desmarque-apoyo"
+    ],
+    "riesgo": "medio",
+    "consigna": "Robo cerca del área: primer pase seguro, luego velocidad."
+   }
+  },
+  "Z1-int": {
+   "of": {
+    "objetivo": "Usar el carril interior para dar la línea de pase que rompe la primera presión rival.",
+    "debe": [
+     "El central del lado se abre al borde del área y recibe con perfil abierto.",
+     "El interior o pivote se ubica a la espalda del primer presionador, entre líneas.",
+     "Mirar antes de recibir y jugar a uno o dos toques al libre.",
+     "Buscar el tercer hombre: central-pivote-lateral o central-interior-extremo.",
+     "Si el rival salta, el portero se ofrece como apoyo de seguridad.",
+     "Pase firme y raso; la ubicación decide la salida."
+    ],
+    "noDebe": [
+     "Recibir de espaldas con el rival en la espalda y girar a ciegas.",
+     "Estar en la misma línea de pase que otro compañero.",
+     "Conducir hacia el centro con rivales cerrando (pérdida en zona roja).",
+     "Retrasar al portero con pases flojos."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Abrirse al carril interior, recibir perfilado y romper línea con el pase."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Bajar a la espalda del extremo rival para recibir de cara o girar."
+      },
+      {
+       "puesto": "6",
+       "deber": "Ubicarse entre centrales o al lado para dar la superioridad."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Conducir al frente si nadie salta; pase interior si el 10 rival salta."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Pivotes escalonados: uno de apoyo, otro detrás de la primera línea."
+      },
+      {
+       "puesto": "10",
+       "deber": "Bajar al carril interior como tercer hombre."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Central de banda conduce por el interior para atraer y soltar."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Interior se ofrece entre líneas a la espalda del delantero rival."
+      },
+      {
+       "puesto": "6",
+       "deber": "Apoyo por dentro y cambio de orientación."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Recibir abierto y jugar al pivote o al carrilero."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "El pivote del lado se perfila para girar y jugar de cara."
+      },
+      {
+       "puesto": "10",
+       "deber": "Bajar a recibir entre líneas si la salida se atasca."
+      }
+     ]
+    },
+    "movimientos": [
+     "desmarque-apoyo",
+     "tercer-hombre",
+     "incrustacion-6",
+     "conducir-fijar",
+     "pared"
+    ],
+    "riesgo": "alto",
+    "consigna": "Mirar antes, recibir perfilado, jugar al libre."
+   },
+   "def": {
+    "objetivo": "Cerrar el carril interior del área: es la zona del remate con ángulo y del pase al punto penal.",
+    "debe": [
+     "El central marca de cerca y por dentro al delantero que cae al carril interior.",
+     "Obligar al rival a ponerse de espaldas o a jugar hacia fuera.",
+     "El pivote cierra la frontal y la línea de pase al borde del área.",
+     "Anticipar e interceptar cuando el pase llega flojo.",
+     "Si el rival juega atrás, achique coordinado de la línea.",
+     "Bloquear el remate con el cuerpo de frente, brazos atrás."
+    ],
+    "noDebe": [
+     "Dar un paso atrás que deje rematar de cara.",
+     "Salir de la línea sin cobertura del compañero.",
+     "Girar la espalda al remate.",
+     "Perder de vista al hombre que llega de segunda línea."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Marca de cerca, por dentro, y bloqueo del remate."
+      },
+      {
+       "puesto": "6",
+       "deber": "Cerrar la frontal y el pase al punto penal."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Volver para controlar al llegador de segunda línea."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Duelo cerca y cuadrante: no dejar girar."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Doble pivote cierra el carril interior y la frontal."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Central de banda salta al hombre que cae al carril interior."
+      },
+      {
+       "puesto": "DC",
+       "deber": "Cubrir la espalda del central que salta."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar el pase atrás y vigilar al llegador."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Salto al delantero en el carril interior con cobertura."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Proteger el borde del área y tapar el disparo."
+      },
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Cerrar dentro para formar la línea de cinco."
+      }
+     ]
+    },
+    "movimientos": [
+     "vigilancia",
+     "achique",
+     "cobertura-permuta",
+     "basculacion"
+    ],
+    "riesgo": "alto",
+    "consigna": "Cerca, por dentro y de frente: aquí no se gira nadie."
+   },
+   "tad": {
+    "objetivo": "Perder en el carril interior de salida es casi gol: cerrar el arco ya, todos detrás del balón.",
+    "debe": [
+     "El que pierde presiona o hace falta táctica fuera del área.",
+     "Los dos centrales se cierran al centro y cubren el arco.",
+     "El portero se adelanta para cerrar el ángulo y el pase a la espalda.",
+     "El pivote tapa el pase al punto penal.",
+     "Los laterales cierran hacia dentro y vigilan el segundo palo."
+    ],
+    "noDebe": [
+     "Dejar el remate de cara sin oposición.",
+     "Lanzarse al piso dentro del área.",
+     "Perseguir el balón y abandonar la zona del arco.",
+     "Discutir con el compañero que perdió el balón."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cerrar el arco y bloquear el remate."
+      },
+      {
+       "puesto": "6",
+       "deber": "Primer defensor si está cerca; si no, tapar el pase."
+      },
+      {
+       "puesto": "LD/LI",
+       "deber": "Cerrar por dentro y cubrir el segundo palo."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "5/6",
+       "deber": "Presión inmediata o falta táctica fuera del área."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cerrar el centro del área."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Salir al poseedor con el DC cubriendo."
+      },
+      {
+       "puesto": "DC",
+       "deber": "Proteger el punto penal."
+      },
+      {
+       "puesto": "6",
+       "deber": "Tapar el pase interior."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Presión al poseedor o bloqueo."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Cerrar la frontal y el pase atrás."
+      },
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Cerrar dentro y vigilar el segundo palo."
+      }
+     ]
+    },
+    "movimientos": [
+     "contrapresion",
+     "repliegue-intensivo",
+     "cobertura-permuta",
+     "temporizacion"
+    ],
+    "riesgo": "alto",
+    "consigna": "Máximo peligro: cerrar el arco y nadie se queda mirando."
+   },
+   "tda": {
+    "objetivo": "Robar en nuestro carril interior y salir hacia el lado débil o con contraataque rápido.",
+    "debe": [
+     "Primer pase de seguridad al portero o al central libre si estamos rodeados.",
+     "Si hay ventaja, pase a la espalda o al delantero descolgado.",
+     "El que roba levanta la cabeza y busca el opuesto, lejos de la presión.",
+     "Extremos y punta abiertos y alejados para ofrecer el pase largo.",
+     "El interior más cercano ofrece apoyo para la descarga."
+    ],
+    "noDebe": [
+     "Conducir hacia el centro del área con rivales cerca.",
+     "Pases cortos y flojos dentro del área.",
+     "Despejar al centro del campo, donde está el rival.",
+     "Quedarse todos detrás sin opciones de salida."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Pase seguro o conducir para salir de la zona."
+      },
+      {
+       "puesto": "6",
+       "deber": "Apoyo inmediato para la descarga."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Descolgados abiertos para el contraataque."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "5/6",
+       "deber": "Recibir y orientar al lado débil."
+      },
+      {
+       "puesto": "10",
+       "deber": "Ofrecerse a la espalda de la presión rival."
+      },
+      {
+       "puesto": "9",
+       "deber": "Aguantar de espaldas o atacar la espalda."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Primer pase seguro o vertical a la punta."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Descarga y ruptura en paralelo."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "5/6",
+       "deber": "Recibir la salida y girar al lado débil."
+      },
+      {
+       "puesto": "10",
+       "deber": "Conectar con las puntas."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Uno aguanta, el otro rompe."
+      }
+     ]
+    },
+    "movimientos": [
+     "salida-tras-robo",
+     "buscar-opuesto",
+     "desmarque-apoyo",
+     "pivot-9"
+    ],
+    "riesgo": "medio",
+    "consigna": "Robo dentro: seguridad primero y al lado sin presión."
+   }
+  },
+  "Z1-cen": {
+   "of": {
+    "objetivo": "Iniciar desde el portero y los centrales con superioridad numérica por dentro y paciencia para atraer.",
+    "debe": [
+     "El portero participa como jugador más, con pase firme al central abierto.",
+     "Los centrales se abren al ancho del área y reciben perfilados.",
+     "El pivote se ofrece a la espalda del 9 rival o se incrusta para formar línea de 3.",
+     "Crear superioridad +1 en la primera línea (portero o pivote).",
+     "Si el rival presiona alto con muchos, buscar la espalda o el largo al 9 con apoyos.",
+     "Jugar fácil, rápido y al libre."
+    ],
+    "noDebe": [
+     "Pase horizontal flojo delante del arco.",
+     "El pivote recibir de espaldas tapado y girar sin mirar.",
+     "Conducir el central hacia el rival sin opción de pase.",
+     "Abusar del regate en esta zona."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "POR",
+       "deber": "Primer pase firme al central abierto; ofrecerse como apoyo."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Abrirse al ancho del área y recibir de cara."
+      },
+      {
+       "puesto": "6",
+       "deber": "Bajar entre centrales o a la espalda del 9 rival."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "POR",
+       "deber": "Línea de pase de seguridad y cambio de orientación."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Salida en 2+2 con los pivotes."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Uno baja a recibir, el otro se ubica detrás de la primera línea."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "DC",
+       "deber": "Central del medio que conduce y ordena la salida."
+      },
+      {
+       "puesto": "POR",
+       "deber": "Superioridad con los tres centrales."
+      },
+      {
+       "puesto": "6",
+       "deber": "Apoyo delante del DC para girar el juego."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "DC",
+       "deber": "Salida limpia y pase al pivote o al central de banda."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Doble pivote en rombo con el DC."
+      },
+      {
+       "puesto": "POR",
+       "deber": "Apoyo de seguridad."
+      }
+     ]
+    },
+    "movimientos": [
+     "incrustacion-6",
+     "desmarque-apoyo",
+     "tercer-hombre",
+     "buscar-opuesto"
+    ],
+    "riesgo": "alto",
+    "consigna": "Portero y centrales: fácil, rápido y al libre."
+   },
+   "def": {
+    "objetivo": "Defender el arco: evitar el remate desde el centro del área, aunque no robemos.",
+    "debe": [
+     "Marcar de cerca y obligar al delantero a ponerse de espaldas.",
+     "Proteger las cinco posiciones de remate: primer palo, segundo palo, punto penal, frontal y borde.",
+     "Cuadrante: un central salta, el otro cubre y el pivote cierra.",
+     "Anticipar e interceptar los pases al pie del 9.",
+     "Ante el pase atrás del rival, achique coordinado de toda la línea.",
+     "Concentración máxima en el segundo balón."
+    ],
+    "noDebe": [
+     "Dejar recibir y girar al delantero en el área.",
+     "Tirarse al piso dentro del área.",
+     "Tener la línea rota (uno arriba, otro abajo).",
+     "Mirar solo el balón y perder la marca."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Marca y cobertura: uno al hombre, otro al espacio."
+      },
+      {
+       "puesto": "6",
+       "deber": "Cerrar la frontal del área y el remate desde fuera."
+      },
+      {
+       "puesto": "POR",
+       "deber": "Dirigir la línea y cerrar el ángulo."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Duelo cerca y anticipación."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Bloquear el disparo desde la frontal."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "DC",
+       "deber": "Libre que cubre a los dos centrales que marcan."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Marca de cerca a las puntas rivales."
+      },
+      {
+       "puesto": "6",
+       "deber": "Proteger la frontal."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "DC",
+       "deber": "Cubrir y ordenar la línea de cinco."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Marcar a las puntas."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Cerrar la frontal y el pase atrás."
+      }
+     ]
+    },
+    "movimientos": [
+     "vigilancia",
+     "achique",
+     "cobertura-permuta",
+     "repliegue-intensivo"
+    ],
+    "riesgo": "alto",
+    "consigna": "Evitar, no robar: cerca, de espaldas y sin remate."
+   },
+   "tad": {
+    "objetivo": "Pérdida en el centro de la salida: lo más peligroso del juego; cerrar el arco y retrasar el remate.",
+    "debe": [
+     "El jugador más cercano presiona de inmediato al poseedor.",
+     "El portero cierra el ángulo y habla.",
+     "Los centrales se ponen entre el balón y el arco.",
+     "Falta táctica fuera del área si no hay otra opción.",
+     "Laterales y pivote se cierran al centro rápidamente."
+    ],
+    "noDebe": [
+     "Dejar el remate de cara sin presión.",
+     "Entrar al piso dentro del área.",
+     "Quedarse lamentando la pérdida.",
+     "Abrirse hacia las bandas."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "6",
+       "deber": "Primer defensor tras la pérdida."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Bloquear el remate y cerrar el arco."
+      },
+      {
+       "puesto": "POR",
+       "deber": "Salir a cerrar ángulo o achicar el pase a la espalda."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "5/6",
+       "deber": "Presión inmediata y falta táctica si toca."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cerrar el centro del área."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "DC",
+       "deber": "Presión o bloqueo inmediato."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cerrarse al centro."
+      },
+      {
+       "puesto": "6",
+       "deber": "Tapar la segunda línea."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "DC",
+       "deber": "Bloquear el remate."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Presión inmediata al poseedor."
+      },
+      {
+       "puesto": "POR",
+       "deber": "Cerrar ángulo."
+      }
+     ]
+    },
+    "movimientos": [
+     "contrapresion",
+     "repliegue-intensivo",
+     "temporizacion"
+    ],
+    "riesgo": "alto",
+    "consigna": "Pérdida central en salida: presión, bloqueo y cerrar el arco."
+   },
+   "tda": {
+    "objetivo": "Recuperar en el centro de nuestra área y salir con seguridad o contraataque directo.",
+    "debe": [
+     "Si hay presión, pase de seguridad al portero o al lado débil.",
+     "Si hay espacio, pase largo y tenso al delantero descolgado.",
+     "Los descolgados se preparan para ganar el despeje, descargar o aguantar.",
+     "El pivote se ofrece de inmediato para la salida corta.",
+     "El bloque sube rápido para acompañar."
+    ],
+    "noDebe": [
+     "Conducir en el centro con rivales cerca.",
+     "Devolver al portero de forma floja.",
+     "Despejar sin dirección cuando hay un pase posible.",
+     "Quedarse el bloque en el área tras el robo."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Pase seguro o largo al 9."
+      },
+      {
+       "puesto": "9",
+       "deber": "Descolgado: ganar el despeje o aguantar."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Atacar los espacios a la espalda."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "5/6",
+       "deber": "Recibir la primera salida."
+      },
+      {
+       "puesto": "9",
+       "deber": "Aguantar y descargar al 10."
+      },
+      {
+       "puesto": "10",
+       "deber": "Ofrecer la descarga para lanzar."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "DC",
+       "deber": "Primer pase seguro."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Descolgados: uno aguanta, otro rompe."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "DC",
+       "deber": "Pase seguro o vertical."
+      },
+      {
+       "puesto": "10",
+       "deber": "Recibir entre líneas."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Descarga y ruptura."
+      }
+     ]
+    },
+    "movimientos": [
+     "salida-tras-robo",
+     "pivot-9",
+     "desmarque-ruptura",
+     "desmarque-apoyo"
+    ],
+    "riesgo": "medio",
+    "consigna": "Seguridad o contra: el descolgado gana, aguanta o descarga."
+   }
+  },
+  "Z2A-ext": {
+   "of": {
+    "objetivo": "Progresar por fuera en campo propio sin encerrarse: atraer en banda para buscar el opuesto o el interior.",
+    "debe": [
+     "El lateral recibe abierto y perfilado para ver dentro y fuera.",
+     "Crear triángulo lateral-interior-extremo en la banda.",
+     "Atraer a la presión en la banda y cambiar de lado con dos pases.",
+     "Si el extremo baja, el lateral ataca el espacio que deja.",
+     "Mantener ritmo de juego: uno o dos toques.",
+     "Alejar el balón de la presión rival."
+    ],
+    "noDebe": [
+     "Forzar el pase vertical pegado a la línea con dos rivales encima.",
+     "Perder la amplitud: lateral y extremo juntos en el mismo carril y a la misma altura.",
+     "Pases laterales lentos que dejan bascular al rival.",
+     "Recibir parado, sin moverse antes del pase."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Amplitud y recibir perfilado; cambio de orientación si la banda se cierra."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Fijar al lateral o bajar a recibir para el tercer hombre."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Apoyo por dentro y conexión con el lado contrario."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Recibir y jugar al pivote o al extremo."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Bajar de apoyo o fijar arriba."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Apoyo cercano para girar el juego."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Amplitud y progresión conduciendo si hay espacio."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Interior del lado se ofrece entre líneas o en apoyo."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Apoyo por detrás para reiniciar."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Recibir abierto y buscar a la punta o al 10."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Pivote del lado apoya y cambia de orientación."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Una punta cae a la banda como apoyo."
+      }
+     ]
+    },
+    "movimientos": [
+     "buscar-opuesto",
+     "tercer-hombre",
+     "desmarque-apoyo",
+     "pared",
+     "permuta-ofensiva"
+    ],
+    "riesgo": "medio",
+    "consigna": "Atraer en banda y cambiar: el balón lejos de la presión."
+   },
+   "def": {
+    "objetivo": "Invitar al rival a la banda en nuestro campo y duplicar la marca para robar o frenar.",
+    "debe": [
+     "Todos pasan la línea del balón y se concentran hacia el lado.",
+     "Dejar jugar hacia la banda y saltar al receptor con doble marca.",
+     "El extremo vuelve a doblar al lateral; el interior cierra dentro.",
+     "Fuertes en los duelos; si hay barrida, se termina la jugada.",
+     "Temporizar si el rival supera la primera línea.",
+     "El lateral lejano cierra el centro, no se queda abierto."
+    ],
+    "noDebe": [
+     "Dejar que el rival gire hacia dentro.",
+     "Saltar solo, sin cobertura.",
+     "Quedarse por delante del balón sin volver.",
+     "Abrir pasillos entre lateral y central."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Saltar al extremo rival con la ayuda del ED/EI."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Volver a doblar y cerrar el pase atrás."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar el carril interior."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Duelo y orientación hacia fuera."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Doble marca con el lateral."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Bascular y cerrar el pase interior."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Saltar al receptor en la banda."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cubrir la espalda del carrilero."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Doble marca por dentro."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Saltar al extremo con cobertura del central."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Bascular hacia la banda."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cubrir la espalda del carrilero."
+      }
+     ]
+    },
+    "movimientos": [
+     "basculacion",
+     "salto-presion",
+     "cobertura-permuta",
+     "temporizacion"
+    ],
+    "riesgo": "medio",
+    "consigna": "Lo invito a la banda y lo duplico."
+   },
+   "tad": {
+    "objetivo": "Perder en la banda de nuestro campo: frenar al poseedor contra la línea y cerrar el camino hacia dentro.",
+    "debe": [
+     "El que pierde salta de inmediato al poseedor y le cierra el perfil hacia dentro.",
+     "Usar la línea de banda como defensor: orientar a fuera, nunca al centro.",
+     "El interior del lado tapa el pase hacia el carril interior.",
+     "El central del lado cubre la espalda del lateral que quedó arriba.",
+     "Si el rival sale de cara con ventaja, falta táctica lejos del área."
+    ],
+    "noDebe": [
+     "Dejar que el rival cambie de orientación libre al lado débil.",
+     "Subir la línea defensiva sin presión sobre el balón.",
+     "Lanzarse al piso en la banda y quedar fuera de la jugada.",
+     "Perder la referencia del 9 rival por mirar la banda."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Si perdió, presión inmediata; si lo superan, carrera de vuelta por dentro."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Contrapresión desde arriba para encerrar al poseedor."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cubrir la espalda del lateral sin desordenar la línea."
+      },
+      {
+       "puesto": "6",
+       "deber": "Bascular y cerrar el carril central."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Primer defensor tras la pérdida; cerrar dentro."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "El pivote del lado tapa el pase interior."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cobertura de la espalda del lateral."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Presión o temporizar en la banda."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Central de banda sale a cubrir la espalda del carrilero."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar el pase hacia el carril interior."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Frenar en la banda y orientar a fuera."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cobertura del carrilero."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Cerrar el pase al centro."
+      }
+     ]
+    },
+    "movimientos": [
+     "contrapresion",
+     "temporizacion",
+     "cobertura-permuta",
+     "basculacion"
+    ],
+    "riesgo": "medio",
+    "consigna": "Pérdida en banda propia: frenar fuera y tapar dentro."
+   },
+   "tda": {
+    "objetivo": "Robar en la banda de nuestro campo y salir de la zona de presión hacia dentro, al opuesto o a la espalda.",
+    "debe": [
+     "Primer pase hacia dentro o atrás para escapar del encierro de la banda.",
+     "Buscar el cambio de orientación al lateral o extremo contrario libre.",
+     "Si el lateral rival quedó arriba, pase vertical a la espalda para el extremo.",
+     "El 9 se ofrece de espaldas para la descarga o rompe en diagonal.",
+     "Acompañar con dos o tres jugadores a máxima velocidad."
+    ],
+    "noDebe": [
+     "Conducir hacia la línea rodeado de rivales.",
+     "Pase horizontal flojo por delante de nuestra área.",
+     "Querer salir solo en regate desde la banda.",
+     "Quedarse todos detrás del balón tras el robo."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Primer pase al 6 o al interior; si hay espacio, conducir hacia dentro."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Atacar la espalda del lateral rival que subió."
+      },
+      {
+       "puesto": "9",
+       "deber": "Apoyo de espaldas o diagonal al espacio."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "LD/LI",
+       "deber": "Pase seguro hacia dentro."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Recibir y girar al lado débil."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Romper a la espalda."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Conducir hacia dentro o jugar al interior."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Ofrecerse para girar el juego."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Uno se ofrece, el otro rompe."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Pase al 10 o a una punta."
+      },
+      {
+       "puesto": "10",
+       "deber": "Girar y lanzar al espacio."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Atacar la espalda de la defensa."
+      }
+     ]
+    },
+    "movimientos": [
+     "salida-tras-robo",
+     "buscar-opuesto",
+     "desmarque-ruptura",
+     "diagonal-9"
+    ],
+    "riesgo": "medio",
+    "consigna": "Robo en banda propia: salir hacia dentro o al opuesto."
+   }
+  },
+  "Z2A-int": {
+   "of": {
+    "objetivo": "Recibir entre líneas en el carril interior de campo propio para girar y dar ritmo al juego.",
+    "debe": [
+     "El interior se ubica a la espalda del mediocampo rival, perfilado.",
+     "Escanear antes de recibir y girar si el espacio lo permite.",
+     "Si no puede girar, descargar de cara al pivote o al lateral.",
+     "Buscar el tercer hombre para superar la línea.",
+     "Cambiar de lado cuando el rival se concentra.",
+     "Pase firme y raso entre líneas."
+    ],
+    "noDebe": [
+     "Recibir de espaldas con un rival pegado y girar a ciegas.",
+     "Esconderse detrás de un rival.",
+     "Conducir hacia la presión.",
+     "Dar el pase al pie de un compañero marcado."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "8/10",
+       "deber": "Ubicarse entre líneas y girar o descargar."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Pase interior firme que rompe la primera línea."
+      },
+      {
+       "puesto": "LD/LI",
+       "deber": "Dar amplitud para abrir el carril interior."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "10",
+       "deber": "Bajar al carril interior y conectar."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Apoyo para la descarga y cambio de lado."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Meterse por dentro si el lateral da amplitud."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Interiores entre líneas para girar."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Conducir y pase interior."
+      },
+      {
+       "puesto": "6",
+       "deber": "Apoyo detrás para reiniciar."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "5/6",
+       "deber": "Recibir en el carril interior y girar."
+      },
+      {
+       "puesto": "10",
+       "deber": "Ofrecerse a la espalda de la línea rival."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Pase interior firme."
+      }
+     ]
+    },
+    "movimientos": [
+     "desmarque-apoyo",
+     "tercer-hombre",
+     "pared",
+     "buscar-opuesto",
+     "solapamiento-interior"
+    ],
+    "riesgo": "medio",
+    "consigna": "Entre líneas y perfilado: giro o descarga."
+   },
+   "def": {
+    "objetivo": "Cerrar el carril interior de nuestro campo para obligar al rival a ir a la banda.",
+    "debe": [
+     "Los interiores cierran el carril interior y quedan juntos con el pivote.",
+     "El bloque está corto, entre 25 y 30 metros.",
+     "Si el rival recibe entre líneas, saltar de inmediato con cobertura.",
+     "Invitar el pase a la banda y bascular.",
+     "Buenas coberturas y permutas defensivas.",
+     "Temporizar si el rival viene de cara."
+    ],
+    "noDebe": [
+     "Dejar pasillos entre interior y pivote.",
+     "Saltar sin coordinación con la línea.",
+     "Girar la espalda al balón.",
+     "Perder la referencia del receptor entre líneas."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar el carril interior y saltar al receptor."
+      },
+      {
+       "puesto": "6",
+       "deber": "Cubrir el centro y la espalda del interior."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Salir al receptor entre líneas si el interior no llega."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "5/6",
+       "deber": "Cerrar el carril interior del lado."
+      },
+      {
+       "puesto": "10",
+       "deber": "Tapar el pase al pivote rival."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Cerrar por dentro."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar el carril interior."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Saltar al receptor con el DC cubriendo."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "5/6",
+       "deber": "Cerrar el carril interior."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Salto al receptor entre líneas."
+      },
+      {
+       "puesto": "10",
+       "deber": "Cerrar el pase hacia atrás."
+      }
+     ]
+    },
+    "movimientos": [
+     "basculacion",
+     "salto-presion",
+     "cobertura-permuta",
+     "temporizacion",
+     "achique"
+    ],
+    "riesgo": "medio",
+    "consigna": "Por dentro no: juntos y cortos."
+   },
+   "tad": {
+    "objetivo": "Perder en el carril interior de nuestro campo: presión inmediata y cerrar el pase al 9 rival.",
+    "debe": [
+     "El más cercano presiona al instante y le quita el giro al poseedor.",
+     "El pivote se coloca entre el balón y el arco, tapando el pase al 9 rival.",
+     "El lateral del lado se cierra hacia dentro; la línea retrocede unos metros.",
+     "El extremo del lado vuelve por dentro, no por la banda.",
+     "Falta táctica lejos del área si el rival sale de cara."
+    ],
+    "noDebe": [
+     "Dejar libre el pase vertical al 9 rival.",
+     "Ir dos al poseedor y dejar libre al receptor cercano.",
+     "Quedarse mirando la jugada.",
+     "Subir la línea sin presión al balón."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "8/10",
+       "deber": "Contrapresión inmediata sobre quien le robó."
+      },
+      {
+       "puesto": "6",
+       "deber": "Tapar el pase al 9 rival y proteger el centro."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Retroceder y vigilar al 9 rival."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Volver por dentro a la línea del balón."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "5/6",
+       "deber": "Presión inmediata; el otro pivote tapa el centro."
+      },
+      {
+       "puesto": "10",
+       "deber": "Presionar desde atrás para encerrar."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Vigilar al 9 rival."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Presión al poseedor."
+      },
+      {
+       "puesto": "6",
+       "deber": "Proteger el centro."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Salto al receptor entre líneas con el DC cubriendo."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "5/6",
+       "deber": "Presión inmediata."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Salto o cobertura del carril interior."
+      },
+      {
+       "puesto": "10",
+       "deber": "Volver y cerrar el pase atrás."
+      }
+     ]
+    },
+    "movimientos": [
+     "contrapresion",
+     "temporizacion",
+     "vigilancia",
+     "repliegue-intensivo"
+    ],
+    "riesgo": "medio",
+    "consigna": "Pérdida interior propia: sin giro y sin pase al 9."
+   },
+   "tda": {
+    "objetivo": "Robar en el carril interior de nuestro campo: girar hacia el lado débil o lanzar la profundidad.",
+    "debe": [
+     "El que roba levanta la cabeza y busca al libre del lado débil.",
+     "Si tiene espacio, conducir hacia adelante para fijar al primer rival.",
+     "El extremo del mismo lado rompe a la espalda del lateral rival.",
+     "Un compañero ofrece apoyo de seguridad detrás.",
+     "Velocidad en los tres primeros pases."
+    ],
+    "noDebe": [
+     "Conducir hacia la presión rival.",
+     "Pases laterales lentos que dejan reorganizar al rival.",
+     "Quedarse sin profundidad (nadie rompe).",
+     "Precipitar el pase final sin ventaja."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "8/10",
+       "deber": "Robo, giro y pase vertical o al lado débil."
+      },
+      {
+       "puesto": "9",
+       "deber": "Ruptura o pivot de espaldas."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Atacar el espacio a la espalda del lateral rival."
+      },
+      {
+       "puesto": "6",
+       "deber": "Apoyo de seguridad."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "5/6",
+       "deber": "Primer pase vertical al 10 o al extremo."
+      },
+      {
+       "puesto": "10",
+       "deber": "Recibir y girar."
+      },
+      {
+       "puesto": "9",
+       "deber": "Ruptura."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Conducir para fijar y lanzar a las puntas."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Ruptura y apoyo en paralelo."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "5/6",
+       "deber": "Salida rápida al 10."
+      },
+      {
+       "puesto": "10",
+       "deber": "Conectar con las puntas."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Una aguanta, la otra rompe."
+      }
+     ]
+    },
+    "movimientos": [
+     "salida-tras-robo",
+     "conducir-fijar",
+     "desmarque-ruptura",
+     "buscar-opuesto"
+    ],
+    "riesgo": "medio",
+    "consigna": "Robo interior propio: lado débil o profundidad, rápido."
+   }
+  },
+  "Z2A-cen": {
+   "of": {
+    "objetivo": "Dar ritmo desde el pivote: girar el juego y alejar el balón de la presión rival.",
+    "debe": [
+     "El pivote se ubica detrás de la primera línea rival, perfilado.",
+     "Recibir y jugar a dos toques hacia el lado contrario.",
+     "Buscar el opuesto cuando el rival se concentra.",
+     "Si no hay giro, descargar a los centrales y volver a ofrecerse.",
+     "El 9 o el 10 se ofrecen como apoyo de espaldas para el tercer hombre.",
+     "Ritmo de juego: no detener el balón."
+    ],
+    "noDebe": [
+     "Conducir en el centro con rivales alrededor.",
+     "El pivote esconderse detrás del 9 rival.",
+     "Forzar el pase vertical tapado.",
+     "Perder la forma (todos juntos al balón)."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "6",
+       "deber": "Ubicarse detrás de la primera línea, girar y cambiar el juego."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Ofrecerse a los lados del pivote para el tercer hombre."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Pase firme al pivote o al libre."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "5/6",
+       "deber": "Escalonados: uno da apoyo, otro gira."
+      },
+      {
+       "puesto": "10",
+       "deber": "Bajar a recibir entre líneas."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Pase al pivote libre."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "6",
+       "deber": "Recibir del DC y cambiar de lado."
+      },
+      {
+       "puesto": "DC",
+       "deber": "Conducir y pase interior."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Ofrecerse entre líneas."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "5/6",
+       "deber": "Doble pivote en rombo: girar y dar ritmo."
+      },
+      {
+       "puesto": "DC",
+       "deber": "Pase al pivote libre."
+      },
+      {
+       "puesto": "10",
+       "deber": "Ofrecerse entre líneas."
+      }
+     ]
+    },
+    "movimientos": [
+     "buscar-opuesto",
+     "tercer-hombre",
+     "desmarque-apoyo",
+     "pivot-9",
+     "incrustacion-6"
+    ],
+    "riesgo": "medio",
+    "consigna": "Pivote: girar, dar ritmo y cambiar de lado."
+   },
+   "def": {
+    "objetivo": "Cerrar el centro de nuestro campo: todos detrás del balón y bloque compacto.",
+    "debe": [
+     "Todos pasan la línea del balón.",
+     "Cerrar el pase al pivote y al receptor entre líneas.",
+     "Invitar al rival a los pasillos laterales.",
+     "Presión eficaz al poseedor con coberturas.",
+     "Temporizar si el rival viene en ventaja.",
+     "Permuta defensiva si un compañero salta."
+    ],
+    "noDebe": [
+     "Dejar pasillos entre líneas.",
+     "Saltar a destiempo y romper el bloque.",
+     "Perder el duelo aéreo en el centro.",
+     "Quedarse por delante del balón."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "6",
+       "deber": "Proteger el centro y la espalda de los interiores."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar los carriles interiores."
+      },
+      {
+       "puesto": "9",
+       "deber": "Tapar el pase al pivote rival."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "5/6",
+       "deber": "Cerrar el centro en pareja."
+      },
+      {
+       "puesto": "10",
+       "deber": "Tapar al pivote rival."
+      },
+      {
+       "puesto": "9",
+       "deber": "Orientar a un lado."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "6",
+       "deber": "Proteger el centro."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar los carriles interiores."
+      },
+      {
+       "puesto": "DC",
+       "deber": "Salir al receptor entre líneas con cobertura."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "5/6",
+       "deber": "Cerrar el centro."
+      },
+      {
+       "puesto": "10",
+       "deber": "Tapar al pivote rival."
+      },
+      {
+       "puesto": "DC",
+       "deber": "Salir al receptor entre líneas."
+      }
+     ]
+    },
+    "movimientos": [
+     "basculacion",
+     "achique",
+     "salto-presion",
+     "cobertura-permuta",
+     "temporizacion"
+    ],
+    "riesgo": "medio",
+    "consigna": "Todos detrás del balón: el centro está cerrado."
+   },
+   "tad": {
+    "objetivo": "Perder en el centro de nuestro campo: el rival queda de cara al arco; frenar ya y proteger el eje central.",
+    "debe": [
+     "El más cercano presiona de inmediato o hace falta táctica.",
+     "Los centrales retroceden juntos para cubrir la espalda, sin abrirse.",
+     "Los interiores cierran por dentro y el bloque se encoge al centro.",
+     "Temporizar si el rival viene en superioridad, esperando ayudas.",
+     "Los extremos vuelven a la línea del balón."
+    ],
+    "noDebe": [
+     "Dejar al rival correr con espacio por el centro.",
+     "Abrir la línea defensiva.",
+     "Presionar sin coordinación y quedar superados de a uno.",
+     "Quedarse mirando."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "6",
+       "deber": "Contrapresión inmediata o falta táctica."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar por dentro y presionar desde atrás."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Retroceder juntos y temporizar."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "5/6",
+       "deber": "Uno presiona, el otro cubre el centro."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cubrir la espalda sin abrirse."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "6",
+       "deber": "Presión inmediata."
+      },
+      {
+       "puesto": "DC",
+       "deber": "Ordenar la línea y temporizar."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar el centro."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "5/6",
+       "deber": "Presión inmediata o falta táctica."
+      },
+      {
+       "puesto": "DC",
+       "deber": "Ordenar la línea."
+      },
+      {
+       "puesto": "10",
+       "deber": "Volver a presionar desde atrás."
+      }
+     ]
+    },
+    "movimientos": [
+     "contrapresion",
+     "temporizacion",
+     "repliegue-intensivo"
+    ],
+    "riesgo": "alto",
+    "consigna": "Pérdida central propia: frenar ya y cerrar el eje."
+   },
+   "tda": {
+    "objetivo": "Robar en el centro de nuestro campo y atacar la espalda de un rival que estaba atacando.",
+    "debe": [
+     "Primer pase vertical si hay delantero en ventaja.",
+     "Si no hay ventaja, pase al lado débil para salir de la presión.",
+     "Los extremos atacan la espalda de los laterales rivales.",
+     "El 9 hace desmarque en diagonal para arrastrar al central.",
+     "El que roba sigue la jugada para ofrecerse de nuevo."
+    ],
+    "noDebe": [
+     "Conducir hacia la presión rival.",
+     "Perder la ventaja con pases laterales.",
+     "Quedarse sin profundidad.",
+     "Forzar el pase sin ventaja."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "6",
+       "deber": "Robo y pase vertical o al lado débil."
+      },
+      {
+       "puesto": "9",
+       "deber": "Diagonal para arrastrar y abrir espacio."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Atacar la espalda de los laterales rivales."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "5/6",
+       "deber": "Primer pase al 10."
+      },
+      {
+       "puesto": "10",
+       "deber": "Girar y lanzar."
+      },
+      {
+       "puesto": "9",
+       "deber": "Ruptura."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "6",
+       "deber": "Pase a las puntas."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Ruptura y apoyo."
+      },
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Subir por fuera para dar amplitud."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "5/6",
+       "deber": "Salida rápida."
+      },
+      {
+       "puesto": "10",
+       "deber": "Conexión con las puntas."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Ruptura."
+      }
+     ]
+    },
+    "movimientos": [
+     "salida-tras-robo",
+     "diagonal-9",
+     "desmarque-ruptura",
+     "conducir-fijar"
+    ],
+    "riesgo": "medio",
+    "consigna": "Robo central propio: profundidad si hay ventaja."
+   }
+  },
+  "Z2B-ext": {
+   "of": {
+    "objetivo": "Acelerar por fuera en campo rival: amplitud, desdoble y llegada a línea de fondo o al carril interior.",
+    "debe": [
+     "Mantener la amplitud con un jugador pegado a la línea (lateral o extremo, no los dos).",
+     "Armar el rectángulo de banda: lateral, extremo, interior y punta.",
+     "El extremo conduce hacia dentro para fijar al lateral rival y soltar el desdoble.",
+     "El lateral desdobla por fuera a toda velocidad cuando el extremo fija.",
+     "Si la banda se cierra, buscar el carril interior o el opuesto.",
+     "Acelerar: un toque cuando el rival está abierto."
+    ],
+    "noDebe": [
+     "Dos jugadores pegados a la banda y a la misma altura.",
+     "Centrar sin rematadores en el área.",
+     "Desdoblar sin que alguien fije al lateral rival.",
+     "Frenar el ataque con pases atrás innecesarios."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Fijar al lateral rival, conducir hacia dentro o encarar 1v1."
+      },
+      {
+       "puesto": "LD/LI",
+       "deber": "Desdoblar por fuera cuando el extremo fija; amplitud alta."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Ocupar el carril interior y ofrecer la pared."
+      },
+      {
+       "puesto": "9",
+       "deber": "Atacar el primer palo o arrastrar al central."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Encarar o conducir hacia dentro para soltar el desdoble."
+      },
+      {
+       "puesto": "LD/LI",
+       "deber": "Desdoblar y centrar."
+      },
+      {
+       "puesto": "10",
+       "deber": "Caer al carril interior para la pared."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Amplitud total y centro o pase atrás."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Solapamiento interior o pared con el carrilero."
+      },
+      {
+       "puesto": "9b",
+       "deber": "Caer a la banda para atraer al central."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Amplitud y llegada a línea de fondo."
+      },
+      {
+       "puesto": "10",
+       "deber": "Apoyo en el carril interior."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Uno cae a la banda, el otro ataca el área."
+      }
+     ]
+    },
+    "movimientos": [
+     "desdoble",
+     "conducir-fijar",
+     "pared",
+     "solapamiento-interior",
+     "buscar-opuesto"
+    ],
+    "riesgo": "medio",
+    "consigna": "Fijar y desdoblar: el rectángulo de banda acelera el ataque."
+   },
+   "def": {
+    "objetivo": "Presión colectiva en la banda de campo rival: encerrar al poseedor contra la línea.",
+    "debe": [
+     "Aplicar el mecanismo colectivo: salto, cobertura y cierre del pase interior.",
+     "Usar la línea de banda como un defensor más.",
+     "Identificar al receptor y cambiar marcas si el rival permuta.",
+     "Evitar la progresión; falta táctica si el rival se escapa.",
+     "El lado contrario bascula y queda cerca.",
+     "Saltar al pase lento o al control orientado malo."
+    ],
+    "noDebe": [
+     "Dejar el pase hacia dentro libre.",
+     "Saltar sin cobertura.",
+     "Perder la marca del receptor cercano.",
+     "Hacer faltas innecesarias que regalan balón parado y tarjetas."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Saltar al lateral rival orientando hacia la línea."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar el pase interior."
+      },
+      {
+       "puesto": "LD/LI",
+       "deber": "Saltar al extremo rival si recibe."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Presión al lateral rival."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Cerrar el pase interior."
+      },
+      {
+       "puesto": "LD/LI",
+       "deber": "Salto al extremo rival."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Salto al lateral rival."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar el pase interior."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cubrir la espalda del carrilero."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Salto al lateral rival."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Cerrar el pase interior."
+      },
+      {
+       "puesto": "9b",
+       "deber": "Cerrar el pase atrás."
+      }
+     ]
+    },
+    "movimientos": [
+     "presion-orientada",
+     "salto-presion",
+     "basculacion",
+     "cobertura-permuta"
+    ],
+    "riesgo": "medio",
+    "consigna": "Banda rival: lo encierro, cierro dentro y salto."
+   },
+   "tad": {
+    "objetivo": "Perder en la banda de campo rival: presión tras pérdida inmediata para robar o forzar el pase largo.",
+    "debe": [
+     "Los tres más cercanos presionan al poseedor en los primeros segundos.",
+     "Cerrar el pase hacia dentro y hacia atrás.",
+     "Si no se roba, falta táctica o temporizar.",
+     "La línea defensiva sube o se mantiene para dejar al bloque corto.",
+     "El pivote cubre el centro."
+    ],
+    "noDebe": [
+     "Quedarse lamentando.",
+     "Presionar uno solo.",
+     "Dejar el cambio de orientación libre.",
+     "Retroceder sin presionar."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Contrapresión inmediata."
+      },
+      {
+       "puesto": "LD/LI",
+       "deber": "Cerrar el pase por la banda."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar el pase interior."
+      },
+      {
+       "puesto": "6",
+       "deber": "Proteger el centro."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Presión inmediata."
+      },
+      {
+       "puesto": "10",
+       "deber": "Cerrar dentro."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Cubrir el centro."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Presión inmediata."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar dentro."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Cubrir la espalda."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Presión."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Cerrar dentro."
+      },
+      {
+       "puesto": "9b",
+       "deber": "Cerrar el pase atrás."
+      }
+     ]
+    },
+    "movimientos": [
+     "contrapresion",
+     "salto-presion",
+     "temporizacion"
+    ],
+    "riesgo": "medio",
+    "consigna": "Pérdida en banda rival: presión de tres y dentro cerrado."
+   },
+   "tda": {
+    "objetivo": "Robar en la banda de campo rival: atacar el espacio a la espalda del lateral y llegar al área antes de que cierren.",
+    "debe": [
+     "El que roba conduce hacia el área o pasa a la espalda del lateral rival.",
+     "El 9 ataca el primer palo y el extremo contrario el segundo.",
+     "Si no hay ventaja, asegurar y quedarse en campo rival.",
+     "El interior llega de segunda línea a la frontal.",
+     "Levantar la cabeza antes del pase al área."
+    ],
+    "noDebe": [
+     "Conducir hacia la línea rodeado.",
+     "Devolver atrás si hay espacio delante.",
+     "Centrar sin rematadores.",
+     "Quedarse sin apoyo cercano."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Robo y conducción hacia el área o pase al espacio."
+      },
+      {
+       "puesto": "9",
+       "deber": "Atacar el primer palo."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Llegada de segunda línea."
+      },
+      {
+       "puesto": "LD/LI",
+       "deber": "Desdoble para la amplitud."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Encarar o pase al área."
+      },
+      {
+       "puesto": "9",
+       "deber": "Atacar el primer palo."
+      },
+      {
+       "puesto": "10",
+       "deber": "Llegada a la frontal."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Conducir y centro o pase atrás."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Ocupar primer y segundo palo."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Centro rápido."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Ocupar el área."
+      },
+      {
+       "puesto": "10",
+       "deber": "Llegada."
+      }
+     ]
+    },
+    "movimientos": [
+     "salida-tras-robo",
+     "ocupacion-area",
+     "llegada-segunda-linea",
+     "desmarque-ruptura"
+    ],
+    "riesgo": "bajo",
+    "consigna": "Robo en banda rival: espacio a la espalda y al área."
+   }
+  },
+  "Z2B-int": {
+   "of": {
+    "objetivo": "Ubicarse a la espalda del mediocampo rival en el carril interior para girar y acelerar hacia el área.",
+    "debe": [
+     "El interior se ubica a espaldas del volante rival, perfilado hacia el arco.",
+     "Girar y conducir para atraer al central rival y soltar al compañero.",
+     "Pared o tercer hombre con el 9 o el extremo.",
+     "Pase al espacio a la espalda de la defensa si hay ruptura.",
+     "Si no hay giro, descarga de cara y nuevo desmarque.",
+     "Acelerar: el juego interior es la puerta al área."
+    ],
+    "noDebe": [
+     "Recibir de espaldas y devolver siempre atrás.",
+     "Estar en la misma línea que el 9.",
+     "Conducir sin un objetivo (atraer, fijar o soltar).",
+     "Perder el balón por un regate innecesario."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "8/10",
+       "deber": "Ubicarse entre líneas, girar y acelerar."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Meterse por dentro si el lateral da amplitud."
+      },
+      {
+       "puesto": "9",
+       "deber": "Pivot o ruptura para la pared."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "10",
+       "deber": "Recibir en el carril interior y lanzar."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Diagonal hacia dentro."
+      },
+      {
+       "puesto": "9",
+       "deber": "Desmarque de apoyo o ruptura."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Solapamiento interior y llegada."
+      },
+      {
+       "puesto": "9b",
+       "deber": "Bajar entre líneas al carril interior."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "10",
+       "deber": "Girar en el carril interior y lanzar."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Una punta baja, la otra rompe."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Apoyo detrás."
+      }
+     ]
+    },
+    "movimientos": [
+     "tercer-hombre",
+     "pared",
+     "conducir-fijar",
+     "desmarque-ruptura",
+     "solapamiento-interior"
+    ],
+    "riesgo": "medio",
+    "consigna": "A la espalda, girar y acelerar."
+   },
+   "def": {
+    "objetivo": "Presión colectiva en el carril interior de campo rival: cerrar el pase al volante rival y robar.",
+    "debe": [
+     "Cerrar el carril interior con el cuerpo y orientar al poseedor hacia la banda.",
+     "Identificar al receptor entre líneas y saltar a su control.",
+     "Zona de faltas: evitar la progresión con falta táctica si hace falta.",
+     "Coordinación interior-pivote-extremo: uno salta, otro cubre, otro cierra.",
+     "Cambiar marcas cuando el rival permuta, hablando."
+    ],
+    "noDebe": [
+     "Dejar recibir y girar al volante rival.",
+     "Perder la referencia del receptor.",
+     "Saltar todos y dejar huecos.",
+     "Hacer faltas innecesarias cuando el rival no progresa."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar el carril interior y saltar al volante rival."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Cerrar por dentro el pase del central rival."
+      },
+      {
+       "puesto": "6",
+       "deber": "Cubrir el centro y la espalda del interior."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "10",
+       "deber": "Tapar al pivote rival con su sombra."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Saltar al receptor en el carril interior."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Cerrar dentro."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Saltar al receptor."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Cerrar el pase al pivote."
+      },
+      {
+       "puesto": "6",
+       "deber": "Cubrir la espalda."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "5/6",
+       "deber": "Salto al receptor interior."
+      },
+      {
+       "puesto": "10",
+       "deber": "Tapar al pivote rival."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Orientar la presión hacia fuera."
+      }
+     ]
+    },
+    "movimientos": [
+     "presion-orientada",
+     "salto-presion",
+     "cobertura-permuta",
+     "basculacion"
+    ],
+    "riesgo": "medio",
+    "consigna": "Dentro cerrado: identificar al receptor y saltar."
+   },
+   "tad": {
+    "objetivo": "Perder en el carril interior de campo rival: encerrar al poseedor contra la banda y cerrar el pase interior y la espalda de nuestro lateral.",
+    "debe": [
+     "El que pierde salta por dentro, del lado del centro, y empuja al poseedor hacia la banda.",
+     "El extremo del lado cierra por fuera el pase al lateral rival: encierro en triángulo con la línea de banda.",
+     "El 6 cierra el pase vertical al volante o al delantero rival que cae al carril interior.",
+     "El lateral del lado, que estaba alto, vigila al extremo rival por si sale el balón largo a su espalda.",
+     "Si no se roba en tres segundos, falta táctica: Z2B es zona de faltas."
+    ],
+    "noDebe": [
+     "Saltar por fuera y abrirle al poseedor el camino hacia el centro.",
+     "Dejar libre el balón largo a la espalda del lateral que subió.",
+     "Ir dos al poseedor y dejar solo al volante rival que recibe por dentro.",
+     "Retroceder sin presionar: el rival gira y ataca nuestro carril interior."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "8/10",
+       "deber": "Salto inmediato por dentro, empujando al poseedor hacia la banda."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Cerrar por fuera el pase al lateral rival y encerrar contra la línea."
+      },
+      {
+       "puesto": "6",
+       "deber": "Cerrar el pase vertical por el carril interior y cubrir la segunda jugada."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "10",
+       "deber": "Salto por dentro sobre el poseedor, orientándolo a la banda."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "El pivote del lado cierra el pase vertical por el carril interior."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Cerrar por fuera la salida hacia el lateral rival."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Salto por dentro y orientación hacia la banda."
+      },
+      {
+       "puesto": "6",
+       "deber": "Cerrar el pase vertical al carril interior."
+      },
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Cerrar la banda por fuera sin dejar libre su espalda."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "10",
+       "deber": "Salto por dentro sobre el poseedor."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Cerrar el pase vertical por el carril interior."
+      },
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Cerrar el pase al lateral rival y encerrar contra la banda."
+      }
+     ]
+    },
+    "movimientos": [
+     "contrapresion",
+     "presion-orientada",
+     "temporizacion"
+    ],
+    "riesgo": "medio",
+    "consigna": "Pérdida interior arriba: lo empujo a la banda y cierro dentro."
+   },
+   "tda": {
+    "objetivo": "Robar en el carril interior de campo rival: atacar el canal entre el lateral y el central rival antes de que se cierre.",
+    "debe": [
+     "Primer pase al canal entre lateral y central rival para el extremo o el 9 que rompe.",
+     "Si no hay pase, conducir en diagonal hacia el área para atraer al central y soltar al compañero del lado.",
+     "El extremo del lado ataca el canal; el 9 fija al central del lado para abrirlo.",
+     "El lateral del lado pasa por fuera y da amplitud: opción de centro o de pase atrás.",
+     "El extremo contrario cierra al segundo palo; decidir en dos o tres toques."
+    ],
+    "noDebe": [
+     "Abrir a la banda sin motivo y perder la ventaja del robo por dentro.",
+     "Conducir hacia el centro, donde se cierra el rival (embudo).",
+     "Que el 9 y el extremo rompan por el mismo canal.",
+     "Pases atrás innecesarios que dejan replegar al rival."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "8/10",
+       "deber": "Robo, cabeza arriba y pase al canal entre lateral y central."
+      },
+      {
+       "puesto": "9",
+       "deber": "Fijar al central del lado o romper por el canal."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Atacar el canal o, si rompe el 9, dar amplitud por fuera."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "10",
+       "deber": "Conducir en diagonal para atraer al central y soltar."
+      },
+      {
+       "puesto": "9",
+       "deber": "Fijar al central y atacar el primer palo."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Romper por el canal entre lateral y central."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Pase al canal o conducción en diagonal hacia el área."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Uno rompe por el canal; el otro fija al central."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "10",
+       "deber": "Filtrar al canal entre lateral y central."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Uno ataca el canal; el otro, el primer palo."
+      }
+     ]
+    },
+    "movimientos": [
+     "salida-tras-robo",
+     "desmarque-ruptura",
+     "conducir-fijar",
+     "solapamiento-interior"
+    ],
+    "riesgo": "bajo",
+    "consigna": "Robo interior arriba: al canal lateral-central y diagonal al área."
+   }
+  },
+  "Z2B-cen": {
+   "of": {
+    "objetivo": "Acelerar por el centro: ubicarse a espaldas o en el pasillo central para conectar con el área.",
+    "debe": [
+     "El 10 o el 9 se ubican a espaldas del pivote rival.",
+     "Conducir para atraer a los centrales y soltar al extremo o al interior.",
+     "Pared y tercer hombre en espacio reducido.",
+     "Desmarque de ruptura del 9 para el pase al espacio.",
+     "Si el centro se cierra, abrir a los extremos.",
+     "Pase firme y preciso."
+    ],
+    "noDebe": [
+     "Conducir hacia la presión sin objetivo.",
+     "Forzar el pase tapado.",
+     "Perder el equilibrio (todos arriba).",
+     "Pases laterales lentos."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "10",
+       "deber": "Recibir a espaldas del pivote rival y girar."
+      },
+      {
+       "puesto": "9",
+       "deber": "Pivot o ruptura."
+      },
+      {
+       "puesto": "6",
+       "deber": "Equilibrio detrás del balón."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "10",
+       "deber": "Conducir y lanzar."
+      },
+      {
+       "puesto": "9",
+       "deber": "Ruptura o apoyo."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Equilibrio."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Conducir y lanzar."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Uno baja, el otro rompe."
+      },
+      {
+       "puesto": "6",
+       "deber": "Equilibrio."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "10",
+       "deber": "Recibir entre líneas y girar."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Uno baja, el otro rompe."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Equilibrio."
+      }
+     ]
+    },
+    "movimientos": [
+     "conducir-fijar",
+     "pared",
+     "tercer-hombre",
+     "pivot-9",
+     "desmarque-ruptura"
+    ],
+    "riesgo": "medio",
+    "consigna": "Pasillo central: atraer, soltar y romper."
+   },
+   "def": {
+    "objetivo": "Presión colectiva en el centro de campo rival: tapar al pivote rival y robar.",
+    "debe": [
+     "El 9 orienta la presión y tapa al pivote rival.",
+     "El bloque sube y se queda corto.",
+     "Identificar al receptor y cambiar marcas.",
+     "Falta táctica si el rival progresa.",
+     "Saltar al pase lento o al control malo."
+    ],
+    "noDebe": [
+     "Dejar recibir al pivote rival de cara.",
+     "Saltar sin coordinación.",
+     "Dejar huecos entre líneas.",
+     "Perder la marca del receptor."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "9",
+       "deber": "Orientar la presión y tapar al pivote rival."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Saltar a los interiores rivales."
+      },
+      {
+       "puesto": "6",
+       "deber": "Cubrir el centro."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "10",
+       "deber": "Tapar al pivote rival."
+      },
+      {
+       "puesto": "9",
+       "deber": "Orientar a un lado."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Saltar a los interiores rivales."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "9/9b",
+       "deber": "Tapar al pivote y orientar."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Saltar a los interiores rivales."
+      },
+      {
+       "puesto": "6",
+       "deber": "Cubrir."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "9/9b",
+       "deber": "Presión a los centrales."
+      },
+      {
+       "puesto": "10",
+       "deber": "Tapar al pivote rival."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Saltar a los interiores."
+      }
+     ]
+    },
+    "movimientos": [
+     "presion-orientada",
+     "salto-presion",
+     "achique",
+     "cobertura-permuta"
+    ],
+    "riesgo": "medio",
+    "consigna": "Tapar al pivote y saltar al pase."
+   },
+   "tad": {
+    "objetivo": "Perder en el centro de campo rival: quitarle el giro al poseedor, cerrar el eje y tener equilibrio atrás contra el contragolpe.",
+    "debe": [
+     "El que pierde presiona de frente y le quita el giro: el poseedor no debe ver nuestro arco.",
+     "Los dos interiores cierran por los lados en embudo: sin salida hacia los carriles interiores.",
+     "El 6 da un paso al frente sobre el pase vertical al delantero rival; no retrocede.",
+     "Los centrales se juntan y vigilan al 9 rival en 2v1; si el rival sale de cara, temporizan sin abrirse.",
+     "Falta táctica en el centro antes del pase vertical: lejos de nuestra área es zona de faltas."
+    ],
+    "noDebe": [
+     "Dejar que el poseedor conduzca por el eje hacia nuestros centrales.",
+     "Abrir un pasillo entre los centrales o entre los dos pivotes.",
+     "Saltar todos al balón sin cerrar el pase al delantero rival.",
+     "Correr hacia atrás sin presionar el balón."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "10",
+       "deber": "Contrapresión de frente sobre el poseedor: quitarle el giro."
+      },
+      {
+       "puesto": "6",
+       "deber": "Paso al frente sobre el pase vertical al delantero rival."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Juntos y en 2v1 sobre el 9 rival; temporizar si sale de cara."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "10",
+       "deber": "Presión de frente al poseedor."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Uno cierra el pase vertical; el otro, el lado débil del eje."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Vigilancia 2v1 sobre el delantero rival."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Los interiores cierran en embudo los carriles interiores."
+      },
+      {
+       "puesto": "6",
+       "deber": "Cerrar el pase vertical por el eje."
+      },
+      {
+       "puesto": "DC",
+       "deber": "Libre detrás de los dos centrales que vigilan."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "10",
+       "deber": "Presión de frente al poseedor."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Cerrar el eje y el pase al delantero rival."
+      },
+      {
+       "puesto": "DC",
+       "deber": "Ordenar la línea de tres y vigilar la espalda."
+      }
+     ]
+    },
+    "movimientos": [
+     "contrapresion",
+     "vigilancia",
+     "temporizacion",
+     "repliegue-intensivo"
+    ],
+    "riesgo": "medio",
+    "consigna": "Pérdida central arriba: sin giro, sin pase vertical, centrales juntos."
+   },
+   "tda": {
+    "objetivo": "Robar en el centro de campo rival: fijar a los dos centrales y filtrar por el eje o a la espalda de los laterales.",
+    "debe": [
+     "Conducir de frente hacia los centrales para fijarlos a los dos.",
+     "Pase filtrado entre los centrales si el 9 rompe por el eje.",
+     "Si los centrales se cierran, abrir a los extremos que atacan la espalda de los laterales rivales.",
+     "El 9 arrastra a un central con su desmarque y abre el pasillo al que llega de segunda línea.",
+     "Tres toques como máximo hasta el remate o el pase final."
+    ],
+    "noDebe": [
+     "Conducir hacia la presión sin fijar a ningún defensor.",
+     "Abrir a la banda cuando el pase entre centrales está libre.",
+     "Pases atrás innecesarios que regalan la ventaja.",
+     "Quedarse sin profundidad: nadie rompe a la espalda."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "10",
+       "deber": "Conducir de frente, fijar a los centrales y filtrar."
+      },
+      {
+       "puesto": "9",
+       "deber": "Ruptura entre centrales o arrastre para la llegada."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Atacar la espalda del lateral rival por fuera."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "10",
+       "deber": "Conducción frontal y pase entre centrales."
+      },
+      {
+       "puesto": "9",
+       "deber": "Arrastre o ruptura por el eje."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Diagonal a la espalda del lateral rival."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Conducir de frente y filtrar a las puntas."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Uno rompe entre centrales; el otro arrastra."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "10",
+       "deber": "Fijar a los centrales y filtrar."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Ruptura por el eje y arrastre."
+      }
+     ]
+    },
+    "movimientos": [
+     "salida-tras-robo",
+     "conducir-fijar",
+     "desmarque-ruptura",
+     "arrastre",
+     "llegada-segunda-linea"
+    ],
+    "riesgo": "bajo",
+    "consigna": "Robo central arriba: fijo a los centrales y filtro."
+   }
+  },
+  "Z3-ext": {
+   "of": {
+    "objetivo": "Desbordar por fuera y servir el balón al área con rematadores ocupando las cinco posiciones de remate.",
+    "debe": [
+     "Encarar el 1v1 con libertad cuando el lateral rival está solo.",
+     "Llegar a línea de fondo y elegir: centro tenso, pase atrás o remate.",
+     "El área se ocupa con primer palo, segundo palo, punto penal, frontal y borde.",
+     "El lateral desdobla o se queda de equilibrio, según cuántos queden en la vigilancia.",
+     "Levantar la cabeza antes de centrar para ver al libre.",
+     "Aparecer, llegar, no estar: los rematadores atacan el espacio tarde."
+    ],
+    "noDebe": [
+     "Centrar al bulto sin mirar.",
+     "Centrar sin al menos dos rematadores en el área.",
+     "Perder el 1v1 por dar demasiados toques.",
+     "Quedarse los rematadores parados esperando el balón."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "ED/EI",
+       "deber": "1v1 con libertad; centro tenso o pase atrás."
+      },
+      {
+       "puesto": "LD/LI",
+       "deber": "Desdoble o apoyo de equilibrio."
+      },
+      {
+       "puesto": "9",
+       "deber": "Atacar el primer palo."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Llegar al punto penal o al pase atrás."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Encarar y centrar."
+      },
+      {
+       "puesto": "LD/LI",
+       "deber": "Desdoblar."
+      },
+      {
+       "puesto": "9",
+       "deber": "Primer palo."
+      },
+      {
+       "puesto": "10",
+       "deber": "Frontal o punto penal."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Centro desde la línea de fondo o pase atrás."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Uno al primer palo, el otro al segundo."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Llegar a la frontal."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Centro o pase atrás."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Primer y segundo palo."
+      },
+      {
+       "puesto": "10",
+       "deber": "Frontal o borde del área."
+      }
+     ]
+    },
+    "movimientos": [
+     "centro-pase-atras",
+     "desdoble",
+     "ocupacion-area",
+     "llegada-segunda-linea",
+     "conducir-fijar"
+    ],
+    "riesgo": "bajo",
+    "consigna": "Encara, levanta la cabeza y sirve: área ocupada."
+   },
+   "def": {
+    "objetivo": "Presión colectiva en la banda del campo rival: encerrarlo contra la línea y robar sin salir de la zona.",
+    "debe": [
+     "El extremo inicia la presión sobre el lateral o el central rival.",
+     "Orientar la presión hacia la banda, cerrando el pase interior.",
+     "No pasar de largo: frenar, perfilarse y saltar.",
+     "El bloque sube para dejar al rival sin pase cercano.",
+     "La defensa inicia con los delanteros.",
+     "Saltar al pase al portero rival."
+    ],
+    "noDebe": [
+     "Presionar de frente dejando el pase interior.",
+     "Pasar de largo con una entrada lanzada.",
+     "Presionar solo, sin el bloque detrás.",
+     "Dejar el cambio de orientación libre."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Presión al lateral rival orientando a la línea."
+      },
+      {
+       "puesto": "9",
+       "deber": "Cerrar el pase atrás al central."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Saltar al receptor interior."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Presión al lateral rival."
+      },
+      {
+       "puesto": "9",
+       "deber": "Cerrar el pase atrás."
+      },
+      {
+       "puesto": "10",
+       "deber": "Tapar al pivote rival."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "9/9b",
+       "deber": "Uno presiona al central, el otro tapa al pivote."
+      },
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Saltar al lateral rival."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar dentro."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "9/9b",
+       "deber": "Presión a los centrales orientando a fuera."
+      },
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Saltar al lateral rival."
+      },
+      {
+       "puesto": "10",
+       "deber": "Tapar al pivote rival."
+      }
+     ]
+    },
+    "movimientos": [
+     "presion-orientada",
+     "salto-presion",
+     "basculacion"
+    ],
+    "riesgo": "bajo",
+    "consigna": "No pasar de largo: orientar a la línea y saltar."
+   },
+   "tad": {
+    "objetivo": "Perder en la banda de último tercio: presión tras pérdida para robar y volver a atacar en la misma zona.",
+    "debe": [
+     "Los tres más cercanos presionan en los primeros 5 segundos.",
+     "Usar la línea de banda para encerrar.",
+     "Cerrar el pase hacia dentro y hacia atrás.",
+     "Robar y no salir de esta zona.",
+     "Si no se roba, falta táctica antes de que el rival salga."
+    ],
+    "noDebe": [
+     "Quedarse lamentando.",
+     "Retroceder de inmediato.",
+     "Dejar el pase interior libre.",
+     "Presionar uno solo."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Contrapresión inmediata."
+      },
+      {
+       "puesto": "LD/LI",
+       "deber": "Cerrar el pase por la banda."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar el pase interior."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Presión."
+      },
+      {
+       "puesto": "LD/LI",
+       "deber": "Cerrar la banda."
+      },
+      {
+       "puesto": "10",
+       "deber": "Cerrar dentro."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Presión."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Cerrar el pase atrás."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Cerrar dentro."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Presión."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Cerrar el pase atrás."
+      },
+      {
+       "puesto": "10",
+       "deber": "Cerrar dentro."
+      }
+     ]
+    },
+    "movimientos": [
+     "contrapresion",
+     "salto-presion"
+    ],
+    "riesgo": "bajo",
+    "consigna": "Pérdida arriba en banda: robar y quedarse arriba."
+   },
+   "tda": {
+    "objetivo": "Robar en la banda del último tercio y finalizar de inmediato con el rival desordenado.",
+    "debe": [
+     "Centro rápido o pase atrás con la defensa rival corriendo hacia su arco.",
+     "El 9 ataca el primer palo y el extremo contrario el segundo.",
+     "Encarar si hay 1v1 hacia la línea de fondo.",
+     "Llegada de segunda línea a la frontal.",
+     "Finalizar la jugada."
+    ],
+    "noDebe": [
+     "Pases atrás innecesarios.",
+     "Dar tiempo al rival para reorganizarse.",
+     "Centrar sin rematadores.",
+     "Perder el balón por un regate innecesario."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Centro rápido o encarar."
+      },
+      {
+       "puesto": "9",
+       "deber": "Primer palo."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Llegada a la frontal."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "ED/EI",
+       "deber": "Centro."
+      },
+      {
+       "puesto": "9",
+       "deber": "Primer palo."
+      },
+      {
+       "puesto": "10",
+       "deber": "Llegada."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Centro o pase atrás."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Primer y segundo palo."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Centro."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Primer y segundo palo."
+      },
+      {
+       "puesto": "10",
+       "deber": "Llegada."
+      }
+     ]
+    },
+    "movimientos": [
+     "centro-pase-atras",
+     "ocupacion-area",
+     "llegada-segunda-linea"
+    ],
+    "riesgo": "bajo",
+    "consigna": "Robo arriba en banda: centro rápido y finalizar."
+   }
+  },
+  "Z3-int": {
+   "of": {
+    "objetivo": "Atacar el carril interior del último tercio: la zona del pase decisivo, la pared y el remate con ángulo.",
+    "debe": [
+     "Recibir perfilado hacia el arco, a la espalda del volante y por fuera del central rival.",
+     "Decidir con libertad: remate, pase filtrado, pared o 1v1 hacia dentro.",
+     "Tirar paredes con el 9 para entrar al área por el carril interior.",
+     "El extremo o lateral fija afuera para abrir el carril interior.",
+     "Si recibe en el borde del área con ángulo, rematar.",
+     "El pase atrás desde la línea de fondo del carril interior es de las asistencias más peligrosas."
+    ],
+    "noDebe": [
+     "Abrir a la banda cuando hay remate o pase filtrado.",
+     "Recibir de espaldas y devolver siempre.",
+     "Conducir hacia los centrales sin objetivo.",
+     "Rematar forzado desde mala posición con un compañero libre."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "8/10",
+       "deber": "Llegar al carril interior y decidir: remate, filtrado o pared."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Diagonal hacia dentro o fijar afuera para el interior."
+      },
+      {
+       "puesto": "9",
+       "deber": "Pivot para la pared o arrastre del central."
+      },
+      {
+       "puesto": "LD/LI",
+       "deber": "Amplitud para abrir el carril interior."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "10",
+       "deber": "Recibir en el carril interior y filtrar."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Diagonal hacia el área."
+      },
+      {
+       "puesto": "9",
+       "deber": "Pared o arrastre."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Solapamiento interior hasta la línea de fondo."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Uno arrastra, el otro ataca el espacio."
+      },
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Fijar afuera."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "10",
+       "deber": "Pase filtrado o remate."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Arrastre y ruptura."
+      },
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Fijar afuera para abrir el carril."
+      }
+     ]
+    },
+    "movimientos": [
+     "pared",
+     "solapamiento-interior",
+     "arrastre",
+     "desmarque-ruptura",
+     "centro-pase-atras",
+     "tercer-hombre"
+    ],
+    "riesgo": "medio",
+    "consigna": "Carril interior: remate, filtrado o pared, con libertad."
+   },
+   "def": {
+    "objetivo": "Presión colectiva sobre el central rival y su carril interior: tapar la salida por dentro y orientar a fuera.",
+    "debe": [
+     "El delantero salta al central rival con la carrera curva, tapando el pase al pivote.",
+     "El interior se acerca al volante rival para que no reciba de cara.",
+     "El extremo cierra el pase al lateral o espera el pase para saltar.",
+     "No pasar de largo; frenar a dos metros y perfilarse.",
+     "El bloque sube con el salto."
+    ],
+    "noDebe": [
+     "Saltar recto y dejar el pase interior.",
+     "Saltar sin que nadie cubra al pivote rival.",
+     "Presionar con la línea defensiva atrás (bloque largo).",
+     "Entrar lanzado al piso."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "9",
+       "deber": "Salto curvo al central rival tapando al pivote."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Cerrar el pase al lateral rival."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Pegarse al volante rival."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "9",
+       "deber": "Salto al central rival."
+      },
+      {
+       "puesto": "10",
+       "deber": "Tapar al pivote rival."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Esperar el pase al lateral para saltar."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "9/9b",
+       "deber": "Presión a los centrales con carrera curva."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Saltar al volante rival."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "9/9b",
+       "deber": "Presión a los centrales."
+      },
+      {
+       "puesto": "10",
+       "deber": "Tapar al pivote rival."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Saltar al volante rival."
+      }
+     ]
+    },
+    "movimientos": [
+     "presion-orientada",
+     "salto-presion",
+     "achique"
+    ],
+    "riesgo": "bajo",
+    "consigna": "Salto curvo: tapo dentro y lo llevo a fuera."
+   },
+   "tad": {
+    "objetivo": "Perder en el carril interior del último tercio: encerrar al rival contra su banda y su línea de fondo para robar sin dejarlo salir.",
+    "debe": [
+     "El que pierde salta de inmediato por dentro y orienta al poseedor hacia la línea de fondo o la banda.",
+     "El extremo del lado tapa el pase al lateral rival; el 9 tapa el pase al central y al portero.",
+     "El otro interior o el pivote cierra el pase al volante rival en la frontal.",
+     "El lateral del lado se acerca por fuera para encerrar contra la banda.",
+     "Si el rival despeja, la línea defensiva ya está arriba para ganar el balón dividido."
+    ],
+    "noDebe": [
+     "Presionar por fuera y abrirle el pase hacia el centro.",
+     "Dejar libre el pase al portero o al central para que reinicie.",
+     "Retroceder de inmediato y regalar la salida.",
+     "Presionar uno solo sin cerrar los pases cercanos."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "8/10",
+       "deber": "Salto inmediato por dentro, orientando hacia la banda."
+      },
+      {
+       "puesto": "9",
+       "deber": "Tapar el pase al central y al portero."
+      },
+      {
+       "puesto": "6",
+       "deber": "Cerrar el pase al volante rival en la frontal."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "10",
+       "deber": "Contrapresión por dentro, hacia la banda."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Subir a cerrar el pase a la frontal."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Salto por dentro y orientación hacia la banda."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Tapar el pase al central y al portero."
+      },
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Encerrar por fuera contra la banda."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "10",
+       "deber": "Contrapresión por dentro."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Tapar el pase atrás al central y al portero."
+      },
+      {
+       "puesto": "CAD/CAI",
+       "deber": "Encerrar por fuera contra la banda."
+      }
+     ]
+    },
+    "movimientos": [
+     "contrapresion",
+     "presion-orientada"
+    ],
+    "riesgo": "bajo",
+    "consigna": "Pérdida arriba por dentro: encerrar contra la banda y robar."
+   },
+   "tda": {
+    "objetivo": "Robar en el carril interior del último tercio: rematar cruzado, filtrar al canal o llegar a fondo para el pase atrás.",
+    "debe": [
+     "Si hay ángulo, rematar cruzado al palo lejano en uno o dos toques.",
+     "Si el central sale a cerrar, pase raso al 9 o al extremo que entra por el canal entre central y lateral.",
+     "Conducir hacia la línea de fondo del carril interior y dar el pase atrás al punto penal.",
+     "El 9 ataca el primer palo y el extremo contrario, el segundo.",
+     "El otro interior llega a la frontal para el rechace."
+    ],
+    "noDebe": [
+     "Abrir a la banda cuando hay remate o pase al canal.",
+     "Rematar sin ángulo con un compañero libre en el punto penal.",
+     "Regatear de más y dejar que el rival cierre.",
+     "Llegar a fondo sin nadie en el área."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "8/10",
+       "deber": "Remate cruzado, pase al canal o pase atrás desde el fondo."
+      },
+      {
+       "puesto": "9",
+       "deber": "Atacar el primer palo o el canal entre central y lateral."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Entrar al segundo palo desde el lado contrario."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "10",
+       "deber": "Remate cruzado o pase al canal."
+      },
+      {
+       "puesto": "9",
+       "deber": "Primer palo o ruptura por el canal."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Llegar a fondo y dar el pase atrás."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Primer palo y punto penal."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "10",
+       "deber": "Remate o pase atrás."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Canal y primer palo."
+      }
+     ]
+    },
+    "movimientos": [
+     "centro-pase-atras",
+     "desmarque-ruptura",
+     "ocupacion-area",
+     "llegada-segunda-linea"
+    ],
+    "riesgo": "bajo",
+    "consigna": "Robo interior arriba: remate cruzado o pase atrás ya."
+   }
+  },
+  "Z3-cen": {
+   "of": {
+    "objetivo": "Finalizar por el centro: crear la ocasión clara frente al arco con desmarques, rupturas y llegadas.",
+    "debe": [
+     "El 9 ataca el espacio entre centrales con desmarque de ruptura o pivotea para la llegada.",
+     "El 10 o el interior llega desde segunda línea a la frontal: aparecer, llegar, no estar.",
+     "Rematar a la primera cuando hay ángulo; finalizar la jugada siempre.",
+     "Ocupar las cinco posiciones de remate cuando el balón está en la banda.",
+     "Tirar paredes cortas para entrar al área por el centro.",
+     "El 6 queda detrás para el rechace y el equilibrio."
+    ],
+    "noDebe": [
+     "El 9 quedarse quieto entre los centrales esperando el pase al pie.",
+     "Conducir hacia el embudo del centro sin pase ni remate.",
+     "Llegar todos al mismo tiempo y al mismo punto.",
+     "Perder el equilibrio: nadie cubre el rechace."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "9",
+       "deber": "Ruptura entre centrales o pivot para la llegada."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Llegada desde segunda línea a la frontal o al punto penal."
+      },
+      {
+       "puesto": "6",
+       "deber": "Rechace y equilibrio en el borde del área."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Atacar el segundo palo desde el lado contrario."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "9",
+       "deber": "Fijar a los centrales y atacar el primer palo."
+      },
+      {
+       "puesto": "10",
+       "deber": "Llegar a la frontal y rematar o filtrar."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Uno llega al borde del área, el otro cubre."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "9/9b",
+       "deber": "Uno arrastra al central, el otro ataca el espacio que queda."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Llegada a la frontal."
+      },
+      {
+       "puesto": "6",
+       "deber": "Equilibrio y rechace."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "9/9b",
+       "deber": "Movimientos cruzados para desordenar a los centrales."
+      },
+      {
+       "puesto": "10",
+       "deber": "Pase final o llegada al borde del área."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Rechace y equilibrio."
+      }
+     ]
+    },
+    "movimientos": [
+     "desmarque-ruptura",
+     "pivot-9",
+     "arrastre",
+     "llegada-segunda-linea",
+     "pared",
+     "ocupacion-area"
+    ],
+    "riesgo": "bajo",
+    "consigna": "Aparecer, llegar, no estar: finalizar la jugada."
+   },
+   "def": {
+    "objetivo": "Presión colectiva en el centro del campo rival: la defensa inicia con los delanteros y tapa el inicio por dentro.",
+    "debe": [
+     "El 9 se ubica entre los centrales rivales y tapa el pase al pivote con su sombra.",
+     "Orientar la presión hacia un lado (el lado que preparó el entrenador).",
+     "El 10 o el interior marca al pivote rival de cerca.",
+     "Saltar al pase al portero rival y presionar su control.",
+     "No pasar de largo: frenar, perfilarse y robar.",
+     "Todo el bloque sube para dejar al rival sin pases cercanos."
+    ],
+    "noDebe": [
+     "Presionar al portero sin cerrar el pase al central cercano.",
+     "Dejar libre al pivote rival.",
+     "Correr detrás del balón sin orientar.",
+     "Presionar arriba con la línea defensiva atrás (bloque partido)."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "9",
+       "deber": "Sombra sobre el pivote y salto al central del lado."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Marcar de cerca al pivote o a los interiores rivales."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Cerrar el pase a los laterales y saltar al central."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "9",
+       "deber": "Orientar al central rival hacia un lado."
+      },
+      {
+       "puesto": "10",
+       "deber": "Marcar al pivote rival."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Subir a los interiores rivales."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "9/9b",
+       "deber": "Presión a los dos centrales tapando al pivote."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Saltar a los interiores rivales."
+      },
+      {
+       "puesto": "6",
+       "deber": "Cubrir la espalda."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "9/9b",
+       "deber": "Presión a los centrales rivales."
+      },
+      {
+       "puesto": "10",
+       "deber": "Marcar al pivote rival."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Saltar a los interiores."
+      }
+     ]
+    },
+    "movimientos": [
+     "presion-orientada",
+     "salto-presion",
+     "achique",
+     "vigilancia"
+    ],
+    "riesgo": "bajo",
+    "consigna": "La defensa inicia con los delanteros: tapo y oriento."
+   },
+   "tad": {
+    "objetivo": "Perder en el centro del último tercio, muchas veces tras un remate o un rechace: ganar la segunda jugada en la frontal y volver a finalizar.",
+    "debe": [
+     "El 6 y los interiores atacan el rechace en la frontal antes que el rival.",
+     "El más cercano presiona al defensor que recupera y no lo deja girarse ni levantar la cabeza.",
+     "El 9 tapa el pase al portero; los extremos cierran los pases a los laterales rivales.",
+     "La línea defensiva se adelanta cerca de la mitad del campo para cazar el despeje.",
+     "Los centrales vigilan al delantero rival descolgado en superioridad (2v1)."
+    ],
+    "noDebe": [
+     "Quedarse lamentando la ocasión fallada.",
+     "Dejar libre la frontal: el rechace se convierte en contraataque rival.",
+     "Mantener la línea defensiva baja y partir el equipo en dos.",
+     "Quedar en igualdad numérica atrás contra el delantero rival."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "9",
+       "deber": "Tapar el pase al portero y presionar al que despeja."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Atacar el rechace en la frontal."
+      },
+      {
+       "puesto": "6",
+       "deber": "Ganar la segunda jugada en el borde del área rival."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Adelantar la línea y vigilar en 2v1 al delantero rival."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "10",
+       "deber": "Atacar el rechace en la frontal."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Segunda jugada y cierre del pase interior."
+      },
+      {
+       "puesto": "DCD/DCI",
+       "deber": "Línea adelantada y vigilancia del delantero rival."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "9/9b",
+       "deber": "Presión al defensor que recupera."
+      },
+      {
+       "puesto": "8/10",
+       "deber": "Ganar el rechace en la frontal."
+      },
+      {
+       "puesto": "DC",
+       "deber": "Libre detrás de la vigilancia, con la línea adelantada."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "9/9b",
+       "deber": "Presión al que recupera y al portero."
+      },
+      {
+       "puesto": "10",
+       "deber": "Rechace en la frontal."
+      },
+      {
+       "puesto": "5/6",
+       "deber": "Segunda jugada y equilibrio."
+      }
+     ]
+    },
+    "movimientos": [
+     "contrapresion",
+     "vigilancia",
+     "achique"
+    ],
+    "riesgo": "bajo",
+    "consigna": "Rechace en la frontal: ganar la segunda jugada y volver a rematar."
+   },
+   "tda": {
+    "objetivo": "Robar en el centro del último tercio, de frente al arco: rematar ya o filtrar entre los centrales.",
+    "debe": [
+     "Remate inmediato al arco si hay espacio: no buscar el pase perfecto.",
+     "Si un central sale a cerrar, pase filtrado a su espalda para el 9, que rompe desde atrás de la línea.",
+     "Pared corta con el 9 para entrar al área por el centro.",
+     "Los extremos se cierran a los dos palos para el rebote del portero.",
+     "El 6 queda en la frontal para el rechace y el equilibrio."
+    ],
+    "noDebe": [
+     "Pases atrás innecesarios con el arco de frente.",
+     "Conducir hacia el embudo de los centrales sin pase ni remate.",
+     "Rematar desviado por apurarse: el remate al arco deja rebote.",
+     "Romper antes del pase y quedar en fuera de juego."
+    ],
+    "roles": {
+     "433": [
+      {
+       "puesto": "8/10",
+       "deber": "Remate inmediato o pase entre centrales."
+      },
+      {
+       "puesto": "9",
+       "deber": "Ruptura desde atrás de la línea o pared corta."
+      },
+      {
+       "puesto": "ED/EI",
+       "deber": "Cerrar el palo lejano para el rebote."
+      }
+     ],
+     "4231": [
+      {
+       "puesto": "10",
+       "deber": "Remate o pared con el 9."
+      },
+      {
+       "puesto": "9",
+       "deber": "Pared o ruptura entre centrales."
+      }
+     ],
+     "532": [
+      {
+       "puesto": "8/10",
+       "deber": "Remate o pase a la ruptura."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Pared y ruptura entre centrales."
+      }
+     ],
+     "3412": [
+      {
+       "puesto": "10",
+       "deber": "Remate o filtrado."
+      },
+      {
+       "puesto": "9/9b",
+       "deber": "Pared y ataque a los palos."
+      }
+     ]
+    },
+    "movimientos": [
+     "desmarque-ruptura",
+     "pared",
+     "diagonal-9",
+     "llegada-segunda-linea"
+    ],
+    "riesgo": "bajo",
+    "consigna": "Robo frente al arco: rematar o filtrar entre centrales ya."
+   }
+  }
+ }
+}

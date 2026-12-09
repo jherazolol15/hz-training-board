@@ -1,0 +1,1585 @@
+[
+ {
+  "id": "c01",
+  "autor": "Kevin Betsy",
+  "escuela": "The FA (Inglaterra Sub-15)",
+  "idea": "Usa el saque de meta corto como cebo: atrae la presión rival y supérala para encontrar superioridad más arriba.",
+  "tema": "salida",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17"
+  ],
+  "url": "https://www.thefa.com/bootroom/resources/coaching/how-england-u15s-play-out-from-the-back",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c02",
+  "autor": "Kevin Betsy",
+  "escuela": "The FA (Inglaterra Sub-15)",
+  "idea": "Salir desde atrás no prohíbe el balón largo: si un atacante está preparado para controlarlo, un pase largo de calidad también es buena decisión.",
+  "tema": "salida",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20"
+  ],
+  "url": "https://www.thefa.com/bootroom/resources/coaching/how-england-u15s-play-out-from-the-back",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c03",
+  "autor": "Kevin Betsy",
+  "escuela": "The FA (Inglaterra Sub-15)",
+  "idea": "Ante un bloque bajo, el central debe atreverse a conducir hacia dentro para fijar a un rival y generar superioridad.",
+  "tema": "salida",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20"
+  ],
+  "url": "https://www.thefa.com/bootroom/resources/coaching/how-england-u15s-play-out-from-the-back",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c04",
+  "autor": "Pascal Zuberbühler y Arsène Wenger",
+  "escuela": "FIFA (Game Insights)",
+  "idea": "No te cases con salir siempre corto o siempre largo: mezclar las dos cosas es lo que desordena al rival.",
+  "tema": "salida",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.fifatrainingcentre.com/en/game/game-insights/building-from-goal-kicks.php",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c05",
+  "autor": "Arsène Wenger",
+  "escuela": "FIFA",
+  "idea": "El pase del saque de meta debe ir raso y solo tan alto como haga falta para superar al rival.",
+  "tema": "salida",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.fifatrainingcentre.com/en/game/game-insights/building-from-goal-kicks.php",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c06",
+  "autor": "Panel FIFA (Game Insights)",
+  "escuela": "FIFA",
+  "idea": "Entrena al portero como un jugador de campo más: es parte de la estructura de salida, no un simple pateador.",
+  "tema": "salida",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.fifatrainingcentre.com/en/game/game-insights/building-from-goal-kicks.php",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c07",
+  "autor": "Panel FIFA (Game Insights)",
+  "escuela": "FIFA",
+  "idea": "Exige a centrales, laterales y medios un buen primer control, pase con las dos piernas y cambio de orientación rápido.",
+  "tema": "sesion",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17"
+  ],
+  "url": "https://www.fifatrainingcentre.com/en/game/game-insights/building-from-goal-kicks.php",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c08",
+  "autor": "Aliou Cissé",
+  "escuela": "FIFA TSG – Mundial de Clubes 2025",
+  "idea": "Si la salida corta te está costando pérdidas, acórtala y juega largo; cambiar de plan dentro del partido evita ser previsible.",
+  "tema": "salida",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.fifatrainingcentre.com/en/game/tournaments/fcwc/2025/team-analyses/tsg-roundtable-analysing-solutions-against-teams-that-press-high.php",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c09",
+  "autor": "Roberto Martínez",
+  "escuela": "FIFA TSG – Mundial de Clubes 2025",
+  "idea": "Convierte el saque de meta en una jugada ensayada, con un jugador alto como referencia para el balón largo.",
+  "tema": "balon-parado",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.fifatrainingcentre.com/en/game/tournaments/fcwc/2025/team-analyses/tsg-roundtable-inverting-full-backs-goal-kick-routines-and-goalkeeper-distribution.php",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c10",
+  "autor": "Roberto De Zerbi",
+  "idea": "Con el portero actuando como tercer central, los laterales quedan libres para subir y dar amplitud.",
+  "tema": "salida",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://es.coachesvoice.com/cv/roberto-de-zerbi-variables-tacticas/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c11",
+  "autor": "Roberto De Zerbi",
+  "idea": "Que los pivotes bajen para atraer la presión: el espacio que dejan es el que aprovechan el delantero y el mediapunta.",
+  "tema": "salida",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://es.coachesvoice.com/cv/roberto-de-zerbi-variables-tacticas/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c12",
+  "autor": "Roberto De Zerbi (análisis Coaches' Voice)",
+  "idea": "Salir con laterales muy altos tiene un precio a su espalda: entrena también cómo proteger ese espacio.",
+  "tema": "transicion",
+  "categorias": [
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://learning.coachesvoice.com/?p=59417",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c13",
+  "autor": "Pep Guardiola",
+  "idea": "Busca siempre un jugador más que el rival en la primera línea de salida.",
+  "tema": "salida",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://es.coachesvoice.com/analisis-las-variables-tacticas-de-pep-guardiola",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c14",
+  "autor": "Pep Guardiola",
+  "idea": "Si el pase directo está tapado, usa al tercer hombre: dásela a quien sí puede dar el pase que tú no puedes.",
+  "tema": "salida",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://es.coachesvoice.com/analisis-las-variables-tacticas-de-pep-guardiola",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c15",
+  "autor": "Cesc Fàbregas",
+  "idea": "Los dos medios cerca, pero nunca en la misma línea: escalonados siempre forman triángulo con el poseedor.",
+  "tema": "salida",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17",
+   "s20"
+  ],
+  "url": "https://es.coachesvoice.com/cv/cesc-fabregas-clase-magistral-entrenador/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c16",
+  "autor": "Cesc Fàbregas",
+  "idea": "La posesión es un medio, no un fin: el objetivo es llegar cuanto antes a la zona de finalización.",
+  "tema": "ataque",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://es.coachesvoice.com/cv/cesc-fabregas-clase-magistral-entrenador/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c17",
+  "autor": "Marcelo Bielsa (Tifo Football)",
+  "idea": "Defiende con un central más que el número de delanteros rivales; eso define cuántos salen jugando y cuándo baja el pivote.",
+  "tema": "salida",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.youtube.com/watch?v=wDRVk4qvDX0",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c18",
+  "autor": "Néstor Lorenzo",
+  "escuela": "Selección Colombia",
+  "idea": "Ten un plan B: si presionan muy arriba, juega medio o largo y prepárate para ganar la segunda jugada.",
+  "tema": "salida",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.noticiasrcn.com/deportes/idea-de-juego-de-nestor-lorenzo-seleccion-colombia-422961",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c19",
+  "autor": "Néstor Lorenzo",
+  "escuela": "Selección Colombia",
+  "idea": "Que cada poseedor tenga al menos dos opciones de pase: los triángulos tienen que ser permanentes.",
+  "tema": "salida",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17",
+   "s20"
+  ],
+  "url": "https://www.noticiasrcn.com/deportes/idea-de-juego-de-nestor-lorenzo-seleccion-colombia-422961",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c20",
+  "autor": "Néstor Lorenzo",
+  "escuela": "Selección Colombia",
+  "idea": "Extremos bien abiertos para fijar al lateral rival y crear el 2 contra 1 con tu propio lateral.",
+  "tema": "ataque",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.noticiasrcn.com/deportes/idea-de-juego-de-nestor-lorenzo-seleccion-colombia-422961",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c21",
+  "autor": "Arne Slot",
+  "escuela": "Liverpool",
+  "idea": "Un pivote que baja a ayudar a los centrales hace más segura la salida, sobre todo ante un bloque bajo.",
+  "tema": "salida",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://learning.coachesvoice.com/cv/arne-slot-liverpool-tactics/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c22",
+  "autor": "Francesco Farioli (análisis UEFA)",
+  "escuela": "FC Porto",
+  "idea": "Contra la presión al hombre, rota a los medios: uno baja y otro se va arriba para arrastrar las marcas.",
+  "tema": "salida",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.uefa.com/uefachampionsleague/news/02ab-22018a8bfba6-a4a2da1afe31-1000--champions-league-performance-insights-how-porto-beat-the-pre/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c23",
+  "autor": "Hansi Flick (análisis UEFA)",
+  "escuela": "FC Barcelona",
+  "idea": "Si te marcan uno contra uno, la solución está en rotar, combinar rápido y hacer desmarques que no se anuncian.",
+  "tema": "salida",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://fr.uefa.com/uefachampionsleague/news/0295-1cf23f131450-a7fbf2264d6a-1000--champions-league-performance-insights-man-marking-and-ho",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c24",
+  "autor": "Mikel Arteta",
+  "escuela": "Arsenal",
+  "idea": "Del 4-3-3 al 2-3-5: un lateral se mete por dentro y un medio se adelanta para ganar gente en el centro.",
+  "tema": "salida",
+  "categorias": [
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://learning.coachesvoice.com/cv/mikel-arteta-arsenal-pep-guardiola/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c25",
+  "autor": "Coaches' Voice (ficha 4-3-3)",
+  "idea": "En el 4-3-3, defensas y portero necesitan paciencia para atraer la presión antes de buscar al pivote o a los interiores.",
+  "tema": "salida",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.premierleague.com/en/news/4243812",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c26",
+  "autor": "Jürgen Klopp (vía Coaches' Voice)",
+  "idea": "Ataca con distancias cortas entre compañeros: solo puedes presionar al perder si estás cerca del balón.",
+  "tema": "transicion",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.premierleague.com/en/news/4244321",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c27",
+  "autor": "Pep Lijnders",
+  "escuela": "Liverpool",
+  "idea": "Presionar no es perseguir: se presiona en bloque y con señales claras, no corriendo detrás del balón.",
+  "tema": "presion",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.sportbible.com/football/pep-lijnders-gives-masterclass-on-liverpools-win-against-barcelona-20220429",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c28",
+  "autor": "Observadores técnicos UEFA",
+  "escuela": "UEFA",
+  "idea": "Define si tu presión es zonal (más apoyos cerca del balón) o al hombre (más agresiva, pero deja duelos 1 contra 1 atrás).",
+  "tema": "presion",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.uefa.com/uefachampionsleague/news/028a-1a1bf5c2d303-4a5106d81f09-1000--champions-league-performance-insights-setting-the-press",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c29",
+  "autor": "Ole Gunnar Solskjær",
+  "escuela": "UEFA (observador técnico)",
+  "idea": "El marcaje al hombre funciona mejor contra rivales de posiciones fijas; contra equipos que rotan mucho conviene la presión zonal.",
+  "tema": "presion",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.uefa.com/uefachampionsleague/news/028a-1a1bf5c2d303-4a5106d81f09-1000--champions-league-performance-insights-setting-the-press",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c30",
+  "autor": "Gareth Southgate",
+  "escuela": "UEFA (observador técnico)",
+  "idea": "Para presionar alto de verdad hay que aceptar defender hombre a hombre atrás mientras el rival construye.",
+  "tema": "presion",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.uefa.com/uefachampionsleague/news/028a-1a1bf5c2d303-4a5106d81f09-1000--champions-league-performance-insights-setting-the-press",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c31",
+  "autor": "Roberto Martínez",
+  "escuela": "UEFA (observador técnico)",
+  "idea": "Marcar al hombre desde mitad de campo es un riesgo calculado: la tendencia es cortar el juego rival en su origen.",
+  "tema": "presion",
+  "categorias": [
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.uefa.com/uefachampionsleague/news/028a-1a1bf5c2d303-4a5106d81f09-1000--champions-league-performance-insights-setting-the-press",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c32",
+  "autor": "Thomas Broch Brantsæter",
+  "escuela": "UEFA (formación)",
+  "idea": "Enseña a los jóvenes a girarse y volver a presionar cuando los superan: la doble presión se entrena.",
+  "tema": "presion",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17"
+  ],
+  "url": "https://www.uefa.com/uefachampionsleague/news/028a-1a1bf5c2d303-4a5106d81f09-1000--champions-league-performance-insights-setting-the-press",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c33",
+  "autor": "Gian Piero Gasperini (análisis UEFA)",
+  "escuela": "Atalanta",
+  "idea": "En el marcaje individual define un disparador claro, por ejemplo cuando el balón llega al lateral rival.",
+  "tema": "presion",
+  "categorias": [
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://fr.uefa.com/uefachampionsleague/news/0295-1cf23f131450-a7fbf2264d6a-1000--champions-league-performance-insights-man-marking-and-ho",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c34",
+  "autor": "Arne Slot",
+  "escuela": "Liverpool",
+  "idea": "Presiona en 4-2-4 con los extremos cerrando por dentro para tapar los pases a la espalda de los delanteros.",
+  "tema": "presion",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://learning.coachesvoice.com/cv/arne-slot-liverpool-tactics/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c35",
+  "autor": "Mikel Arteta",
+  "escuela": "Arsenal",
+  "idea": "Un bloque 4-4-2 bien orientado empuja al rival hacia la banda y lo encierra contra la línea.",
+  "tema": "presion",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://learning.coachesvoice.com/cv/mikel-arteta-arsenal-pep-guardiola/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c36",
+  "autor": "Hansi Flick (análisis LaLiga)",
+  "escuela": "FC Barcelona",
+  "idea": "Una línea defensiva alta exige comunicación constante y un central que mande la línea; hay que entrenarla mucho antes de usarla.",
+  "tema": "defensa",
+  "categorias": [
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.laliga.com/en-US/news/analysis-how-hansi-flick-and-the-defensive-duo-of-inigo-martinez-and-pau-cubarsi-are-keeping-laliga-ea-sports-leaders-fc-barcelonas-opponents-offside",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c37",
+  "autor": "Néstor Lorenzo",
+  "escuela": "Selección Colombia",
+  "idea": "Bloque medio y presión desde mitad de cancha, con las líneas juntas para no conceder espacio entre ellas.",
+  "tema": "defensa",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.noticiasrcn.com/deportes/idea-de-juego-de-nestor-lorenzo-seleccion-colombia-422961",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c38",
+  "autor": "Diego Simeone (ficha 4-4-2 de Coaches' Voice)",
+  "escuela": "Atlético de Madrid",
+  "idea": "En bloque medio o bajo, prioriza tener gente por dentro aunque los de banda tengan que cerrarse.",
+  "tema": "defensa",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.premierleague.com/en/news/4243787",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c39",
+  "autor": "José Mourinho (ficha 4-1-4-1 de Coaches' Voice)",
+  "idea": "Desde el 4-1-4-1 puedes defender en bloque medio o bajo y llegar a una línea de cinco o seis si el partido lo pide.",
+  "tema": "defensa",
+  "categorias": [
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.premierleague.com/en/news/4243851",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c40",
+  "autor": "Escuela del bloque medio (Benítez, Mourinho, Simeone)",
+  "escuela": "Coaches' Voice",
+  "idea": "En bloque medio, salta a presionar solo con un disparador claro, y que el resto del equipo cierre detrás del que salta.",
+  "tema": "defensa",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://learning.coachesvoice.com/cv/mid-block-football-tactics-explained/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c41",
+  "autor": "Marcelo Bielsa (análisis Opta)",
+  "escuela": "Uruguay",
+  "idea": "Presión individual en todo el campo y ataques cortos y verticales tras el robo; exige un volumen físico enorme.",
+  "tema": "presion",
+  "categorias": [
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://theanalyst.com/articles/bielsa-blueprint-uruguay-copa-america-2024/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c42",
+  "autor": "Luis Enrique (análisis UEFA)",
+  "escuela": "PSG",
+  "idea": "El 9 es el primer defensor: su presión marca la altura y la orientación de todo el equipo.",
+  "tema": "presion",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.uefa.com/uefachampionsleague/news/029a-1de9d126962d-87e708b9adaf-1000--in-the-zone-how-paris-movement-bewildered-inter/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c43",
+  "autor": "Alberto Gamero",
+  "escuela": "Millonarios",
+  "idea": "La presión tiene que estar sincronizada; si un jugador salta solo, el rival ataca la espalda de la defensa.",
+  "tema": "presion",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.winsports.co/futbol-colombiano/noticias/gamero-mueve-sus-fichas-el-cambio-de-esquema-que-estreno-en-millonarios-461171",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c44",
+  "autor": "Pep Guardiola",
+  "idea": "Contrapresión agresiva tras la pérdida: si atacabas junto, recuperar rápido es más fácil que replegar.",
+  "tema": "transicion",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://es.coachesvoice.com/analisis-las-variables-tacticas-de-pep-guardiola",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c45",
+  "autor": "İlkay Gündoğan (sobre Guardiola)",
+  "escuela": "Manchester City",
+  "idea": "No hay una regla fija de 5 segundos: se contrapresiona si estás cerca del balón y, si no, el equipo se reorganiza.",
+  "tema": "transicion",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.goal.com/en-gb/news/gundogan-plays-down-importance-of-guardiola-five-second-rule-at-man-city/xsk4q1jr7u3i1h9i88o9r20d2",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c46",
+  "autor": "Arne Slot",
+  "escuela": "Liverpool",
+  "idea": "Los primeros segundos tras recuperar son para atacar: busca la portería antes de que el rival se reorganice.",
+  "tema": "transicion",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://learning.coachesvoice.com/cv/arne-slot-liverpool-tactics/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c47",
+  "autor": "Arturo Reyes",
+  "escuela": "Junior de Barranquilla",
+  "idea": "Un equipo ofensivo tiene que cuidar la transición ataque-defensa; corrígela antes de que te castiguen a la contra.",
+  "tema": "transicion",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/12991822/reyes-detallo-los-secretos-de-su-junior-campeon",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c48",
+  "autor": "Alberto Gamero",
+  "escuela": "Millonarios",
+  "idea": "Recuperar en campo rival es el camino más corto para atacar rápido.",
+  "tema": "transicion",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/11799925/el-aporte-de-alberto-gamero-a-millonarios-proceso-tres-anos",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c49",
+  "autor": "Coaches' Voice (ficha 4-3-3)",
+  "idea": "Los delanteros deben medir sus carreras a la espalda: el 4-3-3 suele dar superioridad en la contra si se ataca rápido.",
+  "tema": "transicion",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.premierleague.com/en/news/4243812",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c50",
+  "autor": "Xabi Alonso",
+  "escuela": "Bayer Leverkusen",
+  "idea": "Tras perder el balón, los carrileros vuelven rápido a la altura de mitad de cancha; así se encajan pocas contras.",
+  "tema": "transicion",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.bundesliga.com/en/bundesliga/news/xabi-alonso-bayer-leverkusen-tactics-25350",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c51",
+  "autor": "Forcher et al. (investigación)",
+  "escuela": "JSSM 2023",
+  "idea": "Lo que más protege tras la pérdida es recuperar rápido; una línea de vigilancia compacta y con un jugador de más reduce el daño.",
+  "tema": "transicion",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://jssm.org/jssm-22-707.xml-Fulltext",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c52",
+  "autor": "Nicolas Jover",
+  "escuela": "Arsenal",
+  "idea": "Diseña cada jugada a balón parado al detalle y prevé cómo va a responder el rival.",
+  "tema": "balon-parado",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.skysports.com/football/news/11661/13125688/nicolas-jover-arsenals-set-piece-genius-has-transformed-premier-league-title-challengers-threat-from-free-kicks-and-corners",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c53",
+  "autor": "Nicolas Jover (análisis Opta)",
+  "escuela": "Arsenal",
+  "idea": "Reparte roles claros (bloqueador, pantalla, rematador): los bloqueos liberan a tus rematadores, sobre todo en córners cerrados al área chica.",
+  "tema": "balon-parado",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.premierleague.com/news/4183525",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c54",
+  "autor": "Xabi Alonso",
+  "escuela": "Bayer Leverkusen",
+  "idea": "El balón parado es un arma: en la temporada analizada le dio muchos goles a su equipo. Dedícale tiempo de entrenamiento.",
+  "tema": "balon-parado",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.bundesliga.com/en/bundesliga/news/xabi-alonso-bayer-leverkusen-tactics-25350",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c55",
+  "autor": "Kevin Betsy",
+  "escuela": "The FA (Inglaterra Sub-15)",
+  "idea": "Tras un error en la salida, apoya y busca soluciones: un gesto de decepción del entrenador rompe una confianza difícil de recuperar.",
+  "tema": "psicologia",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15",
+   "s17",
+   "s20"
+  ],
+  "url": "https://www.thefa.com/bootroom/resources/coaching/how-england-u15s-play-out-from-the-back",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c56",
+  "autor": "Arturo Reyes",
+  "escuela": "Junior de Barranquilla",
+  "idea": "Hacer partícipes a los jugadores de las decisiones fortalece al grupo.",
+  "tema": "gestion",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/12991822/reyes-detallo-los-secretos-de-su-junior-campeon",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c57",
+  "autor": "Carlo Ancelotti",
+  "escuela": "The FA Learning",
+  "idea": "Sé flexible: adapta tus ideas a los jugadores que tienes y al contexto cultural en el que trabajas.",
+  "tema": "gestion",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.thefa.com/learning/interviews/carlo-ancelotti/be-flexible-in-your-thinking",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c58",
+  "autor": "Joaquín Papa",
+  "escuela": "Independiente del Valle",
+  "idea": "Explica la idea con recursos variados (video, consignas, campo): cada jugador la asimila a su propio ritmo.",
+  "tema": "sesion",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.primicias.ec/deportes/ligapro/independiente-del-valle/joaquin-papa-objetivos-metodologia-estructura-idea-juego-115645/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c59",
+  "autor": "Juan Carlos Osorio",
+  "idea": "La rotación es un principio, pero no se rota por rotar: depende del rival, del estado del grupo y de tener jugadores polivalentes.",
+  "tema": "gestion",
+  "categorias": [
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.elespectador.com/deportes/futbol-colombiano/juan-carlos-osorio-la-rotacion-y-los-otros-principios-que-ahora-aplica-en-america/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c60",
+  "autor": "Juan Carlos Osorio",
+  "idea": "Entrena en situaciones reales de partido (por ejemplo 9 contra 9 o 13 contra 13) y mantén fijos a los extremos aunque cambie el sistema.",
+  "tema": "sesion",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.elespectador.com/deportes/futbol-colombiano/juan-carlos-osorio-la-rotacion-y-los-otros-principios-que-ahora-aplica-en-america/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c61",
+  "autor": "Néstor Lorenzo",
+  "escuela": "Selección Colombia",
+  "idea": "Un sistema base flexible y la responsabilidad repartida: que la figura no cargue sola con el juego.",
+  "tema": "gestion",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/10940920/seleccion-colombia-nestor-lorenzo-conferencia-de-prensa-sistema-luis-diaz-rol-convocados-de-experiencia",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c62",
+  "autor": "Néstor Lorenzo",
+  "escuela": "Selección Colombia (Mundial 2026)",
+  "idea": "La presión y el dominio no sirven sin eficacia en el área: lo que faltó fue convertir.",
+  "tema": "ataque",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.flashscore.es/noticias/lorenzo-admite-que-la-presion-no-sirve-de-nada-sin-eficacia-tras-la-eliminacion/rTkP8n66/",
+  "estado": "titular",
+  "verificado": false
+ },
+ {
+  "id": "c63",
+  "autor": "Reinaldo Rueda",
+  "idea": "El entrenador debe llegar al corazón del jugador y adaptarse a cada uno.",
+  "tema": "psicologia",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.alairelibre.cl/futbol/rueda-los-tecnicos-somos-parecidos-a-un-cardiologo-debemos-llegar-al-corazon-del-jugador/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c64",
+  "autor": "Reinaldo Rueda",
+  "idea": "Forma de manera integral desde Sub-15: técnica, táctica, valores, nutrición y entorno social.",
+  "tema": "formacion",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20"
+  ],
+  "url": "https://www.alairelibre.cl/futbol/rueda-los-tecnicos-somos-parecidos-a-un-cardiologo-debemos-llegar-al-corazon-del-jugador/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c65",
+  "autor": "Reinaldo Rueda",
+  "idea": "No encasilles al jugador en un solo sistema y prepáralo para una carrera exigente en la que pocos llegan al primer equipo.",
+  "tema": "formacion",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23"
+  ],
+  "url": "https://www.alairelibre.cl/futbol/rueda-los-tecnicos-somos-parecidos-a-un-cardiologo-debemos-llegar-al-corazon-del-jugador/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c66",
+  "autor": "Carlos Silva",
+  "escuela": "Unión Magdalena",
+  "idea": "La diferencia con el jugador europeo no es física sino el rigor del trabajo desde la formación; sé un facilitador exigente y respetuoso.",
+  "tema": "formacion",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17",
+   "s20"
+  ],
+  "url": "https://www.winsports.co/futbol-colombiano/noticias/silva-la-diferencia-entre-extranjeros-y-colombianos-es-la-exigencia-desde-la-formacion-18029",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c67",
+  "autor": "Alfredo Arias",
+  "escuela": "Junior de Barranquilla",
+  "idea": "Un buen grupo vale más que un buen equipo: los suplentes también ganan títulos.",
+  "tema": "gestion",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/16092468/alfredo-arias-y-el-titulo-con-junior-los-campeones-se-hacen-de-afuera-para-adentro",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c68",
+  "autor": "Alfredo Arias",
+  "escuela": "Junior de Barranquilla",
+  "idea": "Presión alta, transiciones rápidas y un bloque ordenado cuando llegan las fases decisivas del torneo.",
+  "tema": "presion",
+  "categorias": [
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.winsports.co/futbol-colombiano/noticias/alfredo-arias-y-las-claves-tacticas-para-hacer-bicampeon-a-junior-437449",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c69",
+  "autor": "Pablo Peirano",
+  "escuela": "Atlético Bucaramanga",
+  "idea": "Un cambio de sistema se entrena durante semanas antes de usarlo en partido; no se improvisa.",
+  "tema": "gestion",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.vanguardia.com/deportes/futbol/2026/07/26/por-que-bucaramanga-jugo-con-linea-de-cinco-peirano-revelo-la-razon-tras-vencer-a-millonarios/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c70",
+  "autor": "Joan Duda",
+  "escuela": "Proyecto PAPA (Empowering Coaching)",
+  "idea": "Crea un clima orientado a la tarea que apoye la autonomía; evitar el control y la comparación reduce el abandono.",
+  "tema": "psicologia",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15",
+   "s17"
+  ],
+  "url": "https://cordis.europa.eu/project/id/223600/reporting",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c71",
+  "autor": "Geir Jordet",
+  "escuela": "Investigación sobre escaneo",
+  "idea": "Entrena el hábito de mirar alrededor antes de recibir, sobre todo en centrales y mediocentros; escanear más se asocia a más pases completados.",
+  "tema": "psicologia",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://doi.org/10.3389/fpsyg.2020.553813",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c72",
+  "autor": "La Masia y Paco Seirul·lo",
+  "escuela": "FC Barcelona",
+  "idea": "Enseña el juego jugando: el concepto se aprende en rondos y juegos de situación, no con explicaciones largas ni ejercicios aislados.",
+  "tema": "sesion",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15",
+   "s17"
+  ],
+  "url": "https://www.fcbarcelona.es/es/noticias/1475196/los-fundamentos-del-futbol-barca",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c73",
+  "autor": "La Masia",
+  "escuela": "FC Barcelona",
+  "idea": "Un estilo no se copia rápido: exige convicción, paciencia y años de trabajo.",
+  "tema": "formacion",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.fcbarcelona.es/es/noticias/724106/el-rondo-no-engana",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c74",
+  "autor": "Johan Cruyff (vía FC Barcelona)",
+  "escuela": "FC Barcelona",
+  "idea": "El rondo resume el juego: enseña a moverse, a dar líneas de pase y a que el balón corra más que el jugador.",
+  "tema": "sesion",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15",
+   "s17"
+  ],
+  "url": "https://www.fcbarcelona.es/es/noticias/724106/el-rondo-no-engana",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c75",
+  "autor": "Pep Guardiola (vía FC Barcelona)",
+  "escuela": "FC Barcelona",
+  "idea": "Usa juegos de situación con dimensiones reales y desigualdad numérica (por ejemplo 8 contra 6) para reproducir problemas del partido.",
+  "tema": "sesion",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.fcbarcelona.es/es/noticias/1475196/los-fundamentos-del-futbol-barca",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c76",
+  "autor": "La Masia",
+  "escuela": "FC Barcelona",
+  "idea": "Pase tenso a la pierna que facilita la recepción, pierna no dominante entrenada y control orientado para ganar tiempo.",
+  "tema": "formacion",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15"
+  ],
+  "url": "https://www.fcbarcelona.es/es/noticias/1475196/los-fundamentos-del-futbol-barca",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c77",
+  "autor": "La Masia",
+  "escuela": "FC Barcelona",
+  "idea": "Cada jugador debe conocer las funciones de los otros puestos: así se adapta mejor a otros sistemas y al primer equipo.",
+  "tema": "formacion",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17",
+   "s20"
+  ],
+  "url": "https://www.fcbarcelona.es/es/noticias/1475196/los-fundamentos-del-futbol-barca",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c78",
+  "autor": "Ajax",
+  "escuela": "Ajax de Ámsterdam",
+  "idea": "Evalúa a cada jugador con TIPS (técnica, inteligencia de juego, personalidad, velocidad) y que las inferiores entrenen el mismo estilo que el primer equipo.",
+  "tema": "formacion",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17",
+   "s20"
+  ],
+  "url": "https://english.ajax.nl/club/youth-academy",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c79",
+  "autor": "Athletic Club",
+  "escuela": "Lezama",
+  "idea": "La cantera es el motor del primer equipo, y un proyecto formativo necesita unos ocho años para consolidarse.",
+  "tema": "formacion",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.ondavasca.com/lezama-es-una-referencia-en-el-futbol-mundial/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c80",
+  "autor": "Independiente del Valle",
+  "escuela": "IDV (Ecuador)",
+  "idea": "El talento no basta: forma también a la persona (estudios, idiomas, finanzas) y ofrece un camino a los que maduran tarde.",
+  "tema": "formacion",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17",
+   "s20",
+   "s23"
+  ],
+  "url": "https://www.skysports.com/football/news/11096/13209170/inside-the-ecuador-club-producing-world-class-talent",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c81",
+  "autor": "The FA (modelo de 4 esquinas)",
+  "escuela": "Inglaterra",
+  "idea": "Observa al jugador en cuatro áreas (técnico-táctica, física, psicológica y social): la edad no lo dice todo y cada uno necesita algo distinto.",
+  "tema": "formacion",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15",
+   "s17",
+   "s20"
+  ],
+  "url": "https://www.thefa.com/bootroom/resources/coaching/the-fas-4-corner-model",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c82",
+  "autor": "US Soccer (Play-Practice-Play)",
+  "escuela": "Estados Unidos",
+  "idea": "Organiza la sesión en jugar, practicar y volver a jugar: muchos partidos reducidos, poca fila y el entrenador hablando poco.",
+  "tema": "sesion",
+  "categorias": [
+   "bf",
+   "s13"
+  ],
+  "url": "https://ussoccer.com/stories/2018/02/five-things-to-know-about-playpracticeplay",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c83",
+  "autor": "Wiel Coerver",
+  "escuela": "Coerver Coaching",
+  "idea": "Construye primero el dominio del balón con ambos pies y mucha repetición en grupos pequeños; después sube por la pirámide (pase, 1v1, velocidad, finalización, juego en grupo).",
+  "tema": "formacion",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15"
+  ],
+  "url": "https://soccer-training-info.com/?p=12106",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c84",
+  "autor": "René Marić",
+  "escuela": "Spielverlagerung",
+  "idea": "Traduce tu modelo a consignas cortas por puesto y entrénalo con juegos reducidos con reglas, preguntas y la jugada congelada.",
+  "tema": "sesion",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://spielverlagerung.com/2016/03/07/how-to-create-a-game-model/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c85",
+  "autor": "René Marić (citado por Training Ground Guru)",
+  "idea": "Sin jugadores que lean el juego no hay táctica que valga: forma la lectura, no solo los automatismos.",
+  "tema": "formacion",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://trainingground.guru/set-pieces-long-balls-and-target-men-the-journey-from-positionism/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c86",
+  "autor": "Fernando Diniz",
+  "escuela": "Fluminense",
+  "idea": "Recupera el fútbol de calle y el futsal: paredes, rondos y acercarse al balón desarrollan la creatividad.",
+  "tema": "formacion",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15",
+   "s17"
+  ],
+  "url": "https://www.skysports.com/football/news/11096/12997384/fernando-dinizs-innovative-tactics-with-fluminense-can-he-win-the-copa-libertadores-and-change-football-too",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c87",
+  "autor": "Fernando Diniz (análisis Breaking The Lines)",
+  "escuela": "Fluminense",
+  "idea": "Da libertad al jugador para decidir en relación con sus compañeros, en vez de manejarlo como una marioneta.",
+  "tema": "ataque",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://breakingthelines.com/tactical-analysis/fernando-diniz-the-godfather-of-relationism",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c88",
+  "autor": "Juanma Lillo (citado por Training Ground Guru)",
+  "idea": "Cuidado con un fútbol uniforme de dos toques: mata la improvisación.",
+  "tema": "sesion",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://trainingground.guru/set-pieces-long-balls-and-target-men-the-journey-from-positionism/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c89",
+  "autor": "Gary Curneen sobre la escuela del Fluminense",
+  "escuela": "Fluminense",
+  "idea": "Varía las formaciones según la categoría de edad en lugar de imponer un único sistema a toda la cantera.",
+  "tema": "formacion",
+  "categorias": [
+   "s13",
+   "s15",
+   "s17",
+   "s20"
+  ],
+  "url": "https://trainingground.guru/set-pieces-long-balls-and-target-men-the-journey-from-positionism/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c90",
+  "autor": "Vítor Frade (vía Xavier Tamarit)",
+  "escuela": "Periodización Táctica",
+  "idea": "Que todo lo que entrenes salga de tu modelo de juego, y diseña la tarea para que el comportamiento buscado aparezca muchas veces: reducir sin empobrecer.",
+  "tema": "sesion",
+  "categorias": [
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://tresatras.substack.com/p/los-principios-metodologicos-de-la",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c91",
+  "autor": "Vítor Frade (vía Xavier Tamarit)",
+  "escuela": "Periodización Táctica",
+  "idea": "No repitas dos días seguidos la misma exigencia (tensión, duración o velocidad): así se recupera y se entrena a la vez.",
+  "tema": "fisico",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://tresatras.substack.com/p/los-principios-metodologicos-de-la",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c92",
+  "autor": "Paco Seirul·lo",
+  "escuela": "FC Barcelona (Entrenamiento Estructurado)",
+  "idea": "Mira al jugador como un sistema de estructuras (condicional, cognitiva, socioafectiva…) y entrénalas juntas en situaciones simuladas sacadas del juego real.",
+  "tema": "sesion",
+  "categorias": [
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://raco.cat/index.php/ApuntsEFE/article/download/359989/451941",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c93",
+  "autor": "Ian Renshaw y Keith Davids",
+  "escuela": "Enfoque basado en restricciones (CLA)",
+  "idea": "Diseña el entorno en vez de dictar la técnica: cambia espacio, reglas o número para que el jugador encuentre la solución.",
+  "tema": "sesion",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://eprints.glos.ac.uk/6693/",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c94",
+  "autor": "Jia Yi Chow",
+  "escuela": "Pedagogía No Lineal (NIE Singapur)",
+  "idea": "Simplifica la tarea sin descomponerla, da consignas con foco externo y acepta la variabilidad como exploración.",
+  "tema": "sesion",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15",
+   "s17"
+  ],
+  "url": "https://pess.rdc.nie.edu.sg/principles",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c95",
+  "autor": "Bunker y Thorpe / Mitchell, Oslin y Griffin",
+  "escuela": "TGfU",
+  "idea": "Empieza con un juego modificado que exagere el problema táctico, haz preguntas y entrena la técnica cuando el jugador ya ve para qué sirve.",
+  "tema": "sesion",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15",
+   "s17"
+  ],
+  "url": "https://us.humankinetics.com/blogs/excerpt/teaching-tactical-awareness-and-skill-acquisition",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c96",
+  "autor": "Roland Rössler",
+  "escuela": "FIFA 11+ Kids",
+  "idea": "Haz el calentamiento preventivo al menos dos veces por semana en lugar del habitual: cuanto más se cumple, menos lesiones.",
+  "tema": "fisico",
+  "categorias": [
+   "bf",
+   "s13"
+  ],
+  "url": "https://doi.org/10.1007/s40279-017-0834-8",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c97",
+  "autor": "Eirik Wik",
+  "escuela": "Maduración y lesiones",
+  "idea": "Durante el estirón prioriza las habilidades motrices generales y sube con cuidado saltos, aceleraciones y frenadas.",
+  "tema": "fisico",
+  "categorias": [
+   "s13",
+   "s15"
+  ],
+  "url": "https://doi.org/10.3389/fspor.2022.975900",
+  "estado": "verificado",
+  "verificado": true
+ },
+ {
+  "id": "c98",
+  "autor": "Michael Bergeron",
+  "escuela": "GSSI (calor en deporte juvenil)",
+  "idea": "Aclimata de forma gradual, haz pausas más frecuentes cuanto más calor haga y ten un plan de emergencia; quien muestra síntomas de enfermedad por calor no vuelve ese día (el golpe de calor es una emergencia médica).",
+  "tema": "fisico",
+  "categorias": [
+   "bf",
+   "s13",
+   "s15",
+   "s17",
+   "s20",
+   "s23",
+   "pro"
+  ],
+  "url": "https://www.gssiweb.org/sports-science-exchange/article/sse-158-hydration-and-thermal-strain-in-youth-sports-responses-and-recommendations-to-minimize-clinical-risk-and-optimize-performance-in-the-heat",
+  "estado": "verificado",
+  "verificado": true
+ }
+]

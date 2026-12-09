@@ -1,0 +1,299 @@
+[
+ {
+  "id": "bf",
+  "nombre": "Baby Fútbol",
+  "n": 12,
+  "organizador": "Torneo que se juega el año anterior al Nacional Sub-13 (equivale a Sub-12). Organizador local (Liga de Córdoba o Difútbol) por confirmar; no confundir con el festival Babyfútbol de Medellín (Corporación Los Paisitas).",
+  "formato": "Fútbol reducido. Referencia regional (Liga Antioqueña, Sub-11/12): 9v9 en 80–88 × 40–48 m, 2 × 30 min, hasta 8 cambios [A CONFIRMAR el formato del torneo que juega el club].",
+  "aConfirmar": true,
+  "prioridades": {
+   "tactico": [
+    "Atacar y defender una portería; ocupar espacios y ayudarse",
+    "Jugar al espacio y 'alguien atrás' como primera idea de equilibrio",
+    "Pierdo y recupero: reacción inmediata tras perder",
+    "Abrirse para recibir; el portero juega con los pies",
+    "Formaciones simples sin rigidez"
+   ],
+   "tecnico": [
+    "Dominio del balón con ambos pies (Coerver)",
+    "Conducción, regate y 1v1",
+    "Golpeo y primer control",
+    "Pase tenso a la pierna buena del compañero"
+   ],
+   "fisico": [
+    "Habilidades motrices generales (correr, saltar, caer, lanzar)",
+    "Agilidad y coordinación con juegos",
+    "FIFA 11+ Kids como calentamiento, al menos 2 veces por semana",
+    "Nada de trabajo físico aislado"
+   ],
+   "psicologico": [
+    "Disfrute y clima orientado a la tarea",
+    "Autoestima y respeto de normas",
+    "Preguntas sencillas que hagan pensar",
+    "Que todos jueguen minutos"
+   ]
+  },
+  "formaciones": [],
+  "metodologia": "Coerver (bloques 1–4) + juegos reducidos + enfoque basado en restricciones básico; sesiones Jugar–Practicar–Jugar (FIFA / US Soccer).",
+  "carga": "Propuesta orientativa (no es norma): 2–3 sesiones/semana de 60–75 min; RPE objetivo 3–5; al menos 70 % del tiempo con balón; pausas de hidratación cada 15–20 min con calor; juegos reducidos de área pequeña (muchos toques).",
+  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Temporada 2026: nacidos desde el 1-1-2014 (Sub-12). Cabeceo: no se enseña o se limita mucho según la guía UEFA por edades. Formación sugerida: libre o 1-2-1 en fútbol 5–7; en 9v9, 1-3-2-3 o 1-3-3-2 [formato a confirmar]."
+ },
+ {
+  "id": "s13",
+  "nombre": "Sub-13",
+  "n": 13,
+  "organizador": "Difútbol – Campeonato Nacional Sub-13 por selecciones departamentales (compite el departamento, no el club). Antes, torneo de la Liga de Fútbol de Córdoba.",
+  "formato": "Fútbol 11 o fútbol 9 [A CONFIRMAR con Difútbol / Liga de Córdoba]; duración, cambios y balón por confirmar.",
+  "aConfirmar": true,
+  "prioridades": {
+   "tactico": [
+    "Los principios tácticos fundamentales (penetración, cobertura, equilibrio…)",
+    "Pared y recibir entre dos rivales",
+    "Presionar y cubrir; volver detrás del balón",
+    "Regla de 5 s pedagógica tras pérdida",
+    "Saque de meta corto y salida 2+1",
+    "Primeras ideas del modelo (1-4-3-3 o 1-4-4-2)"
+   ],
+   "tecnico": [
+    "Recepción orientada y perfilado",
+    "Pase corto y medio con ambas piernas",
+    "1v1, cambio de ritmo y finalización",
+    "Cabeceo básico controlado"
+   ],
+   "fisico": [
+    "Coordinación, velocidad de reacción y aceleración",
+    "Fuerza con autocarga y técnica de aterrizaje",
+    "FIFA 11+ Kids hasta los 13",
+    "Vigilar el inicio del pico de crecimiento (medir talla cada 3 meses)"
+   ],
+   "psicologico": [
+    "Toma de decisiones guiada con preguntas (TGfU)",
+    "Escaneo básico antes de recibir",
+    "Autonomía y responsabilidad",
+    "Gestión del error sin miedo"
+   ]
+  },
+  "formaciones": [
+   "433",
+   "442"
+  ],
+  "metodologia": "Coerver completo + TGfU + Pedagogía No Lineal + rondos (4v1, 5v2) y juegos reducidos 7v7–9v9.",
+  "carga": "Propuesta orientativa: 3 sesiones/semana de 75–90 min + partido; RPE 4–6; 70–80 % integrado con bloques analíticos cortos (≤ 15 min); evitar picos de saltos y sprints en quienes estén en el estirón.",
+  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Temporada 2026: nacidos desde el 1-1-2013. En 9v9 se puede usar 1-3-2-3 o 1-3-3-2 antes de pasar al 1-4-3-3."
+ },
+ {
+  "id": "s15",
+  "nombre": "Sub-15",
+  "n": 15,
+  "organizador": "Difútbol – Campeonato Nacional Sub-15 por selecciones departamentales (Córdoba participó en 2025). Antes, torneo de la Liga de Fútbol de Córdoba.",
+  "formato": "Fútbol 11. Duración, cambios y balón [A CONFIRMAR]; referencia oficial cercana: JIN 2026 prejuvenil, 2 × 35 min y hasta 5 cambios.",
+  "aConfirmar": true,
+  "prioridades": {
+   "tactico": [
+    "Salida 4+1 y leer cuántos presionan (corto o largo)",
+    "Half-spaces y tercer hombre",
+    "Cambio de orientación",
+    "Salida contra presión 1-4-4-2",
+    "Bloque medio 1-4-4-2 / 1-4-5-1 y presión con carrera curva",
+    "Roles en contrapresión y en el ataque tras robo"
+   ],
+   "tecnico": [
+    "Técnica bajo presión y a más velocidad",
+    "Perfil corporal del 6 y de los centrales",
+    "Pase largo y cambio de orientación",
+    "Técnica por puesto inicial; juego aéreo progresivo"
+   ],
+   "fisico": [
+    "Fase crítica del pico de crecimiento (PHV): controlar saltos, aceleraciones y frenadas",
+    "Fuerza básica con técnica (autocarga, bandas)",
+    "FIFA 11+",
+    "Bio-banding opcional"
+   ],
+   "psicologico": [
+    "Escaneo con reglas en las tareas",
+    "Conocimiento táctico con video",
+    "Comunicación entre compañeros",
+    "Tolerancia al error"
+   ]
+  },
+  "formaciones": [
+   "433",
+   "442"
+  ],
+  "metodologia": "Periodización Táctica simplificada + enfoque basado en restricciones + juegos de posición; evaluación de campo con GPAI/TSAP y FUT-SAT.",
+  "carga": "Propuesta orientativa: 3–4 sesiones/semana de 80–90 min; RPE 5–7 en días fuertes; registrar sRPE (RPE × min) y evitar subidas semanales bruscas; un día de 'tensión' (4v4–5v5) y otro de 'duración' (8v8–11v11). Con calor, bloques intensos más cortos.",
+  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Temporada 2026: nacidos desde el 1-1-2011. Núcleo del MVP. Cabeceo: situaciones más reales con repeticiones limitadas y supervisión (guía UEFA; cifras orientativas)."
+ },
+ {
+  "id": "s17",
+  "nombre": "Sub-17",
+  "n": 17,
+  "organizador": "Difútbol – Campeonato Nacional Sub-17 por selecciones departamentales (termina en cuadrangular final). Antes, torneo de la Liga de Fútbol de Córdoba. Veedurías FCF (la más cercana, Barranquilla).",
+  "formato": "Fútbol 11. Duración, cambios y balón [A CONFIRMAR]; referencia oficial cercana: JIN 2026 juvenil, 2 × 40 min y hasta 5 cambios.",
+  "aConfirmar": true,
+  "prioridades": {
+   "tactico": [
+    "Estructuras 3+2 / 2+3 en salida",
+    "Salida contra 1-4-4-2, contra 1-4-3-3 espejo y contra hombre a hombre",
+    "Plan B directo con segundas jugadas",
+    "Rest defence 2+3 / 3+2",
+    "Presión colectiva y bloque bajo para cerrar partidos",
+    "2–3 jugadas de balón parado con roles y bloqueos"
+   ],
+   "tecnico": [
+    "Eficacia técnica a ritmo de partido",
+    "Especialización por puesto (central y portero en salida, giro del pivote, 1v1 y centro del extremo)",
+    "Finalización bajo presión",
+    "Cabeceo integrado con control de volumen"
+   ],
+   "fisico": [
+    "Post-PHV: fuerza con cargas externas supervisadas",
+    "Potencia, velocidad máxima y repetición de sprints",
+    "FIFA 11+",
+    "Protocolo de calor e hidratación"
+   ],
+   "psicologico": [
+    "Escaneo bajo presión",
+    "Liderazgo y rol en el equipo",
+    "Gestión de la presión competitiva ('cabeza fría')",
+    "Análisis de video propio"
+   ]
+  },
+  "formaciones": [
+   "433",
+   "442",
+   "451",
+   "4141",
+   "343"
+  ],
+  "metodologia": "Periodización Táctica (morfociclo reducido) / Microciclo Estructurado + enfoque basado en restricciones + situaciones simuladas; test de video de toma de decisiones.",
+  "carga": "Propuesta orientativa: 4 sesiones/semana de 90 min + partido; morfociclo reducido (tensión, duración, velocidad, activación); sRPE y bienestar diarios; RPE ≤ 4 el día antes del partido. Ajustable a los 3 días reales del club.",
+  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Temporada 2026: nacidos desde el 1-1-2009. Algunos torneos 'B' (Sub-17B) exigen cupos de jugadores de determinados años: dejarlo configurable. Núcleo del MVP."
+ },
+ {
+  "id": "s20",
+  "nombre": "Supercopa Juvenil (Sub-20)",
+  "n": 20,
+  "organizador": "Supercopa Juvenil de la FCF con clubes profesionales (en 2026 aparece como 'Supercopa Juvenil Dimayor'); la participación de clubes aficionados se basa en el formato de 2019 [A CONFIRMAR para 2026].",
+  "formato": "Fútbol 11 con Reglas IFAB. Cupos por año de nacimiento (en 2019 la plantilla se armaba por cupos) y cambios [A CONFIRMAR].",
+  "aConfirmar": true,
+  "prioridades": {
+   "tactico": [
+    "Box midfield y asimetrías",
+    "Rutinas de saque de meta",
+    "Alternancia de bloques (alto, medio, bajo)",
+    "Varios sistemas, incluidos 1-3-4-3 y 1-3-4-1-2",
+    "Plan de partido según el rival"
+   ],
+   "tecnico": [
+    "Especialización por puesto",
+    "Técnica bajo fatiga y con oposición máxima",
+    "Pierna no dominante en las acciones del puesto"
+   ],
+   "fisico": [
+    "Perfil casi adulto: fuerza máxima y potencia",
+    "Capacidad intermitente",
+    "Prevención individualizada (isquiotibiales, aductores)",
+    "Calor y recuperación"
+   ],
+   "psicologico": [
+    "Autonomía táctica",
+    "Resiliencia y gestión de errores",
+    "Transición al fútbol adulto",
+    "Presión del rendimiento"
+   ]
+  },
+  "formaciones": [
+   "433",
+   "442",
+   "451",
+   "4141",
+   "343",
+   "3412"
+  ],
+  "metodologia": "Periodización Táctica / Entrenamiento Estructurado (morfociclo completo).",
+  "carga": "Propuesta orientativa: 4–5 sesiones/semana de 90 min; morfociclo completo; sRPE semanal; carga reducida el día previo al partido.",
+  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Temporada 2026: nacidos desde el 1-1-2006. Las categorías 'B' (Sub-20B) pueden exigir un número mínimo de jugadores de ciertos años: configurable por temporada. Desde 2025-II la Dimayor permite 9 cambios en vez de 7 si hay dos Sub-20 en el banco."
+ },
+ {
+  "id": "s23",
+  "nombre": "Sub-23 (Dimayor)",
+  "n": 23,
+  "organizador": "Dimayor – torneo nuevo aprobado en 2026, empieza en 2027, para los 36 clubes profesionales (Primera A y B) en 4 regiones. Jaguares de Córdoba, como club profesional, estaría entre ellos.",
+  "formato": "Fútbol 11 con Reglas IFAB; cada club puede inscribir hasta 5 jugadores del plantel profesional sin minutos. Nombre oficial, fases y reglamento [A CONFIRMAR].",
+  "aConfirmar": true,
+  "prioridades": {
+   "tactico": [
+    "Plan de partido por rival y ajustes durante el partido",
+    "Dominio de las 6 formaciones del proyecto y transiciones entre ellas",
+    "Balón parado preparado",
+    "Gestión del marcador y de los cambios"
+   ],
+   "tecnico": [
+    "Especialización y perfeccionamiento por puesto",
+    "Eficacia bajo fatiga"
+   ],
+   "fisico": [
+    "Fuerza y potencia orientadas al puesto",
+    "Control de carga individual: minutos de competición frente a entrenamiento compensatorio de suplentes"
+   ],
+   "psicologico": [
+    "Profesionalización: hábitos y rutinas",
+    "Cohesión y competencia por el puesto",
+    "Transición al primer equipo"
+   ]
+  },
+  "formaciones": [
+   "433",
+   "442",
+   "451",
+   "4141",
+   "343",
+   "3412"
+  ],
+  "metodologia": "Periodización Táctica / Entrenamiento Estructurado con planificación por rival.",
+  "carga": "Propuesta orientativa: 5 sesiones/semana; morfociclo completo; carga compensatoria para quien no juega.",
+  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Si arranca en 2027: nacidos desde el 1-1-2004. Categoría de referencia de alto rendimiento; relevante para el trabajo de Juan con Jaguares de Córdoba. Para un club aficionado la vía equivalente es la Primera C (Difútbol)."
+ },
+ {
+  "id": "pro",
+  "nombre": "Profesional",
+  "n": null,
+  "organizador": "Dimayor – Liga BetPlay (Primera A, 20 clubes), Torneo BetPlay (Primera B, 16), Copa BetPlay y Superliga. Jaguares de Córdoba juega en Primera A (Estadio Jaraguay, Montería).",
+  "formato": "Fútbol 11 con Reglas IFAB 2026/27; 9 cambios si hay dos Sub-20 en el banco (desde 2025-II); medidas arbitrales nuevas desde el segundo semestre de 2026.",
+  "aConfirmar": false,
+  "prioridades": {
+   "tactico": [
+    "Modelo de juego completo e híbrido",
+    "Estrategia por rival y balón parado con especialista",
+    "Flexibilidad entre los 6 sistemas",
+    "Gestión del partido (marcador, cambios, inferioridad)"
+   ],
+   "tecnico": [
+    "Eficacia bajo fatiga",
+    "Acciones específicas del puesto"
+   ],
+   "fisico": [
+    "Morfociclo completo (tensión, duración, velocidad)",
+    "Monitorización (sRPE, bienestar, GPS si existe)",
+    "Prevención individualizada; viajes y calor"
+   ],
+   "psicologico": [
+    "Gestión emocional",
+    "Cohesión del grupo",
+    "Análisis de video propio y del rival"
+   ]
+  },
+  "formaciones": [
+   "433",
+   "442",
+   "451",
+   "4141",
+   "343",
+   "3412"
+  ],
+  "metodologia": "Periodización Táctica / Entrenamiento Estructurado.",
+  "carga": "Propuesta orientativa: 5–6 sesiones/semana según calendario; con dos partidos por semana, priorizar recuperación y activación.",
+  "nota": "Sin límite de edad. Referencia directa para Juan por su trabajo con Jaguares de Córdoba (plantel con uno de los promedios de edad más altos de la liga en 2026-I)."
+ }
+]

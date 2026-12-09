@@ -1,0 +1,9338 @@
+[
+ {
+  "id": "433",
+  "nombre": "1-4-3-3",
+  "resumen": "Cuatro defensas, un pivote (6), dos interiores (8 y 10) y tres delanteros. Da triángulos en todo el campo, amplitud con extremos y es la base de la Selección Colombia de Lorenzo y del modelo juvenil del club.",
+  "posiciones": {
+   "nominal": [
+    {
+     "r": "POR",
+     "x": 3,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 28,
+     "y": 8
+    },
+    {
+     "r": "DCI",
+     "x": 25,
+     "y": 25
+    },
+    {
+     "r": "DCD",
+     "x": 25,
+     "y": 43
+    },
+    {
+     "r": "LD",
+     "x": 28,
+     "y": 60
+    },
+    {
+     "r": "6",
+     "x": 38,
+     "y": 34
+    },
+    {
+     "r": "10",
+     "x": 46,
+     "y": 22
+    },
+    {
+     "r": "8",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "r": "EI",
+     "x": 55,
+     "y": 8
+    },
+    {
+     "r": "ED",
+     "x": 55,
+     "y": 60
+    },
+    {
+     "r": "9",
+     "x": 60,
+     "y": 34
+    }
+   ],
+   "ataque": [
+    {
+     "r": "POR",
+     "x": 6,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 50,
+     "y": 5
+    },
+    {
+     "r": "DCI",
+     "x": 24,
+     "y": 14
+    },
+    {
+     "r": "DCD",
+     "x": 24,
+     "y": 54
+    },
+    {
+     "r": "LD",
+     "x": 50,
+     "y": 63
+    },
+    {
+     "r": "6",
+     "x": 21,
+     "y": 34
+    },
+    {
+     "r": "10",
+     "x": 40,
+     "y": 26
+    },
+    {
+     "r": "8",
+     "x": 40,
+     "y": 42
+    },
+    {
+     "r": "EI",
+     "x": 66,
+     "y": 19
+    },
+    {
+     "r": "ED",
+     "x": 66,
+     "y": 49
+    },
+    {
+     "r": "9",
+     "x": 72,
+     "y": 34
+    }
+   ],
+   "defensa": [
+    {
+     "r": "POR",
+     "x": 5,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 24,
+     "y": 10
+    },
+    {
+     "r": "DCI",
+     "x": 23,
+     "y": 27
+    },
+    {
+     "r": "DCD",
+     "x": 23,
+     "y": 41
+    },
+    {
+     "r": "LD",
+     "x": 24,
+     "y": 58
+    },
+    {
+     "r": "6",
+     "x": 31,
+     "y": 34
+    },
+    {
+     "r": "10",
+     "x": 39,
+     "y": 25
+    },
+    {
+     "r": "8",
+     "x": 39,
+     "y": 43
+    },
+    {
+     "r": "EI",
+     "x": 40,
+     "y": 9
+    },
+    {
+     "r": "ED",
+     "x": 40,
+     "y": 59
+    },
+    {
+     "r": "9",
+     "x": 55,
+     "y": 34
+    }
+   ]
+  },
+  "ataqueTexto": "Con balón pasa a 3-2-5: el 6 se incrusta entre centrales (3+2 con los dos interiores delante), los laterales suben a dar amplitud y los extremos se meten a los half-spaces; el 9 fija a los centrales. Variante 2+3 con laterales invertidos desde Sub-17.",
+  "defensaTexto": "Sin balón, bloque medio en 1-4-1-4-1 / 1-4-5-1: los extremos bajan a la línea de medios, el 6 protege por delante de los centrales y el 9 tapa al pivote rival. Unos 30–32 m entre la defensa y el 9. Para presión alta, un interior sube junto al 9 (1-4-4-2).",
+  "transicionDefensiva": "Defensa de vigilancia 3+2 mientras atacamos (DCI, 6, DCD + los dos interiores) o 2+3 si los laterales están altos. Tras pérdida, contrapresión de 5 s de los 3–4 más cercanos; si falla, repliegue y los extremos vuelven a cerrar la espalda de los laterales. Nunca suben los dos laterales a la vez sin que el 6 quede detrás del balón.",
+  "fortalezas": [
+   "Triángulos naturales en todo el campo y tres medios para controlar el centro.",
+   "Amplitud fija con los extremos: estira la defensa rival.",
+   "Muy buena base para presionar alto (extremos sobre centrales con carrera curva).",
+   "Se transforma fácil a 3-2-5, 1-4-1-4-1 o 1-4-5-1."
+  ],
+  "debilidades": [
+   "El 6 queda solo si los dos interiores suben a la vez.",
+   "Espacio a la espalda de los laterales cuando estos atacan.",
+   "Si los extremos no defienden, los laterales quedan en 1 contra 2."
+  ],
+  "cruces": {
+   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: todo es 1 contra 1 en el medio. Atacar: el 6 se incrusta para hacer 3 contra 2 frente a los extremos rivales que presionan y los interiores rotan para liberar el half-space. Defender: interiores saltan sobre los interiores rivales y el 9 hace sombra al 6 rival; gana quien tenga mejor duelo y mejores tiempos.",
+   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 2 en el medio; si las dos puntas rivales presionan a los centrales, baja el 6 o se ofrece libre entre las puntas, y atacamos la espalda de sus volantes con los interiores. Defender: los interiores saltan sobre sus mediocentros y el 6 vigila al segundo delantero que baja; laterales atentos al 2 contra 1 de volante + lateral rival.",
+   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 3 en el medio, así que hay que ganar los half-spaces con rotaciones (interior que sale, extremo que entra) y sobrecargar una banda para cambiar de orientación. Salida cómoda: 2 centrales contra 1 punta. Defender: el 9 hace sombra al pivote rival y los extremos vigilan las subidas de sus laterales.",
+   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: los extremos fijan a los carrileros y los interiores atacan el canal entre carrilero y central exterior; contra su presión 3-4-3 (2 contra 3 en salida) hay que bajar al 6 o usar al POR. Defender: 4 contra 3 atrás; nunca suben los dos laterales a la vez porque sus tres delanteros quedan 3 contra 3.",
+   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: la amplitud está libre (solo tienen carrileros), así que cambio de orientación rápido a la espalda del carrilero y 2 contra 1 de lateral + extremo. Defender: el 6 controla al 10 rival y los centrales a las dos puntas; el lateral del lado contrario cierra por dentro.",
+   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: igual que contra el 1-4-5-1; su 6 protege el pocket, así que el 9 debe bajar para arrastrarlo o los interiores reciben por fuera de él. Defender: el 9 tapa a su 6 y los interiores saltan sobre sus centrales cuando el balón va atrás.",
+   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su 10 se queda con nuestro 6, así que el 6 se incrusta entre centrales (3+2) o un interior baja para darle salida; nuestros interiores contra su doble pivote (2 contra 2). Los extremos fijan a sus laterales. Defender: el 6 controla a su 10, los interiores saltan sobre sus pivotes y el 9 hace sombra al pivote que baja; los extremos vigilan sus desdobles.",
+   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus tres centrales contra nuestro 9 (sobran dos), así que los extremos fijan a los carrileros y los laterales suben libres: 2 contra 1 en banda si su interior no llega. Cambio de orientación rápido a los costados de su medio de tres. Defender: sus dos puntas contra nuestros DC (2 contra 2): el 6 queda cerca y los laterales no suben a la vez."
+  },
+  "referentes": [
+   {
+    "nombre": "Arsenal (Arteta), Newcastle (Howe), Tottenham (Postecoglou)",
+    "detalle": "Principales usuarios del 4-3-3 en la Premier 2024/25, aunque el sistema bajó de 172 a 114 alineaciones."
+   },
+   {
+    "nombre": "PSG (Luis Enrique)",
+    "detalle": "Campeón de Europa 2025 con mucha movilidad; la UEFA destaca su movimiento, pero que la base nominal sea 4-3-3 no está verificado en la fuente."
+   },
+   {
+    "nombre": "FC Barcelona (juego de posición)",
+    "detalle": "El 4-3-3 como estructura histórica de su modelo de juego."
+   }
+  ],
+  "colombia": [
+   {
+    "nombre": "Selección Colombia (Néstor Lorenzo)",
+    "detalle": "Define su equipo como un 4-3-3 con variantes, con y sin balón (Copa América 2024, Eliminatorias, Mundial 2026): Lerma de ancla, interiores agresivos (Ríos, Arias) y laterales profundos.",
+    "verificado": true
+   },
+   {
+    "nombre": "América de Cali (Juan Carlos Osorio, 2021)",
+    "detalle": "Lo usó contra Junior y Once Caldas dentro de su política de rotar sistemas.",
+    "verificado": true
+   },
+   {
+    "nombre": "Los Calidosos (categoría juvenil)",
+    "detalle": "Sistema de referencia del modelo de juego del club, con salida desde atrás.",
+    "verificado": true
+   }
+  ],
+  "jugada": {
+   "titulo": "Salida 3+2 contra 1-4-4-2 y tercer hombre al lateral",
+   "frames": [
+    {
+     "texto": "Saque de meta contra presión 1-4-4-2: las dos puntas rivales esperan a nuestros dos centrales.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 28,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 46
+      },
+      {
+       "r": "LD",
+       "x": 28,
+       "y": 62
+      },
+      {
+       "r": "6",
+       "x": 22,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 32,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 34,
+       "y": 44
+      },
+      {
+       "r": "EI",
+       "x": 52,
+       "y": 8
+      },
+      {
+       "r": "ED",
+       "x": 52,
+       "y": 60
+      },
+      {
+       "r": "9",
+       "x": 62,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 22,
+       "y": 28
+      },
+      {
+       "r": "R9b",
+       "x": 22,
+       "y": 40
+      },
+      {
+       "r": "RMD",
+       "x": 36,
+       "y": 12
+      },
+      {
+       "r": "R5",
+       "x": 40,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 40,
+       "y": 40
+      },
+      {
+       "r": "RMI",
+       "x": 36,
+       "y": 56
+      },
+      {
+       "r": "RLI",
+       "x": 58,
+       "y": 60
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 42
+      }
+     ],
+     "balon": [
+      4,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        22,
+        34
+       ],
+       "a": [
+        8,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        12,
+        22
+       ],
+       "a": [
+        10,
+        14
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        12,
+        46
+       ],
+       "a": [
+        10,
+        52
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "El 6 se incrusta entre centrales: 3 contra 2 en primera línea. El POR juega con el DCD abierto.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 28,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 10,
+       "y": 14
+      },
+      {
+       "r": "DCD",
+       "x": 10,
+       "y": 52
+      },
+      {
+       "r": "LD",
+       "x": 28,
+       "y": 62
+      },
+      {
+       "r": "6",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 32,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 34,
+       "y": 44
+      },
+      {
+       "r": "EI",
+       "x": 52,
+       "y": 8
+      },
+      {
+       "r": "ED",
+       "x": 52,
+       "y": 60
+      },
+      {
+       "r": "9",
+       "x": 62,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 16,
+       "y": 30
+      },
+      {
+       "r": "R9b",
+       "x": 16,
+       "y": 42
+      },
+      {
+       "r": "RMD",
+       "x": 36,
+       "y": 12
+      },
+      {
+       "r": "R5",
+       "x": 40,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 40,
+       "y": 40
+      },
+      {
+       "r": "RMI",
+       "x": 36,
+       "y": 56
+      },
+      {
+       "r": "RLI",
+       "x": 58,
+       "y": 60
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 42
+      }
+     ],
+     "balon": [
+      10,
+      52
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        4,
+        34
+       ],
+       "a": [
+        10,
+        52
+       ]
+      },
+      {
+       "t": "conduccion",
+       "de": [
+        10,
+        52
+       ],
+       "a": [
+        20,
+        52
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "El DCD conduce y atrae al volante rival (RMI). El LD queda libre por fuera y el 8 baja a dar apoyo de espaldas.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 28,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 10,
+       "y": 14
+      },
+      {
+       "r": "DCD",
+       "x": 20,
+       "y": 52
+      },
+      {
+       "r": "LD",
+       "x": 32,
+       "y": 64
+      },
+      {
+       "r": "6",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 32,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 30,
+       "y": 44
+      },
+      {
+       "r": "EI",
+       "x": 52,
+       "y": 8
+      },
+      {
+       "r": "ED",
+       "x": 52,
+       "y": 60
+      },
+      {
+       "r": "9",
+       "x": 62,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 16,
+       "y": 30
+      },
+      {
+       "r": "R9b",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "RMD",
+       "x": 36,
+       "y": 12
+      },
+      {
+       "r": "R5",
+       "x": 40,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 36,
+       "y": 42
+      },
+      {
+       "r": "RMI",
+       "x": 25,
+       "y": 53
+      },
+      {
+       "r": "RLI",
+       "x": 58,
+       "y": 60
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 42
+      }
+     ],
+     "balon": [
+      20,
+      52
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        36,
+        56
+       ],
+       "a": [
+        25,
+        53
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        34,
+        44
+       ],
+       "a": [
+        30,
+        44
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        28,
+        62
+       ],
+       "a": [
+        32,
+        64
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 28,
+       "y": 58,
+       "w": 14,
+       "h": 10,
+       "c": "a",
+       "txt": "LD libre"
+      }
+     ]
+    },
+    {
+     "texto": "Pase al 8 y descarga de primera al LD: el tercer hombre supera al volante rival.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 28,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 10,
+       "y": 14
+      },
+      {
+       "r": "DCD",
+       "x": 20,
+       "y": 52
+      },
+      {
+       "r": "LD",
+       "x": 32,
+       "y": 64
+      },
+      {
+       "r": "6",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 32,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 30,
+       "y": 44
+      },
+      {
+       "r": "EI",
+       "x": 52,
+       "y": 8
+      },
+      {
+       "r": "ED",
+       "x": 52,
+       "y": 60
+      },
+      {
+       "r": "9",
+       "x": 62,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 16,
+       "y": 30
+      },
+      {
+       "r": "R9b",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "RMD",
+       "x": 36,
+       "y": 12
+      },
+      {
+       "r": "R5",
+       "x": 40,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 36,
+       "y": 42
+      },
+      {
+       "r": "RMI",
+       "x": 25,
+       "y": 53
+      },
+      {
+       "r": "RLI",
+       "x": 58,
+       "y": 60
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 42
+      }
+     ],
+     "balon": [
+      32,
+      64
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        20,
+        52
+       ],
+       "a": [
+        30,
+        44
+       ]
+      },
+      {
+       "t": "pase",
+       "de": [
+        30,
+        44
+       ],
+       "a": [
+        32,
+        64
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "El LD juega en profundidad al ED, que ataca la espalda del lateral rival. El 9 va al primer palo y el 10 llega a la frontal.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 28,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 16,
+       "y": 18
+      },
+      {
+       "r": "DCD",
+       "x": 22,
+       "y": 50
+      },
+      {
+       "r": "LD",
+       "x": 32,
+       "y": 64
+      },
+      {
+       "r": "6",
+       "x": 18,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 56,
+       "y": 28
+      },
+      {
+       "r": "8",
+       "x": 44,
+       "y": 44
+      },
+      {
+       "r": "EI",
+       "x": 52,
+       "y": 8
+      },
+      {
+       "r": "ED",
+       "x": 68,
+       "y": 62
+      },
+      {
+       "r": "9",
+       "x": 78,
+       "y": 32
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 16,
+       "y": 30
+      },
+      {
+       "r": "R9b",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "RMD",
+       "x": 36,
+       "y": 12
+      },
+      {
+       "r": "R5",
+       "x": 40,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 36,
+       "y": 42
+      },
+      {
+       "r": "RMI",
+       "x": 25,
+       "y": 53
+      },
+      {
+       "r": "RLI",
+       "x": 64,
+       "y": 58
+      },
+      {
+       "r": "RDCI",
+       "x": 74,
+       "y": 40
+      }
+     ],
+     "balon": [
+      68,
+      62
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        32,
+        64
+       ],
+       "a": [
+        68,
+        62
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        52,
+        60
+       ],
+       "a": [
+        68,
+        62
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        62,
+        34
+       ],
+       "a": [
+        78,
+        32
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        32,
+        24
+       ],
+       "a": [
+        56,
+        28
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 60,
+       "y": 54.16,
+       "w": 20,
+       "h": 13.84,
+       "c": "a",
+       "txt": "espalda del lateral"
+      }
+     ]
+    }
+   ]
+  },
+  "categorias": "Base de todo el recorrido. Baby Fútbol: juego libre (formato pendiente de confirmar). Sub-13: su versión de fútbol 9 (1-3-2-3) con salida 2+1 [formato no verificado]. Sub-15: 1-4-3-3 con salida 4+1 y bloque medio 1-4-5-1. Sub-17 en adelante: 3+2, 2+3 y laterales invertidos; Sub-20/Sub-23/Pro: asimetrías y plan por rival.",
+  "evaluacion": [
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "Estamos en bloque medio 1-4-1-4-1. El rival (1-4-4-2) juega a su lateral derecho, que recibe pegado a la banda en nuestro lado izquierdo. ¿Quién salta a presionar?",
+    "frame": {
+     "texto": "Disparador: pase al lateral rival pegado a la banda.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 24,
+       "y": 9
+      },
+      {
+       "r": "DCI",
+       "x": 23,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 23,
+       "y": 38
+      },
+      {
+       "r": "LD",
+       "x": 24,
+       "y": 52
+      },
+      {
+       "r": "6",
+       "x": 31,
+       "y": 30
+      },
+      {
+       "r": "10",
+       "x": 39,
+       "y": 20
+      },
+      {
+       "r": "8",
+       "x": 39,
+       "y": 36
+      },
+      {
+       "r": "EI",
+       "x": 40,
+       "y": 9
+      },
+      {
+       "r": "ED",
+       "x": 40,
+       "y": 52
+      },
+      {
+       "r": "9",
+       "x": 55,
+       "y": 28
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLD",
+       "x": 50,
+       "y": 6
+      },
+      {
+       "r": "RMD",
+       "x": 32,
+       "y": 14
+      },
+      {
+       "r": "R5",
+       "x": 48,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "r": "R9",
+       "x": 30,
+       "y": 26
+      },
+      {
+       "r": "R9b",
+       "x": 30,
+       "y": 40
+      },
+      {
+       "r": "RDCD",
+       "x": 70,
+       "y": 26
+      }
+     ],
+     "balon": [
+      50,
+      6
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        70,
+        26
+       ],
+       "a": [
+        50,
+        6
+       ]
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "El EI salta sobre el lateral y el 10 cierra el pase interior",
+      "marca": [
+       40,
+       9
+      ]
+     },
+     {
+      "texto": "El LI sale de la línea a presionar al lateral",
+      "marca": [
+       24,
+       9
+      ]
+     },
+     {
+      "texto": "El 6 sale de su zona a la banda",
+      "marca": [
+       31,
+       30
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "El extremo es el más cercano y salta con carrera curva para cerrar el pase interior; el LI se queda con el volante rival (RMD). Si sale el LI, deja su espalda libre; si sale el 6, el pocket queda vacío."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 2,
+    "enunciado": "El rival presiona la salida con dos puntas sobre nuestros dos centrales. ¿Qué ajuste de estructura nos da superioridad en primera línea?",
+    "opciones": [
+     "El 6 se incrusta entre centrales (3+2) o se ofrece libre entre las dos puntas",
+     "Los dos laterales bajan a la altura de los centrales",
+     "Saque largo siempre al 9"
+    ],
+    "correcta": 0,
+    "explicacion": "Con el 6 incrustado tenemos 3 contra 2. Bajar a los dos laterales mata la amplitud y facilita la presión; el balón largo es un plan B, no la solución estructural."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 4,
+    "enunciado": "Diagnóstico: perdemos el balón en campo rival y nos hacen gol con un pase a la espalda de nuestro LD. Al perder, el LD y el LI estaban altos y los dos interiores también. ¿Dónde está el error principal?",
+    "opciones": [
+     "Decisión: solo quedaron los dos centrales y el 6, sin 3+2 ni 2+3 de vigilancia; un lateral o un interior debía quedarse",
+     "Ejecución: el DCD despejó mal",
+     "Percepción: el POR no salió"
+    ],
+    "correcta": 0,
+    "explicacion": "El problema nace antes de la pérdida: sin 3+2 o 2+3 de vigilancia, cualquier pérdida deja la espalda del lateral libre. Es el error típico del 1-4-3-3 cuando todos suben."
+   }
+  ],
+  "recursos": [
+   {
+    "titulo": "The 4-3-3 formation: five key points (Coaches' Voice / Premier League)",
+    "url": "https://www.premierleague.com/en/news/4243812"
+   },
+   {
+    "titulo": "4-3-3: Klopp, Arteta y Xavi (Coaches' Voice)",
+    "url": "https://learning.coachesvoice.com/cv/4-3-3-formation-klopp-arteta-xavi/"
+   },
+   {
+    "titulo": "Los fundamentos del fútbol Barça",
+    "url": "https://www.fcbarcelona.es/es/noticias/1475196/los-fundamentos-del-futbol-barca"
+   },
+   {
+    "titulo": "Idea de juego de Néstor Lorenzo (Noticias RCN)",
+    "url": "https://www.noticiasrcn.com/deportes/idea-de-juego-de-nestor-lorenzo-seleccion-colombia-422961"
+   },
+   {
+    "titulo": "FIFA TC – NEC Nijmegen Sub-19: 4-4-2 contra 4-3-3",
+    "url": "https://www.fifatrainingcentre.com/en/practice/elite-sessions/clubs-and-academies/dutch-academies/nec-nijmegen-u19-denying-central-progression-in-a-4-4-2-versus-a-4-3-3.php"
+   }
+  ],
+  "jaguares": "Es el sistema principal de línea de 4 del ADN Jaguares y el de referencia de la cantera. Responde a 'amplios atacando y posesión en posición': con balón pasa a 3-2-5 con amplitud de laterales o extremos y juego interior de 8 y 10 en los half-spaces. En Z1 la salida es fácil y al libre con el 6 incrustado; en Z2A se busca el opuesto; en Z2B el extremo o el lateral dan amplitud y hacen el desdoble en el rectángulo exterior, y el interior se ubica a espaldas del medio rival; en Z3 se ocupan las cinco posiciones de remate. La vigilancia 3+2 sostiene la presión tras pérdida (robar sin salir de la zona). Sin balón, defensa zonal plegada en 1-4-5-1 / 1-4-1-4-1 que empieza con el 9 orientando y los extremos saltando sobre los laterales."
+ },
+ {
+  "id": "442",
+  "nombre": "1-4-4-2",
+  "resumen": "Dos líneas de cuatro y dos puntas. Es el sistema defensivo más fácil de enseñar (líneas compactas que basculan) y fija a los dos centrales rivales, pero sufre en el medio contra tres mediocentros.",
+  "posiciones": {
+   "nominal": [
+    {
+     "r": "POR",
+     "x": 3,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 25,
+     "y": 8
+    },
+    {
+     "r": "DCI",
+     "x": 24,
+     "y": 26
+    },
+    {
+     "r": "DCD",
+     "x": 24,
+     "y": 42
+    },
+    {
+     "r": "LD",
+     "x": 25,
+     "y": 60
+    },
+    {
+     "r": "MI",
+     "x": 40,
+     "y": 8
+    },
+    {
+     "r": "5",
+     "x": 38,
+     "y": 27
+    },
+    {
+     "r": "6",
+     "x": 38,
+     "y": 41
+    },
+    {
+     "r": "MD",
+     "x": 40,
+     "y": 60
+    },
+    {
+     "r": "9",
+     "x": 55,
+     "y": 28
+    },
+    {
+     "r": "9b",
+     "x": 55,
+     "y": 40
+    }
+   ],
+   "ataque": [
+    {
+     "r": "POR",
+     "x": 5,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 46,
+     "y": 5
+    },
+    {
+     "r": "DCI",
+     "x": 18,
+     "y": 22
+    },
+    {
+     "r": "DCD",
+     "x": 18,
+     "y": 46
+    },
+    {
+     "r": "LD",
+     "x": 46,
+     "y": 63
+    },
+    {
+     "r": "MI",
+     "x": 56,
+     "y": 20
+    },
+    {
+     "r": "5",
+     "x": 32,
+     "y": 28
+    },
+    {
+     "r": "6",
+     "x": 32,
+     "y": 40
+    },
+    {
+     "r": "MD",
+     "x": 56,
+     "y": 48
+    },
+    {
+     "r": "9",
+     "x": 72,
+     "y": 30
+    },
+    {
+     "r": "9b",
+     "x": 62,
+     "y": 40
+    }
+   ],
+   "defensa": [
+    {
+     "r": "POR",
+     "x": 5,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 24,
+     "y": 12
+    },
+    {
+     "r": "DCI",
+     "x": 23,
+     "y": 28
+    },
+    {
+     "r": "DCD",
+     "x": 23,
+     "y": 40
+    },
+    {
+     "r": "LD",
+     "x": 24,
+     "y": 56
+    },
+    {
+     "r": "MI",
+     "x": 36,
+     "y": 12
+    },
+    {
+     "r": "5",
+     "x": 35,
+     "y": 28
+    },
+    {
+     "r": "6",
+     "x": 35,
+     "y": 40
+    },
+    {
+     "r": "MD",
+     "x": 36,
+     "y": 56
+    },
+    {
+     "r": "9",
+     "x": 54,
+     "y": 30
+    },
+    {
+     "r": "9b",
+     "x": 54,
+     "y": 40
+    }
+   ]
+  },
+  "ataqueTexto": "Con balón sale en 2+2 (caja de centrales y doble pivote) o en 3+1 si un mediocentro baja. Los volantes se meten por dentro, los laterales dan amplitud (4-2-2-2 / 2-4-4); un punta baja a apoyar y el otro ataca la espalda.",
+  "defensaTexto": "Sin balón, dos líneas de cuatro compactas (unos 30 m de la defensa a las puntas) que basculan al lado del balón; las dos puntas tapan al pivote rival y orientan hacia fuera. Presión alta: puntas con carrera curva y volantes saltando al lateral rival (disparador principal).",
+  "transicionDefensiva": "La caja 2+2 (dos centrales + doble pivote) es la vigilancia natural. Si suben los dos laterales, uno de los mediocentros no pasa la línea del balón. Tras pérdida, la punta más cercana y el volante del lado contrapresionan; el resto cierra el carril central.",
+  "fortalezas": [
+   "Dos puntas ocupan a los dos centrales rivales.",
+   "Simple de enseñar y equilibrado en los tres bloques.",
+   "Fuerte en segundas jugadas y en el contraataque.",
+   "Bloque defensivo de referencia para Sub-13/Sub-15."
+  ],
+  "debilidades": [
+   "Inferioridad en el medio contra tres mediocentros (2 contra 3).",
+   "Líneas planas: un solo pase supera a cuatro jugadores.",
+   "Pocos ángulos de pase en posesión; el pivote rival queda libre entre las puntas."
+  ],
+  "cruces": {
+   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: 2 contra 2 en todas las zonas centrales. Atacar: un punta baja y el otro ataca la espalda; el mediocentro que llega de cara decide. Defender: compacidad y ganar la segunda jugada; quien gane los duelos aéreos y los rechaces manda.",
+   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: el 6 rival queda libre entre las puntas; un punta le hace sombra mientras el otro orienta hacia fuera, o un mediocentro salta y el otro cubre. Atacar: la espalda de sus laterales, que suben, y el 2 contra 2 arriba con descarga al mediocentro.",
+   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 2 contra 1 contra su única punta, salida cómoda; pero 2 contra 3 en el medio, así que hay que jugar por fuera (lateral + volante contra su volante) y buscar segundas jugadas. Defender: tapar a su pivote entre las puntas y presionar a los centrales 2 contra 2.",
+   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: los volantes deben seguir a los carrileros; si no, el lateral queda 1 contra 2. Dos puntas contra tres centrales: presionar orientando hacia el central exterior. Atacar: la espalda de los carrileros cuando suben y el canal entre central exterior y carrilero.",
+   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: su 10 se mete en el pocket entre nuestras dos líneas; un mediocentro lo vigila y la defensa adelanta para reducir el espacio. Atacar: sus carrileros son la única amplitud; volante + lateral hacen 2 contra 1 por fuera.",
+   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: su 6 queda libre a la espalda de nuestras puntas; hay que tapárselo con una de ellas. Atacar: buscar el 2 contra 2 arriba y jugar directo a las puntas con llegada de los volantes al rechace.",
+   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: su 10 vive entre nuestras dos líneas de cuatro; un MC lo toma o el 9b baja a taparlo, pero entonces su pivote queda libre. Atacar: nuestras dos puntas contra sus dos centrales (2 contra 2) y nuestros MC contra su doble pivote; volante + lateral contra su extremo + lateral.",
+   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: nuestras dos puntas contra sus tres centrales (inferioridad); la ventaja está en las bandas: volante + lateral contra carrilero (2 contra 1). Defender: sus tres medios contra nuestros dos MC: el volante del lado contrario cierra por dentro y una punta baja sobre su 6."
+  },
+  "referentes": [
+   {
+    "nombre": "Atlético de Madrid (Simeone)",
+    "detalle": "Bloque medio-bajo compacto en dos líneas de cuatro."
+   },
+   {
+    "nombre": "Southampton (Hasenhüttl) y Burnley (Dyche)",
+    "detalle": "Hasenhüttl con presión alta y carreras curvas de las puntas; Dyche con bloque y juego directo."
+   },
+   {
+    "nombre": "Uso actual en la élite",
+    "detalle": "Poco frecuente: 20 alineaciones en la Premier 2024/25, aunque sigue siendo la referencia defensiva de muchos equipos."
+   }
+  ],
+  "colombia": [
+   {
+    "nombre": "Liga BetPlay 2025–2026",
+    "detalle": "No se encontró un equipo documentado con 4-4-2 puro como sistema principal. La evidencia en Colombia es escasa.",
+    "verificado": false
+   },
+   {
+    "nombre": "América de Cali (Osorio, 2021)",
+    "detalle": "Usó un 4-2-4, variante ofensiva del 4-4-2, contra Athletico y Águilas; no es un 4-4-2 puro.",
+    "verificado": false
+   },
+   {
+    "nombre": "Selección de Maturana (años noventa)",
+    "detalle": "Su 4-4-2 se cita como conocimiento general, sin fuente revisada en esta investigación.",
+    "verificado": false
+   }
+  ],
+  "jugada": {
+   "titulo": "2 contra 2 arriba: apoyo de una punta, descarga y diagonal de la otra",
+   "frames": [
+    {
+     "texto": "El rival defiende en 1-4-3-3 medio. El DCI tiene el balón y nuestras dos puntas fijan a los dos centrales (2 contra 2).",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 36,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "LD",
+       "x": 36,
+       "y": 62
+      },
+      {
+       "r": "MI",
+       "x": 46,
+       "y": 10
+      },
+      {
+       "r": "5",
+       "x": 38,
+       "y": 27
+      },
+      {
+       "r": "6",
+       "x": 38,
+       "y": 41
+      },
+      {
+       "r": "MD",
+       "x": 46,
+       "y": 58
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 28
+      },
+      {
+       "r": "9b",
+       "x": 60,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLD",
+       "x": 70,
+       "y": 12
+      },
+      {
+       "r": "RDCD",
+       "x": 72,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 72,
+       "y": 40
+      },
+      {
+       "r": "RLI",
+       "x": 70,
+       "y": 56
+      },
+      {
+       "r": "R6",
+       "x": 56,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 46,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 46,
+       "y": 46
+      }
+     ],
+     "balon": [
+      24,
+      26
+     ],
+     "flechas": []
+    },
+    {
+     "texto": "El 9 baja al apoyo y el DCI le juega vertical. El central rival (RDCD) lo persigue y deja espacio a su espalda.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 36,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "LD",
+       "x": 36,
+       "y": 62
+      },
+      {
+       "r": "MI",
+       "x": 46,
+       "y": 10
+      },
+      {
+       "r": "5",
+       "x": 38,
+       "y": 27
+      },
+      {
+       "r": "6",
+       "x": 38,
+       "y": 41
+      },
+      {
+       "r": "MD",
+       "x": 46,
+       "y": 58
+      },
+      {
+       "r": "9",
+       "x": 50,
+       "y": 28
+      },
+      {
+       "r": "9b",
+       "x": 60,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLD",
+       "x": 70,
+       "y": 12
+      },
+      {
+       "r": "RDCD",
+       "x": 57,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 72,
+       "y": 40
+      },
+      {
+       "r": "RLI",
+       "x": 70,
+       "y": 56
+      },
+      {
+       "r": "R6",
+       "x": 56,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 44,
+       "y": 24
+      },
+      {
+       "r": "R10",
+       "x": 46,
+       "y": 46
+      }
+     ],
+     "balon": [
+      50,
+      28
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        60,
+        28
+       ],
+       "a": [
+        50,
+        28
+       ]
+      },
+      {
+       "t": "pase",
+       "de": [
+        24,
+        26
+       ],
+       "a": [
+        50,
+        28
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        72,
+        28
+       ],
+       "a": [
+        57,
+        28
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Descarga de cara al 5. Al mismo tiempo el 9b hace diagonal a la espalda del RDCD, el MD se mete por dentro y el LD sube.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 36,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "LD",
+       "x": 50,
+       "y": 62
+      },
+      {
+       "r": "MI",
+       "x": 56,
+       "y": 14
+      },
+      {
+       "r": "5",
+       "x": 44,
+       "y": 30
+      },
+      {
+       "r": "6",
+       "x": 38,
+       "y": 41
+      },
+      {
+       "r": "MD",
+       "x": 62,
+       "y": 50
+      },
+      {
+       "r": "9",
+       "x": 50,
+       "y": 28
+      },
+      {
+       "r": "9b",
+       "x": 75,
+       "y": 30
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLD",
+       "x": 70,
+       "y": 12
+      },
+      {
+       "r": "RDCD",
+       "x": 57,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 74,
+       "y": 36
+      },
+      {
+       "r": "RLI",
+       "x": 70,
+       "y": 56
+      },
+      {
+       "r": "R6",
+       "x": 52,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 44,
+       "y": 24
+      },
+      {
+       "r": "R10",
+       "x": 46,
+       "y": 46
+      }
+     ],
+     "balon": [
+      44,
+      30
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        50,
+        28
+       ],
+       "a": [
+        44,
+        30
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        60,
+        40
+       ],
+       "a": [
+        75,
+        30
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        46,
+        58
+       ],
+       "a": [
+        62,
+        50
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        36,
+        62
+       ],
+       "a": [
+        50,
+        62
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 64,
+       "y": 22,
+       "w": 14,
+       "h": 14,
+       "c": "a",
+       "txt": "espalda del central"
+      }
+     ]
+    },
+    {
+     "texto": "El 5 filtra al 9b. Si el RDCI hubiera cerrado, la alternativa era abrir al LD y centrar al segundo palo para el MI.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 36,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "LD",
+       "x": 62,
+       "y": 62
+      },
+      {
+       "r": "MI",
+       "x": 68,
+       "y": 14
+      },
+      {
+       "r": "5",
+       "x": 44,
+       "y": 30
+      },
+      {
+       "r": "6",
+       "x": 42,
+       "y": 40
+      },
+      {
+       "r": "MD",
+       "x": 70,
+       "y": 48
+      },
+      {
+       "r": "9",
+       "x": 64,
+       "y": 34
+      },
+      {
+       "r": "9b",
+       "x": 78,
+       "y": 30
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLD",
+       "x": 70,
+       "y": 12
+      },
+      {
+       "r": "RDCD",
+       "x": 62,
+       "y": 30
+      },
+      {
+       "r": "RDCI",
+       "x": 76,
+       "y": 34
+      },
+      {
+       "r": "RLI",
+       "x": 70,
+       "y": 56
+      },
+      {
+       "r": "R6",
+       "x": 52,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 44,
+       "y": 24
+      },
+      {
+       "r": "R10",
+       "x": 46,
+       "y": 46
+      }
+     ],
+     "balon": [
+      78,
+      30
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        44,
+        30
+       ],
+       "a": [
+        78,
+        30
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        50,
+        28
+       ],
+       "a": [
+        64,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        46,
+        14
+       ],
+       "a": [
+        68,
+        14
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "El 9b conduce y define; el 9 y el MD atacan el rechace.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 36,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "LD",
+       "x": 62,
+       "y": 62
+      },
+      {
+       "r": "MI",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "5",
+       "x": 44,
+       "y": 30
+      },
+      {
+       "r": "6",
+       "x": 42,
+       "y": 40
+      },
+      {
+       "r": "MD",
+       "x": 80,
+       "y": 48
+      },
+      {
+       "r": "9",
+       "x": 84,
+       "y": 38
+      },
+      {
+       "r": "9b",
+       "x": 92,
+       "y": 32
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLD",
+       "x": 70,
+       "y": 12
+      },
+      {
+       "r": "RDCD",
+       "x": 62,
+       "y": 30
+      },
+      {
+       "r": "RDCI",
+       "x": 76,
+       "y": 34
+      },
+      {
+       "r": "RLI",
+       "x": 70,
+       "y": 56
+      },
+      {
+       "r": "R6",
+       "x": 52,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 44,
+       "y": 24
+      },
+      {
+       "r": "R10",
+       "x": 46,
+       "y": 46
+      }
+     ],
+     "balon": [
+      92,
+      32
+     ],
+     "flechas": [
+      {
+       "t": "conduccion",
+       "de": [
+        78,
+        30
+       ],
+       "a": [
+        92,
+        32
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        64,
+        34
+       ],
+       "a": [
+        84,
+        38
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "categorias": "Primer sistema defensivo de líneas: desde Sub-13 (en fútbol 9, su equivalente con dos líneas) y Sub-15 con 1-4-4-2 completo y basculaciones. Presión alta con carreras curvas, desde Sub-17. En Sub-20 y Pro, como plan de partido o como forma de defender un 1-4-3-3.",
+  "evaluacion": [
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "Defendemos en 1-4-4-2 contra un 1-4-3-3. El central rival tiene el balón y su 6 está libre entre nuestras dos puntas. ¿Qué hacemos?",
+    "frame": {
+     "texto": "El 6 rival se ofrece entre nuestras puntas.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 26,
+       "y": 12
+      },
+      {
+       "r": "DCI",
+       "x": 25,
+       "y": 28
+      },
+      {
+       "r": "DCD",
+       "x": 25,
+       "y": 40
+      },
+      {
+       "r": "LD",
+       "x": 26,
+       "y": 56
+      },
+      {
+       "r": "MI",
+       "x": 38,
+       "y": 12
+      },
+      {
+       "r": "5",
+       "x": 37,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 37,
+       "y": 40
+      },
+      {
+       "r": "MD",
+       "x": 38,
+       "y": 56
+      },
+      {
+       "r": "9",
+       "x": 55,
+       "y": 28
+      },
+      {
+       "r": "9b",
+       "x": 55,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RDCD",
+       "x": 70,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 70,
+       "y": 42
+      },
+      {
+       "r": "R6",
+       "x": 58,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 44,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 46
+      },
+      {
+       "r": "RLD",
+       "x": 62,
+       "y": 8
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 60
+      }
+     ],
+     "balon": [
+      70,
+      26
+     ],
+     "flechas": []
+    },
+    "opciones": [
+     {
+      "texto": "El 9b se cierra y hace sombra al 6 rival; el 9 presiona orientando hacia fuera",
+      "marca": [
+       57,
+       34
+      ]
+     },
+     {
+      "texto": "Las dos puntas presionan a los dos centrales",
+      "marca": [
+       70,
+       42
+      ]
+     },
+     {
+      "texto": "El 5 sale de la línea hasta el 6 rival",
+      "marca": [
+       50,
+       30
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "Tapar al 6 y orientar hacia la banda es la clave del 4-4-2. Si las dos puntas van a los centrales, el 6 recibe libre; si sale el 5 sin cobertura, el interior rival (R8) recibe a su espalda."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 3,
+    "enunciado": "Transferencia: el mismo 1-4-4-2 se enfrenta ahora a un 1-3-4-3. ¿Cuál es el ajuste prioritario en las bandas?",
+    "opciones": [
+     "Los volantes siguen a los carrileros para no dejar al lateral en 1 contra 2",
+     "Los laterales se meten por dentro a marcar a los mediapuntas",
+     "Las puntas bajan a la línea de volantes"
+    ],
+    "correcta": 0,
+    "explicacion": "Contra carrilero + extremo, si el volante no acompaña, el lateral queda en inferioridad. Meter a los laterales abre la banda y bajar las puntas regala la salida."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 2,
+    "enunciado": "¿Por qué el 1-4-4-2 sufre contra un rival con tres mediocentros?",
+    "opciones": [
+     "Porque queda 2 contra 3 en el medio y el pivote rival se libera entre las puntas",
+     "Porque no tiene amplitud",
+     "Porque solo tiene un delantero"
+    ],
+    "correcta": 0,
+    "explicacion": "El conteo en el medio es 2 contra 3. La amplitud sí la tiene con laterales y volantes, y tiene dos delanteros."
+   }
+  ],
+  "recursos": [
+   {
+    "titulo": "The 4-4-2: football tactics explained (Coaches' Voice / Premier League)",
+    "url": "https://www.premierleague.com/en/news/4243787"
+   },
+   {
+    "titulo": "4-4-2: Ferguson, Simeone, Hasenhüttl, Dyche (Coaches' Voice)",
+    "url": "https://learning.coachesvoice.com/cv/4-4-2-football-tactics-ferguson-simeone-hasenhuttl-dyche/"
+   },
+   {
+    "titulo": "The 4-4-2 diamond: football tactics explained",
+    "url": "https://www.premierleague.com/en/news/4243786"
+   },
+   {
+    "titulo": "Podcast Táctica y Sistemas: Diego Simeone (Coaches' Voice en español)",
+    "url": "https://es.coachesvoice.com/?p=60124"
+   },
+   {
+    "titulo": "FIFA TC – NEC Nijmegen Sub-19: 4-4-2 contra 4-3-3",
+    "url": "https://www.fifatrainingcentre.com/en/practice/elite-sessions/clubs-and-academies/dutch-academies/nec-nijmegen-u19-denying-central-progression-in-a-4-4-2-versus-a-4-3-3.php"
+   }
+  ]
+ },
+ {
+  "id": "451",
+  "nombre": "1-4-5-1",
+  "resumen": "Cuatro defensas, cinco medios en línea y una punta. Sobre todo es una forma de defender en bloque medio o bajo; con balón se convierte en 1-4-3-3 o 1-4-1-4-1. Incluye la familia 1-4-2-3-1, muy usada en Colombia.",
+  "posiciones": {
+   "nominal": [
+    {
+     "r": "POR",
+     "x": 3,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 24,
+     "y": 8
+    },
+    {
+     "r": "DCI",
+     "x": 22,
+     "y": 26
+    },
+    {
+     "r": "DCD",
+     "x": 22,
+     "y": 42
+    },
+    {
+     "r": "LD",
+     "x": 24,
+     "y": 60
+    },
+    {
+     "r": "MI",
+     "x": 36,
+     "y": 6
+    },
+    {
+     "r": "10",
+     "x": 35,
+     "y": 22
+    },
+    {
+     "r": "6",
+     "x": 34,
+     "y": 34
+    },
+    {
+     "r": "8",
+     "x": 35,
+     "y": 46
+    },
+    {
+     "r": "MD",
+     "x": 36,
+     "y": 62
+    },
+    {
+     "r": "9",
+     "x": 50,
+     "y": 34
+    }
+   ],
+   "ataque": [
+    {
+     "r": "POR",
+     "x": 5,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 38,
+     "y": 6
+    },
+    {
+     "r": "DCI",
+     "x": 20,
+     "y": 22
+    },
+    {
+     "r": "DCD",
+     "x": 20,
+     "y": 46
+    },
+    {
+     "r": "LD",
+     "x": 38,
+     "y": 62
+    },
+    {
+     "r": "MI",
+     "x": 62,
+     "y": 8
+    },
+    {
+     "r": "10",
+     "x": 48,
+     "y": 24
+    },
+    {
+     "r": "6",
+     "x": 32,
+     "y": 34
+    },
+    {
+     "r": "8",
+     "x": 48,
+     "y": 44
+    },
+    {
+     "r": "MD",
+     "x": 62,
+     "y": 60
+    },
+    {
+     "r": "9",
+     "x": 70,
+     "y": 34
+    }
+   ],
+   "defensa": [
+    {
+     "r": "POR",
+     "x": 4,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 20,
+     "y": 12
+    },
+    {
+     "r": "DCI",
+     "x": 19,
+     "y": 27
+    },
+    {
+     "r": "DCD",
+     "x": 19,
+     "y": 41
+    },
+    {
+     "r": "LD",
+     "x": 20,
+     "y": 56
+    },
+    {
+     "r": "MI",
+     "x": 31,
+     "y": 10
+    },
+    {
+     "r": "10",
+     "x": 32,
+     "y": 24
+    },
+    {
+     "r": "6",
+     "x": 31,
+     "y": 34
+    },
+    {
+     "r": "8",
+     "x": 32,
+     "y": 44
+    },
+    {
+     "r": "MD",
+     "x": 31,
+     "y": 58
+    },
+    {
+     "r": "9",
+     "x": 50,
+     "y": 34
+    }
+   ]
+  },
+  "ataqueTexto": "Con balón pasa a 4-1-4-1 / 4-3-3: el 6 sostiene, los interiores (10 y 8) suben a los half-spaces y los volantes se convierten en extremos. El 9 aguanta de espaldas para que lleguen los interiores; los volantes son la salida al contraataque.",
+  "defensaTexto": "Sin balón, línea de cinco medios a unos 12 m de la defensa y el 9 orientando o tapando al pivote rival (unos 31 m de la defensa al 9). Disparadores: pase al lateral, mal control o pase atrás. Para presionar alto, un medio sube junto al 9 (1-4-4-2).",
+  "transicionDefensiva": "Al atacar con pocos (9 + volantes), la vigilancia es amplia: 4 defensas + 6. Tras pérdida, el volante y el interior cercanos frenan; el resto repliega rápido a la línea de cinco. El riesgo es la espalda del volante que subió como extremo.",
+  "fortalezas": [
+   "Mucha gente en el centro: muy compacto.",
+   "Fácil de transformar en 4-4-2, 4-3-3 o 4-2-3-1.",
+   "Superioridad 3 contra 2 en el medio contra un 1-4-4-2."
+  ],
+  "debilidades": [
+   "El 9 queda aislado.",
+   "La línea plana de cinco tiene problemas para cambiar la orientación del juego.",
+   "Los volantes aportan poco en ataque si se quedan atrás; sin un 6 definido, menos protección por delante de la defensa."
+  ],
+  "cruces": {
+   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: 3 contra 3 en el medio y una punta contra dos centrales en cada lado. Atacar: los centrales conducen hasta atraer a un medio y se gana la banda con lateral + volante. Defender: paciencia y disparadores claros; suelen ser partidos cerrados donde pesan el balón parado y las transiciones.",
+   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: es la forma natural de defender a un 1-4-3-3 (3 contra 3 en el medio, volantes con los extremos). Atacar: los volantes salen rápido a la espalda de sus laterales tras el robo; el 9 necesita llegadas de los interiores.",
+   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 2 en el medio; robar y salir rápido por las bandas o encontrar al interior libre. Defender: los dos centrales contra sus dos puntas; el 6 vigila al punta que baja.",
+   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: los volantes de banda siguen a los carrileros y los medios centrales controlan a sus dos mediapuntas. Un 9 solo casi no puede presionar a tres centrales: defender en bloque medio. Atacar: contra la espalda de los carrileros.",
+   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: el 6 controla al 10 rival; los volantes, a los carrileros. Atacar: cambios de orientación rápidos a la espalda del carrilero que subió.",
+   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Casi espejo: el 6 rival protege el pocket. Atacar: interior que sale por fuera del 6 rival y volante que fija; el 9 baja a arrastrar al 6. Defender: el 9 tapa a su 6.",
+   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: salida 2 contra 1 frente a su 9; nuestros tres medios contra su doble pivote y su 10, así que el pivote propio vigila al 10 y los interiores fijan a sus pivotes. Defender: sus laterales y extremos contra nuestros volantes y laterales; cerrar por dentro y orientar hacia la banda.",
+   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: nuestra punta queda aislada contra tres centrales; hay que llegar con los volantes y los interiores desde segunda línea. Ventaja: cinco medios contra tres por dentro. Defender: sus dos puntas contra nuestros dos centrales: el pivote baja a ayudar y los volantes siguen a los carrileros."
+  },
+  "referentes": [
+   {
+    "nombre": "Liverpool (Klopp), Newcastle (Howe), Napoli (Gattuso), Inglaterra (Southgate)",
+    "detalle": "Usos del 4-5-1 como forma defensiva del 4-3-3, según la ficha de Coaches' Voice / Premier League."
+   },
+   {
+    "nombre": "Familia 4-2-3-1",
+    "detalle": "Variante con doble pivote y mediapunta: la formación más usada en la Premier 2024/25 (13 de 20 equipos)."
+   }
+  ],
+  "colombia": [
+   {
+    "nombre": "América de Cali (David González, 2026)",
+    "detalle": "Según Gamero, casi nunca cambia su 4-2-3-1, con un mediapunta fijo (variante del 1-4-5-1).",
+    "verificado": true
+   },
+   {
+    "nombre": "Millonarios (Alberto Gamero, 2026)",
+    "detalle": "Al volver al club pasó a 4-2-3-1 con línea de cuatro.",
+    "verificado": true
+   },
+   {
+    "nombre": "Selección Colombia (Lorenzo)",
+    "detalle": "Su 4-3-3 defiende en 4-1-4-1 o 4-5-1 según el momento.",
+    "verificado": true
+   }
+  ],
+  "jugada": {
+   "titulo": "Robo en bloque medio y salida por el lado débil",
+   "frames": [
+    {
+     "texto": "Bloque medio 1-4-5-1 basculado a la izquierda. El central rival juega a su lateral derecho, en nuestra banda izquierda: es el disparador.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 22,
+       "y": 8
+      },
+      {
+       "r": "DCI",
+       "x": 20,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 20,
+       "y": 38
+      },
+      {
+       "r": "LD",
+       "x": 22,
+       "y": 52
+      },
+      {
+       "r": "MI",
+       "x": 36,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 36,
+       "y": 20
+      },
+      {
+       "r": "6",
+       "x": 34,
+       "y": 30
+      },
+      {
+       "r": "8",
+       "x": 36,
+       "y": 40
+      },
+      {
+       "r": "MD",
+       "x": 36,
+       "y": 54
+      },
+      {
+       "r": "9",
+       "x": 52,
+       "y": 30
+      }
+     ],
+     "rv": [
+      {
+       "r": "RDCD",
+       "x": 72,
+       "y": 24
+      },
+      {
+       "r": "RLD",
+       "x": 62,
+       "y": 6
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 48,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 44
+      },
+      {
+       "r": "RED",
+       "x": 30,
+       "y": 12
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 32
+      }
+     ],
+     "balon": [
+      72,
+      24
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        72,
+        24
+       ],
+       "a": [
+        52,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "El MI salta sobre el lateral, el 10 cierra el pase interior, el 9 tapa el pase atrás y el LI vigila al extremo rival.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 26,
+       "y": 10
+      },
+      {
+       "r": "DCI",
+       "x": 20,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 20,
+       "y": 38
+      },
+      {
+       "r": "LD",
+       "x": 22,
+       "y": 52
+      },
+      {
+       "r": "MI",
+       "x": 46,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 42,
+       "y": 16
+      },
+      {
+       "r": "6",
+       "x": 34,
+       "y": 30
+      },
+      {
+       "r": "8",
+       "x": 36,
+       "y": 40
+      },
+      {
+       "r": "MD",
+       "x": 36,
+       "y": 54
+      },
+      {
+       "r": "9",
+       "x": 58,
+       "y": 20
+      }
+     ],
+     "rv": [
+      {
+       "r": "RDCD",
+       "x": 72,
+       "y": 24
+      },
+      {
+       "r": "RLD",
+       "x": 52,
+       "y": 6
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 48,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 44
+      },
+      {
+       "r": "RED",
+       "x": 30,
+       "y": 12
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 32
+      }
+     ],
+     "balon": [
+      52,
+      6
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        36,
+        8
+       ],
+       "a": [
+        46,
+        8
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        36,
+        20
+       ],
+       "a": [
+        42,
+        16
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        52,
+        30
+       ],
+       "a": [
+        58,
+        20
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 40,
+       "y": 0,
+       "w": 18,
+       "h": 13.84,
+       "c": "b",
+       "txt": "trampa en banda"
+      }
+     ]
+    },
+    {
+     "texto": "Robo del MI. El 9 viene a apoyar por dentro.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 26,
+       "y": 10
+      },
+      {
+       "r": "DCI",
+       "x": 20,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 20,
+       "y": 38
+      },
+      {
+       "r": "LD",
+       "x": 22,
+       "y": 52
+      },
+      {
+       "r": "MI",
+       "x": 48,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 42,
+       "y": 16
+      },
+      {
+       "r": "6",
+       "x": 34,
+       "y": 30
+      },
+      {
+       "r": "8",
+       "x": 36,
+       "y": 40
+      },
+      {
+       "r": "MD",
+       "x": 36,
+       "y": 54
+      },
+      {
+       "r": "9",
+       "x": 54,
+       "y": 22
+      }
+     ],
+     "rv": [
+      {
+       "r": "RDCD",
+       "x": 72,
+       "y": 24
+      },
+      {
+       "r": "RLD",
+       "x": 50,
+       "y": 9
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 48,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 44
+      },
+      {
+       "r": "RED",
+       "x": 30,
+       "y": 12
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 32
+      }
+     ],
+     "balon": [
+      48,
+      8
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        48,
+        8
+       ],
+       "a": [
+        54,
+        22
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "El 9 descarga de cara al 6, que sube. El MD arranca por el lado débil.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 26,
+       "y": 10
+      },
+      {
+       "r": "DCI",
+       "x": 20,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 20,
+       "y": 38
+      },
+      {
+       "r": "LD",
+       "x": 22,
+       "y": 52
+      },
+      {
+       "r": "MI",
+       "x": 48,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 42,
+       "y": 16
+      },
+      {
+       "r": "6",
+       "x": 48,
+       "y": 30
+      },
+      {
+       "r": "8",
+       "x": 46,
+       "y": 42
+      },
+      {
+       "r": "MD",
+       "x": 52,
+       "y": 60
+      },
+      {
+       "r": "9",
+       "x": 54,
+       "y": 22
+      }
+     ],
+     "rv": [
+      {
+       "r": "RDCD",
+       "x": 72,
+       "y": 24
+      },
+      {
+       "r": "RLD",
+       "x": 50,
+       "y": 9
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 48,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 44
+      },
+      {
+       "r": "RED",
+       "x": 30,
+       "y": 12
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 32
+      }
+     ],
+     "balon": [
+      48,
+      30
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        54,
+        22
+       ],
+       "a": [
+        48,
+        30
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        36,
+        54
+       ],
+       "a": [
+        52,
+        60
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Cambio de orientación al MD en el lado débil; el 9 ataca el área y el 8 llega al rechace.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 26,
+       "y": 10
+      },
+      {
+       "r": "DCI",
+       "x": 20,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 20,
+       "y": 38
+      },
+      {
+       "r": "LD",
+       "x": 22,
+       "y": 52
+      },
+      {
+       "r": "MI",
+       "x": 48,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 60,
+       "y": 20
+      },
+      {
+       "r": "6",
+       "x": 48,
+       "y": 30
+      },
+      {
+       "r": "8",
+       "x": 70,
+       "y": 42
+      },
+      {
+       "r": "MD",
+       "x": 68,
+       "y": 62
+      },
+      {
+       "r": "9",
+       "x": 82,
+       "y": 32
+      }
+     ],
+     "rv": [
+      {
+       "r": "RDCD",
+       "x": 72,
+       "y": 24
+      },
+      {
+       "r": "RLD",
+       "x": 50,
+       "y": 9
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 48,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 44
+      },
+      {
+       "r": "RED",
+       "x": 30,
+       "y": 12
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 32
+      }
+     ],
+     "balon": [
+      68,
+      62
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        48,
+        30
+       ],
+       "a": [
+        68,
+        62
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        52,
+        60
+       ],
+       "a": [
+        68,
+        62
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        54,
+        22
+       ],
+       "a": [
+        82,
+        32
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        46,
+        42
+       ],
+       "a": [
+        70,
+        42
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 60,
+       "y": 54.16,
+       "w": 20,
+       "h": 13.84,
+       "c": "a",
+       "txt": "lado débil"
+      }
+     ]
+    }
+   ]
+  },
+  "categorias": "Como concepto defensivo (bloque de cinco que bascula), desde Sub-15. Como plan de partido, en Sub-17, Supercopa Juvenil y Pro. En Sub-13 basta la idea de volver detrás del balón.",
+  "evaluacion": [
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "Acabamos de robar en nuestra banda izquierda tras el disparador. El rival está volcado a ese lado. ¿Cuál es la mejor decisión del 6 tras recibir la descarga del 9?",
+    "frame": {
+     "texto": "El 6 recibe de cara tras el robo.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 26,
+       "y": 10
+      },
+      {
+       "r": "DCI",
+       "x": 20,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 20,
+       "y": 38
+      },
+      {
+       "r": "LD",
+       "x": 22,
+       "y": 52
+      },
+      {
+       "r": "MI",
+       "x": 48,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 42,
+       "y": 16
+      },
+      {
+       "r": "6",
+       "x": 48,
+       "y": 30
+      },
+      {
+       "r": "8",
+       "x": 46,
+       "y": 42
+      },
+      {
+       "r": "MD",
+       "x": 48,
+       "y": 58
+      },
+      {
+       "r": "9",
+       "x": 56,
+       "y": 22
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLD",
+       "x": 50,
+       "y": 10
+      },
+      {
+       "r": "R8",
+       "x": 52,
+       "y": 18
+      },
+      {
+       "r": "R6",
+       "x": 56,
+       "y": 30
+      },
+      {
+       "r": "R10",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "r": "RDCD",
+       "x": 72,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 72,
+       "y": 40
+      },
+      {
+       "r": "RLI",
+       "x": 66,
+       "y": 56
+      }
+     ],
+     "balon": [
+      48,
+      30
+     ],
+     "flechas": []
+    },
+    "opciones": [
+     {
+      "texto": "Cambio de orientación al MD en el lado débil",
+      "marca": [
+       62,
+       62
+      ]
+     },
+     {
+      "texto": "Pase largo al 9 contra los dos centrales",
+      "marca": [
+       72,
+       32
+      ]
+     },
+     {
+      "texto": "Pase atrás al DCI para asegurar",
+      "marca": [
+       20,
+       24
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "El rival está cargado en nuestro lado izquierdo; el lado débil está libre. El 9 solo contra dos centrales es el error típico de este sistema (punta aislada); asegurar atrás desperdicia la transición."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 4,
+    "enunciado": "Diagnóstico: en bloque medio, el lateral rival recibe y el MI salta tarde; el rival juega por dentro a nuestra espalda. El MI dice que no vio el pase. ¿Cuál es el fallo?",
+    "opciones": [
+     "Percepción y decisión: no reconoció el disparador (pase al lateral) ni se anticipó; además el 10 no cerró el pase interior",
+     "Ejecución: el MI corrió mal",
+     "Ninguno: el bloque medio siempre concede ese pase"
+    ],
+    "correcta": 0,
+    "explicacion": "El disparador se lee antes de que salga el pase. El salto debe ir coordinado con el cierre del pase interior del medio más cercano."
+   }
+  ],
+  "recursos": [
+   {
+    "titulo": "The 4-5-1 formation: football tactics explained (Coaches' Voice / Premier League)",
+    "url": "https://www.premierleague.com/en/news/4244158"
+   },
+   {
+    "titulo": "Idea de juego de Néstor Lorenzo (Noticias RCN)",
+    "url": "https://www.noticiasrcn.com/deportes/idea-de-juego-de-nestor-lorenzo-seleccion-colombia-422961"
+   },
+   {
+    "titulo": "Guía 4-5-1 (Jobs in Football)",
+    "url": "https://jobsinfootball.com/blog/tactics/4-5-1-formation/"
+   },
+   {
+    "titulo": "FIFA TC – Defending in a mid-block",
+    "url": "https://www.fifatrainingcentre.com/en/practice/elite-sessions/out-of-possession/chiba_said-defending-in-a-mid-block.php"
+   },
+   {
+    "titulo": "The FA – What is defending in a mid-block?",
+    "url": "https://www.thefa.com/learning/coaching/what-is-defending-in-a-mid-block"
+   }
+  ]
+ },
+ {
+  "id": "343",
+  "nombre": "1-3-4-3",
+  "resumen": "Tres centrales, dos carrileros, doble pivote y tres arriba (incluye la variante 1-3-4-2-1 con dos mediapuntas). Sale en 3+2 de serie y crea superioridades por dentro y por fuera, pero exige carrileros con gran capacidad física.",
+  "posiciones": {
+   "nominal": [
+    {
+     "r": "POR",
+     "x": 3,
+     "y": 34
+    },
+    {
+     "r": "DCI",
+     "x": 22,
+     "y": 18
+    },
+    {
+     "r": "DC",
+     "x": 20,
+     "y": 34
+    },
+    {
+     "r": "DCD",
+     "x": 22,
+     "y": 50
+    },
+    {
+     "r": "CAI",
+     "x": 38,
+     "y": 5
+    },
+    {
+     "r": "5",
+     "x": 36,
+     "y": 28
+    },
+    {
+     "r": "6",
+     "x": 36,
+     "y": 40
+    },
+    {
+     "r": "CAD",
+     "x": 38,
+     "y": 63
+    },
+    {
+     "r": "EI",
+     "x": 56,
+     "y": 18
+    },
+    {
+     "r": "9",
+     "x": 60,
+     "y": 34
+    },
+    {
+     "r": "ED",
+     "x": 56,
+     "y": 50
+    }
+   ],
+   "ataque": [
+    {
+     "r": "POR",
+     "x": 6,
+     "y": 34
+    },
+    {
+     "r": "DCI",
+     "x": 26,
+     "y": 14
+    },
+    {
+     "r": "DC",
+     "x": 22,
+     "y": 34
+    },
+    {
+     "r": "DCD",
+     "x": 26,
+     "y": 54
+    },
+    {
+     "r": "CAI",
+     "x": 62,
+     "y": 4
+    },
+    {
+     "r": "5",
+     "x": 38,
+     "y": 28
+    },
+    {
+     "r": "6",
+     "x": 38,
+     "y": 40
+    },
+    {
+     "r": "CAD",
+     "x": 62,
+     "y": 64
+    },
+    {
+     "r": "EI",
+     "x": 66,
+     "y": 22
+    },
+    {
+     "r": "9",
+     "x": 74,
+     "y": 34
+    },
+    {
+     "r": "ED",
+     "x": 66,
+     "y": 46
+    }
+   ],
+   "defensa": [
+    {
+     "r": "POR",
+     "x": 4,
+     "y": 34
+    },
+    {
+     "r": "DCI",
+     "x": 21,
+     "y": 20
+    },
+    {
+     "r": "DC",
+     "x": 20,
+     "y": 34
+    },
+    {
+     "r": "DCD",
+     "x": 21,
+     "y": 48
+    },
+    {
+     "r": "CAI",
+     "x": 23,
+     "y": 6
+    },
+    {
+     "r": "5",
+     "x": 33,
+     "y": 28
+    },
+    {
+     "r": "6",
+     "x": 33,
+     "y": 40
+    },
+    {
+     "r": "CAD",
+     "x": 23,
+     "y": 62
+    },
+    {
+     "r": "EI",
+     "x": 35,
+     "y": 15
+    },
+    {
+     "r": "9",
+     "x": 52,
+     "y": 34
+    },
+    {
+     "r": "ED",
+     "x": 35,
+     "y": 53
+    }
+   ]
+  },
+  "ataqueTexto": "Con balón forma un 3-2-5: tres centrales y doble pivote atrás, carrileros muy altos dando amplitud y los dos de arriba (EI y ED) en los half-spaces junto al 9. Los centrales exteriores conducen para atraer y el POR suma superioridad contra presiones de uno o dos.",
+  "defensaTexto": "Sin balón, bloque medio o bajo en 5-4-1: los carrileros bajan a la línea de defensa y los mediapuntas se colocan junto al doble pivote (unos 31 m de la defensa al 9). Presión alta en 5-2-3: el carrilero salta hacia delante con el pase a la banda y el central exterior le cubre la espalda.",
+  "transicionDefensiva": "Clave en la línea de 3: los tres centrales + el doble pivote forman la vigilancia 3+2 mientras atacamos. El punto débil es la banda a la espalda del carrilero: tras pérdida, el central exterior del lado sale a frenar (temporizar, no lanzarse) y el pivote del lado cubre su espacio; el carrilero contrario cierra hacia dentro y el lejano vuelve a la línea. Contrapresión inmediata de los tres de arriba para ganar tiempo.",
+  "fortalezas": [
+   "Salida en 3+2 natural.",
+   "Superioridades por dentro (mediapuntas) y por fuera (carrileros).",
+   "Buena protección central ante el contraataque."
+  ],
+  "debilidades": [
+   "La línea de tres cubre menos anchura: espacio en las bandas en transición.",
+   "El doble pivote puede quedar en inferioridad tras la pérdida o contra tres medios.",
+   "Exigencia física muy alta para los carrileros."
+  ],
+  "cruces": {
+   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: todo emparejado (3 contra 3 arriba y atrás, 2 contra 2 en el medio). Deciden los duelos individuales; el POR da el jugador libre en salida. Defender: marca de referencia clara y vigilancia a los mediapuntas.",
+   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: tres centrales contra tres delanteros (4 contra 3 con el POR). Defender y medio: el doble pivote contra tres medios está en inferioridad, así que un mediapunta baja. Sus extremos atacan la espalda de los carrileros: el central exterior debe vigilar.",
+   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 2 en la salida, superioridad natural; el central exterior libre conduce. Los carrileros fijan a sus laterales y los mediapuntas atacan el canal entre lateral y central. Defender: sus volantes contra nuestros carrileros, atención al 2 contra 1 en banda.",
+   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su 9 está solo contra tres centrales; un central exterior puede conducir y sumarse al medio. Paciencia contra el bloque de cinco y cambios de orientación al carrilero lejano. Defender: atentos a la salida rápida de sus volantes a la espalda de los carrileros.",
+   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Casi espejo. Atacar: los carrileros contra los suyos, duelo a duelo; nuestro tercer delantero da superioridad contra sus tres centrales. Defender: ojo al 10 rival entre el doble pivote: un pivote lo toma y el DC lo vigila si baja.",
+   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus dos interiores contra nuestro doble pivote y su 6 contra nuestros dos mediapuntas (2 contra 1 sobre su 6). Su 9 solo contra tres centrales. Defender: el 5-4-1 cierra el centro; vigilar a sus volantes que suben.",
+   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus dos DC contra nuestros tres delanteros (3 contra 2), así que su lateral cierra o un pivote baja; nuestros carrileros contra su lateral + extremo (1 contra 2). Defender: tres centrales contra su 9 (sobra uno, que puede salir sobre el 10). Sin balón, pasar a 5-2-3 para no quedar en inferioridad en banda.",
+   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: nuestros tres delanteros contra sus tres centrales (3 contra 3) y carrilero contra carrilero; su medio de tres supera a nuestro doble pivote, así que un delantero baja a ayudar. Defender: sus dos puntas contra tres centrales (sobra uno)."
+  },
+  "referentes": [
+   {
+    "nombre": "Crystal Palace (Glasner), Manchester United (Amorim), Wolves (Vítor Pereira)",
+    "detalle": "3-4-2-1 en la Premier 2024/25, el sistema que más creció (de 71 a 117 alineaciones). Amorim defiende en 5-2-3."
+   },
+   {
+    "nombre": "Chelsea de Conte y de Tuchel",
+    "detalle": "Referentes históricos del 3-4-3 en la Premier."
+   },
+   {
+    "nombre": "Atalanta (Gasperini)",
+    "detalle": "3-4-2-1 con salida de tres y presión al hombre."
+   },
+   {
+    "nombre": "Bayer Leverkusen (Xabi Alonso)",
+    "detalle": "3-4-2-1 con dos mediapuntas, campeón invicto de la Bundesliga 2023/24."
+   }
+  ],
+  "colombia": [
+   {
+    "nombre": "América de Cali (Juan Carlos Osorio, 2021)",
+    "detalle": "La usó contra Medellín con tres centrales; en muchos momentos quedó en 5-4-1.",
+    "verificado": true
+   },
+   {
+    "nombre": "Atlético Nacional (Efraín Juárez, campeón 2024)",
+    "detalle": "ESPN describe un esquema basado en una línea de 3/4; no se pudo leer el detalle del dibujo.",
+    "verificado": false
+   },
+   {
+    "nombre": "Uso en la Liga BetPlay",
+    "detalle": "Las líneas de tres o de cinco aparecen sobre todo como ajuste por rival o por lesiones, no como identidad fija.",
+    "verificado": true
+   }
+  ],
+  "jugada": {
+   "titulo": "Central exterior conductor, carrilero y mediapunta a la espalda del lateral",
+   "frames": [
+    {
+     "texto": "Saque de meta contra 1-4-4-2. Sus dos puntas no alcanzan a cubrir a tres centrales: el DCI está libre.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 14
+      },
+      {
+       "r": "DC",
+       "x": 14,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 54
+      },
+      {
+       "r": "CAI",
+       "x": 45,
+       "y": 4
+      },
+      {
+       "r": "5",
+       "x": 30,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 30,
+       "y": 40
+      },
+      {
+       "r": "CAD",
+       "x": 45,
+       "y": 64
+      },
+      {
+       "r": "EI",
+       "x": 52,
+       "y": 20
+      },
+      {
+       "r": "9",
+       "x": 64,
+       "y": 34
+      },
+      {
+       "r": "ED",
+       "x": 52,
+       "y": 48
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 24,
+       "y": 34
+      },
+      {
+       "r": "R9b",
+       "x": 24,
+       "y": 48
+      },
+      {
+       "r": "RMD",
+       "x": 40,
+       "y": 12
+      },
+      {
+       "r": "R5",
+       "x": 42,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 42,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 60,
+       "y": 8
+      },
+      {
+       "r": "RDCD",
+       "x": 70,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 70,
+       "y": 42
+      }
+     ],
+     "balon": [
+      4,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        24,
+        34
+       ],
+       "a": [
+        16,
+        34
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "El POR juega con el DCI, que recibe abierto.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 14
+      },
+      {
+       "r": "DC",
+       "x": 14,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 54
+      },
+      {
+       "r": "CAI",
+       "x": 45,
+       "y": 4
+      },
+      {
+       "r": "5",
+       "x": 30,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 30,
+       "y": 40
+      },
+      {
+       "r": "CAD",
+       "x": 45,
+       "y": 64
+      },
+      {
+       "r": "EI",
+       "x": 52,
+       "y": 20
+      },
+      {
+       "r": "9",
+       "x": 64,
+       "y": 34
+      },
+      {
+       "r": "ED",
+       "x": 52,
+       "y": 48
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 17,
+       "y": 32
+      },
+      {
+       "r": "R9b",
+       "x": 24,
+       "y": 48
+      },
+      {
+       "r": "RMD",
+       "x": 40,
+       "y": 12
+      },
+      {
+       "r": "R5",
+       "x": 42,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 42,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 60,
+       "y": 8
+      },
+      {
+       "r": "RDCD",
+       "x": 70,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 70,
+       "y": 42
+      }
+     ],
+     "balon": [
+      12,
+      14
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        4,
+        34
+       ],
+       "a": [
+        12,
+        14
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "El DCI conduce y atrae al volante rival (RMD). El EI baja al half-space para ofrecerse.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 30,
+       "y": 16
+      },
+      {
+       "r": "DC",
+       "x": 14,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 54
+      },
+      {
+       "r": "CAI",
+       "x": 45,
+       "y": 4
+      },
+      {
+       "r": "5",
+       "x": 30,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 30,
+       "y": 40
+      },
+      {
+       "r": "CAD",
+       "x": 45,
+       "y": 64
+      },
+      {
+       "r": "EI",
+       "x": 42,
+       "y": 20
+      },
+      {
+       "r": "9",
+       "x": 64,
+       "y": 34
+      },
+      {
+       "r": "ED",
+       "x": 52,
+       "y": 48
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 17,
+       "y": 32
+      },
+      {
+       "r": "R9b",
+       "x": 24,
+       "y": 48
+      },
+      {
+       "r": "RMD",
+       "x": 34,
+       "y": 15
+      },
+      {
+       "r": "R5",
+       "x": 42,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 42,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 60,
+       "y": 8
+      },
+      {
+       "r": "RDCD",
+       "x": 70,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 70,
+       "y": 42
+      }
+     ],
+     "balon": [
+      30,
+      16
+     ],
+     "flechas": [
+      {
+       "t": "conduccion",
+       "de": [
+        12,
+        14
+       ],
+       "a": [
+        30,
+        16
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        40,
+        12
+       ],
+       "a": [
+        34,
+        15
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        52,
+        20
+       ],
+       "a": [
+        42,
+        20
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Pase al CAI. El lateral rival sale a buscar él y el EI ataca su espalda.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 30,
+       "y": 16
+      },
+      {
+       "r": "DC",
+       "x": 14,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 54
+      },
+      {
+       "r": "CAI",
+       "x": 45,
+       "y": 4
+      },
+      {
+       "r": "5",
+       "x": 30,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 30,
+       "y": 40
+      },
+      {
+       "r": "CAD",
+       "x": 45,
+       "y": 64
+      },
+      {
+       "r": "EI",
+       "x": 56,
+       "y": 18
+      },
+      {
+       "r": "9",
+       "x": 64,
+       "y": 34
+      },
+      {
+       "r": "ED",
+       "x": 52,
+       "y": 48
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 17,
+       "y": 32
+      },
+      {
+       "r": "R9b",
+       "x": 24,
+       "y": 48
+      },
+      {
+       "r": "RMD",
+       "x": 34,
+       "y": 15
+      },
+      {
+       "r": "R5",
+       "x": 42,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 42,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 50,
+       "y": 6
+      },
+      {
+       "r": "RDCD",
+       "x": 70,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 70,
+       "y": 42
+      }
+     ],
+     "balon": [
+      45,
+      4
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        30,
+        16
+       ],
+       "a": [
+        45,
+        4
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        42,
+        20
+       ],
+       "a": [
+        70,
+        14
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        60,
+        8
+       ],
+       "a": [
+        50,
+        6
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 56,
+       "y": 8,
+       "w": 20,
+       "h": 12,
+       "c": "a",
+       "txt": "espalda del lateral"
+      }
+     ]
+    },
+    {
+     "texto": "El CAI juega al espacio del EI, que llega a línea de fondo. El 9 y el ED atacan el área; el 5 queda de vigilancia.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 30,
+       "y": 16
+      },
+      {
+       "r": "DC",
+       "x": 14,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 54
+      },
+      {
+       "r": "CAI",
+       "x": 50,
+       "y": 6
+      },
+      {
+       "r": "5",
+       "x": 40,
+       "y": 30
+      },
+      {
+       "r": "6",
+       "x": 44,
+       "y": 40
+      },
+      {
+       "r": "CAD",
+       "x": 60,
+       "y": 62
+      },
+      {
+       "r": "EI",
+       "x": 72,
+       "y": 14
+      },
+      {
+       "r": "9",
+       "x": 84,
+       "y": 32
+      },
+      {
+       "r": "ED",
+       "x": 80,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 17,
+       "y": 32
+      },
+      {
+       "r": "R9b",
+       "x": 24,
+       "y": 48
+      },
+      {
+       "r": "RMD",
+       "x": 34,
+       "y": 15
+      },
+      {
+       "r": "R5",
+       "x": 42,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 42,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 64,
+       "y": 10
+      },
+      {
+       "r": "RDCD",
+       "x": 80,
+       "y": 30
+      },
+      {
+       "r": "RDCI",
+       "x": 82,
+       "y": 40
+      }
+     ],
+     "balon": [
+      72,
+      14
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        45,
+        4
+       ],
+       "a": [
+        72,
+        14
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        64,
+        34
+       ],
+       "a": [
+        84,
+        32
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        52,
+        48
+       ],
+       "a": [
+        80,
+        44
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Centro raso atrás al punto penal para el 9; el ED cierra el segundo palo.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 30,
+       "y": 16
+      },
+      {
+       "r": "DC",
+       "x": 14,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 54
+      },
+      {
+       "r": "CAI",
+       "x": 50,
+       "y": 6
+      },
+      {
+       "r": "5",
+       "x": 40,
+       "y": 30
+      },
+      {
+       "r": "6",
+       "x": 44,
+       "y": 40
+      },
+      {
+       "r": "CAD",
+       "x": 60,
+       "y": 62
+      },
+      {
+       "r": "EI",
+       "x": 90,
+       "y": 16
+      },
+      {
+       "r": "9",
+       "x": 94,
+       "y": 34
+      },
+      {
+       "r": "ED",
+       "x": 98,
+       "y": 42
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 17,
+       "y": 32
+      },
+      {
+       "r": "R9b",
+       "x": 24,
+       "y": 48
+      },
+      {
+       "r": "RMD",
+       "x": 34,
+       "y": 15
+      },
+      {
+       "r": "R5",
+       "x": 42,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 42,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 64,
+       "y": 10
+      },
+      {
+       "r": "RDCD",
+       "x": 92,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 96,
+       "y": 38
+      }
+     ],
+     "balon": [
+      94,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        90,
+        16
+       ],
+       "a": [
+        94,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        84,
+        32
+       ],
+       "a": [
+        94,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        80,
+        44
+       ],
+       "a": [
+        98,
+        42
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "categorias": "Desde Sub-17: exige carrileros con gran capacidad física y centrales que sepan conducir. En Sub-15, solo como exposición (por ejemplo, el 6 que se incrusta para formar línea de 3). Supercopa Juvenil, Sub-23 y Pro: como sistema o ajuste por rival.",
+  "evaluacion": [
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "Salimos con tres centrales contra la presión 1-4-4-2. Sus dos puntas presionan al DC y al DCI. ¿A quién juega el DC?",
+    "frame": {
+     "texto": "Sus puntas cierran al DC y al DCI.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 14
+      },
+      {
+       "r": "DC",
+       "x": 14,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 54
+      },
+      {
+       "r": "CAI",
+       "x": 45,
+       "y": 4
+      },
+      {
+       "r": "5",
+       "x": 30,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 30,
+       "y": 40
+      },
+      {
+       "r": "CAD",
+       "x": 45,
+       "y": 64
+      },
+      {
+       "r": "EI",
+       "x": 52,
+       "y": 20
+      },
+      {
+       "r": "9",
+       "x": 64,
+       "y": 34
+      },
+      {
+       "r": "ED",
+       "x": 52,
+       "y": 48
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 18,
+       "y": 30
+      },
+      {
+       "r": "R9b",
+       "x": 16,
+       "y": 22
+      },
+      {
+       "r": "R5",
+       "x": 38,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 38,
+       "y": 40
+      },
+      {
+       "r": "RMD",
+       "x": 40,
+       "y": 12
+      },
+      {
+       "r": "RMI",
+       "x": 40,
+       "y": 56
+      }
+     ],
+     "balon": [
+      14,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        24,
+        34
+       ],
+       "a": [
+        18,
+        30
+       ]
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "Al DCD, libre, para que conduzca y atraiga al volante",
+      "marca": [
+       12,
+       54
+      ]
+     },
+     {
+      "texto": "Balón largo al 9",
+      "marca": [
+       64,
+       34
+      ]
+     },
+     {
+      "texto": "Al 5, que tiene al R5 encima",
+      "marca": [
+       30,
+       28
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "Tres centrales contra dos puntas: siempre queda uno libre. El balón largo renuncia a la superioridad y el 5 recibe marcado y de espaldas."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 2,
+    "enunciado": "Perdemos el balón con el CAD muy alto y el rival sale por esa banda. ¿Quién debe salir primero a frenar al extremo rival?",
+    "opciones": [
+     "El DCD (central exterior) temporizando, con el 6 cubriendo su espacio",
+     "El DC, dejando el centro",
+     "El CAD, aunque esté 30 m por delante"
+    ],
+    "correcta": 0,
+    "explicacion": "La espalda del carrilero es el punto débil de la línea de 3: el central exterior frena y el pivote cierra por dentro. El DC no debe abandonar el centro y el CAD no llega."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 4,
+    "enunciado": "Diagnóstico: nuestro 1-3-4-3 pierde siempre el medio contra un 1-4-3-3 (sus tres medios contra nuestro doble pivote). ¿Qué ajuste?",
+    "opciones": [
+     "Uno de los mediapuntas baja para igualar el medio",
+     "Los carrileros se meten por dentro",
+     "El DC sube al medio dejando dos centrales contra tres delanteros"
+    ],
+    "correcta": 0,
+    "explicacion": "Es un problema de estructura (2 contra 3), no de esfuerzo. Meter a los carrileros deja libres las bandas y subir al DC rompe el 3 contra 3 atrás."
+   }
+  ],
+  "recursos": [
+   {
+    "titulo": "The 3-4-3: football tactics explained (Coaches' Voice / Premier League)",
+    "url": "https://www.premierleague.com/en/news/4244194"
+   },
+   {
+    "titulo": "Xabi Alonso: tácticas del Leverkusen (Bundesliga.com)",
+    "url": "https://www.bundesliga.com/en/bundesliga/news/xabi-alonso-bayer-leverkusen-tactics-25350"
+   },
+   {
+    "titulo": "Tactics Explained | Marcelo Bielsa (Tifo Football)",
+    "url": "https://www.youtube.com/watch?v=wDRVk4qvDX0"
+   },
+   {
+    "titulo": "Guía 3-4-3 (Jobs in Football)",
+    "url": "https://jobsinfootball.com/blog/tactics/3-4-3-formation/"
+   },
+   {
+    "titulo": "FIFA TC – Building up in a back three and exploiting inside channels",
+    "url": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/building-up-in-a-back-three-and-exploiting-inside-channels.php"
+   }
+  ]
+ },
+ {
+  "id": "3412",
+  "nombre": "1-3-4-1-2",
+  "resumen": "Sistema de AJUSTE, no formativo: tres centrales, carrileros, doble pivote, un 10 y dos puntas. Tiene sentido si cuentas con un 10 diferencial o contra rivales con dos puntas; columna central muy sólida pero poca amplitud. Casi no hay evidencia de su uso en Colombia ni en la élite actual.",
+  "posiciones": {
+   "nominal": [
+    {
+     "r": "POR",
+     "x": 3,
+     "y": 34
+    },
+    {
+     "r": "DCI",
+     "x": 22,
+     "y": 18
+    },
+    {
+     "r": "DC",
+     "x": 20,
+     "y": 34
+    },
+    {
+     "r": "DCD",
+     "x": 22,
+     "y": 50
+    },
+    {
+     "r": "CAI",
+     "x": 38,
+     "y": 5
+    },
+    {
+     "r": "5",
+     "x": 36,
+     "y": 28
+    },
+    {
+     "r": "6",
+     "x": 36,
+     "y": 40
+    },
+    {
+     "r": "CAD",
+     "x": 38,
+     "y": 63
+    },
+    {
+     "r": "10",
+     "x": 50,
+     "y": 34
+    },
+    {
+     "r": "9",
+     "x": 62,
+     "y": 28
+    },
+    {
+     "r": "9b",
+     "x": 62,
+     "y": 40
+    }
+   ],
+   "ataque": [
+    {
+     "r": "POR",
+     "x": 6,
+     "y": 34
+    },
+    {
+     "r": "DCI",
+     "x": 26,
+     "y": 16
+    },
+    {
+     "r": "DC",
+     "x": 22,
+     "y": 34
+    },
+    {
+     "r": "DCD",
+     "x": 26,
+     "y": 52
+    },
+    {
+     "r": "CAI",
+     "x": 60,
+     "y": 5
+    },
+    {
+     "r": "5",
+     "x": 38,
+     "y": 28
+    },
+    {
+     "r": "6",
+     "x": 38,
+     "y": 40
+    },
+    {
+     "r": "CAD",
+     "x": 60,
+     "y": 63
+    },
+    {
+     "r": "10",
+     "x": 60,
+     "y": 34
+    },
+    {
+     "r": "9",
+     "x": 76,
+     "y": 30
+    },
+    {
+     "r": "9b",
+     "x": 66,
+     "y": 42
+    }
+   ],
+   "defensa": [
+    {
+     "r": "POR",
+     "x": 4,
+     "y": 34
+    },
+    {
+     "r": "DCI",
+     "x": 20,
+     "y": 22
+    },
+    {
+     "r": "DC",
+     "x": 19,
+     "y": 34
+    },
+    {
+     "r": "DCD",
+     "x": 20,
+     "y": 46
+    },
+    {
+     "r": "CAI",
+     "x": 22,
+     "y": 7
+    },
+    {
+     "r": "5",
+     "x": 32,
+     "y": 22
+    },
+    {
+     "r": "6",
+     "x": 32,
+     "y": 46
+    },
+    {
+     "r": "CAD",
+     "x": 22,
+     "y": 61
+    },
+    {
+     "r": "10",
+     "x": 33,
+     "y": 34
+    },
+    {
+     "r": "9",
+     "x": 50,
+     "y": 28
+    },
+    {
+     "r": "9b",
+     "x": 50,
+     "y": 40
+    }
+   ]
+  },
+  "ataqueTexto": "Con balón sale en 3+2 (tres centrales + doble pivote) con el 10 entre líneas como eje creativo. Los carrileros son la única amplitud y suben muy alto; de las dos puntas, una baja y la otra ataca la espalda.",
+  "defensaTexto": "Sin balón, bloque medio en 5-3-2 (el 10 baja junto a los mediocentros, unos 31 m de la defensa a las puntas) o en 5-2-1-2 con el 10 sobre el pivote rival. En presión alta, las puntas van a los centrales y el 10 al pivote; el disparador es el pase al lateral, con salto del carrilero.",
+  "transicionDefensiva": "Muy vulnerable por las bandas: con los carrileros altos, el rival sale a su espalda. Vigilancia mínima 3+2 (tres centrales + doble pivote) y nunca suben los dos carrileros a la vez si el rival deja dos jugadores abiertos. Tras pérdida, el 10 y las dos puntas contrapresionan por dentro para obligar a jugar largo; el central exterior frena por fuera y el pivote del lado cubre.",
+  "fortalezas": [
+   "Columna vertebral central muy sólida.",
+   "Superioridad atrás contra rivales con una o dos puntas.",
+   "Flexible para la posesión y para el juego directo con dos puntas."
+  ],
+  "debilidades": [
+   "Poca amplitud: bandas vulnerables en transición.",
+   "Muchos jugadores de perfil defensivo (hasta siete).",
+   "Depende mucho del 10: si lo anulan, el equipo no progresa."
+  ],
+  "cruces": {
+   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: 3 contra 2 en cada salida y 2+1 contra 2+1 en el medio. Atacar: el que mejor libere a su 10 gana; arrastrar al pivote rival con un punta que baja. Defender: un pivote toma al 10 rival y el DC ayuda si baja.",
+   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: las dos puntas contra sus dos centrales (2 contra 2) y el 10 sobre su 6. Defender: riesgo grande con sus extremos a la espalda de los carrileros; el central exterior sale y el pivote cubre.",
+   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Es el cruce ideal para el ajuste: tres centrales contra dos puntas, superioridad cómoda, y el 10 aprovecha el espacio entre sus dos líneas de cuatro. Defender: atención a sus volantes contra nuestros carrileros (2 contra 1 en banda).",
+   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: tres centrales contra una punta (sobra uno, que conduce); su línea de cinco tapa al 10, así que las puntas deben bajar o los carrileros fijar. Defender: sus volantes salen a la espalda de los carrileros.",
+   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: tres delanteros contra tres centrales (3 contra 3); hace falta que un mediocentro cubra o que un carrilero se quede. Atacar: sus carrileros contra los nuestros; el 10 decide entre sus dos pivotes.",
+   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su 6 vigila al 10, así que las puntas deben arrastrar a los centrales para liberarlo o el 10 baja a recibir por fuera del 6. Defender: sus volantes y laterales contra nuestros carrileros: 2 contra 1 en banda.",
+   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: las dos puntas contra sus dos centrales (2 contra 2) y el 10 contra su doble pivote (le harán 2 contra 1), así que el 10 debe moverse entre líneas o las puntas arrastrar. Defender: su lateral + extremo contra nuestro carrilero (2 contra 1): el central exterior sale y el pivote del lado cubre.",
+   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: las dos puntas contra tres centrales (inferioridad), así que el 10 llega desde segunda línea y los carrileros fijan alto. Su medio de tres contra nuestro doble pivote + 10: el 10 tapa a su 6. Defender: sus dos puntas contra tres centrales (sobra uno); carrileros 1 contra 1."
+  },
+  "referentes": [
+   {
+    "nombre": "Sin referente de élite verificado (2023–2026)",
+    "detalle": "No se encontró una fuente que documente a un equipo de élite con 1-3-4-1-2 como sistema principal. Candidatos por verificar: Atalanta de Gasperini (alternaba 3-4-1-2 y 3-4-2-1) y variantes del Leverkusen de Xabi Alonso."
+   },
+   {
+    "nombre": "Familia 3-5-2 (Conte, Inzaghi, Simeone)",
+    "detalle": "El sistema madre del que sale el 3-4-1-2, según la ficha de Coaches' Voice / Premier League."
+   }
+  ],
+  "colombia": [
+   {
+    "nombre": "Liga BetPlay",
+    "detalle": "No se encontró a nadie que lo use con ese dibujo exacto: evidencia muy escasa en Colombia.",
+    "verificado": false
+   },
+   {
+    "nombre": "América de Cali (Osorio, 2021)",
+    "detalle": "Lo más cercano: un 5-3-2 con tres centrales contra Athletico; no consta como 3-4-1-2.",
+    "verificado": false
+   },
+   {
+    "nombre": "Atlético Bucaramanga (Pablo Peirano, julio de 2026)",
+    "detalle": "Jugó con línea de cinco para ganar a Millonarios por lesiones; él mismo dijo que su equipo está más cómodo con cuatro. Ajuste puntual, dibujo exacto no confirmado.",
+    "verificado": false
+   }
+  ],
+  "jugada": {
+   "titulo": "El 10 en el pocket y la pareja de puntas (uno baja, otro rompe)",
+   "frames": [
+    {
+     "texto": "Ataque posicional contra 1-4-4-2 en bloque medio. El DC tiene el balón; sus puntas no pueden con tres centrales.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 6,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "DC",
+       "x": 20,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 22,
+       "y": 52
+      },
+      {
+       "r": "CAI",
+       "x": 56,
+       "y": 5
+      },
+      {
+       "r": "5",
+       "x": 34,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 34,
+       "y": 42
+      },
+      {
+       "r": "CAD",
+       "x": 56,
+       "y": 63
+      },
+      {
+       "r": "10",
+       "x": 54,
+       "y": 34
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 28
+      },
+      {
+       "r": "9b",
+       "x": 66,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 28
+      },
+      {
+       "r": "R9b",
+       "x": 28,
+       "y": 40
+      },
+      {
+       "r": "R5",
+       "x": 50,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 50,
+       "y": 42
+      },
+      {
+       "r": "RMD",
+       "x": 52,
+       "y": 12
+      },
+      {
+       "r": "RMI",
+       "x": 52,
+       "y": 56
+      },
+      {
+       "r": "RDCD",
+       "x": 74,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 74,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 72,
+       "y": 12
+      },
+      {
+       "r": "RLI",
+       "x": 72,
+       "y": 56
+      }
+     ],
+     "balon": [
+      20,
+      34
+     ],
+     "flechas": []
+    },
+    {
+     "texto": "El DC juega al 6, que recibe perfilado. El 10 se coloca en el pocket entre sus dos líneas de cuatro.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 6,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "DC",
+       "x": 20,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 22,
+       "y": 52
+      },
+      {
+       "r": "CAI",
+       "x": 56,
+       "y": 5
+      },
+      {
+       "r": "5",
+       "x": 34,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 34,
+       "y": 42
+      },
+      {
+       "r": "CAD",
+       "x": 56,
+       "y": 63
+      },
+      {
+       "r": "10",
+       "x": 60,
+       "y": 36
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 28
+      },
+      {
+       "r": "9b",
+       "x": 66,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 28
+      },
+      {
+       "r": "R9b",
+       "x": 28,
+       "y": 40
+      },
+      {
+       "r": "R5",
+       "x": 50,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 46,
+       "y": 42
+      },
+      {
+       "r": "RMD",
+       "x": 52,
+       "y": 12
+      },
+      {
+       "r": "RMI",
+       "x": 52,
+       "y": 56
+      },
+      {
+       "r": "RDCD",
+       "x": 74,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 74,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 72,
+       "y": 12
+      },
+      {
+       "r": "RLI",
+       "x": 72,
+       "y": 56
+      }
+     ],
+     "balon": [
+      34,
+      42
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        20,
+        34
+       ],
+       "a": [
+        34,
+        42
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        54,
+        34
+       ],
+       "a": [
+        60,
+        36
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 54,
+       "y": 26,
+       "w": 14,
+       "h": 18,
+       "c": "a",
+       "txt": "pocket"
+      }
+     ]
+    },
+    {
+     "texto": "Pase vertical al 10. El 9 baja arrastrando a su central (RDCD) y el 9b ataca el espacio que queda libre.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 6,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "DC",
+       "x": 20,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 22,
+       "y": 52
+      },
+      {
+       "r": "CAI",
+       "x": 56,
+       "y": 5
+      },
+      {
+       "r": "5",
+       "x": 34,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 34,
+       "y": 42
+      },
+      {
+       "r": "CAD",
+       "x": 56,
+       "y": 63
+      },
+      {
+       "r": "10",
+       "x": 60,
+       "y": 36
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 26
+      },
+      {
+       "r": "9b",
+       "x": 80,
+       "y": 30
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 28
+      },
+      {
+       "r": "R9b",
+       "x": 28,
+       "y": 40
+      },
+      {
+       "r": "R5",
+       "x": 50,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 46,
+       "y": 42
+      },
+      {
+       "r": "RMD",
+       "x": 52,
+       "y": 12
+      },
+      {
+       "r": "RMI",
+       "x": 52,
+       "y": 56
+      },
+      {
+       "r": "RDCD",
+       "x": 66,
+       "y": 27
+      },
+      {
+       "r": "RDCI",
+       "x": 76,
+       "y": 36
+      },
+      {
+       "r": "RLD",
+       "x": 72,
+       "y": 12
+      },
+      {
+       "r": "RLI",
+       "x": 72,
+       "y": 56
+      }
+     ],
+     "balon": [
+      60,
+      36
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        34,
+        42
+       ],
+       "a": [
+        60,
+        36
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        66,
+        28
+       ],
+       "a": [
+        60,
+        26
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        74,
+        28
+       ],
+       "a": [
+        66,
+        27
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        66,
+        40
+       ],
+       "a": [
+        80,
+        30
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "El 10 filtra al 9b, que queda frente al portero. Si el RDCD no hubiera seguido al 9, el 10 hacía la pared con el 9.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 6,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "DC",
+       "x": 20,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 22,
+       "y": 52
+      },
+      {
+       "r": "CAI",
+       "x": 68,
+       "y": 8
+      },
+      {
+       "r": "5",
+       "x": 40,
+       "y": 30
+      },
+      {
+       "r": "6",
+       "x": 42,
+       "y": 42
+      },
+      {
+       "r": "CAD",
+       "x": 68,
+       "y": 60
+      },
+      {
+       "r": "10",
+       "x": 66,
+       "y": 36
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 26
+      },
+      {
+       "r": "9b",
+       "x": 84,
+       "y": 31
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 28
+      },
+      {
+       "r": "R9b",
+       "x": 28,
+       "y": 40
+      },
+      {
+       "r": "R5",
+       "x": 50,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 46,
+       "y": 42
+      },
+      {
+       "r": "RMD",
+       "x": 52,
+       "y": 12
+      },
+      {
+       "r": "RMI",
+       "x": 52,
+       "y": 56
+      },
+      {
+       "r": "RDCD",
+       "x": 70,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 80,
+       "y": 34
+      },
+      {
+       "r": "RLD",
+       "x": 72,
+       "y": 12
+      },
+      {
+       "r": "RLI",
+       "x": 72,
+       "y": 56
+      }
+     ],
+     "balon": [
+      82,
+      30
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        60,
+        36
+       ],
+       "a": [
+        82,
+        30
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "El 9b define; los carrileros cierran los palos y el doble pivote queda de vigilancia con los tres centrales.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 6,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "DC",
+       "x": 20,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 22,
+       "y": 52
+      },
+      {
+       "r": "CAI",
+       "x": 86,
+       "y": 14
+      },
+      {
+       "r": "5",
+       "x": 40,
+       "y": 30
+      },
+      {
+       "r": "6",
+       "x": 42,
+       "y": 42
+      },
+      {
+       "r": "CAD",
+       "x": 88,
+       "y": 54
+      },
+      {
+       "r": "10",
+       "x": 66,
+       "y": 36
+      },
+      {
+       "r": "9",
+       "x": 78,
+       "y": 30
+      },
+      {
+       "r": "9b",
+       "x": 92,
+       "y": 32
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 28
+      },
+      {
+       "r": "R9b",
+       "x": 28,
+       "y": 40
+      },
+      {
+       "r": "R5",
+       "x": 50,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 46,
+       "y": 42
+      },
+      {
+       "r": "RMD",
+       "x": 52,
+       "y": 12
+      },
+      {
+       "r": "RMI",
+       "x": 52,
+       "y": 56
+      },
+      {
+       "r": "RDCD",
+       "x": 70,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 80,
+       "y": 34
+      },
+      {
+       "r": "RLD",
+       "x": 72,
+       "y": 12
+      },
+      {
+       "r": "RLI",
+       "x": 72,
+       "y": 56
+      }
+     ],
+     "balon": [
+      104,
+      36
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        92,
+        32
+       ],
+       "a": [
+        104,
+        36
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        68,
+        8
+       ],
+       "a": [
+        86,
+        14
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        68,
+        60
+       ],
+       "a": [
+        88,
+        54
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "categorias": "Sistema de ajuste, no formativo: no se recomienda como sistema de base (poca amplitud y muchos especialistas). Sub-17 y Supercopa Juvenil solo si hay un 10 diferencial y carrileros físicos, o como plan contra rivales con dos puntas. Sub-23 y Pro: plan por rival. En Sub-15 y menores, solo para entender la idea de dos puntas + mediapunta.",
+  "evaluacion": [
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "El 10 recibe en el pocket. El 9 bajó y el central rival lo siguió. ¿Cuál es el mejor pase del 10?",
+    "frame": {
+     "texto": "El 10 recibe entre líneas; el RDCD persigue al 9.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 6,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "DC",
+       "x": 20,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 22,
+       "y": 52
+      },
+      {
+       "r": "CAI",
+       "x": 58,
+       "y": 5
+      },
+      {
+       "r": "5",
+       "x": 34,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 34,
+       "y": 42
+      },
+      {
+       "r": "CAD",
+       "x": 58,
+       "y": 63
+      },
+      {
+       "r": "10",
+       "x": 60,
+       "y": 36
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 26
+      },
+      {
+       "r": "9b",
+       "x": 74,
+       "y": 36
+      }
+     ],
+     "rv": [
+      {
+       "r": "RDCD",
+       "x": 66,
+       "y": 27
+      },
+      {
+       "r": "RDCI",
+       "x": 76,
+       "y": 38
+      },
+      {
+       "r": "R5",
+       "x": 52,
+       "y": 30
+      },
+      {
+       "r": "R6",
+       "x": 50,
+       "y": 42
+      },
+      {
+       "r": "RLD",
+       "x": 72,
+       "y": 12
+      },
+      {
+       "r": "RLI",
+       "x": 72,
+       "y": 56
+      }
+     ],
+     "balon": [
+      60,
+      36
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        74,
+        36
+       ],
+       "a": [
+        84,
+        30
+       ]
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "Al espacio para el 9b, que ataca la zona que dejó el RDCD",
+      "marca": [
+       84,
+       30
+      ]
+     },
+     {
+      "texto": "Abrir al CAI pegado a la banda",
+      "marca": [
+       58,
+       5
+      ]
+     },
+     {
+      "texto": "Devolver al 6",
+      "marca": [
+       34,
+       42
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "El movimiento del 9 está pensado para vaciar esa zona. Abrir al carrilero o devolver al 6 desperdicia la ventaja que se creó; es el error de no leer la pareja de puntas."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 3,
+    "enunciado": "Transferencia: el rival juega en 1-3-4-1-2. Con nuestro 1-4-3-3, ¿por dónde lo atacamos?",
+    "opciones": [
+     "Cambio de orientación rápido a la espalda del carrilero, con lateral + extremo en 2 contra 1",
+     "Por el centro, donde están sus tres centrales y su doble pivote",
+     "Con balones largos a nuestro 9 contra sus tres centrales"
+    ],
+    "correcta": 0,
+    "explicacion": "Su debilidad es la anchura: solo los carrileros la cubren. Por dentro y por arriba es donde está más fuerte."
+   }
+  ],
+  "recursos": [
+   {
+    "titulo": "3-4-1-2 Formation – The Ultimate Coaching Guide (Soccer Coaching Pro, web comercial)",
+    "url": "https://www.soccercoachingpro.com/?p=5952"
+   },
+   {
+    "titulo": "The 3-5-2: football tactics explained (Coaches' Voice / Premier League)",
+    "url": "https://www.premierleague.com/en/news/4244123"
+   },
+   {
+    "titulo": "Gasperini (Atalanta): Coach Watch (Coaches' Voice)",
+    "url": "https://learning.coachesvoice.com/gian-piero-gasperini-atalanta-serie-a-inter-milan/"
+   },
+   {
+    "titulo": "FIFA TC – Defending in central channel against two number 9s and 10s",
+    "url": "https://www.fifatrainingcentre.com/en/game/tournaments/fcwc/2025/team-analyses/defending-in-central-channel-against-two-number-9s-and-10s.php"
+   }
+  ],
+  "jaguares": "Es uno de los dos sistemas de línea de 3 del ADN, pensado para cuando hay un 10 diferencial. Para cumplir el modelo hay que forzar la amplitud: los carrileros siempre abiertos y altos (es la única amplitud del sistema) y los centrales exteriores dispuestos a conducir. El 10 da el juego interior a espaldas del medio rival y las dos puntas, la profundidad (una baja, otra rompe) y la ocupación del área. Sin balón, defensa zonal en 5-3-2 plegada al lado del balón, con el 10 sobre el pivote rival. Tras pérdida, vigilancia 3+2 y contrapresión del 10 y las puntas por dentro. Recomendado desde Sub-17, alternando con el 1-5-3-2."
+ },
+ {
+  "id": "4141",
+  "nombre": "1-4-1-4-1",
+  "resumen": "Cuatro defensas, un pivote único (6) que hace de escoba, una línea de cuatro medios y una punta. Muy compacto por dentro; suele ser la forma sin balón de un 1-4-3-3 (como la Colombia de la Copa América 2024).",
+  "posiciones": {
+   "nominal": [
+    {
+     "r": "POR",
+     "x": 3,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 24,
+     "y": 8
+    },
+    {
+     "r": "DCI",
+     "x": 22,
+     "y": 26
+    },
+    {
+     "r": "DCD",
+     "x": 22,
+     "y": 42
+    },
+    {
+     "r": "LD",
+     "x": 24,
+     "y": 60
+    },
+    {
+     "r": "6",
+     "x": 32,
+     "y": 34
+    },
+    {
+     "r": "MI",
+     "x": 44,
+     "y": 7
+    },
+    {
+     "r": "10",
+     "x": 44,
+     "y": 26
+    },
+    {
+     "r": "8",
+     "x": 44,
+     "y": 42
+    },
+    {
+     "r": "MD",
+     "x": 44,
+     "y": 61
+    },
+    {
+     "r": "9",
+     "x": 60,
+     "y": 34
+    }
+   ],
+   "ataque": [
+    {
+     "r": "POR",
+     "x": 6,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 24,
+     "y": 12
+    },
+    {
+     "r": "DCI",
+     "x": 20,
+     "y": 30
+    },
+    {
+     "r": "DCD",
+     "x": 24,
+     "y": 50
+    },
+    {
+     "r": "LD",
+     "x": 58,
+     "y": 63
+    },
+    {
+     "r": "6",
+     "x": 36,
+     "y": 28
+    },
+    {
+     "r": "MI",
+     "x": 62,
+     "y": 5
+    },
+    {
+     "r": "10",
+     "x": 64,
+     "y": 22
+    },
+    {
+     "r": "8",
+     "x": 38,
+     "y": 42
+    },
+    {
+     "r": "MD",
+     "x": 64,
+     "y": 46
+    },
+    {
+     "r": "9",
+     "x": 74,
+     "y": 34
+    }
+   ],
+   "defensa": [
+    {
+     "r": "POR",
+     "x": 4,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 22,
+     "y": 12
+    },
+    {
+     "r": "DCI",
+     "x": 21,
+     "y": 28
+    },
+    {
+     "r": "DCD",
+     "x": 21,
+     "y": 40
+    },
+    {
+     "r": "LD",
+     "x": 22,
+     "y": 56
+    },
+    {
+     "r": "6",
+     "x": 29,
+     "y": 34
+    },
+    {
+     "r": "MI",
+     "x": 36,
+     "y": 10
+    },
+    {
+     "r": "10",
+     "x": 37,
+     "y": 26
+    },
+    {
+     "r": "8",
+     "x": 37,
+     "y": 42
+    },
+    {
+     "r": "MD",
+     "x": 36,
+     "y": 58
+    },
+    {
+     "r": "9",
+     "x": 52,
+     "y": 34
+    }
+   ]
+  },
+  "ataqueTexto": "Con balón pasa a 3-2-4-1 asimétrico: el LI se queda como tercer central, el 8 baja junto al 6 (3+2), el LD da amplitud por la derecha, el MI por la izquierda y el 10 y el MD ocupan los half-spaces. Alternativa: el 6 se incrusta entre centrales (como el 1-4-3-3).",
+  "defensaTexto": "Sin balón, línea de cuatro medios por delante del 6, que protege el espacio delante de los centrales y casi nunca se suma a esa línea. El 9 presiona a los centrales o tapa al pivote (unos 31 m de la defensa al 9). Los volantes cierran por dentro y empujan hacia la banda; para presión alta, los dos interiores suben (4-1-2-3).",
+  "transicionDefensiva": "Vigilancia 3+2 con la estructura asimétrica (LI, DCI, DCD + 6 y 8). Tras pérdida, el 6 es el primer freno por dentro y no debe saltar lejos; contrapresión de los cuatro de arriba. El punto débil es la espalda del LD que subió: el DCD temporiza y el 8 cierra.",
+  "fortalezas": [
+   "Compacidad y protección central: el 6 hace de escoba.",
+   "Transición rápida a presión alta (los interiores suben).",
+   "Fácil de transformar en 4-3-3, 3-2-4-1 o 4-2-3-1."
+  ],
+  "debilidades": [
+   "La salida tras el robo arranca muy atrás.",
+   "El 9 queda aislado.",
+   "Los volantes aportan menos en ataque porque tienen que replegar."
+  ],
+  "cruces": {
+   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: 6 contra 6 protegiendo pockets. Atacar: el 9 baja para arrastrar a su 6 y liberar a un interior. Defender: nuestros interiores saltan sobre sus interiores cuando reciben de espaldas.",
+   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo práctico: el 6 controla al interior más adelantado del rival y nuestros interiores saltan sobre su 6. Sus extremos contra nuestros laterales: los volantes ayudan.",
+   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: el 6 queda libre a la espalda de sus dos puntas: es el jugador clave de la salida. Defender: 3 contra 2 en el medio; el 6 vigila a la punta que baja.",
+   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 3 por dentro; el 6 juega libre ante su única punta si nuestros centrales se abren. Rotaciones de interior y volante para ganar los half-spaces. Defender: su 9 aislado contra dos centrales + 6.",
+   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: sus dos mediapuntas a los lados de nuestro 6 crean un 2 contra 1; los interiores deben bajar a ayudar y los volantes siguen a los carrileros. Atacar: la espalda de sus carrileros.",
+   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: el 6 sobre su 10, los centrales sobre las dos puntas y los laterales vigilan a los carrileros con ayuda de los volantes. Atacar: amplitud libre a la espalda de sus carrileros.",
+   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: salida 2 contra 1 frente a su 9; nuestros interiores contra su doble pivote y el 6 controla a su 10. Defender: el 6 vigila al 10 y los interiores saltan sobre sus pivotes cuando el balón va atrás; los volantes vigilan los desdobles de lateral y extremo.",
+   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: nuestra punta contra tres centrales, aislada; la ventaja está en los cinco medios contra sus tres. Los volantes fijan a sus carrileros para que los laterales lleguen. Defender: sus dos puntas contra nuestros dos centrales; el 6 baja para hacer 3 contra 2."
+  },
+  "referentes": [
+   {
+    "nombre": "Guardiola (con falso 9), Mourinho (Tottenham), Klopp (Liverpool)",
+    "detalle": "Ejemplos de la ficha de Coaches' Voice / Premier League."
+   },
+   {
+    "nombre": "Real Madrid (Ancelotti)",
+    "detalle": "Un 4-3-3 que defendía en 4-1-4-1."
+   },
+   {
+    "nombre": "Premier League 2024/25",
+    "detalle": "Apareció con 27 alineaciones como sistema."
+   }
+  ],
+  "colombia": [
+   {
+    "nombre": "Selección Colombia, Copa América 2024 (Lorenzo)",
+    "detalle": "Lerma de único ancla con Ríos y Arias delante y extremos que bajan: sin balón su 4-3-3 se veía como 4-1-4-1. Interpretación a partir de la alineación; la fuente no lo nombra así.",
+    "verificado": false
+   }
+  ],
+  "jugada": {
+   "titulo": "El 6 libre contra el 1-4-4-2 y llegada del interior desde segunda línea",
+   "frames": [
+    {
+     "texto": "El rival presiona en 1-4-4-2. El DCD tiene el balón; el 6 empieza delante de él, en la sombra de sus puntas.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 30,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 46
+      },
+      {
+       "r": "LD",
+       "x": 30,
+       "y": 62
+      },
+      {
+       "r": "6",
+       "x": 18,
+       "y": 34
+      },
+      {
+       "r": "MI",
+       "x": 50,
+       "y": 6
+      },
+      {
+       "r": "10",
+       "x": 46,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 46,
+       "y": 42
+      },
+      {
+       "r": "MD",
+       "x": 50,
+       "y": 62
+      },
+      {
+       "r": "9",
+       "x": 64,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 20,
+       "y": 28
+      },
+      {
+       "r": "R9b",
+       "x": 20,
+       "y": 42
+      },
+      {
+       "r": "R5",
+       "x": 40,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 40,
+       "y": 42
+      },
+      {
+       "r": "RMD",
+       "x": 38,
+       "y": 12
+      },
+      {
+       "r": "RMI",
+       "x": 38,
+       "y": 56
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "RDCD",
+       "x": 70,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 70,
+       "y": 42
+      }
+     ],
+     "balon": [
+      12,
+      46
+     ],
+     "flechas": []
+    },
+    {
+     "texto": "El 6 se esconde detrás de las dos puntas rivales, en el hueco entre ellas, y recibe perfilado.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 30,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 46
+      },
+      {
+       "r": "LD",
+       "x": 30,
+       "y": 62
+      },
+      {
+       "r": "6",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "MI",
+       "x": 50,
+       "y": 6
+      },
+      {
+       "r": "10",
+       "x": 46,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 46,
+       "y": 42
+      },
+      {
+       "r": "MD",
+       "x": 50,
+       "y": 62
+      },
+      {
+       "r": "9",
+       "x": 64,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 20,
+       "y": 28
+      },
+      {
+       "r": "R9b",
+       "x": 16,
+       "y": 44
+      },
+      {
+       "r": "R5",
+       "x": 40,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 40,
+       "y": 42
+      },
+      {
+       "r": "RMD",
+       "x": 38,
+       "y": 12
+      },
+      {
+       "r": "RMI",
+       "x": 38,
+       "y": 56
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "RDCD",
+       "x": 70,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 70,
+       "y": 42
+      }
+     ],
+     "balon": [
+      28,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        18,
+        34
+       ],
+       "a": [
+        28,
+        34
+       ]
+      },
+      {
+       "t": "pase",
+       "de": [
+        12,
+        46
+       ],
+       "a": [
+        28,
+        34
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 24,
+       "y": 28,
+       "w": 10,
+       "h": 12,
+       "c": "a",
+       "txt": "6 libre"
+      }
+     ]
+    },
+    {
+     "texto": "El 6 gira y juega al 8, que se desmarca al half-space derecho. El MD sube para fijar al lateral rival.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 30,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 46
+      },
+      {
+       "r": "LD",
+       "x": 30,
+       "y": 62
+      },
+      {
+       "r": "6",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "MI",
+       "x": 50,
+       "y": 6
+      },
+      {
+       "r": "10",
+       "x": 46,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 48,
+       "y": 46
+      },
+      {
+       "r": "MD",
+       "x": 70,
+       "y": 64
+      },
+      {
+       "r": "9",
+       "x": 64,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 20,
+       "y": 28
+      },
+      {
+       "r": "R9b",
+       "x": 16,
+       "y": 44
+      },
+      {
+       "r": "R5",
+       "x": 40,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 44,
+       "y": 44
+      },
+      {
+       "r": "RMD",
+       "x": 38,
+       "y": 12
+      },
+      {
+       "r": "RMI",
+       "x": 38,
+       "y": 56
+      },
+      {
+       "r": "RLI",
+       "x": 66,
+       "y": 58
+      },
+      {
+       "r": "RDCD",
+       "x": 70,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 70,
+       "y": 42
+      }
+     ],
+     "balon": [
+      48,
+      46
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        28,
+        34
+       ],
+       "a": [
+        48,
+        46
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        46,
+        42
+       ],
+       "a": [
+        48,
+        46
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        50,
+        62
+       ],
+       "a": [
+        70,
+        64
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "El 8 conduce hacia dentro, atrae y abre al MD.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 30,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 46
+      },
+      {
+       "r": "LD",
+       "x": 30,
+       "y": 62
+      },
+      {
+       "r": "6",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "MI",
+       "x": 50,
+       "y": 6
+      },
+      {
+       "r": "10",
+       "x": 56,
+       "y": 28
+      },
+      {
+       "r": "8",
+       "x": 58,
+       "y": 48
+      },
+      {
+       "r": "MD",
+       "x": 72,
+       "y": 62
+      },
+      {
+       "r": "9",
+       "x": 72,
+       "y": 36
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 20,
+       "y": 28
+      },
+      {
+       "r": "R9b",
+       "x": 16,
+       "y": 44
+      },
+      {
+       "r": "R5",
+       "x": 40,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 44,
+       "y": 44
+      },
+      {
+       "r": "RMD",
+       "x": 38,
+       "y": 12
+      },
+      {
+       "r": "RMI",
+       "x": 38,
+       "y": 56
+      },
+      {
+       "r": "RLI",
+       "x": 70,
+       "y": 58
+      },
+      {
+       "r": "RDCD",
+       "x": 70,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 74,
+       "y": 42
+      }
+     ],
+     "balon": [
+      72,
+      62
+     ],
+     "flechas": [
+      {
+       "t": "conduccion",
+       "de": [
+        48,
+        46
+       ],
+       "a": [
+        58,
+        48
+       ]
+      },
+      {
+       "t": "pase",
+       "de": [
+        58,
+        48
+       ],
+       "a": [
+        72,
+        62
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Centro atrás del MD al 10, que llega desde segunda línea; el 9 arrastra a los centrales al primer palo.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 30,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 46
+      },
+      {
+       "r": "LD",
+       "x": 30,
+       "y": 62
+      },
+      {
+       "r": "6",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "MI",
+       "x": 80,
+       "y": 12
+      },
+      {
+       "r": "10",
+       "x": 88,
+       "y": 30
+      },
+      {
+       "r": "8",
+       "x": 76,
+       "y": 44
+      },
+      {
+       "r": "MD",
+       "x": 90,
+       "y": 60
+      },
+      {
+       "r": "9",
+       "x": 99,
+       "y": 38
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 20,
+       "y": 28
+      },
+      {
+       "r": "R9b",
+       "x": 16,
+       "y": 44
+      },
+      {
+       "r": "R5",
+       "x": 40,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 44,
+       "y": 44
+      },
+      {
+       "r": "RMD",
+       "x": 38,
+       "y": 12
+      },
+      {
+       "r": "RMI",
+       "x": 38,
+       "y": 56
+      },
+      {
+       "r": "RLI",
+       "x": 70,
+       "y": 58
+      },
+      {
+       "r": "RDCD",
+       "x": 94,
+       "y": 30
+      },
+      {
+       "r": "RDCI",
+       "x": 97,
+       "y": 40
+      }
+     ],
+     "balon": [
+      88,
+      30
+     ],
+     "flechas": [
+      {
+       "t": "conduccion",
+       "de": [
+        72,
+        62
+       ],
+       "a": [
+        90,
+        60
+       ]
+      },
+      {
+       "t": "pase",
+       "de": [
+        90,
+        60
+       ],
+       "a": [
+        88,
+        30
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        56,
+        28
+       ],
+       "a": [
+        88,
+        30
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        72,
+        36
+       ],
+       "a": [
+        99,
+        38
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "categorias": "Sub-15: para enseñar el rol del pivote defensivo (6 escoba). Sub-17 en adelante: como plan de partido y como forma sin balón del 1-4-3-3. Supercopa Juvenil, Sub-23 y Pro: con la salida 3-2-4-1 asimétrica.",
+  "evaluacion": [
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "El rival presiona en 1-4-4-2 y el DCD tiene el balón. ¿Cuál es el mejor pase?",
+    "frame": {
+     "texto": "Sus dos puntas presionan a nuestros centrales.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 30,
+       "y": 6
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 46
+      },
+      {
+       "r": "LD",
+       "x": 30,
+       "y": 62
+      },
+      {
+       "r": "6",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "MI",
+       "x": 50,
+       "y": 6
+      },
+      {
+       "r": "10",
+       "x": 46,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 46,
+       "y": 42
+      },
+      {
+       "r": "MD",
+       "x": 50,
+       "y": 62
+      },
+      {
+       "r": "9",
+       "x": 64,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 18,
+       "y": 28
+      },
+      {
+       "r": "R9b",
+       "x": 16,
+       "y": 44
+      },
+      {
+       "r": "R5",
+       "x": 40,
+       "y": 28
+      },
+      {
+       "r": "R6",
+       "x": 40,
+       "y": 42
+      },
+      {
+       "r": "RMD",
+       "x": 38,
+       "y": 12
+      },
+      {
+       "r": "RMI",
+       "x": 36,
+       "y": 58
+      }
+     ],
+     "balon": [
+      12,
+      46
+     ],
+     "flechas": []
+    },
+    "opciones": [
+     {
+      "texto": "Al 6, libre a la espalda de las dos puntas",
+      "marca": [
+       28,
+       34
+      ]
+     },
+     {
+      "texto": "Al LD, pegado a la banda con el RMI cerca",
+      "marca": [
+       30,
+       62
+      ]
+     },
+     {
+      "texto": "Balón largo al 9",
+      "marca": [
+       64,
+       34
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "Contra dos puntas, el 6 a su espalda es el hombre libre. El pase al LD pegado a la banda es justo el disparador de presión que busca el rival; el largo regala la posesión."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 3,
+    "enunciado": "Transferencia: ahora el rival juega 1-3-4-3 con dos mediapuntas a los lados de nuestro 6. ¿Qué ajustamos?",
+    "opciones": [
+     "Los interiores bajan a ayudar al 6 (evitar el 2 contra 1)",
+     "El 6 sale a presionar al central rival",
+     "Los laterales se meten por dentro"
+    ],
+    "correcta": 0,
+    "explicacion": "El 6 solo no puede con dos mediapuntas. Si sale lejos, deja el pocket vacío; si los laterales se cierran, sus carrileros quedan libres."
+   }
+  ],
+  "recursos": [
+   {
+    "titulo": "The 4-1-4-1 formation: football tactics explained (Coaches' Voice / Premier League)",
+    "url": "https://www.premierleague.com/en/news/4243851"
+   },
+   {
+    "titulo": "Análisis: las variables tácticas de Pep Guardiola (Coaches' Voice en español)",
+    "url": "https://es.coachesvoice.com/analisis-las-variables-tacticas-de-pep-guardiola"
+   },
+   {
+    "titulo": "The 3-2-4-1 formation (Coaches' Voice)",
+    "url": "https://learning.coachesvoice.com/cv/3-2-4-1-formation-tactics-explained/"
+   },
+   {
+    "titulo": "Formations: football tactics explained, the best and most used (Coaches' Voice)",
+    "url": "https://learning.coachesvoice.com/cv/formations-football-tactics-explained-best-most-used/"
+   }
+  ]
+ },
+ {
+  "id": "4231",
+  "nombre": "1-4-2-3-1",
+  "resumen": "Cuatro defensas, doble pivote (5 y 6), una línea de tres mediapuntas (EI, 10, ED) y un 9. Es uno de los dos sistemas de línea de 4 del ADN Jaguares: el doble pivote da equilibrio para atacar con mucha gente y presionar tras pérdida, y el 10 vive entre líneas.",
+  "posiciones": {
+   "nominal": [
+    {
+     "r": "POR",
+     "x": 3,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 28,
+     "y": 8
+    },
+    {
+     "r": "DCI",
+     "x": 25,
+     "y": 25
+    },
+    {
+     "r": "DCD",
+     "x": 25,
+     "y": 43
+    },
+    {
+     "r": "LD",
+     "x": 28,
+     "y": 60
+    },
+    {
+     "r": "5",
+     "x": 38,
+     "y": 28
+    },
+    {
+     "r": "6",
+     "x": 38,
+     "y": 40
+    },
+    {
+     "r": "EI",
+     "x": 54,
+     "y": 9
+    },
+    {
+     "r": "10",
+     "x": 52,
+     "y": 34
+    },
+    {
+     "r": "ED",
+     "x": 54,
+     "y": 59
+    },
+    {
+     "r": "9",
+     "x": 62,
+     "y": 34
+    }
+   ],
+   "ataque": [
+    {
+     "r": "POR",
+     "x": 6,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 56,
+     "y": 5
+    },
+    {
+     "r": "DCI",
+     "x": 24,
+     "y": 18
+    },
+    {
+     "r": "DCD",
+     "x": 24,
+     "y": 50
+    },
+    {
+     "r": "LD",
+     "x": 56,
+     "y": 63
+    },
+    {
+     "r": "5",
+     "x": 36,
+     "y": 29
+    },
+    {
+     "r": "6",
+     "x": 40,
+     "y": 39
+    },
+    {
+     "r": "EI",
+     "x": 68,
+     "y": 18
+    },
+    {
+     "r": "10",
+     "x": 62,
+     "y": 34
+    },
+    {
+     "r": "ED",
+     "x": 68,
+     "y": 50
+    },
+    {
+     "r": "9",
+     "x": 76,
+     "y": 34
+    }
+   ],
+   "defensa": [
+    {
+     "r": "POR",
+     "x": 5,
+     "y": 34
+    },
+    {
+     "r": "LI",
+     "x": 24,
+     "y": 10
+    },
+    {
+     "r": "DCI",
+     "x": 23,
+     "y": 27
+    },
+    {
+     "r": "DCD",
+     "x": 23,
+     "y": 41
+    },
+    {
+     "r": "LD",
+     "x": 24,
+     "y": 58
+    },
+    {
+     "r": "5",
+     "x": 33,
+     "y": 28
+    },
+    {
+     "r": "6",
+     "x": 33,
+     "y": 40
+    },
+    {
+     "r": "EI",
+     "x": 36,
+     "y": 10
+    },
+    {
+     "r": "10",
+     "x": 46,
+     "y": 32
+    },
+    {
+     "r": "ED",
+     "x": 36,
+     "y": 58
+    },
+    {
+     "r": "9",
+     "x": 52,
+     "y": 36
+    }
+   ]
+  },
+  "ataqueTexto": "Con balón sale en 2+2 (dos centrales y el doble pivote en cuadrado, escalonados) o en 3+1 si un pivote baja entre o al lado de los centrales contra dos puntas. Los laterales suben y dan la amplitud, los extremos atacan los half-spaces y el 10 se ubica a espaldas del medio rival: queda un 2-2-6 o 3-1-6 con cinco jugadores en la última línea. Si el extremo es quien da la amplitud, el lateral desdobla por fuera (rectángulo en Z2B).",
+  "defensaTexto": "Sin balón, bloque medio en 1-4-4-1-1: los extremos bajan a la línea del doble pivote y el 10 se queda con el pivote rival mientras el 9 orienta la presión hacia una banda. Unos 28–30 m entre la defensa y el 9. Para presionar alto el 10 sube junto al 9 (1-4-4-2) y la presión arranca con los delanteros; el bloque se pliega al lado del balón y el extremo contrario cierra por dentro.",
+  "transicionDefensiva": "Vigilancia 2+2 natural (dos centrales + doble pivote) o 3+2 si un lateral se queda. Tras pérdida, los 3–4 más cercanos (10, extremo del lado, lateral y un pivote) presionan unos 5 segundos para robar en la misma zona; el otro pivote cierra el pase interior. Si la presión se supera, repliegue a 1-4-4-1-1 y los extremos cierran la espalda de los laterales. Regla: nunca suben los dos pivotes a la vez.",
+  "fortalezas": [
+   "Doble pivote: equilibrio y vigilancia 2+2 permanente para atacar con muchos y presionar tras pérdida.",
+   "El 10 entre líneas da juego interior y es la primera línea de presión junto al 9.",
+   "Amplitud doble por banda (lateral + extremo): desdobles y 2 contra 1 en Z2B.",
+   "Se transforma fácil a 1-4-4-1-1 / 1-4-4-2 sin balón y a 2-3-5 o 3-2-5 con balón."
+  ],
+  "debilidades": [
+   "Un solo 9: si el 10 y los extremos no llegan, el área queda vacía.",
+   "Los dos pivotes tienden a quedar en la misma línea y el medio se vuelve plano y previsible.",
+   "Contra un medio de tres, el 10 puede quedar tapado por el pivote rival y la salida 2+2 sufre.",
+   "Exige extremos que defiendan; si no bajan, los laterales quedan en 1 contra 2."
+  ],
+  "cruces": {
+   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: pivote contra pivote y 10 contra 10. Atacar: el que libere a su 10 gana; un pivote baja para hacer 3 contra 2 a su 9 + 10 que presionan y el otro arrastra al 10 rival. Defender: un pivote toma al 10 rival y el 10 propio tapa a su pivote más avanzado; duelos de extremo contra lateral en las bandas.",
+   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su 9 y sus extremos presionan la salida, así que el POR se suma o un pivote baja (3+1). El 10 fija a su 6 y nuestros pivotes reciben contra sus interiores. Defender: su 6 queda libre si el 10 no le hace sombra; nuestros pivotes van a sus interiores y los extremos vigilan las subidas de sus laterales.",
+   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Cruce favorable: el 10 queda entre sus dos líneas de cuatro y sus MC no pueden cubrirlo sin dejar a nuestros pivotes. Atacar: contra sus dos puntas, un pivote baja (3 contra 2) o los laterales se abren bajos. Defender: sus dos puntas contra nuestros DC (2 contra 2); un pivote se queda cerca y el otro salta a su MC.",
+   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus tres medios (pivote + dos interiores) contra nuestro 5, 6 y 10: el 10 se mueve para sacar de sitio a su pivote. Salida cómoda: dos centrales contra una punta. Sobrecargar una banda con lateral, extremo y 10 y cambiar al opuesto. Defender: el 10 tapa a su pivote y los extremos vigilan a sus laterales.",
+   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus tres centrales contra nuestro 9 (sobra uno). Los extremos fijan a sus carrileros y los laterales quedan libres por fuera; el 10 ataca el canal entre carrilero y central exterior. Defender: sus tres delanteros contra nuestros dos DC (3 contra 2): un pivote baja o el lateral contrario cierra por dentro.",
+   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: tienen poca amplitud, así que lateral + extremo contra carrilero (2 contra 1) y cambio de orientación rápido. Defender: sus dos puntas contra nuestros dos DC y su 10 entre nuestros pivotes: un pivote se queda con el 10 y el otro equilibra.",
+   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su 6 vigila al 10, así que el 9 baja a arrastrarlo o el 10 sale del pocket hacia el half-space. Dos centrales contra una punta: salida limpia. Defender: el 10 tapa a su 6 y nuestros pivotes saltan sobre sus interiores.",
+   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus tres centrales contra el 9 (sobra uno y hasta dos si un DC sale). Hay que mover el balón rápido de banda a banda antes de que la línea de cinco bascule: lateral + extremo contra carrilero en el lado débil. El 10 se ubica en el costado de su medio de tres. Defender: sus dos puntas contra nuestros DC (2 contra 2), así que un pivote baja; sus carrileros llegan contra nuestros laterales."
+  },
+  "referentes": [
+   {
+    "nombre": "España (Vicente del Bosque, Mundial 2010)",
+    "detalle": "Doble pivote de construcción (Busquets y Xabi Alonso) detrás de una línea de tres con mucha movilidad. Dato de memoria del analista, sin fuente en el informe.",
+    "verificado": false
+   },
+   {
+    "nombre": "Bayern Múnich (Jupp Heynckes, 2012/13)",
+    "detalle": "Triplete con un 4-2-3-1 muy equilibrado y fuerte presión tras pérdida. Sin fuente en el informe.",
+    "verificado": false
+   },
+   {
+    "nombre": "Arsenal (Mikel Arteta)",
+    "detalle": "Coaches' Voice describe su evolución desde el 4-2-3-1 / 4-3-3 hacia un 2-3-5 con balón, con laterales que entran por dentro y bloque 4-4-2 sin balón.",
+    "verificado": true
+   },
+   {
+    "nombre": "Brighton (Roberto De Zerbi)",
+    "detalle": "Pivotes que bajan para atraer la presión y abren el espacio para el 9 y el mediapunta; que su dibujo base fuera 4-2-3-1 no consta en la fuente.",
+    "verificado": false
+   }
+  ],
+  "colombia": [
+   {
+    "nombre": "Millonarios (Alberto Gamero)",
+    "detalle": "ESPN describe un 4-2-3-1 flexible, salida desde el arquero, presión alta y recuperación en campo rival, mucho volumen por bandas y apuesta por juveniles.",
+    "verificado": true
+   },
+   {
+    "nombre": "Atlético Nacional (Reinaldo Rueda, Libertadores 2016)",
+    "detalle": "Se recuerda como un 4-2-3-1 con un 10 creativo; dibujo exacto no confirmado en las fuentes del informe.",
+    "verificado": false
+   },
+   {
+    "nombre": "Jaguares de Córdoba (ADN del club)",
+    "detalle": "Uno de los dos sistemas de línea de 4 del documento ADN Futbolístico Jaguares FC, junto al 1-4-3-3.",
+    "verificado": true
+   }
+  ],
+  "jaguares": "Es la alternativa de línea de 4 al 1-4-3-3 dentro del ADN. Encaja con 'tener / no tener / tener': el doble pivote deja siempre un 2+2 detrás del balón, lo que permite atacar amplio con laterales y extremos y presionar tras pérdida sin quedar partidos. En Z1 la salida 2+2 es fácil y al libre; en Z2A el doble pivote busca el opuesto; en Z2B el 10 se ubica a espaldas del medio rival y lateral-extremo hacen el desdoble en el rectángulo exterior; en Z3 el 10 y el extremo contrario completan las posiciones de remate junto al 9. Sin balón es una defensa zonal plegada en 1-4-4-1-1 que empieza con el 9 y el 10 orientando la presión. Úsalo cuando el rival tiene un medio de dos o cuando quieres más control y seguridad que en el 1-4-3-3.",
+  "jugada": {
+   "titulo": "Del 2+2 al opuesto: desdoble en el rectángulo de 2B y pase atrás",
+   "frames": [
+    {
+     "texto": "Ataque posicional contra un 1-4-3-3 que defiende en 1-4-1-4-1. Salida 2+2 (cuadrado): el DCI tiene el balón y el rival se pliega a nuestro lado izquierdo; el LD y el ED quedan lejos del balón.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 50,
+       "y": 5
+      },
+      {
+       "r": "DCI",
+       "x": 26,
+       "y": 18
+      },
+      {
+       "r": "DCD",
+       "x": 26,
+       "y": 48
+      },
+      {
+       "r": "5",
+       "x": 36,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 40,
+       "y": 40
+      },
+      {
+       "r": "LD",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "EI",
+       "x": 64,
+       "y": 16
+      },
+      {
+       "r": "10",
+       "x": 60,
+       "y": 32
+      },
+      {
+       "r": "ED",
+       "x": 66,
+       "y": 52
+      },
+      {
+       "r": "9",
+       "x": 71,
+       "y": 36
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 44,
+       "y": 26
+      },
+      {
+       "r": "RED",
+       "x": 48,
+       "y": 10
+      },
+      {
+       "r": "R8",
+       "x": 52,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 52,
+       "y": 38
+      },
+      {
+       "r": "REI",
+       "x": 50,
+       "y": 54
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 30
+      },
+      {
+       "r": "RLD",
+       "x": 68,
+       "y": 10
+      },
+      {
+       "r": "RDCD",
+       "x": 72,
+       "y": 24
+      },
+      {
+       "r": "RDCI",
+       "x": 72,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 68,
+       "y": 52
+      }
+     ],
+     "balon": [
+      26,
+      18
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 52.5,
+       "y": 54.16,
+       "w": 19.5,
+       "h": 13.84,
+       "c": "a",
+       "txt": "lado débil"
+      }
+     ]
+    },
+    {
+     "texto": "Z1-Z2A, fácil y al libre: el DCI juega al 5, que recibe perfilado. El R9 salta sobre él y su bloque sigue basculando a la izquierda.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 50,
+       "y": 5
+      },
+      {
+       "r": "DCI",
+       "x": 26,
+       "y": 18
+      },
+      {
+       "r": "DCD",
+       "x": 26,
+       "y": 48
+      },
+      {
+       "r": "5",
+       "x": 36,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 40,
+       "y": 40
+      },
+      {
+       "r": "LD",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "EI",
+       "x": 64,
+       "y": 16
+      },
+      {
+       "r": "10",
+       "x": 60,
+       "y": 32
+      },
+      {
+       "r": "ED",
+       "x": 66,
+       "y": 52
+      },
+      {
+       "r": "9",
+       "x": 71,
+       "y": 36
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 40,
+       "y": 27
+      },
+      {
+       "r": "RED",
+       "x": 48,
+       "y": 10
+      },
+      {
+       "r": "R8",
+       "x": 48,
+       "y": 24
+      },
+      {
+       "r": "R10",
+       "x": 51,
+       "y": 36
+      },
+      {
+       "r": "REI",
+       "x": 50,
+       "y": 54
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 30
+      },
+      {
+       "r": "RLD",
+       "x": 68,
+       "y": 10
+      },
+      {
+       "r": "RDCD",
+       "x": 72,
+       "y": 24
+      },
+      {
+       "r": "RDCI",
+       "x": 72,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 68,
+       "y": 52
+      }
+     ],
+     "balon": [
+      36,
+      28
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        26,
+        18
+       ],
+       "a": [
+        36,
+        28
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        44,
+        26
+       ],
+       "a": [
+        40,
+        27
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Buscar el opuesto y alejar el balón de la presión: el 5 descarga de primera al 6, escalonado (nunca en la misma línea). El LD sube y el ED se abre a recibir.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 50,
+       "y": 5
+      },
+      {
+       "r": "DCI",
+       "x": 26,
+       "y": 18
+      },
+      {
+       "r": "DCD",
+       "x": 26,
+       "y": 48
+      },
+      {
+       "r": "5",
+       "x": 36,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 40,
+       "y": 40
+      },
+      {
+       "r": "LD",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "EI",
+       "x": 64,
+       "y": 16
+      },
+      {
+       "r": "10",
+       "x": 60,
+       "y": 32
+      },
+      {
+       "r": "ED",
+       "x": 64,
+       "y": 58
+      },
+      {
+       "r": "9",
+       "x": 71,
+       "y": 36
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 40,
+       "y": 27
+      },
+      {
+       "r": "RED",
+       "x": 48,
+       "y": 10
+      },
+      {
+       "r": "R8",
+       "x": 48,
+       "y": 24
+      },
+      {
+       "r": "R10",
+       "x": 46,
+       "y": 40
+      },
+      {
+       "r": "REI",
+       "x": 50,
+       "y": 54
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 30
+      },
+      {
+       "r": "RLD",
+       "x": 68,
+       "y": 10
+      },
+      {
+       "r": "RDCD",
+       "x": 72,
+       "y": 24
+      },
+      {
+       "r": "RDCI",
+       "x": 72,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 68,
+       "y": 52
+      }
+     ],
+     "balon": [
+      40,
+      40
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        36,
+        28
+       ],
+       "a": [
+        40,
+        40
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        51,
+        36
+       ],
+       "a": [
+        46,
+        40
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        66,
+        52
+       ],
+       "a": [
+        64,
+        58
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Cambio de orientación al ED en el carril exterior derecho (Z2B). El RLI sale a presionarlo: se abre el rectángulo para el desdoble.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 50,
+       "y": 5
+      },
+      {
+       "r": "DCI",
+       "x": 26,
+       "y": 18
+      },
+      {
+       "r": "DCD",
+       "x": 26,
+       "y": 48
+      },
+      {
+       "r": "5",
+       "x": 36,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 40,
+       "y": 40
+      },
+      {
+       "r": "LD",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "EI",
+       "x": 64,
+       "y": 16
+      },
+      {
+       "r": "10",
+       "x": 60,
+       "y": 32
+      },
+      {
+       "r": "ED",
+       "x": 64,
+       "y": 58
+      },
+      {
+       "r": "9",
+       "x": 71,
+       "y": 36
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 40,
+       "y": 27
+      },
+      {
+       "r": "RED",
+       "x": 48,
+       "y": 10
+      },
+      {
+       "r": "R8",
+       "x": 48,
+       "y": 24
+      },
+      {
+       "r": "R10",
+       "x": 46,
+       "y": 40
+      },
+      {
+       "r": "REI",
+       "x": 54,
+       "y": 58
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 36
+      },
+      {
+       "r": "RLD",
+       "x": 68,
+       "y": 10
+      },
+      {
+       "r": "RDCD",
+       "x": 72,
+       "y": 24
+      },
+      {
+       "r": "RDCI",
+       "x": 74,
+       "y": 40
+      },
+      {
+       "r": "RLI",
+       "x": 67,
+       "y": 56
+      }
+     ],
+     "balon": [
+      64,
+      58
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        40,
+        40
+       ],
+       "a": [
+        64,
+        58
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        68,
+        52
+       ],
+       "a": [
+        67,
+        56
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 66,
+       "y": 54.16,
+       "w": 20,
+       "h": 13.84,
+       "c": "a",
+       "txt": "rectángulo 2B"
+      }
+     ]
+    },
+    {
+     "texto": "Desdoble: el LD pasa por fuera y recibe a la espalda del RLI. A la vez se ocupan las posiciones de remate: 9 al primer palo, EI al segundo palo, 10 a la zona del pase atrás. 5, DCI y DCD quedan de vigilancia.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 58,
+       "y": 8
+      },
+      {
+       "r": "DCI",
+       "x": 38,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 38,
+       "y": 46
+      },
+      {
+       "r": "5",
+       "x": 48,
+       "y": 32
+      },
+      {
+       "r": "6",
+       "x": 52,
+       "y": 44
+      },
+      {
+       "r": "LD",
+       "x": 82,
+       "y": 63
+      },
+      {
+       "r": "EI",
+       "x": 90,
+       "y": 24
+      },
+      {
+       "r": "10",
+       "x": 82,
+       "y": 36
+      },
+      {
+       "r": "ED",
+       "x": 64,
+       "y": 58
+      },
+      {
+       "r": "9",
+       "x": 92,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 50,
+       "y": 30
+      },
+      {
+       "r": "RED",
+       "x": 48,
+       "y": 10
+      },
+      {
+       "r": "R8",
+       "x": 58,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 60,
+       "y": 42
+      },
+      {
+       "r": "REI",
+       "x": 64,
+       "y": 60
+      },
+      {
+       "r": "R6",
+       "x": 80,
+       "y": 38
+      },
+      {
+       "r": "RLD",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "RDCD",
+       "x": 90,
+       "y": 30
+      },
+      {
+       "r": "RDCI",
+       "x": 90,
+       "y": 42
+      },
+      {
+       "r": "RLI",
+       "x": 74,
+       "y": 60
+      }
+     ],
+     "balon": [
+      82,
+      63
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        54,
+        63
+       ],
+       "a": [
+        82,
+        63
+       ]
+      },
+      {
+       "t": "pase",
+       "de": [
+        64,
+        58
+       ],
+       "a": [
+        82,
+        63
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        71,
+        36
+       ],
+       "a": [
+        92,
+        40
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        64,
+        16
+       ],
+       "a": [
+        90,
+        24
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        60,
+        32
+       ],
+       "a": [
+        82,
+        36
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "El LD conduce hacia el área y da el pase atrás al 10, que llega solo: los centrales rivales quedaron fijados por el 9 y el EI. Si nos roban, la vigilancia 2+2 presiona tras pérdida.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 58,
+       "y": 8
+      },
+      {
+       "r": "DCI",
+       "x": 38,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 38,
+       "y": 46
+      },
+      {
+       "r": "5",
+       "x": 48,
+       "y": 32
+      },
+      {
+       "r": "6",
+       "x": 52,
+       "y": 44
+      },
+      {
+       "r": "LD",
+       "x": 88,
+       "y": 60
+      },
+      {
+       "r": "EI",
+       "x": 97,
+       "y": 28
+      },
+      {
+       "r": "10",
+       "x": 90,
+       "y": 37
+      },
+      {
+       "r": "ED",
+       "x": 80,
+       "y": 52
+      },
+      {
+       "r": "9",
+       "x": 97,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 50,
+       "y": 30
+      },
+      {
+       "r": "RED",
+       "x": 48,
+       "y": 10
+      },
+      {
+       "r": "R8",
+       "x": 58,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 60,
+       "y": 42
+      },
+      {
+       "r": "REI",
+       "x": 64,
+       "y": 60
+      },
+      {
+       "r": "R6",
+       "x": 86,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 30
+      },
+      {
+       "r": "RDCI",
+       "x": 96,
+       "y": 41
+      },
+      {
+       "r": "RLI",
+       "x": 84,
+       "y": 58
+      }
+     ],
+     "balon": [
+      90,
+      37
+     ],
+     "flechas": [
+      {
+       "t": "conduccion",
+       "de": [
+        82,
+        63
+       ],
+       "a": [
+        88,
+        60
+       ]
+      },
+      {
+       "t": "pase",
+       "de": [
+        88,
+        60
+       ],
+       "a": [
+        90,
+        37
+       ]
+      },
+      {
+       "t": "pase",
+       "de": [
+        90,
+        37
+       ],
+       "a": [
+        105,
+        32
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        92,
+        40
+       ],
+       "a": [
+        97,
+        40
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        90,
+        24
+       ],
+       "a": [
+        97,
+        28
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 88.5,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "5 posiciones de remate"
+      }
+     ]
+    }
+   ]
+  },
+  "categorias": "Desde Sub-15 en fútbol 11, con roles simples: un pivote sale y el otro se queda, extremos abiertos y 10 entre líneas. En Sub-13 (fútbol 9) basta la idea de doble pivote + mediapunta [formato no verificado]. Sub-17: salida 3+1 contra dos puntas y desdobles en Z2B. Sub-20/Sub-23/Pro: rotaciones de pivotes, lateral por dentro (2-3-5) y plan por rival.",
+  "evaluacion": [
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "El rival presiona en 1-4-4-2: el R9b sale en curva sobre nuestro DCD tapando al LD, y sus MC siguen a nuestros pivotes. ¿Cuál es el mejor pase del DCD?",
+    "frame": {
+     "texto": "Salida contra presión 1-4-4-2. Los pivotes se separaron y arrastraron a sus MC.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 20,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 20,
+       "y": 46
+      },
+      {
+       "r": "5",
+       "x": 34,
+       "y": 24
+      },
+      {
+       "r": "6",
+       "x": 36,
+       "y": 48
+      },
+      {
+       "r": "LI",
+       "x": 34,
+       "y": 6
+      },
+      {
+       "r": "LD",
+       "x": 38,
+       "y": 62
+      },
+      {
+       "r": "EI",
+       "x": 60,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 50,
+       "y": 34
+      },
+      {
+       "r": "ED",
+       "x": 60,
+       "y": 60
+      },
+      {
+       "r": "9",
+       "x": 64,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 26,
+       "y": 26
+      },
+      {
+       "r": "R9b",
+       "x": 25,
+       "y": 50
+      },
+      {
+       "r": "R5",
+       "x": 38,
+       "y": 26
+      },
+      {
+       "r": "R6",
+       "x": 39,
+       "y": 47
+      },
+      {
+       "r": "RMD",
+       "x": 36,
+       "y": 10
+      },
+      {
+       "r": "RMI",
+       "x": 40,
+       "y": 58
+      },
+      {
+       "r": "RDCD",
+       "x": 62,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 62,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 62,
+       "y": 8
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 60
+      }
+     ],
+     "balon": [
+      20,
+      46
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        30,
+        54
+       ],
+       "a": [
+        25,
+        50
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 44,
+       "y": 26,
+       "w": 14,
+       "h": 16,
+       "c": "a",
+       "txt": "entre líneas"
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "Pase vertical al 10 entre líneas",
+      "marca": [
+       50,
+       34
+      ]
+     },
+     {
+      "texto": "Al 6, que tiene al R6 encima",
+      "marca": [
+       36,
+       48
+      ]
+     },
+     {
+      "texto": "Al LD pegado a la banda",
+      "marca": [
+       38,
+       62
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "Los pivotes abrieron la línea de pase al arrastrar a sus MC: el 10 recibe a espaldas del medio y gira. El 6 está marcado; el pase al LD lo tapa la curva del R9b y nos encierra contra la banda."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 2,
+    "enunciado": "¿Por qué el doble pivote facilita la presión tras pérdida que pide el modelo Jaguares?",
+    "opciones": [
+     "Porque deja una vigilancia 2+2 detrás del balón mientras laterales, extremos y 10 atacan, y así el equipo queda corto al perder",
+     "Porque los dos pivotes llegan al área a rematar y recuperan arriba",
+     "Porque los laterales ya no necesitan subir"
+    ],
+    "correcta": 0,
+    "explicacion": "Con dos centrales y dos pivotes detrás del balón el equipo está junto y equilibrado: los cercanos presionan y los de atrás cortan el pase de salida. Si suben los dos pivotes no queda vigilancia; si los laterales no suben, se pierde la amplitud."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 4,
+    "enunciado": "Diagnóstico: nos roban en Z2B y la contra rival entra por el centro. Al perder, el 5 y el 6 estaban en la misma línea, a 4 m uno del otro, y el 10 había bajado a su altura. ¿Dónde está el error principal?",
+    "opciones": [
+     "Ubicación (decisión): tres jugadores en la misma línea y sin escalonar; un pivote debía quedar detrás del balón y el 10 por delante",
+     "Ejecución: el pase que perdimos fue flojo",
+     "Percepción: el POR no avisó a tiempo"
+    ],
+    "correcta": 0,
+    "explicacion": "El problema se crea antes de perder: un medio plano no da triángulos ni cobertura y un solo pase lo supera. El pase flojo explica la pérdida, no la contra; el aviso del POR no corrige una mala estructura."
+   }
+  ],
+  "recursos": [
+   {
+    "titulo": "Roberto De Zerbi: variables tácticas (Coaches' Voice en español)",
+    "url": "https://es.coachesvoice.com/cv/roberto-de-zerbi-variables-tacticas/"
+   },
+   {
+    "titulo": "Mikel Arteta: Coach Watch (Coaches' Voice)",
+    "url": "https://learning.coachesvoice.com/cv/mikel-arteta-arsenal-pep-guardiola/"
+   },
+   {
+    "titulo": "El aporte de Alberto Gamero a Millonarios (ESPN)",
+    "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/11799925/el-aporte-de-alberto-gamero-a-millonarios-proceso-tres-anos"
+   },
+   {
+    "titulo": "Cesc Fàbregas: cómo construir el ataque (Coaches' Voice en español)",
+    "url": "https://es.coachesvoice.com/cv/cesc-fabregas-clase-magistral-entrenador/"
+   },
+   {
+    "titulo": "The 4-1-4-1 formation, se transforma en 4-2-3-1 (Coaches' Voice / Premier League)",
+    "url": "https://www.premierleague.com/en/news/4243851"
+   },
+   {
+    "titulo": "Counter-pressing and the gegenpress (Coaches' Voice / Premier League)",
+    "url": "https://www.premierleague.com/en/news/4244321"
+   }
+  ]
+ },
+ {
+  "id": "532",
+  "nombre": "1-5-3-2",
+  "resumen": "Tres centrales, dos carrileros, tres medios (6, 8 y 10) y dos puntas. Es uno de los dos sistemas de línea de 3 del ADN Jaguares: muy sólido por dentro y con dos delanteros para la transición. Con balón NO es un bloque bajo: los carrileros se adelantan y queda un 3-5-2 / 3-1-4-2 amplio.",
+  "posiciones": {
+   "nominal": [
+    {
+     "r": "POR",
+     "x": 3,
+     "y": 34
+    },
+    {
+     "r": "DCI",
+     "x": 22,
+     "y": 20
+    },
+    {
+     "r": "DC",
+     "x": 20,
+     "y": 34
+    },
+    {
+     "r": "DCD",
+     "x": 22,
+     "y": 48
+    },
+    {
+     "r": "CAI",
+     "x": 30,
+     "y": 5
+    },
+    {
+     "r": "CAD",
+     "x": 30,
+     "y": 63
+    },
+    {
+     "r": "6",
+     "x": 36,
+     "y": 34
+    },
+    {
+     "r": "10",
+     "x": 46,
+     "y": 23
+    },
+    {
+     "r": "8",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "r": "9",
+     "x": 60,
+     "y": 29
+    },
+    {
+     "r": "9b",
+     "x": 60,
+     "y": 39
+    }
+   ],
+   "ataque": [
+    {
+     "r": "POR",
+     "x": 6,
+     "y": 34
+    },
+    {
+     "r": "DCI",
+     "x": 26,
+     "y": 15
+    },
+    {
+     "r": "DC",
+     "x": 22,
+     "y": 34
+    },
+    {
+     "r": "DCD",
+     "x": 26,
+     "y": 53
+    },
+    {
+     "r": "CAI",
+     "x": 64,
+     "y": 5
+    },
+    {
+     "r": "CAD",
+     "x": 64,
+     "y": 63
+    },
+    {
+     "r": "6",
+     "x": 38,
+     "y": 34
+    },
+    {
+     "r": "10",
+     "x": 54,
+     "y": 24
+    },
+    {
+     "r": "8",
+     "x": 54,
+     "y": 44
+    },
+    {
+     "r": "9",
+     "x": 76,
+     "y": 30
+    },
+    {
+     "r": "9b",
+     "x": 68,
+     "y": 40
+    }
+   ],
+   "defensa": [
+    {
+     "r": "POR",
+     "x": 4,
+     "y": 34
+    },
+    {
+     "r": "DCI",
+     "x": 20,
+     "y": 21
+    },
+    {
+     "r": "DC",
+     "x": 19,
+     "y": 34
+    },
+    {
+     "r": "DCD",
+     "x": 20,
+     "y": 47
+    },
+    {
+     "r": "CAI",
+     "x": 21,
+     "y": 7
+    },
+    {
+     "r": "CAD",
+     "x": 21,
+     "y": 61
+    },
+    {
+     "r": "6",
+     "x": 31,
+     "y": 34
+    },
+    {
+     "r": "10",
+     "x": 32,
+     "y": 22
+    },
+    {
+     "r": "8",
+     "x": 32,
+     "y": 46
+    },
+    {
+     "r": "9",
+     "x": 46,
+     "y": 29
+    },
+    {
+     "r": "9b",
+     "x": 46,
+     "y": 39
+    }
+   ]
+  },
+  "ataqueTexto": "Con balón se transforma en 3-1-4-2: los tres centrales salen (los exteriores abiertos y dispuestos a conducir), el 6 se queda de eje, los carrileros suben a dar toda la amplitud y los interiores (8 y 10) se ubican en los half-spaces. De las dos puntas, una baja al apoyo y la otra ataca la espalda. Si el rival presiona con dos, sobra un central que conduce para atraer y fijar.",
+  "defensaTexto": "Sin balón, bloque medio en 1-5-3-2 plegado al lado del balón (unos 27 m de la defensa a las puntas): las puntas tapan el pase al pivote rival y orientan a una banda; el interior del lado salta al lateral rival si recibe alto y el carrilero salta si recibe cerca de nuestra área, con el central exterior cubriendo. La línea de cinco bascula entera; el carrilero contrario cierra por dentro.",
+  "transicionDefensiva": "Vigilancia 3+1 (tres centrales + 6) mientras los carrileros atacan. Nunca suben los dos carrileros a la vez si el rival deja dos jugadores abiertos. Tras pérdida, los interiores y las puntas contrapresionan por dentro para obligar a jugar largo; el central exterior del lado frena por fuera y el 6 cierra el pasillo central. Si no se roba, repliegue rápido a la línea de cinco.",
+  "fortalezas": [
+   "Superioridad atrás contra una o dos puntas: salida limpia con un central sobrante.",
+   "Medio de tres compacto: difícil de atravesar por dentro.",
+   "Dos puntas para el contraataque y para ocupar el área.",
+   "Amplitud fija con los carrileros sin descuidar el centro."
+  ],
+  "debilidades": [
+   "Carrileros muy exigidos: si no llegan, el equipo ataca estrecho o defiende con cinco y queda pasivo.",
+   "Los costados del medio de tres: un cambio de orientación rápido sorprende antes de que bascule.",
+   "Riesgo de bloque bajo especulador si los carrileros se hunden (contrario al ADN).",
+   "Espalda de los carrileros vulnerable en transición."
+  ],
+  "cruces": {
+   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: 3 contra 2 en cada salida y 1 contra 1 en el medio y en las bandas. Atacar: el central sobrante conduce para romper la primera línea y obligar a un interior rival a salir. Defender: las puntas tapan a su 6 y los interiores saltan cuando el balón va al central exterior.",
+   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: dos puntas contra sus dos centrales (2 contra 2) con el 6 rival entre ellas; los interiores atacan los half-spaces y los carrileros fijan a sus laterales. Defender: su 9 contra tres centrales (sobra uno), pero sus extremos van a la espalda de los carrileros y sus laterales quedan libres: el interior del lado salta al lateral y el carrilero se queda con el extremo.",
+   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Cruce favorable: tres centrales contra dos puntas (sobra uno) y tres medios contra dos (superioridad por dentro). Defender: atención a sus volantes y laterales contra nuestros carrileros (2 contra 1 en banda): el interior del lado bascula a ayudar.",
+   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: tres centrales contra una punta, así que un central exterior conduce hasta el medio. Su línea de cinco medios tapa a los interiores: las puntas deben bajar a recibir o los carrileros fijar muy alto. Defender: sus volantes llegan a la espalda de los carrileros; los centrales exteriores salen a la banda con cobertura del 6.",
+   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: sus tres delanteros contra nuestros tres centrales (3 contra 3): el 6 se queda cerca o un carrilero no sube. Atacar: nuestro medio de tres contra su doble pivote (superioridad); carrilero contra carrilero en las bandas y dos puntas contra tres centrales.",
+   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: nuestras dos puntas contra sus tres centrales (inferioridad), así que los interiores llegan desde segunda línea; carrileros 1 contra 1. Defender: sus dos puntas contra tres centrales (sobra uno) y el 6 controla a su 10; los interiores saltan sobre su doble pivote.",
+   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: dos puntas contra sus dos centrales con su 6 vigilando; una punta baja para arrastrarlo y el interior ocupa ese espacio. Defender: su punta contra tres centrales (sobra uno, que puede subir al medio); sus cinco medios contra nuestros tres más los carrileros, que deben llegar a la línea del balón.",
+   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: dos puntas contra sus dos centrales (2 contra 2) y nuestro medio de tres contra su doble pivote + 10. Su doble amplitud por banda (lateral + extremo) castiga al carrilero: cambiar rápido de orientación para que no se cierren. Defender: su 9 contra tres centrales (sobra uno); el 6 toma a su 10 y los interiores saltan a sus pivotes; el carrilero se queda con el extremo y el central exterior ayuda."
+  },
+  "referentes": [
+   {
+    "nombre": "Juventus e Inter (Antonio Conte)",
+    "detalle": "Referente del 3-5-2 según la ficha de Coaches' Voice / Premier League, con variantes ofensiva y defensiva del sistema.",
+    "verificado": true
+   },
+   {
+    "nombre": "Inter (Simone Inzaghi)",
+    "detalle": "Citado en la misma ficha como usuario del 3-5-2, con centrales exteriores que se suman al ataque.",
+    "verificado": true
+   },
+   {
+    "nombre": "Bayer Leverkusen (Xabi Alonso)",
+    "detalle": "Línea de tres (3-4-2-1) con carrileros que vuelven rápido a la mitad de la cancha tras perder; dibujo distinto, misma lógica de línea de tres.",
+    "verificado": true
+   }
+  ],
+  "colombia": [
+   {
+    "nombre": "América de Cali (Juan Carlos Osorio, 2021)",
+    "detalle": "Usó un 5-3-2 con tres centrales contra Athletico dentro de su política de rotar sistemas.",
+    "verificado": false
+   },
+   {
+    "nombre": "Atlético Bucaramanga (Pablo Peirano, julio de 2026)",
+    "detalle": "Línea de cinco puntual contra Millonarios por lesiones; él mismo dijo estar más cómodo con cuatro.",
+    "verificado": false
+   },
+   {
+    "nombre": "Jaguares de Córdoba (ADN del club)",
+    "detalle": "Uno de los dos sistemas de línea de 3 del documento ADN Futbolístico Jaguares FC, junto al 1-3-4-1-2.",
+    "verificado": true
+   }
+  ],
+  "jaguares": "Es el sistema de línea de 3 más sólido del ADN y su riesgo es convertirse en un equipo especulador, lo que el modelo prohíbe. Para que sea Jaguares: con balón, carrileros altos y abiertos (amplios atacando), central sobrante que conduce para atraer y fijar, interiores en los half-spaces para el juego interior y dos puntas para la profundidad y las posiciones de remate. Sin balón, defensa zonal plegada al lado del balón con la línea de cinco basculando entera, presión que empieza con las dos puntas y trampa en banda (Z2B: identificar al receptor y saltar). Tras robar, 'tener': primer pase hacia delante y ruptura de una punta. Úsalo contra rivales con dos puntas o con laterales muy ofensivos, y alterna con el 1-3-4-1-2 cuando necesites un 10 por dentro.",
+  "jugada": {
+   "titulo": "Defensa plegada, trampa en banda y contraataque con las dos puntas",
+   "frames": [
+    {
+     "texto": "Bloque medio 1-5-3-2 contra un 1-4-3-3 rival. El RDCD tiene el balón; nuestro bloque ya está plegado hacia nuestra izquierda y las dos puntas tapan el pase interior al R6.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 30
+      },
+      {
+       "r": "CAI",
+       "x": 26,
+       "y": 8
+      },
+      {
+       "r": "DCI",
+       "x": 22,
+       "y": 19
+      },
+      {
+       "r": "DC",
+       "x": 21,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 22,
+       "y": 41
+      },
+      {
+       "r": "CAD",
+       "x": 26,
+       "y": 54
+      },
+      {
+       "r": "10",
+       "x": 36,
+       "y": 16
+      },
+      {
+       "r": "6",
+       "x": 34,
+       "y": 28
+      },
+      {
+       "r": "8",
+       "x": 36,
+       "y": 40
+      },
+      {
+       "r": "9",
+       "x": 48,
+       "y": 22
+      },
+      {
+       "r": "9b",
+       "x": 50,
+       "y": 33
+      }
+     ],
+     "rv": [
+      {
+       "r": "RDCD",
+       "x": 64,
+       "y": 22
+      },
+      {
+       "r": "RDCI",
+       "x": 66,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 54,
+       "y": 8
+      },
+      {
+       "r": "RLI",
+       "x": 56,
+       "y": 60
+      },
+      {
+       "r": "R6",
+       "x": 56,
+       "y": 32
+      },
+      {
+       "r": "R8",
+       "x": 42,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 44
+      },
+      {
+       "r": "RED",
+       "x": 30,
+       "y": 6
+      },
+      {
+       "r": "REI",
+       "x": 32,
+       "y": 60
+      },
+      {
+       "r": "R9",
+       "x": 26,
+       "y": 32
+      }
+     ],
+     "balon": [
+      64,
+      22
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 20,
+       "y": 0,
+       "w": 36,
+       "h": 34,
+       "c": "c",
+       "txt": "lado del balón"
+      }
+     ]
+    },
+    {
+     "texto": "Disparador: pase al lateral (RLD), que recibe alto. Salta el 10 con carrera curva, cerrando el pase interior; el 9 hace sombra al pase atrás y el 6 toma al R8.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 30
+      },
+      {
+       "r": "CAI",
+       "x": 26,
+       "y": 8
+      },
+      {
+       "r": "DCI",
+       "x": 22,
+       "y": 19
+      },
+      {
+       "r": "DC",
+       "x": 21,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 22,
+       "y": 41
+      },
+      {
+       "r": "CAD",
+       "x": 26,
+       "y": 54
+      },
+      {
+       "r": "10",
+       "x": 48,
+       "y": 11
+      },
+      {
+       "r": "6",
+       "x": 38,
+       "y": 22
+      },
+      {
+       "r": "8",
+       "x": 36,
+       "y": 34
+      },
+      {
+       "r": "9",
+       "x": 56,
+       "y": 18
+      },
+      {
+       "r": "9b",
+       "x": 52,
+       "y": 30
+      }
+     ],
+     "rv": [
+      {
+       "r": "RDCD",
+       "x": 64,
+       "y": 22
+      },
+      {
+       "r": "RDCI",
+       "x": 66,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 54,
+       "y": 8
+      },
+      {
+       "r": "RLI",
+       "x": 56,
+       "y": 60
+      },
+      {
+       "r": "R6",
+       "x": 56,
+       "y": 32
+      },
+      {
+       "r": "R8",
+       "x": 42,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 44
+      },
+      {
+       "r": "RED",
+       "x": 30,
+       "y": 6
+      },
+      {
+       "r": "REI",
+       "x": 32,
+       "y": 60
+      },
+      {
+       "r": "R9",
+       "x": 26,
+       "y": 32
+      }
+     ],
+     "balon": [
+      54,
+      8
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        64,
+        22
+       ],
+       "a": [
+        54,
+        8
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        36,
+        16
+       ],
+       "a": [
+        48,
+        11
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        48,
+        22
+       ],
+       "a": [
+        56,
+        18
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        34,
+        28
+       ],
+       "a": [
+        38,
+        22
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Sin pase interior ni atrás, el RLD juega largo por la banda a su extremo. El CAI, cerca y orientado, anticipa; el DCI cubre su espalda.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 30
+      },
+      {
+       "r": "CAI",
+       "x": 32,
+       "y": 7
+      },
+      {
+       "r": "DCI",
+       "x": 24,
+       "y": 14
+      },
+      {
+       "r": "DC",
+       "x": 21,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 22,
+       "y": 41
+      },
+      {
+       "r": "CAD",
+       "x": 26,
+       "y": 54
+      },
+      {
+       "r": "10",
+       "x": 48,
+       "y": 11
+      },
+      {
+       "r": "6",
+       "x": 38,
+       "y": 22
+      },
+      {
+       "r": "8",
+       "x": 36,
+       "y": 34
+      },
+      {
+       "r": "9",
+       "x": 56,
+       "y": 18
+      },
+      {
+       "r": "9b",
+       "x": 52,
+       "y": 30
+      }
+     ],
+     "rv": [
+      {
+       "r": "RDCD",
+       "x": 64,
+       "y": 22
+      },
+      {
+       "r": "RDCI",
+       "x": 66,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 54,
+       "y": 8
+      },
+      {
+       "r": "RLI",
+       "x": 56,
+       "y": 60
+      },
+      {
+       "r": "R6",
+       "x": 56,
+       "y": 32
+      },
+      {
+       "r": "R8",
+       "x": 42,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 44
+      },
+      {
+       "r": "RED",
+       "x": 31,
+       "y": 9
+      },
+      {
+       "r": "REI",
+       "x": 32,
+       "y": 60
+      },
+      {
+       "r": "R9",
+       "x": 26,
+       "y": 32
+      }
+     ],
+     "balon": [
+      32,
+      7
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        54,
+        8
+       ],
+       "a": [
+        32,
+        7
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        26,
+        8
+       ],
+       "a": [
+        32,
+        7
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        22,
+        19
+       ],
+       "a": [
+        24,
+        14
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 24,
+       "y": 0,
+       "w": 16,
+       "h": 14,
+       "c": "b",
+       "txt": "trampa en banda"
+      }
+     ]
+    },
+    {
+     "texto": "Tener: robo y primer pase hacia delante. El CAI juega al 6, que de cara busca al 9b; el 9b baja al apoyo y el 9 rompe a la espalda del RLD, que quedó alto.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 30
+      },
+      {
+       "r": "CAI",
+       "x": 32,
+       "y": 7
+      },
+      {
+       "r": "DCI",
+       "x": 24,
+       "y": 14
+      },
+      {
+       "r": "DC",
+       "x": 21,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 22,
+       "y": 41
+      },
+      {
+       "r": "CAD",
+       "x": 26,
+       "y": 54
+      },
+      {
+       "r": "10",
+       "x": 52,
+       "y": 10
+      },
+      {
+       "r": "6",
+       "x": 40,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 36,
+       "y": 34
+      },
+      {
+       "r": "9",
+       "x": 62,
+       "y": 16
+      },
+      {
+       "r": "9b",
+       "x": 54,
+       "y": 26
+      }
+     ],
+     "rv": [
+      {
+       "r": "RDCD",
+       "x": 66,
+       "y": 22
+      },
+      {
+       "r": "RDCI",
+       "x": 66,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 50,
+       "y": 9
+      },
+      {
+       "r": "RLI",
+       "x": 56,
+       "y": 60
+      },
+      {
+       "r": "R6",
+       "x": 54,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 42,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 44
+      },
+      {
+       "r": "RED",
+       "x": 31,
+       "y": 9
+      },
+      {
+       "r": "REI",
+       "x": 32,
+       "y": 60
+      },
+      {
+       "r": "R9",
+       "x": 26,
+       "y": 32
+      }
+     ],
+     "balon": [
+      40,
+      24
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        32,
+        7
+       ],
+       "a": [
+        40,
+        24
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        52,
+        30
+       ],
+       "a": [
+        54,
+        26
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        56,
+        18
+       ],
+       "a": [
+        62,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Pared vertical: el 6 al 9b y el 9b, de primera, al espacio del 9. El 8 y el CAD llegan por el otro lado para dar la segunda opción en Z3.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 30
+      },
+      {
+       "r": "CAI",
+       "x": 32,
+       "y": 7
+      },
+      {
+       "r": "DCI",
+       "x": 24,
+       "y": 14
+      },
+      {
+       "r": "DC",
+       "x": 21,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 22,
+       "y": 41
+      },
+      {
+       "r": "CAD",
+       "x": 48,
+       "y": 58
+      },
+      {
+       "r": "10",
+       "x": 52,
+       "y": 10
+      },
+      {
+       "r": "6",
+       "x": 40,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 56,
+       "y": 42
+      },
+      {
+       "r": "9",
+       "x": 76,
+       "y": 16
+      },
+      {
+       "r": "9b",
+       "x": 66,
+       "y": 30
+      }
+     ],
+     "rv": [
+      {
+       "r": "RDCD",
+       "x": 72,
+       "y": 22
+      },
+      {
+       "r": "RDCI",
+       "x": 74,
+       "y": 36
+      },
+      {
+       "r": "RLD",
+       "x": 50,
+       "y": 9
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 56
+      },
+      {
+       "r": "R6",
+       "x": 58,
+       "y": 32
+      },
+      {
+       "r": "R8",
+       "x": 42,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 44
+      },
+      {
+       "r": "RED",
+       "x": 31,
+       "y": 9
+      },
+      {
+       "r": "REI",
+       "x": 32,
+       "y": 60
+      },
+      {
+       "r": "R9",
+       "x": 26,
+       "y": 32
+      }
+     ],
+     "balon": [
+      76,
+      16
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        40,
+        24
+       ],
+       "a": [
+        54,
+        26
+       ]
+      },
+      {
+       "t": "pase",
+       "de": [
+        54,
+        26
+       ],
+       "a": [
+        76,
+        16
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        62,
+        16
+       ],
+       "a": [
+        76,
+        16
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        54,
+        26
+       ],
+       "a": [
+        66,
+        30
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        36,
+        34
+       ],
+       "a": [
+        56,
+        42
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        26,
+        54
+       ],
+       "a": [
+        48,
+        58
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "categorias": "Ajuste puntual desde Sub-15 (por ejemplo, para defender un resultado sin hundirse); núcleo desde Sub-17, porque exige carrileros con gran capacidad aeróbica y centrales que salgan jugando y conduzcan. Sub-20/Sub-23/Pro: alternancia 1-5-3-2 / 1-3-4-1-2 o paso a línea de 4 dentro del mismo partido.",
+  "evaluacion": [
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "Bloque medio 1-5-3-2. El RDCD juega a su lateral (RLD), que recibe alto, en nuestro lado izquierdo, con su extremo (RED) cerca de nuestro CAI. ¿Quién salta a presionar?",
+    "frame": {
+     "texto": "Disparador: pase al lateral rival, que recibe lejos de nuestra área.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 30
+      },
+      {
+       "r": "CAI",
+       "x": 26,
+       "y": 8
+      },
+      {
+       "r": "DCI",
+       "x": 22,
+       "y": 19
+      },
+      {
+       "r": "DC",
+       "x": 21,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 22,
+       "y": 41
+      },
+      {
+       "r": "CAD",
+       "x": 26,
+       "y": 54
+      },
+      {
+       "r": "10",
+       "x": 36,
+       "y": 16
+      },
+      {
+       "r": "6",
+       "x": 34,
+       "y": 28
+      },
+      {
+       "r": "8",
+       "x": 36,
+       "y": 40
+      },
+      {
+       "r": "9",
+       "x": 48,
+       "y": 22
+      },
+      {
+       "r": "9b",
+       "x": 50,
+       "y": 33
+      }
+     ],
+     "rv": [
+      {
+       "r": "RDCD",
+       "x": 64,
+       "y": 22
+      },
+      {
+       "r": "RLD",
+       "x": 54,
+       "y": 8
+      },
+      {
+       "r": "R6",
+       "x": 56,
+       "y": 32
+      },
+      {
+       "r": "R8",
+       "x": 42,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 44
+      },
+      {
+       "r": "RED",
+       "x": 30,
+       "y": 6
+      },
+      {
+       "r": "R9",
+       "x": 26,
+       "y": 32
+      }
+     ],
+     "balon": [
+      54,
+      8
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        64,
+        22
+       ],
+       "a": [
+        54,
+        8
+       ]
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "El 10 salta con carrera curva y el 6 toma al R8",
+      "marca": [
+       36,
+       16
+      ]
+     },
+     {
+      "texto": "El CAI sale de la línea de cinco hasta el lateral",
+      "marca": [
+       26,
+       8
+      ]
+     },
+     {
+      "texto": "El 6 abandona el centro para ir a la banda",
+      "marca": [
+       34,
+       28
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "El lateral recibe alto: el interior del lado es el más cercano y cierra el pase interior con su curva. Si sale el CAI desde tan lejos, deja al RED solo a su espalda; si sale el 6, el pasillo central queda vacío. El carrilero salta solo si el lateral recibe cerca de nuestra área."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 2,
+    "enunciado": "Con balón, ¿cómo cumple el 1-5-3-2 la idea Jaguares de ser 'amplios atacando'?",
+    "opciones": [
+     "Los carrileros suben y dan toda la amplitud, los centrales exteriores se abren y los interiores ocupan los half-spaces (3-1-4-2)",
+     "Los centrales exteriores se pegan a la banda y los carrileros se quedan en la línea de cinco",
+     "Las dos puntas se abren a las bandas para que los carrileros no tengan que subir"
+    ],
+    "correcta": 0,
+    "explicacion": "La amplitud en línea de 3 la dan los carrileros. Si se quedan atrás, el equipo ataca con cinco defensores y se vuelve especulador; si las puntas se abren, el área se queda vacía."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 4,
+    "enunciado": "Diagnóstico: contra un 1-4-3-3, perdemos en campo rival y su extremo recibe solo a la espalda del CAD. Al perder, el CAI y el CAD estaban altos a la vez y el 6 estaba junto a los interiores. ¿Dónde está el error principal?",
+    "opciones": [
+     "Decisión: nunca suben los dos carrileros a la vez si el rival deja dos jugadores abiertos, y el 6 debía quedar de vigilancia (3+1)",
+     "Ejecución: el DCD no llegó a tiempo al cruce",
+     "Percepción: el 9 no vio la pérdida"
+    ],
+    "correcta": 0,
+    "explicacion": "La contra se gana o se pierde antes de perder el balón: sin vigilancia 3+1 y con los dos carrileros arriba, el central exterior queda en 1 contra 2. El cruce tardío es consecuencia, no causa."
+   }
+  ],
+  "recursos": [
+   {
+    "titulo": "The 3-5-2: football tactics explained (Coaches' Voice / Premier League)",
+    "url": "https://www.premierleague.com/en/news/4244123"
+   },
+   {
+    "titulo": "The 3-4-3: football tactics explained (Coaches' Voice / Premier League)",
+    "url": "https://www.premierleague.com/en/news/4244194"
+   },
+   {
+    "titulo": "Xabi Alonso: tácticas del Bayer Leverkusen (Bundesliga.com)",
+    "url": "https://www.bundesliga.com/en/bundesliga/news/xabi-alonso-bayer-leverkusen-tactics-25350"
+   },
+   {
+    "titulo": "Tactics Explained: Marcelo Bielsa (Tifo Football)",
+    "url": "https://www.youtube.com/watch?v=wDRVk4qvDX0"
+   },
+   {
+    "titulo": "Gasperini (Atalanta): Coach Watch (Coaches' Voice)",
+    "url": "https://learning.coachesvoice.com/gian-piero-gasperini-atalanta-serie-a-inter-milan/"
+   },
+   {
+    "titulo": "Arturo Reyes y los secretos de su Junior campeón (ESPN)",
+    "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/12991822/reyes-detallo-los-secretos-de-su-junior-campeon"
+   }
+  ]
+ }
+]

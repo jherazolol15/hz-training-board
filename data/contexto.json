@@ -1,0 +1,675 @@
+{
+ "secciones": [
+  {
+   "id": "estructura",
+   "titulo": "Estructura del fútbol colombiano y ruta del jugador de Córdoba",
+   "intro": "Quién organiza qué y cómo llega un jugador de Montería desde la liga departamental hasta el profesionalismo.",
+   "puntos": [
+    {
+     "titulo": "FCF, Dimayor y Difútbol",
+     "texto": "La FCF gobierna el sistema. La Dimayor organiza el fútbol profesional (Primera A con 20 clubes y Primera B con 16). Difútbol organiza el fútbol aficionado, los nacionales de selecciones departamentales en categorías menores y, desde 2021, la Primera C. La Liga de Fútbol de Córdoba está afiliada a Difútbol.",
+     "fuente": {
+      "titulo": "Colombian football league system (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colombian_football_league_system"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Compite el departamento, no el club",
+     "texto": "En los nacionales Difútbol Sub-13, Sub-15 y Sub-17 juegan selecciones departamentales. Lo que el club controla es que sus jugadores destaquen en la Liga de Córdoba y lleguen a la Selección Córdoba.",
+     "fuente": {
+      "titulo": "El Heraldo – Córdoba debutó con victoria en el Sub-13",
+      "url": "https://www.elheraldo.co/deportes/2025/02/06/cordoba-debuto-con-victoria-en-el-campeonato-de-futbol-masculino-sub-13"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Regla de edad (confirmada por Juan)",
+     "texto": "En una categoría Sub-N juegan los nacidos desde el 1 de enero del año (temporada − N). En 2026: Sub-13 desde 2013, Sub-15 desde 2011, Sub-17 desde 2009, Supercopa Juvenil (Sub-20) desde 2006. Algunas categorías 'B' (Sub-17B, Sub-20B) exigen cupos de jugadores de ciertos años; en la plataforma es un parámetro editable por temporada.",
+     "fuente": {
+      "titulo": "Dato confirmado por el usuario; contrastar con la resolución anual de Difútbol / Liga de Córdoba",
+      "url": "https://www.elheraldo.co/region/2025/02/10/tres-equipos-del-caribe-estan-en-las-semifinales-del-campeonato-nacional-sub-13/"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Veedurías de la FCF",
+     "texto": "La FCF recorre el país buscando talento para sus selecciones Sub-15, Sub-17 y Sub-19 (ciclo 2027). La parada más cercana a Montería ha sido Barranquilla. Conviene tener un perfil exportable de cada jugador (tests, minutos, posición, video).",
+     "fuente": {
+      "titulo": "Minuto30 – Plan nacional de veedurías",
+      "url": "https://www.minuto30.com/amp/la-fcf-inicia-plan-nacional-de-veedurias-bogota-fue-la-primera-parada-del-talento-sub-19/1697208/"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Supercopa Juvenil (Sub-20)",
+     "texto": "Torneo de canteras de clubes profesionales; en 2026 aparece como 'Supercopa Juvenil Dimayor'. Campeones recientes: Fortaleza (2024) e Independiente Medellín (2025). Si un club aficionado puede entrar en 2026 está por confirmar (el dato es del formato de 2019).",
+     "fuente": {
+      "titulo": "Win Sports – Medellín campeón de la Supercopa Juvenil 2025",
+      "url": "https://www.winsports.co/futbol-colombiano/noticias/medellin-se-corono-campeon-de-supercopa-juvenil-2025-ante-junior-394747"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Sub-23 Dimayor (desde 2027)",
+     "texto": "Torneo para los 36 clubes profesionales en 4 regiones, con hasta 5 jugadores del plantel profesional sin minutos. Jaguares de Córdoba, como club profesional, estaría entre ellos. Para un club aficionado la vía equivalente es la Primera C.",
+     "fuente": {
+      "titulo": "Valora Analitik – Torneo Sub-23",
+      "url": "https://www.valoraanalitik.com/?p=565447"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Ruta de un jugador de Córdoba",
+     "texto": "1) Liga de Córdoba con su club → 2) Selección Córdoba en el nacional Difútbol → 3) visibilidad ante veedurías y clubes → 4) Sub-20 de la Supercopa Juvenil → 5) Sub-23 Dimayor o Primera C → 6) Primera A o B.",
+     "fuente": {
+      "titulo": "Síntesis del investigación HZ a partir de fuentes de prensa",
+      "url": "https://en.wikipedia.org/wiki/Colombian_football_league_system"
+     },
+     "verificado": false
+    }
+   ]
+  },
+  {
+   "id": "seleccion",
+   "titulo": "Selección Colombia: Lorenzo, Mundial 2026 y selecciones juveniles",
+   "intro": "Referentes cercanos para los jugadores: qué propone la Selección y qué problemas se repiten en todas sus categorías.",
+   "puntos": [
+    {
+     "titulo": "Sistema: 4-3-3 con variantes",
+     "texto": "Lorenzo define su equipo como un 4-3-3 con variantes, con amplitud por bandas, laterales que suben y un equipo compacto, competitivo y protagonista. Quiere a Luis Díaz más por dentro y acompañado.",
+     "fuente": {
+      "titulo": "ESPN – Conferencia de Lorenzo",
+      "url": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/10940920/seleccion-colombia-nestor-lorenzo-conferencia-de-prensa-sistema-luis-diaz-rol-convocados-de-experiencia"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Salida: plan A corto, plan B largo",
+     "texto": "Salida corta para romper líneas con el mediocentro como eje; si presionan muy arriba, balón medio o largo y disputa de la segunda jugada. Triángulos para tener siempre dos opciones. La estructura exacta de salida (pivote entre centrales o salida de tres con lateral) no está documentada.",
+     "fuente": {
+      "titulo": "Noticias RCN – La idea de juego de Lorenzo",
+      "url": "https://www.noticiasrcn.com/deportes/idea-de-juego-de-nestor-lorenzo-seleccion-colombia-422961"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Presión y bloque (Copa América 2024)",
+     "texto": "Presión disciplinada para robar alto y llegar con muchos al área; ante Uruguay también defendió en bloque bajo compacto. Lerma de ancla, Ríos y Arias de interiores, James de enganche. Los gatillos concretos de presión no están documentados.",
+     "fuente": {
+      "titulo": "FotMob – How Néstor Lorenzo turned the tide",
+      "url": "https://www.fotmob.com/pt-BR/topnews/13705-how-nestor-lorenzo-turned-tide-colombia"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Mundial 2026: invicto pero eliminado",
+     "texto": "Colombia fue primera de grupo, ganó a Ghana en dieciseisavos y cayó con Suiza en penales en octavos sin perder en tiempo de juego. Remató 69 veces y marcó 5 goles; el diagnóstico fue falta de contundencia.",
+     "fuente": {
+      "titulo": "El País – Balance del Mundial 2026",
+      "url": "https://www.elpais.com.co/deportes/colombia-quedo-eliminada-del-mundial-2026-este-es-el-balance-del-equipo-de-nestor-lorenzo-que-se-fue-invicto-0757.html"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Sub-20: tercera en Chile 2025",
+     "texto": "La Sub-20 de César Torres fue tercera en el Mundial 2025 tras ganar a Francia, igualando su mejor actuación. Su punto débil fue la definición y la ansiedad en los últimos metros.",
+     "fuente": {
+      "titulo": "ESPN – Colombia y la falta de gol en el Mundial Sub-20",
+      "url": "https://espndeportes.espn.com/futbol/nota/_/id/15782838/colombia-y-la-falta-de-gol-las-razones-detras-de-su-baja-efectividad-en-el-mundial-sub-20"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Sub-17: Mundial 2025 y Mundial 2026",
+     "texto": "En Qatar 2025 cayó en dieciseisavos con Francia; se le criticó el arranque pasivo y la poca eficacia. En 2026 juega el Mundial Sub-17 de Qatar (19-11 al 13-12, grupo con Japón, Honduras y Serbia) con Fredy Hurtado; resultados pendientes.",
+     "fuente": {
+      "titulo": "Noticias RCN – Convocados al Mundial Sub-17 2026",
+      "url": "https://www.noticiasrcn.com/deportes/seleccion-colombia-convocados-mundial-sub-17-donde-ver-los-partidos-1081141"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Patrón común: definir",
+     "texto": "La mayor, la Sub-20 y la Sub-17 comparten el déficit de definición. Justifica priorizar desde Sub-15 la finalización bajo presión y la decisión en el último tercio, y registrar remates frente a goles.",
+     "fuente": {
+      "titulo": "Teletica – Qué le faltó a Colombia",
+      "url": "https://www.teletica.com/mundial-2026/que-le-falto-a-colombia-para-avanzar-a-cuartos-de-final-tras-ilusionar-en-el-mundial_413108"
+     },
+     "verificado": true
+    }
+   ]
+  },
+  {
+   "id": "caso-sub17-2026",
+   "titulo": "Caso de estudio: Sub-17 campeona sudamericana 2026 (4-0 a Argentina)",
+   "intro": "Una generación de la misma edad que los juveniles de Los Calidosos. Solo se incluyen datos verificados; el análisis táctico del equipo no está documentado.",
+   "puntos": [
+    {
+     "titulo": "El título",
+     "texto": "Colombia ganó el Sudamericano Sub-17 2026 en Paraguay al vencer 4-0 a Argentina en la final. Es su segundo título continental Sub-17 masculino; el primero fue en 1993.",
+     "fuente": {
+      "titulo": "El País – Colombia golea a Argentina y es campeón del Sudamericano Sub-17",
+      "url": "https://www.elpais.com.co/deportes/colombia-golea-a-argentina-y-se-consagra-campeon-del-sudamericano-sub-17-por-segunda-vez-1942.html"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "De dónde vienen los jugadores",
+     "texto": "La mayoría de los 21 convocados al Mundial Sub-17 2026 viene de Nacional, Medellín, Cali y Envigado; Barranquilla FC es el único club caribeño. Es un dato para discutir con el club: cómo hacer visible el talento de Córdoba.",
+     "fuente": {
+      "titulo": "Noticias RCN – Convocados al Mundial Sub-17 2026",
+      "url": "https://www.noticiasrcn.com/deportes/seleccion-colombia-convocados-mundial-sub-17-donde-ver-los-partidos-1081141"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Antecedente en Montería",
+     "texto": "El Sudamericano Sub-17 2025 se jugó en Colombia con Montería (Estadio Jaraguay) como una de las sedes, junto a Cartagena.",
+     "fuente": {
+      "titulo": "El Colombiano – Cartagena y Montería, sedes del Sudamericano Sub-17",
+      "url": "https://www.elcolombiano.com/deportes/futbol/cartagena-y-monteria-seran-las-sedes-del-sudamericano-sub-17-masculino-GA26407221"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Cómo usarlo en el club",
+     "texto": "Como espejo motivacional para Sub-15 y Sub-17: misma edad, mismo país. Para el trabajo táctico, pedir al cuerpo técnico que analice un partido en video con la plantilla de fases (salida, presión, transiciones) en vez de suponer el sistema.",
+     "fuente": {
+      "titulo": "Propuesta de uso (elaboración propia)",
+      "url": "https://www.elpais.com.co/deportes/colombia-golea-a-argentina-y-se-consagra-campeon-del-sudamericano-sub-17-por-segunda-vez-1942.html"
+     },
+     "verificado": false
+    }
+   ]
+  },
+  {
+   "id": "liga",
+   "titulo": "Liga BetPlay y canteras de referencia",
+   "intro": "Lo que pasa en el fútbol profesional colombiano y qué clubes forman y dan minutos a jóvenes.",
+   "puntos": [
+    {
+     "titulo": "Técnicos extranjeros dominan",
+     "texto": "Los últimos cinco títulos de liga fueron para técnicos extranjeros (Dudamel, Juárez, Bava y Alfredo Arias dos veces). El último colombiano campeón fue Arturo Reyes con Junior (2023-II).",
+     "fuente": {
+      "titulo": "Claro Sports – El técnico extranjero se cotiza más",
+      "url": "https://www.clarosports.com/colombia/liga-bet-play/el-tecnico-extranjero-cada-vez-se-cotiza-mas-en-colombia-cinco-ligas-consecutivas/"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Una liga veterana; Jaguares, de las más veteranas",
+     "texto": "En 2026-I Santa Fe promediaba 31,3 años y Jaguares de Córdoba 31; Fortaleza era el más joven (25,3).",
+     "fuente": {
+      "titulo": "Claro Sports – Promedio de edad Liga BetPlay 2026-I",
+      "url": "https://www.clarosports.com/colombia/liga-bet-play/es-un-torneo-de-veteranos-el-promedio-de-edad-de-la-liga-betplay-2026-i/"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Incentivo a los Sub-20",
+     "texto": "Desde 2025-II un club puede hacer 9 cambios en vez de 7 si lleva dos Sub-20 en el banco.",
+     "fuente": {
+      "titulo": "Infobae – La regla para potenciar la cantera",
+      "url": "https://www.infobae.com/colombia/deportes/2025/06/26/potenciar-la-cantera-la-regla-que-se-implementara-en-el-futbol-profesional-para-que-mas-juveniles-debuten/"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Jaguares de Córdoba",
+     "texto": "Fundado en 2012, juega en el Estadio Jaraguay de Montería y volvió a Primera A en 2025 tras ganar el Torneo I de la Primera B.",
+     "fuente": {
+      "titulo": "Jaguares de Córdoba (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jaguares_de_Cordoba"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Canteras que dan minutos",
+     "texto": "Según el CIES, Envigado fue primero del mundo en arraigo territorial (abril 2025) y Fortaleza 16.º por minutos de jugadores formados en casa (2021-2024).",
+     "fuente": {
+      "titulo": "El País – Envigado, el club que más oportunidades da a los jóvenes",
+      "url": "https://www.elpais.com.co/deportes/envigado-fc-es-escogido-como-el-club-que-mas-brinda-oportunidades-a-los-jovenes-en-el-mundo-millonarios-y-nacional-en-el-top-diez-0236.html"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Formación integral",
+     "texto": "Atlético Nacional tiene entrenadores desde Sub-9 hasta Sub-20 con preparadores, médicos, analista de video y profesora de inglés. Un club pequeño puede replicar en escala el componente de idioma.",
+     "fuente": {
+      "titulo": "Noticias Caracol – Así forman en Atlético Nacional",
+      "url": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/mucho-futbol-y-hasta-ingles-asi-forman-a-las-nuevas-figuras-en-atletico-nacional-pr30"
+     },
+     "verificado": true
+    }
+   ]
+  },
+  {
+   "id": "calor",
+   "titulo": "Calor y canchas sintéticas en Montería",
+   "intro": "El calor es la variable ambiental dominante en Montería. Cambia horarios, volumen, pausas e hidratación.",
+   "puntos": [
+    {
+     "titulo": "Clima de Montería",
+     "texto": "Temperaturas habituales de 23 a 36 °C; marzo es el mes más caliente y mayo el más húmedo y lluvioso. La época más favorable para entrenar al aire libre va de mediados de diciembre a finales de febrero.",
+     "fuente": {
+      "titulo": "Weather Spark – Clima en Montería",
+      "url": "https://weatherspark.com/y/22571/Average-Weather-in-Monter%C3%ADa-Colombia-Year-Round"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Hidratación por edad (orientativa)",
+     "texto": "9–12 años: unos 100–250 mL cada 20 min. Adolescentes: hasta 1–1,5 L por hora, reponiendo sodio en sesiones largas. Aclimatar de forma gradual; quien sufre enfermedad por calor no vuelve ese día; con fiebre, vómitos o diarrea no se entrena en calor.",
+     "fuente": {
+      "titulo": "Bergeron (2016) – GSSI SSE #158",
+      "url": "https://www.gssiweb.org/sports-science-exchange/article/sse-158-hydration-and-thermal-strain-in-youth-sports-responses-and-recommendations-to-minimize-clinical-risk-and-optimize-performance-in-the-heat"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Beben menos de lo que sudan",
+     "texto": "En profesionales de Cali, a 32 °C y 79 % de humedad, la tasa de sudor media fue de 1,7 L/h frente a 1,1 L/h de ingesta; el 41 % perdió 1 % o más de su peso. Son adultos: no se extrapola directamente a juveniles. Pesar antes y después de sesiones clave ayuda a estimar pérdidas.",
+     "fuente": {
+      "titulo": "Suarez-Ortegón et al. (2024) – Medicina",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10819496/"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Canchas sintéticas",
+     "texto": "Las sintéticas sin techo se calientan mucho más que el césped natural bajo el sol, y el índice WBGT no recoge esa temperatura de superficie. Evitar el sintético en las horas de más radiación.",
+     "fuente": {
+      "titulo": "Aragón-Vargas – Universidad de Costa Rica",
+      "url": "https://www.kerwa.ucr.ac.cr/items/e938c0d9-d022-4876-a52a-c4c07a0de858"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Horarios y semáforo (orientativo)",
+     "texto": "Entrenar temprano en la mañana o al final de la tarde y marcar marzo–mayo como meses críticos. Umbrales WBGT orientativos, sin guía oficial verificada: < 25 °C sin restricción; 25–28 °C pausas cada 20–30 min; 28–30 °C reducir intensidad y volumen; > 30–32 °C suspender o trasladar a una hora fresca.",
+     "fuente": {
+      "titulo": "Bergeron (2016) – GSSI SSE #158 (umbrales: guías tipo ACSM, por confirmar)",
+      "url": "https://www.gssiweb.org/sports-science-exchange/article/sse-158-hydration-and-thermal-strain-in-youth-sports-responses-and-recommendations-to-minimize-clinical-risk-and-optimize-performance-in-the-heat"
+     },
+     "verificado": false
+    }
+   ]
+  },
+  {
+   "id": "edad-relativa",
+   "titulo": "Efecto de la edad relativa",
+   "intro": "Con la regla del 1 de enero, los nacidos a principio de año llevan ventaja física temporal sobre los nacidos a final de año.",
+   "puntos": [
+    {
+     "titulo": "Sesgo en Sub-13 de Bogotá",
+     "texto": "En el club campeón, el 43 % de los jugadores nació en el primer trimestre y el 76 % en el primer semestre; el sesgo varía mucho entre clubes.",
+     "fuente": {
+      "titulo": "Melgarejo Zerda et al. (2023)",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/9194860.pdf"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Contraste",
+     "texto": "En selecciones femeninas colombianas de deportes colectivos (Bolivarianos 2022) no se encontró efecto de edad relativa.",
+     "fuente": {
+      "titulo": "Roa-Duarte et al. (2023)",
+      "url": "https://www.redalyc.org/journal/5256/525674606001/525674606001.pdf"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Qué hacer en el club",
+     "texto": "Registrar el trimestre de nacimiento, revisar si los minutos y convocatorias se concentran en los nacidos en enero–junio y evaluar con criterios técnico-tácticos, no solo físicos. Bio-banding (agrupar por maduración) es una opción en Sub-13 y Sub-15.",
+     "fuente": {
+      "titulo": "Cobley et al. (2009) – Sports Medicine (no leído en detalle)",
+      "url": "https://doi.org/10.2165/00007256-200939030-00005"
+     },
+     "verificado": false
+    }
+   ]
+  },
+  {
+   "id": "abandono",
+   "titulo": "Abandono, padres y clima motivacional",
+   "intro": "Entre los 15 y los 17 años el riesgo de abandono es alto. El trato del entrenador y la comunicación con las familias son factores que sí se pueden cambiar.",
+   "puntos": [
+    {
+     "titulo": "Causas en el Caribe",
+     "texto": "En una escuela de Soledad (Atlántico), niños, entrenadores y padres señalaron la falta de apoyo, la presión excesiva, la falta de disfrute y no sentirse escuchados. Propuestas: escuchar al niño, formar entrenadores y crear programas inclusivos.",
+     "fuente": {
+      "titulo": "Martínez Pertuz (2026) – MODPEF",
+      "url": "https://revistas.ul.edu.co/index.php/MODEF/article/download/120/63/457"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Familias que trabajan",
+     "texto": "En una escuela de Bogotá (14–17 años) la mayoría entrenaba sin acompañamiento familiar, pero el interés de los padres por los resultados ayudaba a la motivación. Muestra muy pequeña.",
+     "fuente": {
+      "titulo": "León Villamil et al. (2019) – Politécnico Grancolombiano",
+      "url": "https://alejandria.poligran.edu.co/bitstreams/a31f4b50-d9d4-424d-86d0-2e2a7738e56f/download"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Clima empoderador",
+     "texto": "En el proyecto PAPA (7.769 jugadores de 9–16 años), un clima orientado a la tarea y que apoya la autonomía se asoció a menor intención de abandono; sin intervención, el clima empeoraba durante la temporada.",
+     "fuente": {
+      "titulo": "CORDIS – Proyecto PAPA",
+      "url": "https://cordis.europa.eu/project/id/223600/reporting"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Función social",
+     "texto": "En Cali, las escuelas de fútbol funcionan como protección frente a la violencia, sobre todo para jóvenes de 15 a 17 años (datos de 2014).",
+     "fuente": {
+      "titulo": "El País – Las escuelas de fútbol, una salvación",
+      "url": "https://www.elpais.com.co/deportes/las-escuelas-de-futbol-una-salvacion-de-la-violencia-para-los-jovenes-de-cali.html"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Herramientas prácticas",
+     "texto": "Reunión de inicio de temporada con familias, código de conducta en partidos, mensajes de WhatsApp listos, encuesta corta de disfrute y alerta temprana tras tres ausencias seguidas.",
+     "fuente": {
+      "titulo": "Recomendación del investigación HZ (elaboración propia)",
+      "url": "https://revistas.ul.edu.co/index.php/MODEF/article/download/120/63/457"
+     },
+     "verificado": false
+    }
+   ]
+  },
+  {
+   "id": "recursos",
+   "titulo": "Entrenar con recursos limitados",
+   "intro": "Grupos de tamaño variable, pocos entrenadores y poco material: las tareas tienen que adaptarse al día.",
+   "puntos": [
+    {
+     "titulo": "Lo que se sabe",
+     "texto": "No hay estudios cuantitativos sobre material o jugadores por sesión en escuelas de Córdoba; los estudios locales del Caribe apuntan a pocos entrenadores y escasez de material.",
+     "fuente": {
+      "titulo": "Martínez Pertuz (2026) – MODPEF",
+      "url": "https://revistas.ul.edu.co/index.php/MODEF/article/download/120/63/457"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Tareas con variantes",
+     "texto": "Cada tarea con versiones para 12, 16 y 20 jugadores y un 'material mínimo' (conos, petos, balones). Si faltan miniporterías, usar porterías de conos o líneas de conducción.",
+     "fuente": {
+      "titulo": "Propuesta del investigación HZ",
+      "url": "https://revistas.udea.edu.co/index.php/viref/article/download/354012/20811698/281551"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Juegos reducidos y FUNiño",
+     "texto": "Los formatos reducidos y el FUNiño con porterías invertidas son baratos y útiles como tareas de sesión, también en juveniles.",
+     "fuente": {
+      "titulo": "Sepúlveda Alzate y Jiménez Trujillo (2023) – VIREF",
+      "url": "https://revistas.udea.edu.co/index.php/viref/article/download/354012/20811698/281551"
+     },
+     "verificado": true
+    }
+   ]
+  },
+  {
+   "id": "licencias",
+   "titulo": "Licencias de entrenador: una ruta de formación",
+   "intro": "La certificación de entrenadores se está ordenando en Colombia. Esta sección es una guía para planear la formación del cuerpo técnico, no un dictamen: cómo se aplica en cada torneo hay que confirmarlo con la FCF y la Liga de Córdoba.",
+   "puntos": [
+    {
+     "titulo": "Ruta CONMEBOL 2026",
+     "texto": "C: iniciación, hasta 12 años (120 h). B: Sub-13 a Sub-15, fútbol amateur y formativo (160 h). A: alto rendimiento Sub-16 a Sub-20 y 3.ª/4.ª división (260 h). PRO: primera y segunda división (370 h). Las licencias duran 3 años y se emiten en formato digital.",
+     "fuente": {
+      "titulo": "CONMEBOL – Licencia de Entrenadores 2026 (PDF en portugués)",
+      "url": "https://cdn.conmebol.com/wp-content/uploads/2026/07/Licencia-de-Entrenadores-CONMEBOL-2026portugues.pdf"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Implantación en Colombia",
+     "texto": "La FCF actualizó su Sistema Nacional de Licenciamiento alineado con CONMEBOL; la exigencia será gradual hasta 2029 e incluye a asistentes, preparadores físicos y entrenadores de porteros, también en divisiones juveniles. Los cursos PRO, A y B los da CEIPA con la FCF Academy.",
+     "fuente": {
+      "titulo": "El Heraldo – Los entrenadores también deben certificarse",
+      "url": "https://www.elheraldo.co/contenidos-en-alianza/2026/07/31/el-futbol-colombiano-eleva-sus-estandares-ahora-los-entrenadores-tambien-deben-certificarse/"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Qué significa para el cuerpo técnico",
+     "texto": "Según la CLE CONMEBOL 2026, la referencia sería la C para Baby Fútbol (hasta 12 años), la B para Sub-13 y Sub-15 y la A para Sub-17 y la Supercopa Juvenil (Sub-20). La Sub-23 no aparece en esa tabla (por edad queda fuera del rango Sub-16 a Sub-20): si exige A o PRO lo definirá la FCF o la Dimayor. El trabajo con un club profesional apunta a A/PRO. Desde cuándo y en qué torneos se exige, y qué equivalencia tiene una Licencia C de la FCF, hay que confirmarlo con la FCF. HZ puede servir para preparar los contenidos de la B (planificación, preparación física, psicología) y de la A (sistemas, desarrollo de talentos), sin ser una certificación oficial.",
+     "fuente": {
+      "titulo": "Minuto30 – CEIPA, FCF y CONMEBOL",
+      "url": "https://www.minuto30.com/universidad-ceipa-fcf-y-conmebol-impulsan-la-profesionalizacion-de-los-entrenadores-en-colombia/1710667/"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Otra vía de formación",
+     "texto": "En 2024 la Escuela Nacional del Deporte (Cali) recibió aval de CONMEBOL para certificar entrenadores.",
+     "fuente": {
+      "titulo": "El País – La Conmebol avala a la Escuela Nacional del Deporte",
+      "url": "https://www.elpais.com.co/deportes/la-conmebol-avala-a-la-escuela-nacional-del-deporte-para-certificar-a-los-entrenadores-de-futbol-2344.html"
+     },
+     "verificado": true
+    }
+   ]
+  },
+  {
+   "id": "rival-local",
+   "titulo": "Plantilla: Radiografía del rival local",
+   "intro": "No hay información pública de cómo juegan los rivales de la Liga de Córdoba. Esta plantilla la llena el cuerpo técnico tras ver al rival; cada campo alimenta el plan de partido.",
+   "puntos": [
+    {
+     "titulo": "Altura de bloque",
+     "texto": "¿Defiende en bloque alto, medio o bajo? ¿Cambia según el marcador o el minuto? Anota el sistema sin balón (p. ej. 1-4-4-2 medio).",
+     "fuente": {
+      "titulo": "FIFA – Enhanced Football Intelligence (fases sin balón)",
+      "url": "https://www.fifatrainingcentre.com/media/native/world-cup-2022/Enhanced%20Football%20Intelligence%20EN.pdf"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "¿Presiona el saque de meta?",
+     "texto": "¿Con cuántos jugadores y con qué disparador? Si presiona con 2, tu salida de 3 tiene superioridad; si va al hombre, prepara el plan B largo.",
+     "fuente": {
+      "titulo": "FIFA TSG – Soluciones contra la presión alta",
+      "url": "https://www.fifatrainingcentre.com/en/game/tournaments/fcwc/2025/team-analyses/tsg-roundtable-analysing-solutions-against-teams-that-press-high.php"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "¿Juega directo?",
+     "texto": "¿Busca un 9 de referencia o la espalda de la defensa? ¿Quién gana las segundas jugadas? Define la altura de tu línea y quién vigila.",
+     "fuente": {
+      "titulo": "FIFA TSG – Soluciones contra la presión alta",
+      "url": "https://www.fifatrainingcentre.com/en/game/tournaments/fcwc/2025/team-analyses/tsg-roundtable-analysing-solutions-against-teams-that-press-high.php"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Balón parado",
+     "texto": "Córners (corto, cerrado, abierto), rematadores, quién lanza, saques de banda largos y su defensa (zonal, individual o mixta).",
+     "fuente": {
+      "titulo": "Premier League/Opta – Córners del Arsenal",
+      "url": "https://www.premierleague.com/news/4183525"
+     },
+     "verificado": true
+    },
+    {
+     "titulo": "Figuras",
+     "texto": "Jugadores diferenciales: posición, pierna hábil, qué hacen mejor y cómo reducirlos (vigilancia, ayudas, orientar la presión hacia su pierna mala).",
+     "fuente": {
+      "titulo": "Plantilla propia HZ",
+      "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/training-framework/scales-of-the-game.php"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Estado de la cancha",
+     "texto": "Medidas reales, superficie (natural, sintética, tierra), estado del césped y horario. En cancha irregular sube el riesgo de la salida corta: ten listo el plan B.",
+     "fuente": {
+      "titulo": "Plantilla propia HZ (revisión HZ)",
+      "url": "https://www.kerwa.ucr.ac.cr/items/e938c0d9-d022-4876-a52a-c4c07a0de858"
+     },
+     "verificado": false
+    }
+   ]
+  },
+  {
+   "id": "recomendaciones",
+   "titulo": "Recomendaciones de contextualización para HZ",
+   "intro": "Propuestas para que la plataforma responda a la realidad de Montería y del fútbol colombiano. Son recomendaciones de diseño: el entrenador decide cuáles aplicar.",
+   "puntos": [
+    {
+     "titulo": "Modo Montería en el planificador",
+     "texto": "Semáforo de calor según temperatura, humedad y superficie que ajuste horario, volumen, pausas y duración de los bloques intensos; marzo–mayo como trimestre crítico.",
+     "fuente": {
+      "titulo": "Weather Spark – Clima en Montería",
+      "url": "https://weatherspark.com/y/22571/Average-Weather-in-Monter%C3%ADa-Colombia-Year-Round"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Registro simple de hidratación",
+     "texto": "Peso antes y después de las sesiones clave, con alerta si la pérdida supera el 1–2 %.",
+     "fuente": {
+      "titulo": "Suarez-Ortegón et al. (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10819496/"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Biblioteca 'Así juega Colombia'",
+     "texto": "Reconstrucciones didácticas (no réplicas exactas) de patrones de la Selección alineados con el 1-4-3-3: interiores que rompen, lateral profundo, extremo por dentro, presión tras pérdida y córner ensayado.",
+     "fuente": {
+      "titulo": "ESPN – Conferencia de Lorenzo",
+      "url": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/10940920/seleccion-colombia-nestor-lorenzo-conferencia-de-prensa-sistema-luis-diaz-rol-convocados-de-experiencia"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Prioridad nacional: definir",
+     "texto": "Bloque fijo de último tercio y finalización bajo presión, con la métrica remates/goles por partido.",
+     "fuente": {
+      "titulo": "Teletica – Qué le faltó a Colombia",
+      "url": "https://www.teletica.com/mundial-2026/que-le-falto-a-colombia-para-avanzar-a-cuartos-de-final-tras-ilusionar-en-el-mundial_413108"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Módulo 'Cabeza fría'",
+     "texto": "Control emocional, respuesta al gol en contra, arranque protagonista en los primeros 15 minutos y rutina de penales.",
+     "fuente": {
+      "titulo": "Claro Sports – Los pecados de Colombia en el Mundial Sub-17",
+      "url": "https://www.clarosports.com/colombia/seleccion-colombiana/los-pecados-de-colombia-tras-su-eliminacion-en-el-mundial-sub-17/"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Tareas adaptables a los recursos",
+     "texto": "Variantes por número de asistentes y material mínimo, y un generador que reajuste la sesión según quién llegó.",
+     "fuente": {
+      "titulo": "Sepúlveda Alzate y Jiménez Trujillo (2023) – VIREF",
+      "url": "https://revistas.udea.edu.co/index.php/viref/article/download/354012/20811698/281551"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Indicador de edad relativa",
+     "texto": "Trimestre de nacimiento visible en la ficha del jugador y aviso si los minutos se concentran en los nacidos a principio de año.",
+     "fuente": {
+      "titulo": "Melgarejo Zerda et al. (2023)",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/9194860.pdf"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Módulo Familias y alerta de abandono",
+     "texto": "Reunión de inicio, código de conducta, mensajes listos, encuesta de disfrute y aviso tras ausencias repetidas.",
+     "fuente": {
+      "titulo": "Martínez Pertuz (2026) – MODPEF",
+      "url": "https://revistas.ul.edu.co/index.php/MODEF/article/download/120/63/457"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Ruta competitiva local",
+     "texto": "Mapa FCF → Difútbol → Liga de Córdoba → Selección Córdoba con calendario editable, porque no hay fuente oficial en línea.",
+     "fuente": {
+      "titulo": "Colombian football league system (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colombian_football_league_system"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Perfil exportable del jugador",
+     "texto": "Ficha con tests (Bronco Test y otros), minutos, posiciones y video para veedurías FCF y pruebas en clubes.",
+     "fuente": {
+      "titulo": "Minuto30 – Plan nacional de veedurías",
+      "url": "https://www.minuto30.com/amp/la-fcf-inicia-plan-nacional-de-veedurias-bogota-fue-la-primera-parada-del-talento-sub-19/1697208/"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Ruta de licencias",
+     "texto": "Relacionar los contenidos de HZ con la Licencia B y la A y registrar horas de práctica; confirmar con la FCF la aplicación de la CLE 2026.",
+     "fuente": {
+      "titulo": "CONMEBOL – Licencia de Entrenadores 2026",
+      "url": "https://cdn.conmebol.com/wp-content/uploads/2026/07/Licencia-de-Entrenadores-CONMEBOL-2026portugues.pdf"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Formación integral y glosario bilingüe",
+     "texto": "Checklist de club inspirado en Nacional y Envigado (psicología, nutrición, seguimiento académico) y glosario táctico español-inglés.",
+     "fuente": {
+      "titulo": "Noticias Caracol – Así forman en Atlético Nacional",
+      "url": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/mucho-futbol-y-hasta-ingles-asi-forman-a-las-nuevas-figuras-en-atletico-nacional-pr30"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Referentes regionales",
+     "texto": "Sección editable con jugadores cordobeses y caribeños (p. ej. Juan David Fuentes, de Montería), Jaguares de Córdoba y el Sudamericano Sub-17 2025 en el Jaraguay.",
+     "fuente": {
+      "titulo": "El Heraldo – Juan David Fuentes",
+      "url": "https://www.elheraldo.co/deportes/seleccion-colombia-quien-es-juan-david-fuentes-el-monteriano-que-juega-en-el-fc-barcelona"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Etiquetado de evidencia",
+     "texto": "Cada tarea o recomendación indica su fuente y su nivel (estudio, revisión o experiencia práctica) para distinguir lo verificado del criterio del entrenador.",
+     "fuente": {
+      "titulo": "Suarez-Ortegón et al. (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10819496/"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Fichas 'En Colombia la usa…'",
+     "texto": "Cada formación con equipo, técnico, fuente, fecha y estado de verificación, actualizables cada temporada.",
+     "fuente": {
+      "titulo": "El Espectador – Osorio y sus principios",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/juan-carlos-osorio-la-rotacion-y-los-otros-principios-que-ahora-aplica-en-america/"
+     },
+     "verificado": false
+    },
+    {
+     "titulo": "Espejo Sub-17 2026",
+     "texto": "Usar a la Sub-17 campeona sudamericana 2026 como referencia motivacional directa para los juveniles.",
+     "fuente": {
+      "titulo": "El País – Colombia campeón del Sudamericano Sub-17",
+      "url": "https://www.elpais.com.co/deportes/colombia-golea-a-argentina-y-se-consagra-campeon-del-sudamericano-sub-17-por-segunda-vez-1942.html"
+     },
+     "verificado": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5809 @@
+[
+ {
+  "id": "t1",
+  "momento": "tr",
+  "vuelta": 1,
+  "ampliacion": false,
+  "titulo": "Percepción, decisión y ejecución: el escaneo",
+  "resumen": "Todo error tiene un origen: no vi, vi pero elegí mal, o elegí bien pero lo hice mal; el escaneo ataca el primero.",
+  "problema": {
+   "enunciado": "Tu 6 pierde balones al recibir de espaldas y girarse hacia el rival. Antes de leer la teoría: ¿qué le falta, qué regla de entrenamiento pondrías y cómo sabrías si mejora?",
+   "frame": {
+    "texto": "El 6 recibe de espaldas, se gira hacia el R9 y pierde el balón. Pasa varias veces por partido.",
+    "eq": [
+     {
+      "r": "POR",
+      "x": 5,
+      "y": 34
+     },
+     {
+      "r": "DCI",
+      "x": 14,
+      "y": 24
+     },
+     {
+      "r": "DCD",
+      "x": 14,
+      "y": 44
+     },
+     {
+      "r": "LD",
+      "x": 28,
+      "y": 62
+     },
+     {
+      "r": "10",
+      "x": 38,
+      "y": 24
+     },
+     {
+      "r": "8",
+      "x": 42,
+      "y": 48
+     },
+     {
+      "r": "ED",
+      "x": 54,
+      "y": 63
+     },
+     {
+      "r": "9",
+      "x": 60,
+      "y": 34
+     },
+     {
+      "r": "6",
+      "x": 23,
+      "y": 33
+     }
+    ],
+    "rv": [
+     {
+      "r": "RED",
+      "x": 22,
+      "y": 16
+     },
+     {
+      "r": "REI",
+      "x": 22,
+      "y": 50
+     },
+     {
+      "r": "R8",
+      "x": 36,
+      "y": 22
+     },
+     {
+      "r": "R10",
+      "x": 36,
+      "y": 38
+     },
+     {
+      "r": "RLI",
+      "x": 62,
+      "y": 58
+     },
+     {
+      "r": "R9",
+      "x": 25,
+      "y": 31
+     }
+    ],
+    "balon": [
+     23,
+     33
+    ],
+    "flechas": [
+     {
+      "t": "presion",
+      "de": [
+       30,
+       30
+      ],
+      "a": [
+       25,
+       31
+      ]
+     }
+    ],
+    "zonas": [],
+    "material": []
+   }
+  },
+  "concepto": [
+   "El FIFA Talent Coach Programme propone diagnosticar cada error en tres tipos: percepción (no vio la información), decisión (la vio pero eligió mal) y ejecución técnica (eligió bien pero falló el gesto). Corregir la técnica de un jugador que en realidad no miró no resuelve nada.",
+   "El escaneo es girar la cabeza, apartando la vista del balón, para recoger información antes de recibir. En la Premier League escanear más se asoció a más pases completados, con un efecto pequeño pero positivo; los que más escanean son los mediocentros y los centrales, y se escanea menos con presión cercana (Jordet et al., 2020).",
+   "No es una varita mágica: un estudio posterior no encontró diferencias de escaneo entre jugadores 'súper élite' y de élite, y el contexto (presión, ritmo) pesa mucho. Por eso se entrena dentro de tareas con rivales y dirección, no como un tic aislado."
+  ],
+  "claves": [
+   "Escanear antes de que salga el pase, no cuando el balón ya viene.",
+   "Mirar por encima de los dos hombros: dónde está el rival, el compañero libre y el espacio.",
+   "Perfil abierto (cadera hacia el campo) para poder jugar hacia delante.",
+   "Control orientado con el pie lejano hacia el lado contrario a la presión.",
+   "Diagnosticar el error antes de corregir: percepción, decisión o ejecución."
+  ],
+  "errores": [
+   "Mirar solo el balón mientras llega → regla de tarea que obligue a decir un color o un número antes de recibir.",
+   "Escanear demasiado tarde, con el balón ya en camino → pedir el giro de cabeza cuando el compañero prepara el pase.",
+   "Recibir de espaldas con el perfil cerrado → colocar la cadera hacia el campo y recibir con el pie lejano.",
+   "Corregir el gesto técnico cuando el fallo fue no mirar → preguntar primero '¿qué viste antes de recibir?'.",
+   "Escanear y luego elegir siempre el pase seguro hacia atrás → premiar con puntos el pase que supera una línea."
+  ],
+  "pizarra": {
+   "titulo": "El 6 escanea, se perfila y rompe una línea",
+   "frames": [
+    {
+     "texto": "El DCI tiene el balón. Antes de que salga el pase, el 6 gira la cabeza por encima de los dos hombros: ve al R9 a su espalda y al 8 libre en el half-space derecho.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "LD",
+       "x": 28,
+       "y": 62
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "6",
+       "x": 24,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 22,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 36,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 30,
+       "y": 30
+      }
+     ],
+     "balon": [
+      14,
+      24
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 22,
+       "y": 26,
+       "w": 14,
+       "h": 24,
+       "c": "c",
+       "txt": "lo que ve al escanear"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El DCI juega al 6 y el R9 salta a presionarlo por su lado izquierdo. Como el 6 ya sabe dónde está el rival, no necesita mirar ahora: solo prepara el perfil.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "LD",
+       "x": 28,
+       "y": 62
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "6",
+       "x": 23,
+       "y": 35
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 22,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 36,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 27,
+       "y": 32
+      }
+     ],
+     "balon": [
+      14,
+      24
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        14,
+        24
+       ],
+       "a": [
+        23,
+        35
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        30,
+        30
+       ],
+       "a": [
+        26,
+        32
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": []
+    },
+    {
+     "texto": "Ejecución: control orientado con el pie lejano, hacia el lado contrario a la presión. El 6 queda de cara y deja atrás al R9.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "LD",
+       "x": 28,
+       "y": 62
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "6",
+       "x": 27,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 22,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 36,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 25,
+       "y": 33
+      }
+     ],
+     "balon": [
+      27,
+      40
+     ],
+     "flechas": [
+      {
+       "t": "conduccion",
+       "de": [
+        23,
+        35
+       ],
+       "a": [
+        27,
+        40
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": []
+    },
+    {
+     "texto": "Decisión: pase entre líneas al 8, que recibe en el half-space detrás del R10. El ED fija al RLI abierto y el 9 fija a los centrales.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "LD",
+       "x": 28,
+       "y": 62
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "6",
+       "x": 27,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 22,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 36,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 25,
+       "y": 33
+      }
+     ],
+     "balon": [
+      42,
+      48
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        27,
+        40
+       ],
+       "a": [
+        42,
+        48
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 38,
+       "y": 43.16,
+       "w": 14,
+       "h": 11,
+       "c": "a",
+       "txt": "half-space"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  "ejercicio": {
+   "nombre": "Rondo 4+1 contra 2 con escaneo de colores",
+   "espacio": [
+    20,
+    20
+   ],
+   "jugadores": "4+1 contra 2 (pivote en el centro)",
+   "duracion": "5 × 3' / 1' rec.",
+   "objetivo": "Que el pivote obtenga información antes de recibir y juegue de cara al lado contrario de la presión.",
+   "reglas": [
+    "El 6 debe decir en voz alta el color del cono que levanta el entrenador antes de recibir.",
+    "El 6 juega a dos toques; los de fuera, a dos toques.",
+    "Si un rival roba, cambia con el jugador que perdió el balón."
+   ],
+   "puntuacion": "1 punto por cada pase que atraviesa a los dos rivales pasando por el 6; 1 punto extra si dijo bien el color.",
+   "progresiones": [
+    "Reducir a 16 × 16 m.",
+    "El 6 a un toque.",
+    "Añadir un tercer rival que entra tras 5 pases."
+   ],
+   "regresiones": [
+    "Ampliar a 25 × 25 m.",
+    "Rivales en presión pasiva.",
+    "El 6 puede tocar libre."
+   ],
+   "material": [
+    "4 conos de delimitación",
+    "2 conos de colores para el entrenador",
+    "Petos de 2 colores",
+    "Balones de reserva"
+   ],
+   "carga": "media",
+   "frame": {
+    "texto": "Rondo 4+1 contra 2 en 20 × 20 m. El entrenador, fuera del cuadrado, levanta un cono de color detrás del 6 justo antes de cada pase al centro.",
+    "eq": [
+     {
+      "r": "DCI",
+      "x": 42.5,
+      "y": 34
+     },
+     {
+      "r": "9",
+      "x": 62.5,
+      "y": 34
+     },
+     {
+      "r": "10",
+      "x": 52.5,
+      "y": 24
+     },
+     {
+      "r": "8",
+      "x": 52.5,
+      "y": 44
+     },
+     {
+      "r": "6",
+      "x": 52.5,
+      "y": 34
+     }
+    ],
+    "rv": [
+     {
+      "r": "R9",
+      "x": 48,
+      "y": 31
+     },
+     {
+      "r": "R10",
+      "x": 57,
+      "y": 37
+     }
+    ],
+    "balon": [
+     42.5,
+     34
+    ],
+    "flechas": [
+     {
+      "t": "pase",
+      "de": [
+       42.5,
+       34
+      ],
+      "a": [
+       52.5,
+       34
+      ]
+     }
+    ],
+    "zonas": [],
+    "material": [
+     {
+      "t": "cono",
+      "x": 42.5,
+      "y": 24
+     },
+     {
+      "t": "cono",
+      "x": 62.5,
+      "y": 24
+     },
+     {
+      "t": "cono",
+      "x": 42.5,
+      "y": 44
+     },
+     {
+      "t": "cono",
+      "x": 62.5,
+      "y": 44
+     },
+     {
+      "t": "cono",
+      "x": 66,
+      "y": 30
+     },
+     {
+      "t": "cono",
+      "x": 66,
+      "y": 38
+     },
+     {
+      "t": "balon",
+      "x": 40,
+      "y": 22
+     }
+    ]
+   }
+  },
+  "categorias": {
+   "bf": "Juegos sencillos de 'mira y responde' (el entrenador muestra dedos o colores) con balón en los pies; sin exigir perfil.",
+   "s13": "Escaneo básico con reglas de color o número en rondos 4v1–5v2; introducir las preguntas '¿qué viste?'.",
+   "s15": "Núcleo: escaneo con reglas en juegos de posición y diagnóstico del error en tres tipos; foco en 6 y centrales.",
+   "s17": "Escaneo bajo presión real en salidas contra 1-4-4-2, espejo y hombre a hombre; test de video de decisiones.",
+   "s20": "Escaneo como hábito por puesto; análisis de video individual con conteo de giros de cabeza.",
+   "s23": "Revisión individual de video y retroalimentación por puesto en partido.",
+   "pro": "Análisis de video propio y del rival; ajuste por contexto (presión, zona del campo)."
+  },
+  "formaciones": [
+   "433",
+   "4141",
+   "442"
+  ],
+  "componentes": {
+   "tecnico": "Control orientado con el pie lejano y perfil abierto.",
+   "fisico": "Baja carga física; la exigencia está en la atención.",
+   "psicologico": "Atención, anticipación y tolerancia al error."
+  },
+  "ficha4": {
+   "tecnica": "Control orientado con el pie lejano y perfil abierto",
+   "fisico": "20 × 20 m = 400 m² / 7 jugadores ≈ 57 m²/jugador; RPE previsto 4–5",
+   "cognitivo": "Alta: doble tarea (color + decisión de pase) bajo presión cercana",
+   "consigna": "Mira por encima del hombro antes de que salga el pase."
+  },
+  "colombia": "Lerma, el ancla de la Colombia de Lorenzo en la Copa América 2024, es el modelo de pivote que necesita información constante; en el 1-4-3-3 juvenil de Los Calidosos el 6 cumple ese papel.",
+  "consejos": [
+   {
+    "autor": "Geir Jordet",
+    "idea": "Entrena el hábito de mirar alrededor antes de recibir, sobre todo en centrales y mediocentros.",
+    "url": "https://doi.org/10.3389/fpsyg.2020.553813"
+   },
+   {
+    "autor": "Francesco Farioli (análisis UEFA)",
+    "idea": "Contra la presión al hombre, escanear antes de recibir y rotar a los medios abre la salida.",
+    "url": "https://www.uefa.com/uefachampionsleague/news/02ab-22018a8bfba6-a4a2da1afe31-1000--champions-league-performance-insights-how-porto-beat-the-pre/"
+   }
+  ],
+  "evaluacion": [
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "El 6 ya controló de cara tras dejar atrás al R9. ¿Cuál es el mejor pase?",
+    "frame": {
+     "texto": "Ejecución: control orientado con el pie lejano, hacia el lado contrario a la presión. El 6 queda de cara y deja atrás al R9.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "LD",
+       "x": 28,
+       "y": 62
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "6",
+       "x": 27,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 22,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 36,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 25,
+       "y": 33
+      }
+     ],
+     "balon": [
+      27,
+      40
+     ],
+     "flechas": [
+      {
+       "t": "conduccion",
+       "de": [
+        23,
+        35
+       ],
+       "a": [
+        27,
+        40
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": []
+    },
+    "opciones": [
+     {
+      "texto": "Al 8 entre líneas, detrás del R10",
+      "marca": [
+       42,
+       48
+      ]
+     },
+     {
+      "texto": "De vuelta al DCI",
+      "marca": [
+       14,
+       24
+      ]
+     },
+     {
+      "texto": "Al 10, que está con el R8 encima",
+      "marca": [
+       38,
+       24
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "El 8 está libre en el half-space y supera la línea del R10; volver al DCI desperdicia la ventaja ganada al escanear y el 10 está marcado."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 4,
+    "enunciado": "El 6 recibe de espaldas, controla hacia su izquierda y choca con el R9, que venía por ese lado desde el principio. El control fue limpio. ¿Qué tipo de error es?",
+    "opciones": [
+     "Percepción: no miró antes de recibir y no sabía dónde estaba el R9",
+     "Ejecución: el control técnico fue malo",
+     "Decisión: vio al R9 y aun así eligió girar hacia él"
+    ],
+    "correcta": 0,
+    "explicacion": "El gesto fue correcto y el rival estaba ahí desde antes; el problema fue de información. La corrección es una regla de escaneo, no más técnica de control."
+   },
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "Transferencia: ahora el que recibe es el DCD, con el REI saltando desde fuera. ¿Hacia dónde debe orientar su control?",
+    "frame": {
+     "texto": "El POR juega al DCD; el REI salta a presionarlo desde la banda.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "6",
+       "x": 24,
+       "y": 34
+      },
+      {
+       "r": "LD",
+       "x": 28,
+       "y": 62
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      }
+     ],
+     "rv": [
+      {
+       "r": "REI",
+       "x": 24,
+       "y": 54
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 32
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 40
+      }
+     ],
+     "balon": [
+      5,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        5,
+        34
+       ],
+       "a": [
+        14,
+        44
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        24,
+        54
+       ],
+       "a": [
+        18,
+        49
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": []
+    },
+    "opciones": [
+     {
+      "texto": "Hacia dentro, hacia el 6",
+      "marca": [
+       20,
+       38
+      ]
+     },
+     {
+      "texto": "Hacia la banda, hacia el LD",
+      "marca": [
+       20,
+       54
+      ]
+     },
+     {
+      "texto": "Hacia atrás, hacia su portería",
+      "marca": [
+       10,
+       44
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "El REI viene desde fuera: orientar hacia la banda es ir hacia la presión. Hacia dentro hay espacio y el 6 de apoyo; atrás se pierde la ventaja."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 2,
+    "enunciado": "¿Qué dice la evidencia sobre el escaneo?",
+    "opciones": [
+     "Se asocia a más pases completados, con un efecto pequeño que depende del contexto",
+     "Garantiza no perder balones",
+     "Es lo que distingue a los súper élite de los élite"
+    ],
+    "correcta": 0,
+    "explicacion": "Jordet (2020) encontró una asociación pequeña y positiva; otro estudio no encontró diferencias entre súper élite y élite. Ayuda, pero no lo resuelve todo."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "FIFA Talent Coach Programme – Escalas del juego",
+    "url": "https://fifatrainingcentre.com/en/practice/talent-coach-programme/training-framework/scales-of-the-game.php"
+   },
+   {
+    "titulo": "Jordet et al. (2020) – Scanning and performance in EPL footballers",
+    "url": "https://doi.org/10.3389/fpsyg.2020.553813"
+   },
+   {
+    "titulo": "Caso, McGuckian y van der Kamp (2024) – Escaneo en súper élite y élite",
+    "url": "https://acuresearchbank.acu.edu.au/download/6c302e14f19b9687e7ae4c72b6b8f12a5d7501447369dd608eccb4cc085ddfe5/2009672/"
+   },
+   {
+    "titulo": "Murr, Larkin y Höner (2021) – Test de video de toma de decisiones",
+    "url": "https://doi.org/10.1007/s12662-020-00687-2"
+   }
+  ],
+  "verificado": true
+ },
+ {
+  "id": "t2",
+  "momento": "tr",
+  "vuelta": 1,
+  "ampliacion": false,
+  "titulo": "Diseño de tareas con restricciones",
+  "resumen": "El entrenador no dicta la solución: diseña el espacio, el número, el tiempo y las reglas para que la conducta buscada aparezca muchas veces.",
+  "problema": {
+   "enunciado": "Tu juego reducido de salida no produce lo que buscas: nadie usa al pivote y todo acaba en carreras largas. Sin dar instrucciones nuevas, ¿qué variable de la tarea cambiarías primero?",
+   "frame": {
+    "texto": "Tu juego reducido de salida no 'sale': los jugadores conducen y chutan sin usar al pivote, y la tarea termina en carreras largas.",
+    "eq": [
+     {
+      "r": "6",
+      "x": 44.0,
+      "y": 34.0
+     },
+     {
+      "r": "10",
+      "x": 54.0,
+      "y": 25.0
+     },
+     {
+      "r": "8",
+      "x": 54.0,
+      "y": 43.0
+     },
+     {
+      "r": "9",
+      "x": 66.0,
+      "y": 34.0
+     },
+     {
+      "r": "C1",
+      "x": 52.5,
+      "y": 19.5
+     },
+     {
+      "r": "C2",
+      "x": 52.5,
+      "y": 48.5
+     },
+     {
+      "r": "C3",
+      "x": 38.0,
+      "y": 34.0
+     }
+    ],
+    "rv": [
+     {
+      "r": "R9",
+      "x": 48.0,
+      "y": 30.0
+     },
+     {
+      "r": "R8",
+      "x": 58.0,
+      "y": 28.0
+     },
+     {
+      "r": "R10",
+      "x": 58.0,
+      "y": 40.0
+     },
+     {
+      "r": "R6",
+      "x": 64.0,
+      "y": 36.0
+     }
+    ],
+    "balon": [
+     54,
+     25
+    ],
+    "flechas": [
+     {
+      "t": "conduccion",
+      "de": [
+       54,
+       25
+      ],
+      "a": [
+       68,
+       30
+      ]
+     }
+    ],
+    "zonas": [],
+    "material": [
+     {
+      "t": "cono",
+      "x": 32.5,
+      "y": 19
+     },
+     {
+      "t": "cono",
+      "x": 72.5,
+      "y": 19
+     },
+     {
+      "t": "cono",
+      "x": 32.5,
+      "y": 49
+     },
+     {
+      "t": "cono",
+      "x": 72.5,
+      "y": 49
+     },
+     {
+      "t": "mini",
+      "x": 72.5,
+      "y": 34
+     }
+    ]
+   }
+  },
+  "concepto": [
+   "El enfoque basado en restricciones parte de que la conducta surge de la interacción entre jugador, tarea y entorno. El entrenador manipula las variables de la tarea (espacio, número, tiempo, reglas, puntuación, porterías e información) para que el comportamiento buscado aparezca, con un diseño representativo: rivales, porterías y dirección como en el partido.",
+   "Las variables cambian la carga. Según la revisión de Rumpf et al. (2025), más área por jugador sube la percepción de esfuerzo, la distancia y los sprints, y reduce toques y regates; menos área da más contactos y pérdidas. Menos jugadores suele aumentar la intensidad, la mayoría de las reglas cambian poco la carga y el ánimo constante del entrenador la sube (Hill-Haas et al., 2011). Los comodines cambian la táctica, no la carga física (Praça et al., 2020).",
+   "Como referencia orientativa de uso común (no es un dato de esos estudios): unos 50–100 m² por jugador para posesión técnica, 150–200 para carga física y alrededor de 300 o más para situaciones parecidas al partido. La regla de Frade sirve de brújula: reducir sin empobrecer."
+  ],
+  "claves": [
+   "Empieza por el problema de juego, no por el ejercicio.",
+   "La puntuación es la restricción más potente para dirigir la intención.",
+   "Calcula los m² por jugador: decide si buscas técnica o carga física.",
+   "Mantén el diseño representativo: rivales, porterías y dirección.",
+   "Progresa o regresa tocando una variable cada vez."
+  ],
+  "errores": [
+   "Explicar la solución en vez de diseñarla → cambiar la puntuación para que la conducta valga más.",
+   "Cambiar tres variables a la vez y no saber qué funcionó → tocar una sola variable por serie.",
+   "Ejercicio sin rivales ni dirección que no transfiere → añadir oposición y portería.",
+   "Espacio demasiado grande para trabajar técnica → reducir el área por jugador.",
+   "Muchas reglas simultáneas que confunden → una regla clave por tarea."
+  ],
+  "pizarra": {
+   "titulo": "Tres variables, tres conductas distintas",
+   "frames": [
+    {
+     "texto": "Organización base: 4 contra 4 + 3 comodines (C1 y C2 en las bandas, C3 detrás) en 40 × 30 m. Atacan hacia la miniportería. 1200 m² / 11 ≈ 109 m² por jugador.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 44.0,
+       "y": 34.0
+      },
+      {
+       "r": "10",
+       "x": 54.0,
+       "y": 25.0
+      },
+      {
+       "r": "8",
+       "x": 54.0,
+       "y": 43.0
+      },
+      {
+       "r": "9",
+       "x": 66.0,
+       "y": 34.0
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 19.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 48.5
+      },
+      {
+       "r": "C3",
+       "x": 38.0,
+       "y": 34.0
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 48.0,
+       "y": 30.0
+      },
+      {
+       "r": "R8",
+       "x": 58.0,
+       "y": 28.0
+      },
+      {
+       "r": "R10",
+       "x": 58.0,
+       "y": 40.0
+      },
+      {
+       "r": "R6",
+       "x": 64.0,
+       "y": 36.0
+      }
+     ],
+     "balon": [
+      44,
+      34
+     ],
+     "flechas": [],
+     "zonas": [],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      },
+      {
+       "t": "mini",
+       "x": 72.5,
+       "y": 34
+      }
+     ]
+    },
+    {
+     "texto": "Mismo juego en 28 × 20 m: 560 m² / 11 ≈ 51 m² por jugador. Menos espacio = más contactos, más pérdidas y menos carrera a alta velocidad (Rumpf et al., 2025).",
+     "eq": [
+      {
+       "r": "6",
+       "x": 46.5,
+       "y": 34.0
+      },
+      {
+       "r": "10",
+       "x": 53.5,
+       "y": 27.7
+      },
+      {
+       "r": "8",
+       "x": 53.5,
+       "y": 40.3
+      },
+      {
+       "r": "9",
+       "x": 62.0,
+       "y": 34.0
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 23.9
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 44.1
+      },
+      {
+       "r": "C3",
+       "x": 42.4,
+       "y": 34.0
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 49.4,
+       "y": 31.2
+      },
+      {
+       "r": "R8",
+       "x": 56.4,
+       "y": 29.8
+      },
+      {
+       "r": "R10",
+       "x": 56.4,
+       "y": 38.2
+      },
+      {
+       "r": "R6",
+       "x": 60.5,
+       "y": 35.4
+      }
+     ],
+     "balon": [
+      46.5,
+      34.0
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 38.5,
+       "y": 24,
+       "w": 28,
+       "h": 20,
+       "c": "b",
+       "txt": "menos tiempo para decidir"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 38.5,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 66.5,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 38.5,
+       "y": 44
+      },
+      {
+       "t": "cono",
+       "x": 66.5,
+       "y": 44
+      },
+      {
+       "t": "mini",
+       "x": 66.5,
+       "y": 34
+      }
+     ]
+    },
+    {
+     "texto": "Restricción de puntuación: el gol vale doble si la jugada pasa antes por el comodín de atrás (C3) y llega al 6 de cara. La regla dirige la intención sin dar la solución.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 44.0,
+       "y": 34.0
+      },
+      {
+       "r": "10",
+       "x": 54.0,
+       "y": 25.0
+      },
+      {
+       "r": "8",
+       "x": 54.0,
+       "y": 43.0
+      },
+      {
+       "r": "9",
+       "x": 66.0,
+       "y": 34.0
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 19.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 48.5
+      },
+      {
+       "r": "C3",
+       "x": 38.0,
+       "y": 34.0
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 48.0,
+       "y": 30.0
+      },
+      {
+       "r": "R8",
+       "x": 58.0,
+       "y": 28.0
+      },
+      {
+       "r": "R10",
+       "x": 58.0,
+       "y": 40.0
+      },
+      {
+       "r": "R6",
+       "x": 64.0,
+       "y": 36.0
+      }
+     ],
+     "balon": [
+      66,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        38,
+        34
+       ],
+       "a": [
+        44,
+        34
+       ]
+      },
+      {
+       "t": "pase",
+       "de": [
+        44,
+        34
+       ],
+       "a": [
+        54,
+        43
+       ]
+      },
+      {
+       "t": "pase",
+       "de": [
+        54,
+        43
+       ],
+       "a": [
+        66,
+        34
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 40,
+       "y": 28,
+       "w": 10,
+       "h": 12,
+       "c": "a",
+       "txt": "recibir de cara"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      },
+      {
+       "t": "mini",
+       "x": 72.5,
+       "y": 34
+      }
+     ]
+    },
+    {
+     "texto": "Restricción de transición: si el equipo azul pierde el balón, tiene 5 segundos para recuperarlo; si no, el rojo puede marcar en una miniportería propia. Así aparece la contrapresión.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 47,
+       "y": 33
+      },
+      {
+       "r": "10",
+       "x": 55,
+       "y": 29
+      },
+      {
+       "r": "8",
+       "x": 57,
+       "y": 38
+      },
+      {
+       "r": "9",
+       "x": 62,
+       "y": 34
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 19.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 48.5
+      },
+      {
+       "r": "C3",
+       "x": 38,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 50,
+       "y": 31
+      },
+      {
+       "r": "R8",
+       "x": 56,
+       "y": 33
+      },
+      {
+       "r": "R10",
+       "x": 59,
+       "y": 41
+      },
+      {
+       "r": "R6",
+       "x": 64,
+       "y": 36
+      }
+     ],
+     "balon": [
+      56,
+      33
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        55,
+        29
+       ],
+       "a": [
+        56,
+        32
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        57,
+        38
+       ],
+       "a": [
+        56,
+        34
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        47,
+        33
+       ],
+       "a": [
+        54,
+        33
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      },
+      {
+       "t": "mini",
+       "x": 72.5,
+       "y": 34
+      },
+      {
+       "t": "mini",
+       "x": 32.5,
+       "y": 34
+      }
+     ]
+    }
+   ]
+  },
+  "ejercicio": {
+   "nombre": "Juego de posición 4 contra 4 + 3 comodines hacia miniportería",
+   "espacio": [
+    40,
+    30
+   ],
+   "jugadores": "4v4 + 3 comodines",
+   "duracion": "4 × 4' / 1'30'' rec.",
+   "objetivo": "Progresar por dentro usando al pivote y reaccionar tras pérdida.",
+   "reglas": [
+    "Los comodines juegan siempre con el equipo que tiene el balón, a dos toques.",
+    "Gol en miniportería solo desde la mitad de ataque.",
+    "Tras pérdida, 5 segundos para recuperar antes de que el rival pueda contraatacar."
+   ],
+   "puntuacion": "Gol = 1; gol tras pase del C3 al 6 de cara = 2; recuperar en menos de 5 s = 1.",
+   "progresiones": [
+    "Reducir a 30 × 20 m.",
+    "Quitar un comodín de banda.",
+    "Limitar a dos toques a todos."
+   ],
+   "regresiones": [
+    "Ampliar a 45 × 35 m.",
+    "Añadir un cuarto comodín.",
+    "Reiniciar desde el entrenador tras cada acción."
+   ],
+   "material": [
+    "4 conos",
+    "1–2 miniporterías",
+    "Petos de 3 colores",
+    "Balones de reserva"
+   ],
+   "carga": "media",
+   "frame": {
+    "texto": "Juego de posición 4 contra 4 + 3 comodines hacia miniportería, 40 × 30 m.",
+    "eq": [
+     {
+      "r": "6",
+      "x": 44.0,
+      "y": 34.0
+     },
+     {
+      "r": "10",
+      "x": 54.0,
+      "y": 25.0
+     },
+     {
+      "r": "8",
+      "x": 54.0,
+      "y": 43.0
+     },
+     {
+      "r": "9",
+      "x": 66.0,
+      "y": 34.0
+     },
+     {
+      "r": "C1",
+      "x": 52.5,
+      "y": 19.5
+     },
+     {
+      "r": "C2",
+      "x": 52.5,
+      "y": 48.5
+     },
+     {
+      "r": "C3",
+      "x": 38.0,
+      "y": 34.0
+     }
+    ],
+    "rv": [
+     {
+      "r": "R9",
+      "x": 48.0,
+      "y": 30.0
+     },
+     {
+      "r": "R8",
+      "x": 58.0,
+      "y": 28.0
+     },
+     {
+      "r": "R10",
+      "x": 58.0,
+      "y": 40.0
+     },
+     {
+      "r": "R6",
+      "x": 64.0,
+      "y": 36.0
+     }
+    ],
+    "balon": [
+     38,
+     34
+    ],
+    "flechas": [],
+    "zonas": [],
+    "material": [
+     {
+      "t": "cono",
+      "x": 32.5,
+      "y": 19
+     },
+     {
+      "t": "cono",
+      "x": 72.5,
+      "y": 19
+     },
+     {
+      "t": "cono",
+      "x": 32.5,
+      "y": 49
+     },
+     {
+      "t": "cono",
+      "x": 72.5,
+      "y": 49
+     },
+     {
+      "t": "mini",
+      "x": 72.5,
+      "y": 34
+     },
+     {
+      "t": "balon",
+      "x": 30,
+      "y": 17
+     },
+     {
+      "t": "peto",
+      "x": 30,
+      "y": 20
+     }
+    ]
+   }
+  },
+  "categorias": {
+   "bf": "Juegos reducidos con pocas reglas y áreas pequeñas (muchos toques); una sola restricción por juego.",
+   "s13": "Rondos y juegos 4v4–7v7 con una regla de puntuación clara; preguntas tipo TGfU entre series.",
+   "s15": "Núcleo: el entrenador calcula m² por jugador y elige la restricción según el subprincipio del modelo.",
+   "s17": "Tareas ligadas al morfociclo (tensión en espacio reducido, duración en espacio amplio).",
+   "s20": "Situaciones simuladas cercanas al 11v11 con restricciones del plan de partido.",
+   "s23": "Tareas específicas del rival de la semana.",
+   "pro": "Diseño por días del morfociclo y por rival; control de carga con sRPE o GPS."
+  },
+  "formaciones": [
+   "433",
+   "442",
+   "451",
+   "343",
+   "3412",
+   "4141"
+  ],
+  "componentes": {
+   "tecnico": "Pase y recepción de cara en espacio reducido.",
+   "fisico": "Carga ajustable con el área por jugador y el número.",
+   "psicologico": "Autonomía: el jugador descubre la solución."
+  },
+  "ficha4": {
+   "tecnica": "Pase al pie del pivote y recepción de cara",
+   "fisico": "40 × 30 m = 1200 m² / 11 ≈ 109 m²/jugador; RPE previsto 6",
+   "cognitivo": "Media-alta: reconocer cuándo pasa por el comodín para puntuar doble",
+   "consigna": "Busca al 6 de cara antes de mirar la portería."
+  },
+  "colombia": "Juan Carlos Osorio entrena en situaciones reales de partido (9 contra 9, 13 contra 13): es el mismo principio de diseño representativo aplicado a un equipo profesional colombiano.",
+  "consejos": [
+   {
+    "autor": "Ian Renshaw y Keith Davids",
+    "idea": "Diseña el entorno en vez de dictar la técnica.",
+    "url": "https://eprints.glos.ac.uk/6693/"
+   },
+   {
+    "autor": "Vítor Frade (vía Tamarit)",
+    "idea": "Diseña la tarea para que la conducta buscada aparezca muchas veces: reducir sin empobrecer.",
+    "url": "https://tresatras.substack.com/p/los-principios-metodologicos-de-la"
+   },
+   {
+    "autor": "René Marić",
+    "idea": "Entrena el modelo con juegos reducidos con reglas, preguntas y la jugada congelada.",
+    "url": "https://spielverlagerung.com/2016/03/07/how-to-create-a-game-model/"
+   }
+  ],
+  "evaluacion": [
+   {
+    "tipo": "opcion",
+    "nivel": 3,
+    "enunciado": "Quieres que tus Sub-15 tengan más contactos con el balón y más regates en un 4v4. ¿Qué cambias?",
+    "opciones": [
+     "Reduces el área por jugador",
+     "Amplías el campo para que corran más",
+     "Añades más reglas de toques"
+    ],
+    "correcta": 0,
+    "explicacion": "Menos área por jugador aumenta toques, regates y pérdidas (Rumpf 2025); ampliar sube la carga física y las reglas cambian poco."
+   },
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "En este 4v4+3 nadie juega por el pivote. ¿Qué jugador es el objetivo de la regla de puntuación que pondrías?",
+    "frame": {
+     "texto": "Organización base: 4 contra 4 + 3 comodines (C1 y C2 en las bandas, C3 detrás) en 40 × 30 m. Atacan hacia la miniportería. 1200 m² / 11 ≈ 109 m² por jugador.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 44.0,
+       "y": 34.0
+      },
+      {
+       "r": "10",
+       "x": 54.0,
+       "y": 25.0
+      },
+      {
+       "r": "8",
+       "x": 54.0,
+       "y": 43.0
+      },
+      {
+       "r": "9",
+       "x": 66.0,
+       "y": 34.0
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 19.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 48.5
+      },
+      {
+       "r": "C3",
+       "x": 38.0,
+       "y": 34.0
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 48.0,
+       "y": 30.0
+      },
+      {
+       "r": "R8",
+       "x": 58.0,
+       "y": 28.0
+      },
+      {
+       "r": "R10",
+       "x": 58.0,
+       "y": 40.0
+      },
+      {
+       "r": "R6",
+       "x": 64.0,
+       "y": 36.0
+      }
+     ],
+     "balon": [
+      44,
+      34
+     ],
+     "flechas": [],
+     "zonas": [],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      },
+      {
+       "t": "mini",
+       "x": 72.5,
+       "y": 34
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "El 6, que recibe de cara por dentro",
+      "marca": [
+       44,
+       34
+      ]
+     },
+     {
+      "texto": "El comodín de banda C1",
+      "marca": [
+       52.5,
+       19.5
+      ]
+     },
+     {
+      "texto": "El 9, para que chute antes",
+      "marca": [
+       66,
+       34
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "Premiar que la jugada pase por el 6 de cara dirige la intención hacia la progresión interior; premiar la banda o el remate rápido refuerza lo que ya pasa."
+   },
+   {
+    "tipo": "situacion",
+    "nivel": 4,
+    "enunciado": "Diagnóstico: tras perder, tus jugadores se quedan quietos y el rival contraataca siempre. ¿Qué zona y qué regla añadirías?",
+    "frame": {
+     "texto": "Restricción de transición: si el equipo azul pierde el balón, tiene 5 segundos para recuperarlo; si no, el rojo puede marcar en una miniportería propia. Así aparece la contrapresión.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 47,
+       "y": 33
+      },
+      {
+       "r": "10",
+       "x": 55,
+       "y": 29
+      },
+      {
+       "r": "8",
+       "x": 57,
+       "y": 38
+      },
+      {
+       "r": "9",
+       "x": 62,
+       "y": 34
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 19.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 48.5
+      },
+      {
+       "r": "C3",
+       "x": 38,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 50,
+       "y": 31
+      },
+      {
+       "r": "R8",
+       "x": 56,
+       "y": 33
+      },
+      {
+       "r": "R10",
+       "x": 59,
+       "y": 41
+      },
+      {
+       "r": "R6",
+       "x": 64,
+       "y": 36
+      }
+     ],
+     "balon": [
+      56,
+      33
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        55,
+        29
+       ],
+       "a": [
+        56,
+        32
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        57,
+        38
+       ],
+       "a": [
+        56,
+        34
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        47,
+        33
+       ],
+       "a": [
+        54,
+        33
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      },
+      {
+       "t": "mini",
+       "x": 72.5,
+       "y": 34
+      },
+      {
+       "t": "mini",
+       "x": 32.5,
+       "y": 34
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "Regla de 5 s alrededor del balón perdido",
+      "marca": [
+       56,
+       33
+      ]
+     },
+     {
+      "texto": "Más espacio en la banda del C1",
+      "marca": [
+       52.5,
+       19.5
+      ]
+     },
+     {
+      "texto": "Retirar la miniportería rival",
+      "marca": [
+       32.5,
+       34
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "La reacción tras pérdida aparece cuando la tarea la premia y castiga su ausencia; quitar la portería rival elimina la transición en vez de entrenarla."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 2,
+    "enunciado": "Pasas de 1 a 2 comodines en un juego de posición. ¿Qué es lo más probable según Praça et al. (2020)?",
+    "opciones": [
+     "Cambia la conducta táctica, no tanto la carga física",
+     "Sube mucho la frecuencia cardiaca",
+     "La tarea pierde todo su valor táctico"
+    ],
+    "correcta": 0,
+    "explicacion": "Con dos comodines aumentaron las conductas tácticas defensivas y la amplitud, sin cambios en distancia ni frecuencia cardiaca."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Rumpf et al. (2025) – Juegos reducidos: revisión de 56 estudios",
+    "url": "https://doi.org/10.3389/fspor.2025.1592536"
+   },
+   {
+    "titulo": "Hill-Haas et al. (2011) – Physiology of small-sided games",
+    "url": "https://opus.lib.uts.edu.au/handle/10453/18335"
+   },
+   {
+    "titulo": "Renshaw et al. (2019) – The Constraints-Led Approach",
+    "url": "https://eprints.glos.ac.uk/6693/"
+   },
+   {
+    "titulo": "NIE Singapur – Principios de Pedagogía No Lineal",
+    "url": "https://pess.rdc.nie.edu.sg/principles"
+   },
+   {
+    "titulo": "FIFA – Ciencia de los juegos reducidos (Diogo Coutinho)",
+    "url": "https://www.fifatrainingcentre.com/en/community/science-explained/diogo-coutinho-on-small-sided-games-part1.php"
+   }
+  ],
+  "verificado": true
+ },
+ {
+  "id": "t3",
+  "momento": "tr",
+  "vuelta": 2,
+  "ampliacion": false,
+  "titulo": "Carga, maduración y pico de crecimiento",
+  "resumen": "La misma tarea no pesa igual para todos: la edad biológica, la carga semanal y la prevención deciden cuánto puede asumir cada jugador.",
+  "problema": {
+   "enunciado": "Dos jugadores del mismo año hacen la misma carga, pero uno ya pegó el estirón y el otro no. Uno se queja de dolor en las rodillas. Antes de leer: ¿qué ajustarías en la sesión y cómo lo controlarías sin GPS?",
+   "frame": {
+    "texto": "Dos jugadores del mismo año: uno ya pegó el estirón y gana todos los duelos; el otro aún no y siempre pierde. Ambos hacen la misma carga de saltos y sprints.",
+    "eq": [
+     {
+      "r": "T1",
+      "x": 50,
+      "y": 30
+     },
+     {
+      "r": "L1",
+      "x": 54,
+      "y": 34
+     }
+    ],
+    "rv": [
+     {
+      "r": "RT1",
+      "x": 52,
+      "y": 32
+     }
+    ],
+    "balon": [
+     52,
+     32
+    ],
+    "flechas": [],
+    "zonas": [],
+    "material": []
+   }
+  },
+  "concepto": [
+   "El pico de velocidad de crecimiento (PHV) llega en los chicos hacia los 13–15 años, con mucha variación entre individuos, y alrededor de él aumenta el riesgo de lesión, sobre todo en las zonas de crecimiento óseo. Durante el estirón conviene priorizar las habilidades motrices generales y subir con cautela saltos, aceleraciones y frenadas (Wik, 2022). El Manual juvenil de CONMEBOL sitúa el trabajo de fuerza a partir de aproximadamente un año después del PHV en chicos y considera la velocidad prioritaria entre los 13 y los 17 años.",
+   "Sin GPS, la carga interna se controla con el RPE de sesión: el jugador puntúa el esfuerzo (0–10) unos 30 minutos después y se multiplica por los minutos. CONMEBOL añade la monotonía y la tensión semanales como alertas. El bio-banding (agrupar por maduración en vez de por edad) y registrar el trimestre de nacimiento ayudan a no confundir talento con desarrollo temprano.",
+   "La prevención se entrena: el FIFA 11+ Kids (7 ejercicios, 5 niveles, unos 15–20 min) redujo en niños de 7–12 años las lesiones un 48 % y las graves un 74 %, más cuanto mejor se cumplió (Rössler et al., 2018). Desde los 14 años se usa el FIFA 11+. En cabeceo, la guía UEFA por edades pide volumen limitado y progresivo."
+  ],
+  "claves": [
+   "Estima la maduración (talla cada 3 meses) y detecta quién está en el estirón.",
+   "Registra RPE × minutos y evita subidas semanales bruscas.",
+   "Calentamiento preventivo 11+ / 11+ Kids al menos 1–2 veces por semana.",
+   "Bio-banding y trimestre de nacimiento para decidir con justicia.",
+   "Durante el estirón: menos saltos y frenadas repetidas, más habilidad motriz."
+  ],
+  "errores": [
+   "Dar la misma carga a todos por ser del mismo año → ajustar series y descansos a la maduración estimada.",
+   "Elegir siempre a los más grandes como titulares → registrar el trimestre de nacimiento y valorar lo técnico-táctico.",
+   "Saltarse el calentamiento preventivo cuando falta tiempo → integrarlo como parte fija de la sesión.",
+   "Subir de golpe la carga tras vacaciones o antes del torneo → progresar semana a semana con el sRPE.",
+   "Hacer series largas de cabeceo en Sub-15 → limitar repeticiones y usar balón adecuado según la guía UEFA."
+  ],
+  "pizarra": {
+   "titulo": "Una sesión ajustada a la maduración",
+   "frames": [
+    {
+     "texto": "Estación 1 – Calentamiento preventivo: FIFA 11+ (desde 14 años) u 11+ Kids (menores de 13) en un recorrido de conos. Unos 15–20 min; el orden y las distancias exactas se toman del manual del programa.",
+     "eq": [
+      {
+       "r": "A1",
+       "x": 6,
+       "y": 8
+      },
+      {
+       "r": "A2",
+       "x": 6,
+       "y": 18
+      },
+      {
+       "r": "A3",
+       "x": 3,
+       "y": 8
+      },
+      {
+       "r": "A4",
+       "x": 3,
+       "y": 18
+      }
+     ],
+     "rv": [],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        8
+       ],
+       "a": [
+        38,
+        8
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        18
+       ],
+       "a": [
+        38,
+        18
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 2,
+       "y": 4,
+       "w": 40,
+       "h": 18,
+       "c": "c",
+       "txt": "FIFA 11+ / 11+ Kids"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 8
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 18
+      },
+      {
+       "t": "cono",
+       "x": 14,
+       "y": 8
+      },
+      {
+       "t": "cono",
+       "x": 14,
+       "y": 18
+      },
+      {
+       "t": "cono",
+       "x": 20,
+       "y": 8
+      },
+      {
+       "t": "cono",
+       "x": 20,
+       "y": 18
+      },
+      {
+       "t": "cono",
+       "x": 26,
+       "y": 8
+      },
+      {
+       "t": "cono",
+       "x": 26,
+       "y": 18
+      },
+      {
+       "t": "cono",
+       "x": 32,
+       "y": 8
+      },
+      {
+       "t": "cono",
+       "x": 32,
+       "y": 18
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 8
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 18
+      }
+     ]
+    },
+    {
+     "texto": "Estación 2 – Bio-banding: dos juegos 4 contra 4 en 30 × 20 m agrupando por maduración estimada, no por fecha de nacimiento. Arriba, los más maduros; abajo, los de maduración tardía.",
+     "eq": [
+      {
+       "r": "T1",
+       "x": 58,
+       "y": 14
+      },
+      {
+       "r": "T2",
+       "x": 66,
+       "y": 10
+      },
+      {
+       "r": "T3",
+       "x": 66,
+       "y": 20
+      },
+      {
+       "r": "T4",
+       "x": 74,
+       "y": 14
+      },
+      {
+       "r": "L1",
+       "x": 58,
+       "y": 50
+      },
+      {
+       "r": "L2",
+       "x": 66,
+       "y": 46
+      },
+      {
+       "r": "L3",
+       "x": 66,
+       "y": 56
+      },
+      {
+       "r": "L4",
+       "x": 74,
+       "y": 50
+      }
+     ],
+     "rv": [
+      {
+       "r": "RT1",
+       "x": 62,
+       "y": 14
+      },
+      {
+       "r": "RT2",
+       "x": 70,
+       "y": 12
+      },
+      {
+       "r": "RT3",
+       "x": 70,
+       "y": 18
+      },
+      {
+       "r": "RT4",
+       "x": 78,
+       "y": 15
+      },
+      {
+       "r": "RL1",
+       "x": 62,
+       "y": 50
+      },
+      {
+       "r": "RL2",
+       "x": 70,
+       "y": 48
+      },
+      {
+       "r": "RL3",
+       "x": 70,
+       "y": 54
+      },
+      {
+       "r": "RL4",
+       "x": 78,
+       "y": 51
+      }
+     ],
+     "balon": [
+      66,
+      46
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 52,
+       "y": 4,
+       "w": 30,
+       "h": 20,
+       "c": "c",
+       "txt": "maduración temprana"
+      },
+      {
+       "x": 52,
+       "y": 40,
+       "w": 30,
+       "h": 20,
+       "c": "c",
+       "txt": "maduración tardía"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 60
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 60
+      },
+      {
+       "t": "mini",
+       "x": 52,
+       "y": 14
+      },
+      {
+       "t": "mini",
+       "x": 82,
+       "y": 14
+      },
+      {
+       "t": "mini",
+       "x": 52,
+       "y": 50
+      },
+      {
+       "t": "mini",
+       "x": 82,
+       "y": 50
+      }
+     ]
+    },
+    {
+     "texto": "Ajuste por pico de crecimiento: los jugadores en el estirón (aquí T3 y L2) hacen series más cortas y descansan con técnica de bajo impacto en la zona lateral; se limitan saltos, frenadas y aceleraciones repetidas.",
+     "eq": [
+      {
+       "r": "T1",
+       "x": 58,
+       "y": 14
+      },
+      {
+       "r": "T2",
+       "x": 66,
+       "y": 10
+      },
+      {
+       "r": "T4",
+       "x": 74,
+       "y": 14
+      },
+      {
+       "r": "L1",
+       "x": 58,
+       "y": 50
+      },
+      {
+       "r": "L3",
+       "x": 66,
+       "y": 56
+      },
+      {
+       "r": "L4",
+       "x": 74,
+       "y": 50
+      },
+      {
+       "r": "T3",
+       "x": 92,
+       "y": 30
+      },
+      {
+       "r": "L2",
+       "x": 92,
+       "y": 36
+      }
+     ],
+     "rv": [
+      {
+       "r": "RT1",
+       "x": 62,
+       "y": 14
+      },
+      {
+       "r": "RT2",
+       "x": 70,
+       "y": 12
+      },
+      {
+       "r": "RT3",
+       "x": 70,
+       "y": 18
+      },
+      {
+       "r": "RT4",
+       "x": 78,
+       "y": 15
+      },
+      {
+       "r": "RL1",
+       "x": 62,
+       "y": 50
+      },
+      {
+       "r": "RL2",
+       "x": 70,
+       "y": 48
+      },
+      {
+       "r": "RL3",
+       "x": 70,
+       "y": 54
+      },
+      {
+       "r": "RL4",
+       "x": 78,
+       "y": 51
+      }
+     ],
+     "balon": [
+      66,
+      10
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        66,
+        20
+       ],
+       "a": [
+        92,
+        30
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        66,
+        46
+       ],
+       "a": [
+        92,
+        36
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 86,
+       "y": 26,
+       "w": 14,
+       "h": 14,
+       "c": "a",
+       "txt": "técnica de bajo impacto"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 60
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 60
+      },
+      {
+       "t": "mini",
+       "x": 52,
+       "y": 14
+      },
+      {
+       "t": "mini",
+       "x": 82,
+       "y": 14
+      },
+      {
+       "t": "mini",
+       "x": 52,
+       "y": 50
+      },
+      {
+       "t": "mini",
+       "x": 82,
+       "y": 50
+      },
+      {
+       "t": "balon",
+       "x": 90,
+       "y": 33
+      }
+     ]
+    },
+    {
+     "texto": "Cierre: vuelta a la calma y registro de RPE (escala 0–10) unos 30 min después. Carga de sesión = RPE × minutos; la suma semanal muestra si subió demasiado.",
+     "eq": [
+      {
+       "r": "T1",
+       "x": 20,
+       "y": 40
+      },
+      {
+       "r": "T2",
+       "x": 22,
+       "y": 44
+      },
+      {
+       "r": "T3",
+       "x": 24,
+       "y": 48
+      },
+      {
+       "r": "L1",
+       "x": 18,
+       "y": 44
+      },
+      {
+       "r": "L2",
+       "x": 20,
+       "y": 48
+      },
+      {
+       "r": "L3",
+       "x": 26,
+       "y": 44
+      }
+     ],
+     "rv": [],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 12,
+       "y": 36,
+       "w": 20,
+       "h": 18,
+       "c": "c",
+       "txt": "RPE × minutos"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  "ejercicio": {
+   "nombre": "4 contra 4 + porteros por bio-banding con control de carga",
+   "espacio": [
+    30,
+    20
+   ],
+   "jugadores": "4v4 + 2 porteros",
+   "duracion": "4 × 3' / 2' rec. (jugadores en el estirón: 3 × 3')",
+   "objetivo": "Competir en igualdad de maduración y controlar la carga individual.",
+   "reglas": [
+    "Equipos formados por maduración estimada, no por edad.",
+    "Jugadores en el estirón: una serie menos y descanso con técnica de bajo impacto.",
+    "Al terminar la sesión, cada jugador anota su RPE."
+   ],
+   "puntuacion": "Gol = 1; gol tras tres pases seguidos = 2.",
+   "progresiones": [
+    "Reducir a 25 × 18 m (más duelos).",
+    "Añadir transición: el que encaja saca rápido."
+   ],
+   "regresiones": [
+    "Ampliar a 35 × 22 m.",
+    "Añadir un comodín para el equipo con balón."
+   ],
+   "material": [
+    "4 conos",
+    "2 porterías pequeñas o miniporterías",
+    "Petos de 2 colores",
+    "Planilla de RPE"
+   ],
+   "carga": "media",
+   "frame": {
+    "texto": "4 contra 4 + 2 porteros en 30 × 20 m, agrupados por maduración. Porterías reglamentarias reducidas o miniporterías.",
+    "eq": [
+     {
+      "r": "POR",
+      "x": 38,
+      "y": 34
+     },
+     {
+      "r": "T1",
+      "x": 45,
+      "y": 28
+     },
+     {
+      "r": "T2",
+      "x": 45,
+      "y": 40
+     },
+     {
+      "r": "T3",
+      "x": 52,
+      "y": 34
+     },
+     {
+      "r": "T4",
+      "x": 58,
+      "y": 30
+     }
+    ],
+    "rv": [
+     {
+      "r": "RPO",
+      "x": 67,
+      "y": 34
+     },
+     {
+      "r": "RT1",
+      "x": 49,
+      "y": 31
+     },
+     {
+      "r": "RT2",
+      "x": 55,
+      "y": 37
+     },
+     {
+      "r": "RT3",
+      "x": 60,
+      "y": 28
+     },
+     {
+      "r": "RT4",
+      "x": 62,
+      "y": 38
+     }
+    ],
+    "balon": [
+     45,
+     28
+    ],
+    "flechas": [],
+    "zonas": [],
+    "material": [
+     {
+      "t": "cono",
+      "x": 37.5,
+      "y": 24
+     },
+     {
+      "t": "cono",
+      "x": 67.5,
+      "y": 24
+     },
+     {
+      "t": "cono",
+      "x": 37.5,
+      "y": 44
+     },
+     {
+      "t": "cono",
+      "x": 67.5,
+      "y": 44
+     },
+     {
+      "t": "porteria",
+      "x": 37.5,
+      "y": 34
+     },
+     {
+      "t": "porteria",
+      "x": 67.5,
+      "y": 34
+     },
+     {
+      "t": "balon",
+      "x": 35,
+      "y": 22
+     }
+    ]
+   }
+  },
+  "categorias": {
+   "bf": "FIFA 11+ Kids como calentamiento; nada de trabajo físico aislado; juego y coordinación.",
+   "s13": "11+ Kids hasta los 13; medir talla cada 3 meses para detectar el inicio del estirón; sin picos de saltos.",
+   "s15": "Núcleo: fase crítica del PHV en chicos; bio-banding opcional, sRPE semanal, FIFA 11+ y fuerza con autocarga.",
+   "s17": "Post-PHV: progresar a fuerza con cargas externas supervisadas, potencia y repetición de sprints; sRPE y bienestar diarios.",
+   "s20": "Perfil casi adulto: fuerza máxima, prevención individualizada y monotonía/tensión semanales.",
+   "s23": "Carga individual: compensar a los suplentes que no suman minutos.",
+   "pro": "Morfociclo completo con sRPE, bienestar y GPS si existe; ACWR con cautela."
+  },
+  "formaciones": [],
+  "componentes": {
+   "tecnico": "Habilidad motriz y técnica de aterrizaje.",
+   "fisico": "Control de carga según edad biológica y prevención de lesiones.",
+   "psicologico": "Autoestima del jugador de maduración tardía."
+  },
+  "ficha4": {
+   "tecnica": "Técnica de aterrizaje y cambios de dirección controlados",
+   "fisico": "30 × 20 m = 600 m² / 10 = 60 m²/jugador; RPE previsto 6–7 (en el estirón, 5)",
+   "cognitivo": "Media: competir en igualdad aumenta la motivación de los tardíos",
+   "consigna": "Aterriza suave y frena en dos apoyos."
+  },
+  "avisoCabeceo": "Si se añaden centros o balón parado en Sub-15, limitar las repeticiones de cabeceo por sesión y usar balón adecuado; seguir la guía UEFA por edades (las cifras exactas son orientativas hasta revisarlas en la guía).",
+  "colombia": "En el Sub-13 de la Liga de Bogotá, el 43 % del club campeón nació en el primer trimestre (Melgarejo Zerda et al., 2023): el mismo sesgo puede darse en las selecciones de Córdoba si no se controla.",
+  "consejos": [
+   {
+    "autor": "Eirik Wik",
+    "idea": "Durante el estirón prioriza las habilidades motrices generales y sube con cuidado saltos, aceleraciones y frenadas.",
+    "url": "https://doi.org/10.3389/fspor.2022.975900"
+   },
+   {
+    "autor": "Roland Rössler",
+    "idea": "Haz el calentamiento preventivo 1–2 veces por semana: cuanto más se cumple, menos lesiones.",
+    "url": "https://doi.org/10.1007/s40279-017-0834-8"
+   }
+  ],
+  "evaluacion": [
+   {
+    "tipo": "opcion",
+    "nivel": 3,
+    "enunciado": "Un jugador Sub-15 creció 4 cm en tres meses y se queja de dolor bajo la rodilla. ¿Qué haces con su carga?",
+    "opciones": [
+     "Mantienes el entrenamiento con balón pero reduces saltos, frenadas y sprints repetidos",
+     "Le das la misma carga que al resto para que no pierda nivel",
+     "Lo pasas a trabajo de fuerza máxima para protegerlo"
+    ],
+    "correcta": 0,
+    "explicacion": "Está probablemente en el estirón: Wik (2022) aconseja priorizar habilidad motriz y subir con cautela las acciones de impacto; la fuerza con cargas llega aproximadamente un año después del PHV (CONMEBOL)."
+   },
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "En la estación de bio-banding, ¿dónde ubicas a un jugador nacido en noviembre que aún no ha dado el estirón?",
+    "frame": {
+     "texto": "Estación 2 – Bio-banding: dos juegos 4 contra 4 en 30 × 20 m agrupando por maduración estimada, no por fecha de nacimiento. Arriba, los más maduros; abajo, los de maduración tardía.",
+     "eq": [
+      {
+       "r": "T1",
+       "x": 58,
+       "y": 14
+      },
+      {
+       "r": "T2",
+       "x": 66,
+       "y": 10
+      },
+      {
+       "r": "T3",
+       "x": 66,
+       "y": 20
+      },
+      {
+       "r": "T4",
+       "x": 74,
+       "y": 14
+      },
+      {
+       "r": "L1",
+       "x": 58,
+       "y": 50
+      },
+      {
+       "r": "L2",
+       "x": 66,
+       "y": 46
+      },
+      {
+       "r": "L3",
+       "x": 66,
+       "y": 56
+      },
+      {
+       "r": "L4",
+       "x": 74,
+       "y": 50
+      }
+     ],
+     "rv": [
+      {
+       "r": "RT1",
+       "x": 62,
+       "y": 14
+      },
+      {
+       "r": "RT2",
+       "x": 70,
+       "y": 12
+      },
+      {
+       "r": "RT3",
+       "x": 70,
+       "y": 18
+      },
+      {
+       "r": "RT4",
+       "x": 78,
+       "y": 15
+      },
+      {
+       "r": "RL1",
+       "x": 62,
+       "y": 50
+      },
+      {
+       "r": "RL2",
+       "x": 70,
+       "y": 48
+      },
+      {
+       "r": "RL3",
+       "x": 70,
+       "y": 54
+      },
+      {
+       "r": "RL4",
+       "x": 78,
+       "y": 51
+      }
+     ],
+     "balon": [
+      66,
+      46
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 52,
+       "y": 4,
+       "w": 30,
+       "h": 20,
+       "c": "c",
+       "txt": "maduración temprana"
+      },
+      {
+       "x": 52,
+       "y": 40,
+       "w": 30,
+       "h": 20,
+       "c": "c",
+       "txt": "maduración tardía"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 60
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 60
+      },
+      {
+       "t": "mini",
+       "x": 52,
+       "y": 14
+      },
+      {
+       "t": "mini",
+       "x": 82,
+       "y": 14
+      },
+      {
+       "t": "mini",
+       "x": 52,
+       "y": 50
+      },
+      {
+       "t": "mini",
+       "x": 82,
+       "y": 50
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "En el juego de maduración tardía",
+      "marca": [
+       66,
+       50
+      ]
+     },
+     {
+      "texto": "En el juego de maduración temprana, para que se endurezca",
+      "marca": [
+       66,
+       14
+      ]
+     },
+     {
+      "texto": "Fuera, haciendo físico aparte",
+      "marca": [
+       92,
+       33
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "El bio-banding agrupa por maduración para competir en igualdad; sacarlo a físico aislado le quita juego y meterlo con los maduros lo condena a perder duelos."
+   },
+   {
+    "tipo": "situacion",
+    "nivel": 4,
+    "enunciado": "Diagnóstico: en la tercera serie, T3 (en pleno estirón) frena de golpe y se toca la rodilla. ¿Adónde lo envías y por qué?",
+    "frame": {
+     "texto": "Tercera serie: T3, en pleno estirón, frena de golpe y se toca la rodilla.",
+     "eq": [
+      {
+       "r": "T1",
+       "x": 58,
+       "y": 14
+      },
+      {
+       "r": "T2",
+       "x": 66,
+       "y": 10
+      },
+      {
+       "r": "T4",
+       "x": 74,
+       "y": 14
+      },
+      {
+       "r": "L1",
+       "x": 58,
+       "y": 50
+      },
+      {
+       "r": "L3",
+       "x": 66,
+       "y": 56
+      },
+      {
+       "r": "L4",
+       "x": 74,
+       "y": 50
+      },
+      {
+       "r": "T3",
+       "x": 66,
+       "y": 20
+      },
+      {
+       "r": "L2",
+       "x": 66,
+       "y": 46
+      }
+     ],
+     "rv": [
+      {
+       "r": "RT1",
+       "x": 62,
+       "y": 14
+      },
+      {
+       "r": "RT2",
+       "x": 70,
+       "y": 12
+      },
+      {
+       "r": "RT3",
+       "x": 70,
+       "y": 18
+      },
+      {
+       "r": "RT4",
+       "x": 78,
+       "y": 15
+      },
+      {
+       "r": "RL1",
+       "x": 62,
+       "y": 50
+      },
+      {
+       "r": "RL2",
+       "x": 70,
+       "y": 48
+      },
+      {
+       "r": "RL3",
+       "x": 70,
+       "y": 54
+      },
+      {
+       "r": "RL4",
+       "x": 78,
+       "y": 51
+      }
+     ],
+     "balon": [
+      66,
+      10
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 86,
+       "y": 26,
+       "w": 14,
+       "h": 14,
+       "c": "a",
+       "txt": "técnica de bajo impacto"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 52,
+       "y": 60
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 60
+      },
+      {
+       "t": "mini",
+       "x": 52,
+       "y": 14
+      },
+      {
+       "t": "mini",
+       "x": 82,
+       "y": 14
+      },
+      {
+       "t": "mini",
+       "x": 52,
+       "y": 50
+      },
+      {
+       "t": "mini",
+       "x": 82,
+       "y": 50
+      },
+      {
+       "t": "balon",
+       "x": 90,
+       "y": 33
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "A la zona de técnica de bajo impacto",
+      "marca": [
+       92,
+       30
+      ]
+     },
+     {
+      "texto": "De vuelta al juego, quedan dos series",
+      "marca": [
+       66,
+       20
+      ]
+     },
+     {
+      "texto": "Al recorrido del 11+ a repetirlo",
+      "marca": [
+       20,
+       13
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "Reducir el impacto y observar es la decisión prudente; la sesión ya preveía series más cortas para los jugadores en el estirón."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 2,
+    "enunciado": "Una sesión de 80 minutos con RPE 6. ¿Cuál es su carga de sesión?",
+    "opciones": [
+     "480 unidades arbitrarias",
+     "86 unidades",
+     "6 unidades"
+    ],
+    "correcta": 0,
+    "explicacion": "Carga de sesión = RPE × minutos = 6 × 80 = 480 UA; la suma semanal permite detectar subidas bruscas."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wik (2022) – Growth, maturation and injuries in youth football",
+    "url": "https://doi.org/10.3389/fspor.2022.975900"
+   },
+   {
+    "titulo": "Rössler et al. (2018) – FIFA 11+ Kids",
+    "url": "https://doi.org/10.1007/s40279-017-0834-8"
+   },
+   {
+    "titulo": "CONMEBOL – Manual de Entrenamiento Integral, Categorías Juveniles",
+    "url": "https://www.conmebol.com/wp-content/uploads/2022/01/Manual-Juvenil-Esp.pdf"
+   },
+   {
+    "titulo": "UEFA – Guía de cabeceo por edades",
+    "url": "https://www.uefa.com/news-media/news/02a9-219e9938ce03-97a84993f054-1000--mind-your-head-uefa-s-age-by-age-guide-to-safer-heading/"
+   },
+   {
+    "titulo": "Melgarejo Zerda et al. (2023) – Edad relativa en Sub-13, Bogotá",
+    "url": "https://dialnet.unirioja.es/descarga/articulo/9194860.pdf"
+   }
+  ],
+  "verificado": true
+ },
+ {
+  "id": "t4",
+  "momento": "tr",
+  "vuelta": 1,
+  "ampliacion": false,
+  "titulo": "Calor e hidratación en el Caribe",
+  "resumen": "En Montería el calor es la variable que más condiciona la sesión: horario, volumen, pausas e hidratación se planifican, no se improvisan.",
+  "problema": {
+   "enunciado": "Marzo, 3 p. m., cancha sintética sin sombra: a los 25 minutos el equipo se apaga y un jugador tiene dolor de cabeza. Antes de leer: ¿qué cambiarías de esta sesión, y qué harías ya con ese jugador?",
+   "frame": {
+    "texto": "Marzo, 3 p. m., cancha sintética sin sombra. A los 25 minutos tus jugadores caminan, fallan pases fáciles y uno dice que le duele la cabeza.",
+    "eq": [
+     {
+      "r": "POR",
+      "x": 29,
+      "y": 34
+     },
+     {
+      "r": "DCI",
+      "x": 38,
+      "y": 26
+     },
+     {
+      "r": "DCD",
+      "x": 38,
+      "y": 42
+     },
+     {
+      "r": "6",
+      "x": 47,
+      "y": 34
+     },
+     {
+      "r": "8",
+      "x": 55,
+      "y": 44
+     },
+     {
+      "r": "10",
+      "x": 55,
+      "y": 24
+     },
+     {
+      "r": "9",
+      "x": 66,
+      "y": 34
+     },
+     {
+      "r": "ED",
+      "x": 62,
+      "y": 50
+     }
+    ],
+    "rv": [
+     {
+      "r": "RPOR",
+      "x": 76,
+      "y": 34
+     },
+     {
+      "r": "R9",
+      "x": 44,
+      "y": 34
+     },
+     {
+      "r": "R8",
+      "x": 52,
+      "y": 28
+     },
+     {
+      "r": "R10",
+      "x": 52,
+      "y": 40
+     },
+     {
+      "r": "R6",
+      "x": 60,
+      "y": 34
+     },
+     {
+      "r": "RDCD",
+      "x": 68,
+      "y": 26
+     },
+     {
+      "r": "RDCI",
+      "x": 68,
+      "y": 42
+     },
+     {
+      "r": "RED",
+      "x": 58,
+      "y": 18
+     }
+    ],
+    "balon": [
+     47,
+     34
+    ],
+    "flechas": [],
+    "zonas": [],
+    "material": [
+     {
+      "t": "cono",
+      "x": 27.5,
+      "y": 14
+     },
+     {
+      "t": "cono",
+      "x": 77.5,
+      "y": 14
+     },
+     {
+      "t": "cono",
+      "x": 27.5,
+      "y": 54
+     },
+     {
+      "t": "cono",
+      "x": 77.5,
+      "y": 54
+     },
+     {
+      "t": "porteria",
+      "x": 27.5,
+      "y": 34
+     },
+     {
+      "t": "porteria",
+      "x": 77.5,
+      "y": 34
+     }
+    ]
+   }
+  },
+  "concepto": [
+   "Montería suele moverse entre 23 y 36 °C; marzo es el mes más caliente y mayo el más húmedo, y la época más favorable para entrenar al aire libre va de mediados de diciembre a finales de febrero. Las canchas sintéticas sin techo se calientan mucho más que el césped natural, y el índice WBGT no recoge esa temperatura de superficie.",
+   "Bergeron (2016) recomienda aclimatar de forma gradual, hacer pausas más frecuentes cuanto más calor haga y reponer líquidos según la edad (orientativo: 100–250 mL cada 20 min entre 9 y 12 años; hasta 1–1,5 L por hora en adolescentes, con sodio en sesiones largas). Quien sufre una enfermedad por calor no vuelve ese día, y con fiebre, vómitos o diarrea no se entrena en calor. Hace falta un plan de emergencia.",
+   "Aun con agua disponible, los jugadores beben menos de lo que sudan: en profesionales de Cali la tasa de sudor fue 1,7 L/h frente a 1,1 L/h de ingesta (Suarez-Ortegón et al., 2024). Pesar antes y después de sesiones clave estima la pérdida; más del 1–2 % del peso es una señal de alerta."
+  ],
+  "claves": [
+   "Horario fresco: temprano en la mañana o al final de la tarde; evita el sintético a mediodía.",
+   "Pausas de hidratación programadas a la sombra, más frecuentes con más calor.",
+   "Aclimatación gradual al inicio de temporada o tras vacaciones.",
+   "Semáforo: verde normal, amarillo reducir, rojo cambiar horario o suspender lo intenso.",
+   "Plan de emergencia conocido por todo el cuerpo técnico."
+  ],
+  "errores": [
+   "Entrenar a mediodía en sintético sin sombra → mover la sesión a horario fresco o a césped natural.",
+   "Esperar a que el jugador pida agua → pausas programadas para todo el grupo.",
+   "Dejar volver al jugador con síntomas de calor → no vuelve ese día y se avisa a la familia.",
+   "Mantener la presión alta sostenida a 35 °C → presión por momentos y bloques más cortos.",
+   "Entrenar en calor a un jugador con fiebre, vómitos o diarrea → descanso y valoración."
+  ],
+  "pizarra": {
+   "titulo": "Una sesión con semáforo de calor",
+   "frames": [
+    {
+     "texto": "Organización: 7 contra 7 + porteros en 50 × 40 m, con un punto de hidratación a la sombra junto al campo. Cada jugador tiene su botella marcada.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 29,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 38,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 38,
+       "y": 42
+      },
+      {
+       "r": "6",
+       "x": 47,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 55,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 55,
+       "y": 24
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "ED",
+       "x": 62,
+       "y": 50
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 76,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 52,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "RDCD",
+       "x": 68,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 42
+      },
+      {
+       "r": "RED",
+       "x": 58,
+       "y": 18
+      }
+     ],
+     "balon": [
+      47,
+      34
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 82,
+       "y": 54,
+       "w": 14,
+       "h": 12,
+       "c": "c",
+       "txt": "hidratación a la sombra"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 54
+      },
+      {
+       "t": "porteria",
+       "x": 27.5,
+       "y": 34
+      },
+      {
+       "t": "porteria",
+       "x": 77.5,
+       "y": 34
+      }
+     ]
+    },
+    {
+     "texto": "Pausa programada: cada bloque termina con todos en la sombra. Orientativo: 9–12 años, 100–250 mL cada 20 min; adolescentes, hasta 1–1,5 L por hora, con sodio en sesiones largas (Bergeron, 2016).",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 29,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 38,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 38,
+       "y": 42
+      },
+      {
+       "r": "6",
+       "x": 47,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 55,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 55,
+       "y": 24
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "ED",
+       "x": 62,
+       "y": 50
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 76,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 52,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "RDCD",
+       "x": 68,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 42
+      },
+      {
+       "r": "RED",
+       "x": 58,
+       "y": 18
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        55,
+        44
+       ],
+       "a": [
+        84,
+        58
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        62,
+        50
+       ],
+       "a": [
+        88,
+        60
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        66,
+        34
+       ],
+       "a": [
+        90,
+        56
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 82,
+       "y": 54,
+       "w": 14,
+       "h": 12,
+       "c": "c",
+       "txt": "hidratación a la sombra"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 54
+      },
+      {
+       "t": "porteria",
+       "x": 27.5,
+       "y": 34
+      },
+      {
+       "t": "porteria",
+       "x": 77.5,
+       "y": 34
+      }
+     ]
+    },
+    {
+     "texto": "Semáforo amarillo (más calor o humedad): campo más pequeño, bloques más cortos y pausas más frecuentes. La presión alta sostenida se reserva para momentos concretos.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 34,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 42,
+       "y": 28
+      },
+      {
+       "r": "DCD",
+       "x": 42,
+       "y": 40
+      },
+      {
+       "r": "6",
+       "x": 49,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 55,
+       "y": 41
+      },
+      {
+       "r": "10",
+       "x": 55,
+       "y": 27
+      },
+      {
+       "r": "9",
+       "x": 62,
+       "y": 34
+      },
+      {
+       "r": "ED",
+       "x": 59,
+       "y": 45
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 71,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 47,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 52,
+       "y": 30
+      },
+      {
+       "r": "R10",
+       "x": 52,
+       "y": 38
+      },
+      {
+       "r": "R6",
+       "x": 58,
+       "y": 34
+      },
+      {
+       "r": "RDCD",
+       "x": 65,
+       "y": 29
+      },
+      {
+       "r": "RDCI",
+       "x": 65,
+       "y": 39
+      },
+      {
+       "r": "RED",
+       "x": 58,
+       "y": 24
+      }
+     ],
+     "balon": [
+      49,
+      34
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 32.5,
+       "y": 19,
+       "w": 40,
+       "h": 30,
+       "c": "b",
+       "txt": "bloques de 4 min"
+      },
+      {
+       "x": 82,
+       "y": 54,
+       "w": 14,
+       "h": 12,
+       "c": "c",
+       "txt": "hidratación a la sombra"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      },
+      {
+       "t": "porteria",
+       "x": 32.5,
+       "y": 34
+      },
+      {
+       "t": "porteria",
+       "x": 72.5,
+       "y": 34
+      }
+     ]
+    },
+    {
+     "texto": "Semáforo rojo: no se hace la parte intensa. Se pasa a técnica y táctica de baja intensidad a la sombra o se cambia el horario (temprano en la mañana o al final de la tarde).",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 86,
+       "y": 58
+      },
+      {
+       "r": "6",
+       "x": 90,
+       "y": 60
+      },
+      {
+       "r": "8",
+       "x": 94,
+       "y": 58
+      },
+      {
+       "r": "10",
+       "x": 88,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 92,
+       "y": 63
+      }
+     ],
+     "rv": [],
+     "balon": [
+      90,
+      60
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 82,
+       "y": 54,
+       "w": 14,
+       "h": 12,
+       "c": "c",
+       "txt": "hidratación a la sombra"
+      },
+      {
+       "x": 27.5,
+       "y": 14,
+       "w": 50,
+       "h": 40,
+       "c": "b",
+       "txt": "sin trabajo intenso"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 84,
+       "y": 56
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 56
+      },
+      {
+       "t": "cono",
+       "x": 84,
+       "y": 65
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 65
+      }
+     ]
+    }
+   ]
+  },
+  "ejercicio": {
+   "nombre": "Juego 7 contra 7 + porteros en bloques con pausas de hidratación",
+   "espacio": [
+    50,
+    40
+   ],
+   "jugadores": "7v7 + 2 porteros",
+   "duracion": "4 × 6' / 2' de hidratación a la sombra (amarillo: 5 × 4' / 2')",
+   "objetivo": "Mantener la calidad de la salida y la presión gestionando el esfuerzo con calor.",
+   "reglas": [
+    "Al silbato, todos a la sombra: nadie se queda al sol durante la pausa.",
+    "Presión alta permitida solo en los 2 primeros minutos de cada bloque.",
+    "Botella individual marcada con el nombre."
+   ],
+   "puntuacion": "Gol = 1; gol tras robo en campo rival dentro de los 2 minutos de presión = 2.",
+   "progresiones": [
+    "Con semáforo verde, bloques de 8 min.",
+    "Añadir un comodín para el equipo con balón."
+   ],
+   "regresiones": [
+    "Semáforo amarillo: 40 × 30 m y bloques de 4 min.",
+    "Semáforo rojo: técnica a la sombra o cambio de horario."
+   ],
+   "material": [
+    "4 conos",
+    "2 porterías",
+    "Petos de 2 colores",
+    "Botellas individuales y nevera",
+    "Báscula para peso antes y después (opcional)"
+   ],
+   "carga": "media",
+   "frame": {
+    "texto": "Organización: 7 contra 7 + porteros en 50 × 40 m, con un punto de hidratación a la sombra junto al campo. Cada jugador tiene su botella marcada.",
+    "eq": [
+     {
+      "r": "POR",
+      "x": 29,
+      "y": 34
+     },
+     {
+      "r": "DCI",
+      "x": 38,
+      "y": 26
+     },
+     {
+      "r": "DCD",
+      "x": 38,
+      "y": 42
+     },
+     {
+      "r": "6",
+      "x": 47,
+      "y": 34
+     },
+     {
+      "r": "8",
+      "x": 55,
+      "y": 44
+     },
+     {
+      "r": "10",
+      "x": 55,
+      "y": 24
+     },
+     {
+      "r": "9",
+      "x": 66,
+      "y": 34
+     },
+     {
+      "r": "ED",
+      "x": 62,
+      "y": 50
+     }
+    ],
+    "rv": [
+     {
+      "r": "RPOR",
+      "x": 76,
+      "y": 34
+     },
+     {
+      "r": "R9",
+      "x": 44,
+      "y": 34
+     },
+     {
+      "r": "R8",
+      "x": 52,
+      "y": 28
+     },
+     {
+      "r": "R10",
+      "x": 52,
+      "y": 40
+     },
+     {
+      "r": "R6",
+      "x": 60,
+      "y": 34
+     },
+     {
+      "r": "RDCD",
+      "x": 68,
+      "y": 26
+     },
+     {
+      "r": "RDCI",
+      "x": 68,
+      "y": 42
+     },
+     {
+      "r": "RED",
+      "x": 58,
+      "y": 18
+     }
+    ],
+    "balon": [
+     47,
+     34
+    ],
+    "flechas": [],
+    "zonas": [
+     {
+      "x": 82,
+      "y": 54,
+      "w": 14,
+      "h": 12,
+      "c": "c",
+      "txt": "hidratación a la sombra"
+     }
+    ],
+    "material": [
+     {
+      "t": "cono",
+      "x": 27.5,
+      "y": 14
+     },
+     {
+      "t": "cono",
+      "x": 77.5,
+      "y": 14
+     },
+     {
+      "t": "cono",
+      "x": 27.5,
+      "y": 54
+     },
+     {
+      "t": "cono",
+      "x": 77.5,
+      "y": 54
+     },
+     {
+      "t": "porteria",
+      "x": 27.5,
+      "y": 34
+     },
+     {
+      "t": "porteria",
+      "x": 77.5,
+      "y": 34
+     }
+    ]
+   }
+  },
+  "categorias": {
+   "bf": "Pausas cada 15–20 min con calor; sesiones cortas; los niños se calientan rápido y no siempre lo notan.",
+   "s13": "Pausas programadas y botella individual; enseñar a reconocer síntomas.",
+   "s15": "Semáforo de calor en el planificador; aclimatación gradual tras vacaciones; peso antes y después en sesiones clave.",
+   "s17": "Protocolo de calor completo; presión por momentos; reponer sodio en sesiones largas.",
+   "s20": "Individualizar la hidratación (pérdida de peso por jugador); viajes a sedes calurosas.",
+   "s23": "Igual que Sub-20; con calendario apretado, priorizar recuperación.",
+   "pro": "Individualizar con peso y, si existe, análisis de sudor; ajustar el plan de partido al calor."
+  },
+  "formaciones": [
+   "433"
+  ],
+  "componentes": {
+   "tecnico": "Mantener la precisión del pase con fatiga y calor.",
+   "fisico": "Gestión del esfuerzo, aclimatación e hidratación.",
+   "psicologico": "Autocuidado y reconocimiento de síntomas."
+  },
+  "ficha4": {
+   "tecnica": "Pase preciso bajo fatiga por calor",
+   "fisico": "50 × 40 m = 2000 m² / 16 = 125 m²/jugador; RPE previsto 6 (amarillo: 5)",
+   "cognitivo": "Media: elegir cuándo presionar y cuándo replegar para dosificar",
+   "consigna": "Presiona fuerte dos minutos y después ordénate."
+  },
+  "colombia": "El Estadio Jaraguay de Montería ha recibido partidos de selecciones juveniles (sedes concretas a confirmar); Jaguares de Córdoba juega allí como local. El calor que sufren los rivales es parte de la estrategia, pero exige preparar primero al propio equipo.",
+  "consejos": [
+   {
+    "autor": "Michael Bergeron",
+    "idea": "Aclimata de forma gradual, haz pausas más frecuentes cuanto más calor haga y ten un plan de emergencia.",
+    "url": "https://www.gssiweb.org/sports-science-exchange/article/sse-158-hydration-and-thermal-strain-in-youth-sports-responses-and-recommendations-to-minimize-clinical-risk-and-optimize-performance-in-the-heat"
+   }
+  ],
+  "evaluacion": [
+   {
+    "tipo": "opcion",
+    "nivel": 3,
+    "enunciado": "Tienes cancha sintética sin sombra disponible a las 12 m. o a las 5 p. m. en marzo. ¿Qué eliges?",
+    "opciones": [
+     "5 p. m.: menos radiación y la superficie sintética se calienta menos",
+     "12 m., con más pausas de agua",
+     "Da igual si hay agua suficiente"
+    ],
+    "correcta": 0,
+    "explicacion": "El sintético sin techo se calienta mucho bajo el sol y el WBGT no lo recoge; el horario es la primera medida, no el agua."
+   },
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "Suena el silbato del final del bloque. ¿Adónde deben ir todos los jugadores?",
+    "frame": {
+     "texto": "Organización: 7 contra 7 + porteros en 50 × 40 m, con un punto de hidratación a la sombra junto al campo. Cada jugador tiene su botella marcada.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 29,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 38,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 38,
+       "y": 42
+      },
+      {
+       "r": "6",
+       "x": 47,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 55,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 55,
+       "y": 24
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "ED",
+       "x": 62,
+       "y": 50
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 76,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 52,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "RDCD",
+       "x": 68,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 42
+      },
+      {
+       "r": "RED",
+       "x": 58,
+       "y": 18
+      }
+     ],
+     "balon": [
+      47,
+      34
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 82,
+       "y": 54,
+       "w": 14,
+       "h": 12,
+       "c": "c",
+       "txt": "hidratación a la sombra"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 54
+      },
+      {
+       "t": "porteria",
+       "x": 27.5,
+       "y": 34
+      },
+      {
+       "t": "porteria",
+       "x": 77.5,
+       "y": 34
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "Al punto de hidratación a la sombra",
+      "marca": [
+       89,
+       60
+      ]
+     },
+     {
+      "texto": "Al centro del campo para la charla",
+      "marca": [
+       52.5,
+       34
+      ]
+     },
+     {
+      "texto": "Cada uno a su posición, al sol, para seguir rápido",
+      "marca": [
+       66,
+       34
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "La pausa sirve para beber y bajar la temperatura: hacerla al sol pierde la mitad de su efecto."
+   },
+   {
+    "tipo": "situacion",
+    "nivel": 4,
+    "enunciado": "Diagnóstico: el ED camina, está confuso y dice que le duele la cabeza. ¿Qué haces?",
+    "frame": {
+     "texto": "Semáforo amarillo (más calor o humedad): campo más pequeño, bloques más cortos y pausas más frecuentes. La presión alta sostenida se reserva para momentos concretos.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 34,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 42,
+       "y": 28
+      },
+      {
+       "r": "DCD",
+       "x": 42,
+       "y": 40
+      },
+      {
+       "r": "6",
+       "x": 49,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 55,
+       "y": 41
+      },
+      {
+       "r": "10",
+       "x": 55,
+       "y": 27
+      },
+      {
+       "r": "9",
+       "x": 62,
+       "y": 34
+      },
+      {
+       "r": "ED",
+       "x": 59,
+       "y": 45
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 71,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 47,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 52,
+       "y": 30
+      },
+      {
+       "r": "R10",
+       "x": 52,
+       "y": 38
+      },
+      {
+       "r": "R6",
+       "x": 58,
+       "y": 34
+      },
+      {
+       "r": "RDCD",
+       "x": 65,
+       "y": 29
+      },
+      {
+       "r": "RDCI",
+       "x": 65,
+       "y": 39
+      },
+      {
+       "r": "RED",
+       "x": 58,
+       "y": 24
+      }
+     ],
+     "balon": [
+      49,
+      34
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 32.5,
+       "y": 19,
+       "w": 40,
+       "h": 30,
+       "c": "b",
+       "txt": "bloques de 4 min"
+      },
+      {
+       "x": 82,
+       "y": 54,
+       "w": 14,
+       "h": 12,
+       "c": "c",
+       "txt": "hidratación a la sombra"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      },
+      {
+       "t": "porteria",
+       "x": 32.5,
+       "y": 34
+      },
+      {
+       "t": "porteria",
+       "x": 72.5,
+       "y": 34
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "Lo sacas a la sombra, lo enfrías, activas el plan de emergencia y no vuelve hoy",
+      "marca": [
+       89,
+       60
+      ]
+     },
+     {
+      "texto": "Le das agua y vuelve al bloque siguiente",
+      "marca": [
+       59,
+       45
+      ]
+     },
+     {
+      "texto": "Lo cambias de posición para que corra menos",
+      "marca": [
+       42,
+       40
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "Son señales de enfermedad por calor: Bergeron (2016) indica que no vuelve a jugar ese día y que debe haber un plan de emergencia."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 2,
+    "enunciado": "Un juvenil pesa 60 kg antes y 58,5 kg después de la sesión. ¿Qué indica?",
+    "opciones": [
+     "Perdió 2,5 % de su peso: bebió poco y hay que ajustar su hidratación",
+     "Nada importante, es normal en Montería",
+     "Que debe comer menos antes de entrenar"
+    ],
+    "correcta": 0,
+    "explicacion": "1,5 kg de 60 es 2,5 %, por encima de la alerta orientativa del 1–2 %."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Bergeron (2016) – Hydration and thermal strain in youth sports (GSSI)",
+    "url": "https://www.gssiweb.org/sports-science-exchange/article/sse-158-hydration-and-thermal-strain-in-youth-sports-responses-and-recommendations-to-minimize-clinical-risk-and-optimize-performance-in-the-heat"
+   },
+   {
+    "titulo": "Suarez-Ortegón et al. (2024) – Sudor y sodio en profesionales de Cali",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10819496/"
+   },
+   {
+    "titulo": "Weather Spark – Clima de Montería",
+    "url": "https://weatherspark.com/y/22571/Average-Weather-in-Monter%C3%ADa-Colombia-Year-Round"
+   },
+   {
+    "titulo": "Aragón-Vargas – Canchas sintéticas y calor (UCR)",
+    "url": "https://www.kerwa.ucr.ac.cr/items/e938c0d9-d022-4876-a52a-c4c07a0de858"
+   }
+  ],
+  "verificado": true,
+  "notaVerificacion": "Los umbrales del semáforo (WBGT) y las cantidades de hidratación son orientativos; no hay guía oficial FIFA o FCF verificada para los umbrales."
+ },
+ {
+  "id": "t5",
+  "momento": "tr",
+  "vuelta": 1,
+  "ampliacion": false,
+  "titulo": "Reglas IFAB con impacto táctico",
+  "resumen": "Varias reglas recientes cambian la salida desde atrás y las reanudaciones: saque de meta dentro del área, 8 s del portero y cuentas atrás de 5 s.",
+  "problema": {
+   "enunciado": "Tu portero tarda en sacar de meta porque los centrales aún se están abriendo, y el árbitro empieza a contar con la mano. ¿Qué puede pasar y qué cambiarías en la rutina de tu equipo?",
+   "frame": {
+    "texto": "Tu portero tarda en colocar el balón y en sacar; los centrales todavía se están abriendo. El árbitro levanta la mano y empieza a contar.",
+    "eq": [
+     {
+      "r": "POR",
+      "x": 5,
+      "y": 34
+     },
+     {
+      "r": "DCI",
+      "x": 12,
+      "y": 28
+     },
+     {
+      "r": "DCD",
+      "x": 12,
+      "y": 40
+     },
+     {
+      "r": "6",
+      "x": 26,
+      "y": 34
+     },
+     {
+      "r": "LI",
+      "x": 28,
+      "y": 10
+     },
+     {
+      "r": "LD",
+      "x": 28,
+      "y": 58
+     }
+    ],
+    "rv": [
+     {
+      "r": "RED",
+      "x": 19,
+      "y": 18
+     },
+     {
+      "r": "REI",
+      "x": 19,
+      "y": 50
+     },
+     {
+      "r": "R9",
+      "x": 20,
+      "y": 30
+     },
+     {
+      "r": "R10",
+      "x": 28,
+      "y": 40
+     },
+     {
+      "r": "R8",
+      "x": 28,
+      "y": 26
+     }
+    ],
+    "balon": [
+     5,
+     34
+    ],
+    "flechas": [
+     {
+      "t": "desmarque",
+      "de": [
+       12,
+       28
+      ],
+      "a": [
+       8,
+       21
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       12,
+       40
+      ],
+      "a": [
+       8,
+       47
+      ]
+     }
+    ],
+    "zonas": [],
+    "material": []
+   }
+  },
+  "concepto": [
+   "Desde 2019/20 el balón del saque de meta está en juego en cuanto se golpea y se mueve con claridad, y puede recibirse dentro del área; los rivales deben estar fuera hasta entonces. Esa regla hizo posible la salida en corto con los centrales abiertos dentro del área. Si el balón se recibe directamente de un saque de meta, de banda o de esquina, no hay fuera de juego.",
+   "Desde 2025/26, si el portero controla el balón con las manos más de 8 segundos se concede córner al rival; el árbitro muestra los últimos 5 segundos con la mano. Las Reglas 2026/27, aprobadas en la 140.ª Asamblea General de la IFAB (28-2-2026) y vigentes desde el 1-7-2026, añaden una cuenta atrás visual de 5 s cuando el árbitro considera que se retrasa un saque de banda (si no se saca, el saque pasa al rival) o un saque de meta (córner para el rival).",
+   "También cambian la gestión del partido: el jugador sustituido debe salir en 10 s o el sustituto no puede entrar hasta la primera interrupción pasado un minuto, y el jugador atendido en el campo sale un minuto tras la reanudación (inferioridad temporal). Cada competición decide cuándo aplica los cambios: confirma con la Liga de Córdoba y con Difútbol qué rige en tus torneos."
+  ],
+  "claves": [
+   "Estructura de salida colocada antes de que el portero tenga el balón listo.",
+   "El portero decide rápido: 8 s con el balón en las manos.",
+   "Reanudaciones rápidas preparadas: saques de banda y de meta con rutina.",
+   "Sin fuera de juego al recibir directamente de saque de meta, banda o esquina.",
+   "Plan para jugar 10 contra 11 durante un minuto tras una atención médica."
+  ],
+  "errores": [
+   "Abrirse tarde en el saque de meta → la estructura se coloca mientras el balón vuelve al portero.",
+   "Portero que espera con el balón en las manos a que todos suban → reanudar en menos de 8 s o soltarlo al suelo y jugar.",
+   "Ensayar el saque de banda solo en la teoría → rutina entrenada para sacar antes de la cuenta atrás.",
+   "Cambios lentos para ganar tiempo → el sustituido sale en menos de 10 s o el equipo se queda con uno menos.",
+   "No preparar la reorganización con 10 → definir quién cubre cada puesto si un jugador sale atendido."
+  ],
+  "pizarra": {
+   "titulo": "Del saque de meta a la reanudación rápida",
+   "frames": [
+    {
+     "texto": "Saque de meta (desde 2019/20): los centrales pueden recibir dentro del área. Los rivales deben estar fuera del área hasta que el balón esté en juego.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 8,
+       "y": 21
+      },
+      {
+       "r": "DCD",
+       "x": 8,
+       "y": 47
+      },
+      {
+       "r": "6",
+       "x": 19,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 22,
+       "y": 5
+      },
+      {
+       "r": "LD",
+       "x": 22,
+       "y": 63
+      },
+      {
+       "r": "10",
+       "x": 32,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 32,
+       "y": 44
+      },
+      {
+       "r": "9",
+       "x": 48,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 19,
+       "y": 18
+      },
+      {
+       "r": "REI",
+       "x": 19,
+       "y": 50
+      },
+      {
+       "r": "R9",
+       "x": 20,
+       "y": 30
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 28,
+       "y": 26
+      }
+     ],
+     "balon": [
+      5,
+      34
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "rivales fuera hasta que el balón se mueva"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El balón está en juego en cuanto se golpea y se mueve con claridad. El POR juega al DCD dentro del área y ya pueden entrar los rivales: el REI salta.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 8,
+       "y": 21
+      },
+      {
+       "r": "DCD",
+       "x": 8,
+       "y": 47
+      },
+      {
+       "r": "6",
+       "x": 19,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 22,
+       "y": 5
+      },
+      {
+       "r": "LD",
+       "x": 22,
+       "y": 63
+      },
+      {
+       "r": "10",
+       "x": 32,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 32,
+       "y": 44
+      },
+      {
+       "r": "9",
+       "x": 48,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 19,
+       "y": 18
+      },
+      {
+       "r": "REI",
+       "x": 13,
+       "y": 49
+      },
+      {
+       "r": "R9",
+       "x": 18,
+       "y": 32
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 28,
+       "y": 26
+      }
+     ],
+     "balon": [
+      8,
+      47
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        5,
+        34
+       ],
+       "a": [
+        8,
+        47
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        19,
+        50
+       ],
+       "a": [
+        13,
+        49
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": []
+    },
+    {
+     "texto": "El POR atrapa un centro y tiene el balón en las manos. Desde 2025/26, si lo retiene más de 8 s se concede córner al rival; el árbitro cuenta los últimos 5 s con la mano levantada. Los compañeros se abren ya.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 6,
+       "y": 30
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 18
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 48
+      },
+      {
+       "r": "6",
+       "x": 22,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 26,
+       "y": 8
+      },
+      {
+       "r": "LD",
+       "x": 22,
+       "y": 56
+      },
+      {
+       "r": "10",
+       "x": 34,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 34,
+       "y": 44
+      },
+      {
+       "r": "9",
+       "x": 48,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 14,
+       "y": 22
+      },
+      {
+       "r": "REI",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "R9",
+       "x": 10,
+       "y": 34
+      },
+      {
+       "r": "R10",
+       "x": 26,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 26,
+       "y": 28
+      }
+     ],
+     "balon": [
+      6,
+      30
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        22,
+        56
+       ],
+       "a": [
+        28,
+        62
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        12,
+        48
+       ],
+       "a": [
+        14,
+        54
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 22,
+       "w": 12,
+       "h": 16,
+       "c": "b",
+       "txt": "8 s con el balón en las manos"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "Reanudación rápida con la mano al LD abierto antes de que el rival se reorganice. Decidir pronto evita el córner y aprovecha el desorden del rival tras el centro.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 6,
+       "y": 30
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 18
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 54
+      },
+      {
+       "r": "6",
+       "x": 22,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 26,
+       "y": 8
+      },
+      {
+       "r": "LD",
+       "x": 28,
+       "y": 62
+      },
+      {
+       "r": "10",
+       "x": 34,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 34,
+       "y": 44
+      },
+      {
+       "r": "9",
+       "x": 48,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 14,
+       "y": 22
+      },
+      {
+       "r": "REI",
+       "x": 16,
+       "y": 44
+      },
+      {
+       "r": "R9",
+       "x": 10,
+       "y": 34
+      },
+      {
+       "r": "R10",
+       "x": 26,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 26,
+       "y": 28
+      }
+     ],
+     "balon": [
+      28,
+      62
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        6,
+        30
+       ],
+       "a": [
+        28,
+        62
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 24,
+       "y": 54.16,
+       "w": 20,
+       "h": 13.84,
+       "c": "a",
+       "txt": "carril exterior libre"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "Reglas 2026/27 (vigentes desde el 1-7-2026): si el árbitro considera que el saque de meta se retrasa, inicia una cuenta atrás visual de 5 s; si no se saca a tiempo, córner para el rival. La estructura de salida tiene que estar colocada antes.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 8,
+       "y": 21
+      },
+      {
+       "r": "DCD",
+       "x": 8,
+       "y": 47
+      },
+      {
+       "r": "6",
+       "x": 19,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 22,
+       "y": 5
+      },
+      {
+       "r": "LD",
+       "x": 22,
+       "y": 63
+      },
+      {
+       "r": "10",
+       "x": 32,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 32,
+       "y": 44
+      },
+      {
+       "r": "9",
+       "x": 48,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 19,
+       "y": 18
+      },
+      {
+       "r": "REI",
+       "x": 19,
+       "y": 50
+      },
+      {
+       "r": "R9",
+       "x": 20,
+       "y": 30
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 28,
+       "y": 26
+      }
+     ],
+     "balon": [
+      5,
+      34
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "b",
+       "txt": "5 s de cuenta atrás"
+      },
+      {
+       "x": 16.5,
+       "y": 14,
+       "w": 22,
+       "h": 40,
+       "c": "a",
+       "txt": "estructura lista antes"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  "ejercicio": {
+   "nombre": "Salida con reloj reglamentario",
+   "espacio": [
+    52,
+    68
+   ],
+   "jugadores": "POR + 6 contra 4",
+   "duracion": "5 × 4' / 1'30'' rec.",
+   "objetivo": "Salir desde saque de meta y reanudar rápido respetando las reglas de tiempo.",
+   "reglas": [
+    "Saque de meta desde el área: los rojos fuera del área hasta que el balón se mueva con claridad.",
+    "Si el entrenador considera que el saque se retrasa, cuenta 5 s en voz alta; si no se saca, córner para los rojos.",
+    "Cuando el POR atrapa con las manos tiene 8 s (el entrenador cuenta los últimos 5); si se pasa, córner para los rojos.",
+    "Los rojos que roban atacan la portería."
+   ],
+   "puntuacion": "Azules: superar la línea de medio campo conduciendo o con pase = 1. Rojos: gol = 2; córner ganado por tiempo = 1.",
+   "progresiones": [
+    "Añadir un quinto presionador.",
+    "Bajar la cuenta del portero a 6 s (solo como reto de entrenamiento)."
+   ],
+   "regresiones": [
+    "Rojos fuera del área 3 s más.",
+    "Un comodín azul en el medio."
+   ],
+   "material": [
+    "1 portería",
+    "4 conos para la línea de medio campo",
+    "Petos de 2 colores",
+    "Balones de reserva junto a la portería"
+   ],
+   "carga": "media",
+   "frame": {
+    "texto": "POR + 6 contra 4 en media cancha (52 × 68 m). Los azules salen desde saque de meta; los rojos presionan y, si roban, atacan la portería.",
+    "eq": [
+     {
+      "r": "POR",
+      "x": 5,
+      "y": 34
+     },
+     {
+      "r": "DCI",
+      "x": 8,
+      "y": 21
+     },
+     {
+      "r": "DCD",
+      "x": 8,
+      "y": 47
+     },
+     {
+      "r": "6",
+      "x": 19,
+      "y": 34
+     },
+     {
+      "r": "LI",
+      "x": 22,
+      "y": 5
+     },
+     {
+      "r": "LD",
+      "x": 22,
+      "y": 63
+     },
+     {
+      "r": "8",
+      "x": 32,
+      "y": 44
+     }
+    ],
+    "rv": [
+     {
+      "r": "RED",
+      "x": 19,
+      "y": 18
+     },
+     {
+      "r": "REI",
+      "x": 19,
+      "y": 50
+     },
+     {
+      "r": "R9",
+      "x": 20,
+      "y": 30
+     },
+     {
+      "r": "R10",
+      "x": 28,
+      "y": 40
+     }
+    ],
+    "balon": [
+     5,
+     34
+    ],
+    "flechas": [],
+    "zonas": [
+     {
+      "x": 48,
+      "y": 0,
+      "w": 4,
+      "h": 68,
+      "c": "a",
+      "txt": "línea a superar"
+     }
+    ],
+    "material": [
+     {
+      "t": "porteria",
+      "x": 0,
+      "y": 34
+     },
+     {
+      "t": "cono",
+      "x": 52,
+      "y": 0
+     },
+     {
+      "t": "cono",
+      "x": 52,
+      "y": 68
+     },
+     {
+      "t": "cono",
+      "x": 52,
+      "y": 22
+     },
+     {
+      "t": "cono",
+      "x": 52,
+      "y": 46
+     },
+     {
+      "t": "balon",
+      "x": 2,
+      "y": 40
+     }
+    ]
+   }
+  },
+  "categorias": {
+   "bf": "Introducir el saque de meta jugado con el pie y la idea de no perder tiempo; en fútbol reducido pueden regir otras reglas locales (línea de retirada).",
+   "s13": "Saque de meta corto con centrales dentro del área; el portero reanuda rápido con la mano o el pie.",
+   "s15": "Núcleo: leer cuántos presionan al saque de meta y reanudar en menos de 8 s; rutina de saque de banda.",
+   "s17": "Rutinas de saque de meta (corto y largo) y de banda contra la cuenta atrás; plan de 10 contra 11.",
+   "s20": "Saque de meta como jugada ensayada; gestión de cambios con la regla de 10 s.",
+   "s23": "Gestión del partido: cambios, inferioridad temporal y capitán como único interlocutor (fecha de obligatoriedad a confirmar).",
+   "pro": "Todas las reglas 2026/27 integradas en el plan de partido y en las rutinas de reanudación."
+  },
+  "formaciones": [
+   "433",
+   "4141",
+   "343"
+  ],
+  "componentes": {
+   "tecnico": "Pase del portero raso y saque con la mano preciso.",
+   "fisico": "Baja-media: la exigencia está en la rapidez de colocación.",
+   "psicologico": "Decidir bajo presión de tiempo; papel del capitán."
+  },
+  "ficha4": {
+   "tecnica": "Saque del portero raso y tenso al central abierto",
+   "fisico": "52 × 68 m = 3536 m² / 11 ≈ 321 m²/jugador; RPE previsto 5",
+   "cognitivo": "Alta: leer la presión con el reloj corriendo",
+   "consigna": "Ábrete antes de que el portero tenga el balón listo."
+  },
+  "colombia": "La Dimayor habría aplicado en el segundo semestre de 2026 las medidas estrenadas en el Mundial 2026 (a confirmar); para Jaguares de Córdoba ya son parte del partido. En los torneos de la Liga de Córdoba conviene confirmar desde cuándo se aplican.",
+  "consejos": [
+   {
+    "autor": "Arsène Wenger (FIFA)",
+    "idea": "El saque de meta debe ir raso y solo tan alto como haga falta.",
+    "url": "https://www.fifatrainingcentre.com/en/game/game-insights/building-from-goal-kicks.php"
+   },
+   {
+    "autor": "Roberto Martínez (FIFA TSG)",
+    "idea": "Convierte el saque de meta en una jugada ensayada con un jugador alto de referencia.",
+    "url": "https://www.fifatrainingcentre.com/en/game/tournaments/fcwc/2025/team-analyses/tsg-roundtable-inverting-full-backs-goal-kick-routines-and-goalkeeper-distribution.php"
+   }
+  ],
+  "evaluacion": [
+   {
+    "tipo": "opcion",
+    "nivel": 1,
+    "enunciado": "El portero retiene el balón con las manos 9 segundos. ¿Qué se concede?",
+    "opciones": [
+     "Córner para el rival",
+     "Tiro libre indirecto en el área",
+     "Nada, solo una advertencia"
+    ],
+    "correcta": 0,
+    "explicacion": "Desde 2025/26, más de 8 s con el balón controlado en las manos supone córner para el rival."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 1,
+    "enunciado": "El árbitro inicia la cuenta atrás de 5 s en un saque de banda y tu equipo no saca a tiempo. ¿Qué pasa?",
+    "opciones": [
+     "El saque de banda pasa al rival",
+     "Córner para el rival",
+     "Tarjeta amarilla automática al lanzador"
+    ],
+    "correcta": 0,
+    "explicacion": "Reglas 2026/27: el saque de banda tardío tras la cuenta atrás pasa al equipo rival."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 1,
+    "enunciado": "La misma cuenta atrás de 5 s, pero en un saque de meta propio. ¿Qué pasa si no se saca?",
+    "opciones": [
+     "Córner para el rival",
+     "Saque de banda para el rival",
+     "Se repite el saque de meta"
+    ],
+    "correcta": 0,
+    "explicacion": "Reglas 2026/27: saque de meta tardío tras la cuenta atrás = córner para el rival."
+   },
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "El rival presiona el saque de meta con tres jugadores fuera del área. ¿Qué recepción aprovecha mejor la regla de 2019?",
+    "frame": {
+     "texto": "Saque de meta (desde 2019/20): los centrales pueden recibir dentro del área. Los rivales deben estar fuera del área hasta que el balón esté en juego.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 8,
+       "y": 21
+      },
+      {
+       "r": "DCD",
+       "x": 8,
+       "y": 47
+      },
+      {
+       "r": "6",
+       "x": 19,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 22,
+       "y": 5
+      },
+      {
+       "r": "LD",
+       "x": 22,
+       "y": 63
+      },
+      {
+       "r": "10",
+       "x": 32,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 32,
+       "y": 44
+      },
+      {
+       "r": "9",
+       "x": 48,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 19,
+       "y": 18
+      },
+      {
+       "r": "REI",
+       "x": 19,
+       "y": 50
+      },
+      {
+       "r": "R9",
+       "x": 20,
+       "y": 30
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 28,
+       "y": 26
+      }
+     ],
+     "balon": [
+      5,
+      34
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "rivales fuera hasta que el balón se mueva"
+      }
+     ],
+     "material": []
+    },
+    "opciones": [
+     {
+      "texto": "El DCD abierto dentro del área",
+      "marca": [
+       8,
+       47
+      ]
+     },
+     {
+      "texto": "El 6 en el borde, con el R9 encima",
+      "marca": [
+       19,
+       34
+      ]
+     },
+     {
+      "texto": "Balón largo al 9",
+      "marca": [
+       48,
+       34
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "Recibir dentro del área lejos de los presionadores da tiempo y superioridad con el portero; el 6 está marcado y el balón largo regala la posesión a disputa."
+   },
+   {
+    "tipo": "situacion",
+    "nivel": 3,
+    "enunciado": "El POR acaba de atrapar el centro y el reloj de 8 s corre. ¿Dónde reanuda?",
+    "frame": {
+     "texto": "El POR atrapa un centro y tiene el balón en las manos. Desde 2025/26, si lo retiene más de 8 s se concede córner al rival; el árbitro cuenta los últimos 5 s con la mano levantada. Los compañeros se abren ya.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 6,
+       "y": 30
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 18
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 48
+      },
+      {
+       "r": "6",
+       "x": 22,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 26,
+       "y": 8
+      },
+      {
+       "r": "LD",
+       "x": 22,
+       "y": 56
+      },
+      {
+       "r": "10",
+       "x": 34,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 34,
+       "y": 44
+      },
+      {
+       "r": "9",
+       "x": 48,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 14,
+       "y": 22
+      },
+      {
+       "r": "REI",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "R9",
+       "x": 10,
+       "y": 34
+      },
+      {
+       "r": "R10",
+       "x": 26,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 26,
+       "y": 28
+      }
+     ],
+     "balon": [
+      6,
+      30
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        22,
+        56
+       ],
+       "a": [
+        28,
+        62
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        12,
+        48
+       ],
+       "a": [
+        14,
+        54
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 22,
+       "w": 12,
+       "h": 16,
+       "c": "b",
+       "txt": "8 s con el balón en las manos"
+      }
+     ],
+     "material": []
+    },
+    "opciones": [
+     {
+      "texto": "Con la mano al LD, que se abre libre",
+      "marca": [
+       28,
+       62
+      ]
+     },
+     {
+      "texto": "Espera a que suba todo el equipo",
+      "marca": [
+       6,
+       30
+      ]
+     },
+     {
+      "texto": "Patea largo al 9",
+      "marca": [
+       48,
+       34
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "El LD está libre en un carril exterior sin rivales; esperar arriesga el córner y el pelotazo convierte una posesión segura en una disputa."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 2,
+    "enunciado": "Pides un cambio y el jugador sustituido tarda 15 segundos en salir. ¿Qué ocurre según las Reglas 2026/27?",
+    "opciones": [
+     "El sustituto no puede entrar hasta la primera interrupción pasado un minuto",
+     "El árbitro anula el cambio y pierdes esa ventana",
+     "Nada, solo se añade tiempo"
+    ],
+    "correcta": 0,
+    "explicacion": "El sustituido debe salir en 10 s; si no, el equipo juega con uno menos hasta la primera interrupción después de un minuto."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 3,
+    "enunciado": "Transferencia: tu 6 recibe atención médica en el campo. ¿Qué preparas?",
+    "opciones": [
+     "Reorganización 10 contra 11 durante un minuto tras la reanudación (el 8 cubre de 6)",
+     "Nada: entra un suplente de inmediato",
+     "Pedir al árbitro que espere a que el 6 se recupere"
+    ],
+    "correcta": 0,
+    "explicacion": "Reglas 2026/27: el jugador atendido sale un minuto tras la reanudación; hay que definir de antemano quién cubre su puesto."
+   },
+   {
+    "tipo": "opcion",
+    "nivel": 2,
+    "enunciado": "En un saque de meta largo, tu 9 recibe por detrás de toda la defensa rival. ¿Hay fuera de juego?",
+    "opciones": [
+     "No: en el saque de meta no hay fuera de juego",
+     "Sí, si estaba adelantado al golpear",
+     "Solo si está en campo rival"
+    ],
+    "correcta": 0,
+    "explicacion": "La Regla 11 excluye el fuera de juego al recibir directamente de un saque de meta, de banda o de esquina; es un recurso para el plan B largo."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "IFAB – Nuevas medidas de fluidez del juego (Reglas 2026/27)",
+    "url": "https://www.theifab.com/news/the-ifab-introduces-further-measures-to-improve-match-flow-and-player-behaviour"
+   },
+   {
+    "titulo": "IFAB – Cambios en las Reglas de Juego 2025/26",
+    "url": "https://www.theifab.com/law-changes/2025-26/"
+   },
+   {
+    "titulo": "IFAB – Medidas contra la pérdida de tiempo del portero",
+    "url": "https://www.theifab.com/news/the-ifab-tackles-goalkeeper-time-wasting"
+   },
+   {
+    "titulo": "FIFA Training Centre – Construir desde el saque de meta",
+    "url": "https://www.fifatrainingcentre.com/en/game/game-insights/building-from-goal-kicks.php"
+   }
+  ],
+  "verificado": true
+ }
+]

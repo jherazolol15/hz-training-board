@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HZ Training Board</title>
+<link rel="artifact-thumbnail" href="thumb.png">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0c1a33">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="HZ Board">
+<meta name="description" content="Centro académico de táctica y estrategia del fútbol para el cuerpo técnico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Saira+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#inicio" aria-label="HZ Training Board, inicio">
+      <svg viewBox="0 0 256 256" aria-hidden="true"><g id="symbol"><path fill="#3b8cf2" d="M12 128 A100 100 0 1 0 212 128 A100 100 0 1 0 12 128 Z"/><path fill="#ffffff" d="M42 82 L65 82 L65 118 L83 118 L83 82 L106 82 L106 174 L83 174 L83 138 L65 138 L65 174 L42 174 Z M116 82 L182 82 L182 103 L153.132 153 L182 153 L182 174 L116 174 L116 153 L126.132 153 L155 103 L116 103 Z"/><path fill="#ff9124" d="M180.37 39.29 A30 30 0 1 1 210.12 74.00 A112 112 0 0 0 180.37 39.29 Z"/></g></svg>
+      <span>HZ Training Board</span>
+    </a>
+    <div class="who">
+      <label for="cat" class="hidden">Categoría</label>
+      <select id="cat" class="catsel" aria-label="Categoría de trabajo"></select>
+      <span id="who" class="nm"></span>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+  <nav class="scroll" id="nav" aria-label="Secciones">
+    <a href="#inicio" data-v="inicio">Inicio</a>
+    <a href="#academia" data-v="academia">Academia</a>
+    <a href="#pizarra" data-v="pizarra">Pizarra</a>
+    <a href="#formaciones" data-v="formaciones">Formaciones</a>
+    <a href="#zonas" data-v="zonas">Zonas</a>
+    <a href="#abp" data-v="abp">ABP</a>
+    <a href="#laboratorio" data-v="laboratorio">Laboratorio</a>
+    <a href="#evaluacion" data-v="evaluacion">Evaluación</a>
+    <a href="#modelo" data-v="modelo">Nuestro modelo</a>
+    <a href="#consejos" data-v="consejos">Consejos</a>
+    <a href="#biblioteca" data-v="biblioteca">Biblioteca</a>
+    <a href="#colombia" data-v="colombia">Colombia</a>
+    <a href="#asistente" data-v="asistente">Asistente IA</a>
+    <a href="#proyeccion" data-v="proyeccion">Proyectar</a>
+    <a href="#equipo" data-v="equipo">Cuerpo técnico</a>
+  </nav>
+</header>
+<div class="drawer hidden" id="drawer" role="dialog" aria-label="Menú"></div>
+<main id="main"><p class="muted">Cargando la pizarra…</p></main>
+<script src="js/board.js"></script>
+<script src="js/app.js"></script>
+<script src="js/views.js"></script>
+<script src="js/views2.js"></script>
+<script src="js/present.js"></script>
+<script src="js/extras.js"></script>
+<script>
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost') && !window.claude) navigator.serviceWorker.register('sw.js').catch(() => {});
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); const b = document.createElement('button'); b.className = 'install-btn'; b.textContent = 'Instalar app'; b.onclick = async () => { b.remove(); e.prompt(); try { await e.userChoice; } catch {} }; document.body.appendChild(b); });
+</script>
+</body>
+</html>

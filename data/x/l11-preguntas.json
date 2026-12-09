@@ -1,0 +1,3024 @@
+{
+ "tipo": "preguntas",
+ "lote": "l11",
+ "items": [
+  {
+   "lid": "m1",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "R8 conduce hacia nuestro arco y el DCD todavía no llega a cubrir. ¿Dónde debe ubicarse el 6, el defensor más cercano?",
+    "frame": {
+     "texto": "Defendemos. R8 conduce por el centro hacia nuestro arco; el 6 es el más cercano y el DCD viene lejos.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 28,
+       "y": 28
+      },
+      {
+       "r": "DCD",
+       "x": 27,
+       "y": 44
+      },
+      {
+       "r": "6",
+       "x": 42,
+       "y": 37
+      },
+      {
+       "r": "8",
+       "x": 44,
+       "y": 54
+      }
+     ],
+     "rv": [
+      {
+       "r": "R8",
+       "x": 50.5,
+       "y": 40
+      },
+      {
+       "r": "R9",
+       "x": 31,
+       "y": 35
+      },
+      {
+       "r": "R10",
+       "x": 47,
+       "y": 24
+      },
+      {
+       "r": "REI",
+       "x": 42,
+       "y": 60
+      }
+     ],
+     "balon": [
+      49.5,
+      40
+     ],
+     "flechas": [
+      {
+       "t": "conduccion",
+       "de": [
+        49.5,
+        40
+       ],
+       "a": [
+        47,
+        40
+       ]
+      }
+     ],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Entrar al cuerpo ya para quitarle el balón",
+      "marca": [
+       48,
+       42.5
+      ]
+     },
+     {
+      "texto": "Temporizar a unos metros, cerrando el centro, hasta que llegue el DCD",
+      "marca": [
+       44.5,
+       37.5
+      ]
+     },
+     {
+      "texto": "Retroceder hasta la línea de defensa sin frenar a R8",
+      "marca": [
+       33,
+       38
+      ]
+     }
+    ],
+    "correcta": 1,
+    "explicacion": "Sin cobertura, el D1 debe temporizar: frenar a R8 y orientarlo mientras llega el DCD. Entrar al cuerpo viendo que está solo es un error de decisión que un amague castiga; retroceder hasta la línea le regala metros y tiempo a R8.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "m1",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "El rival ataca por nuestra derecha: el LD presiona y el DCD cubre. ¿Dónde debe ubicarse el LI, el defensor más alejado del balón?",
+    "frame": {
+     "texto": "Defendemos. REI conduce por nuestra derecha; el LD sale a presionarlo y el DCD le da cobertura. RED está abierto en el lado contrario.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 32,
+       "y": 14
+      },
+      {
+       "r": "DCI",
+       "x": 22,
+       "y": 36
+      },
+      {
+       "r": "DCD",
+       "x": 24,
+       "y": 46
+      },
+      {
+       "r": "LD",
+       "x": 30,
+       "y": 54
+      },
+      {
+       "r": "6",
+       "x": 34,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "REI",
+       "x": 34,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 20,
+       "y": 38
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 46
+      },
+      {
+       "r": "RED",
+       "x": 40,
+       "y": 9
+      },
+      {
+       "r": "R8",
+       "x": 44,
+       "y": 30
+      }
+     ],
+     "balon": [
+      33,
+      57
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        30,
+        54
+       ],
+       "a": [
+        32,
+        56
+       ]
+      },
+      {
+       "t": "conduccion",
+       "de": [
+        33,
+        57
+       ],
+       "a": [
+        30,
+        58
+       ]
+      }
+     ],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Cerrar por dentro, cerca del DCI, vigilando el centro y la espalda",
+      "marca": [
+       21,
+       28
+      ]
+     },
+     {
+      "texto": "Ir también hacia el balón a presionar",
+      "marca": [
+       30,
+       47
+      ]
+     },
+     {
+      "texto": "Seguir pegado a RED aunque se vaya arriba",
+      "marca": [
+       42,
+       11
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "El equilibrio lo da el defensor más lejano: cierra el espacio clave (centro y espalda) y vigila a los rivales sin balón, como RED. Ir todos al balón deja libre el lado contrario, y perseguir a RED por toda la cancha abre un hueco en la línea.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "m2",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "El 10 va a recibir entre líneas por el carril interior izquierdo. ¿Dónde debe estar el EI?",
+    "frame": {
+     "texto": "Organización ofensiva en 1-4-3-3: el 6 juega al 10, que recibe entre líneas. El EI está a mitad de camino entre la banda y el centro.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 34,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 57,
+       "y": 22
+      },
+      {
+       "r": "8",
+       "x": 57,
+       "y": 46
+      },
+      {
+       "r": "LI",
+       "x": 42,
+       "y": 5
+      },
+      {
+       "r": "EI",
+       "x": 56,
+       "y": 10
+      },
+      {
+       "r": "9",
+       "x": 70,
+       "y": 34
+      },
+      {
+       "r": "ED",
+       "x": 66,
+       "y": 64
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 42,
+       "y": 37
+      },
+      {
+       "r": "R5",
+       "x": 52,
+       "y": 29
+      },
+      {
+       "r": "R6",
+       "x": 52,
+       "y": 39
+      },
+      {
+       "r": "RLD",
+       "x": 64,
+       "y": 14
+      },
+      {
+       "r": "RDCD",
+       "x": 68,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 40
+      },
+      {
+       "r": "RLI",
+       "x": 64,
+       "y": 54
+      }
+     ],
+     "balon": [
+      34,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        34,
+        34
+       ],
+       "a": [
+        57,
+        22
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 53.84,
+       "y": 13.84,
+       "w": 11,
+       "h": 11,
+       "c": "c",
+       "txt": "carril interior"
+      },
+      {
+       "x": 53,
+       "y": 43.16,
+       "w": 11,
+       "h": 11,
+       "c": "c",
+       "txt": "carril interior"
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "Bajar a pedirla al pie cerca del LI",
+      "marca": [
+       46,
+       8
+      ]
+     },
+     {
+      "texto": "Meterse por dentro, cerca del 10",
+      "marca": [
+       63,
+       22
+      ]
+     },
+     {
+      "texto": "Bien abierto en la banda, fijando al RLD y listo para atacar su espalda",
+      "marca": [
+       67,
+       3
+      ]
+     }
+    ],
+    "correcta": 2,
+    "explicacion": "Con '¡abierto!' el EI fija al RLD con amplitud y amenaza su espalda, y así le da espacio al 10. Si baja al pie, nadie estira la línea rival; si se mete por dentro, le quita el espacio al 10 y arrastra otro rival hacia el balón.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "m3",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "El DCD juega al 8 y el 6 le grita '¡solo!'. El 8 echa un vistazo antes de recibir. ¿Hacia dónde debe jugar?",
+    "frame": {
+     "texto": "Salida por la derecha: el DCD pasa al 8 y el 6 le canta '¡solo!'. R8 viene apretando a la espalda del 8.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 6,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 16,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 18,
+       "y": 46
+      },
+      {
+       "r": "LI",
+       "x": 26,
+       "y": 7
+      },
+      {
+       "r": "LD",
+       "x": 27,
+       "y": 62
+      },
+      {
+       "r": "6",
+       "x": 26,
+       "y": 36
+      },
+      {
+       "r": "8",
+       "x": 34,
+       "y": 50
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 22,
+       "y": 40
+      },
+      {
+       "r": "R10",
+       "x": 30,
+       "y": 37
+      },
+      {
+       "r": "R8",
+       "x": 37,
+       "y": 48
+      },
+      {
+       "r": "RMI",
+       "x": 40,
+       "y": 60
+      },
+      {
+       "r": "R6",
+       "x": 50,
+       "y": 34
+      }
+     ],
+     "balon": [
+      18,
+      46
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        18,
+        46
+       ],
+       "a": [
+        33,
+        50
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        39,
+        47
+       ],
+       "a": [
+        36,
+        49
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 31,
+       "y": 47,
+       "w": 6,
+       "h": 6,
+       "c": "c",
+       "txt": "'¡solo!'"
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "Girar hacia adelante, confiando en la voz del 6",
+      "marca": [
+       44,
+       46
+      ]
+     },
+     {
+      "texto": "Descargar de primera al LD, que está de cara",
+      "marca": [
+       30,
+       63
+      ]
+     },
+     {
+      "texto": "Conducir hacia el centro para salir de la presión",
+      "marca": [
+       33,
+       43
+      ]
+     }
+    ],
+    "correcta": 1,
+    "explicacion": "La voz '¡solo!' estuvo mal dada: el 6 habló sin mirar, y eso se corrige en quien da la voz. Si el 8 escanea, ve a R8 encima y juega de cara al LD; girar o conducir hacia dentro con un rival a la espalda termina en pérdida cerca de nuestro arco.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.13",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "El ED llega a la línea de fondo con el RLI persiguiéndolo. ¿A qué punto debe jugar el balón?",
+    "frame": {
+     "texto": "El ED desborda hasta la línea de fondo. La defensa rival corre de frente a su propio arco y el área chica está poblada.",
+     "eq": [
+      {
+       "r": "ED",
+       "x": 96,
+       "y": 58
+      },
+      {
+       "r": "8",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "10",
+       "x": 84,
+       "y": 28
+      },
+      {
+       "r": "9",
+       "x": 100,
+       "y": 35
+      },
+      {
+       "r": "EI",
+       "x": 96,
+       "y": 15
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 103,
+       "y": 36
+      },
+      {
+       "r": "RDCD",
+       "x": 100,
+       "y": 29
+      },
+      {
+       "r": "RDCI",
+       "x": 100,
+       "y": 40
+      },
+      {
+       "r": "RLD",
+       "x": 98,
+       "y": 18
+      },
+      {
+       "r": "RLI",
+       "x": 93,
+       "y": 61
+      },
+      {
+       "r": "R6",
+       "x": 94,
+       "y": 31
+      },
+      {
+       "r": "R8",
+       "x": 88,
+       "y": 26
+      },
+      {
+       "r": "R10",
+       "x": 86,
+       "y": 52
+      }
+     ],
+     "balon": [
+      97,
+      57
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        92,
+        62
+       ],
+       "a": [
+        95,
+        59
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 99.5,
+       "y": 24.84,
+       "w": 5.5,
+       "h": 18.32,
+       "c": "c",
+       "txt": "área chica"
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "Pase atrás raso, a la zona donde llega el 8",
+      "marca": [
+       90,
+       40
+      ]
+     },
+     {
+      "texto": "Centro alto al corazón del área chica",
+      "marca": [
+       102.5,
+       33
+      ]
+     },
+     {
+      "texto": "Centro alto al segundo palo",
+      "marca": [
+       100,
+       22
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "Con la línea rival corriendo hacia su arco y el área chica llena, el pase atrás raso encuentra al 8 de frente y sin marca. El centro alto cae donde defensores y portero tienen ventaja, y en el segundo palo el RLD ya cubre al EI. Elegir siempre el centro alto es un error de decisión, no de ejecución.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.15",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "El 6 ya bajó entre los centrales para salir con tres. ¿Dónde debe colocarse el DCD?",
+    "frame": {
+     "texto": "Salida desde el POR contra dos puntas. El 6 se incrustó entre los centrales, pero los tres siguen juntos y R9 y R9b los presionan.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 10,
+       "y": 27
+      },
+      {
+       "r": "6",
+       "x": 9,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 10,
+       "y": 41
+      },
+      {
+       "r": "LI",
+       "x": 24,
+       "y": 6
+      },
+      {
+       "r": "LD",
+       "x": 24,
+       "y": 62
+      },
+      {
+       "r": "8",
+       "x": 36,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 36,
+       "y": 24
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 18,
+       "y": 30
+      },
+      {
+       "r": "R9b",
+       "x": 18,
+       "y": 39
+      },
+      {
+       "r": "R5",
+       "x": 26,
+       "y": 33
+      },
+      {
+       "r": "R6",
+       "x": 32,
+       "y": 40
+      },
+      {
+       "r": "RMD",
+       "x": 34,
+       "y": 10
+      },
+      {
+       "r": "RMI",
+       "x": 34,
+       "y": 58
+      }
+     ],
+     "balon": [
+      5,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        19,
+        30
+       ],
+       "a": [
+        13,
+        28
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        19,
+        39
+       ],
+       "a": [
+        13,
+        40
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 6,
+       "y": 24,
+       "w": 8,
+       "h": 20,
+       "c": "c",
+       "txt": "3 en 14 m"
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "Quedarse donde está, cerca del 6",
+      "marca": [
+       11,
+       44
+      ]
+     },
+     {
+      "texto": "Subir al mediocampo, a la altura del 8",
+      "marca": [
+       32,
+       48
+      ]
+     },
+     {
+      "texto": "Abrirse hasta la esquina del área grande",
+      "marca": [
+       15,
+       53
+      ]
+     }
+    ],
+    "correcta": 2,
+    "explicacion": "La línea de 3 solo da ventaja si ocupa ancho: con el DCD en la esquina del área, dos puntas ya no alcanzan a presionar a tres y aparece un pase limpio. Quedarse junto al 6 deja a los tres en pocos metros, fáciles de presionar; subir al mediocampo rompe la línea de 3 y deja la salida sin apoyo.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "2.5",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "Atacamos en 1-4-3-3 con el LD alto y perdemos el balón en la banda derecha. ¿Dónde debe ir el LI?",
+    "frame": {
+     "texto": "El LD pierde el balón arriba por la derecha y el RLI lo recupera. REI arranca a la espalda del LD.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 24,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 46,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 46,
+       "y": 42
+      },
+      {
+       "r": "LI",
+       "x": 52,
+       "y": 10
+      },
+      {
+       "r": "LD",
+       "x": 84,
+       "y": 63
+      },
+      {
+       "r": "6",
+       "x": 56,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 76,
+       "y": 46
+      },
+      {
+       "r": "10",
+       "x": 72,
+       "y": 24
+      },
+      {
+       "r": "9",
+       "x": 94,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLI",
+       "x": 86,
+       "y": 60
+      },
+      {
+       "r": "REI",
+       "x": 64,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 50,
+       "y": 32
+      },
+      {
+       "r": "R10",
+       "x": 66,
+       "y": 44
+      },
+      {
+       "r": "R6",
+       "x": 78,
+       "y": 36
+      }
+     ],
+     "balon": [
+      85,
+      59
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        83,
+        63
+       ],
+       "a": [
+        85,
+        61
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        64,
+        58
+       ],
+       "a": [
+        56,
+        62
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 56,
+       "y": 54.16,
+       "w": 24,
+       "h": 13.84,
+       "c": "b",
+       "txt": "espalda del LD"
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "Quedarse abierto en su banda",
+      "marca": [
+       54,
+       6
+      ]
+     },
+     {
+      "texto": "Cerrar por dentro, cerca del DCI, mientras el DCD bascula",
+      "marca": [
+       45,
+       20
+      ]
+     },
+     {
+      "texto": "Cruzar la cancha a cubrir la espalda del LD",
+      "marca": [
+       50,
+       58
+      ]
+     }
+    ],
+    "correcta": 1,
+    "explicacion": "Con línea de 4, la espalda del lateral la cubre la basculación: el DCD va al costado, el DCI se corre al centro y el LI cierra por dentro, con el 6 protegiendo el centro. Si el LI se queda abierto, la línea se rompe; si cruza la cancha, llega tarde y deja su lado vacío.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "2.5",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "El DCD salta a presionar al REI, que va a recibir. ¿Dónde debe colocarse el DC?",
+    "frame": {
+     "texto": "1-3-4-3 tras pérdida: el RLI juega hacia el REI y el DCD salta a presionarlo. R9 merodea por el centro.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 24,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 48,
+       "y": 18
+      },
+      {
+       "r": "DC",
+       "x": 46,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 52,
+       "y": 54
+      },
+      {
+       "r": "5",
+       "x": 60,
+       "y": 28
+      },
+      {
+       "r": "6",
+       "x": 60,
+       "y": 40
+      },
+      {
+       "r": "CAD",
+       "x": 82,
+       "y": 64
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLI",
+       "x": 84,
+       "y": 61
+      },
+      {
+       "r": "REI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 54,
+       "y": 42
+      },
+      {
+       "r": "R10",
+       "x": 68,
+       "y": 44
+      },
+      {
+       "r": "R6",
+       "x": 76,
+       "y": 36
+      }
+     ],
+     "balon": [
+      84,
+      61
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        84,
+        61
+       ],
+       "a": [
+        63,
+        58
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        52,
+        54
+       ],
+       "a": [
+        58,
+        56
+       ]
+      }
+     ],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Deslizarse al hueco que deja el DCD",
+      "marca": [
+       46,
+       43
+      ]
+     },
+     {
+      "texto": "Quedarse en el centro, atento al balón",
+      "marca": [
+       45,
+       32
+      ]
+     },
+     {
+      "texto": "Ir también hacia el REI a doblar la presión",
+      "marca": [
+       58,
+       50
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "Si salta tu compañero, tú al hueco: el DC se desliza hacia donde estaba el DCD y cierra el camino de R9. Quedarse mirando el balón le deja a R9 un espacio enorme entre los dos centrales; doblar la presión sobre el REI deja vacío el centro.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "3.7",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "El POR acaba de atrapar un centro y quiere salir rápido. ¿A dónde debe sacar?",
+    "frame": {
+     "texto": "El POR atrapa un centro. Sus compañeros se abren para recibir y varios rivales siguen cerca de nuestra área.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 6,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 18
+      },
+      {
+       "r": "DCD",
+       "x": 16,
+       "y": 52
+      },
+      {
+       "r": "LI",
+       "x": 34,
+       "y": 6
+      },
+      {
+       "r": "LD",
+       "x": 30,
+       "y": 60
+      },
+      {
+       "r": "6",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "9",
+       "x": 62,
+       "y": 32
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 18,
+       "y": 30
+      },
+      {
+       "r": "REI",
+       "x": 31,
+       "y": 57
+      },
+      {
+       "r": "R10",
+       "x": 30,
+       "y": 30
+      },
+      {
+       "r": "RED",
+       "x": 36,
+       "y": 10
+      },
+      {
+       "r": "RDCD",
+       "x": 68,
+       "y": 30
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 40
+      }
+     ],
+     "balon": [
+      7,
+      34
+     ],
+     "flechas": [],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Saque rápido con la mano al LD",
+      "marca": [
+       32,
+       62
+      ]
+     },
+     {
+      "texto": "Patear largo hacia el 9",
+      "marca": [
+       66,
+       36
+      ]
+     },
+     {
+      "texto": "Saque rápido al DCI, abierto y libre en la izquierda",
+      "marca": [
+       17,
+       15
+      ]
+     }
+    ],
+    "correcta": 2,
+    "explicacion": "El POR debe escanear antes de atrapar para saber quién está libre: el DCI, abierto y sin marca, permite salir jugando. Sacar rápido al LD solo sirve si está libre, y aquí tiene a REI encima; el pelotazo al 9 es una moneda al aire contra dos centrales.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "e3",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "Minuto 30, ganamos 1-0 y nos expulsan al 8. ¿A qué altura debe plantarse la línea de 4 cuando el rival tiene el balón?",
+    "frame": {
+     "texto": "Nos acaban de expulsar al 8. El bloque sigue como estaba y el rival saca jugando desde su campo.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 36,
+       "y": 10
+      },
+      {
+       "r": "DCI",
+       "x": 34,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 34,
+       "y": 42
+      },
+      {
+       "r": "LD",
+       "x": 36,
+       "y": 58
+      },
+      {
+       "r": "6",
+       "x": 46,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 56,
+       "y": 26
+      },
+      {
+       "r": "EI",
+       "x": 58,
+       "y": 12
+      },
+      {
+       "r": "ED",
+       "x": 58,
+       "y": 56
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 36
+      }
+     ],
+     "rv": [
+      {
+       "r": "RDCD",
+       "x": 82,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 82,
+       "y": 42
+      },
+      {
+       "r": "R6",
+       "x": 70,
+       "y": 36
+      },
+      {
+       "r": "R9",
+       "x": 46,
+       "y": 28
+      }
+     ],
+     "balon": [
+      81,
+      42
+     ],
+     "flechas": [],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Hundida dentro del área grande",
+      "marca": [
+       14,
+       34
+      ]
+     },
+     {
+      "texto": "Bloque medio-bajo, a unos 28 m del arco",
+      "marca": [
+       28,
+       34
+      ]
+     },
+     {
+      "texto": "Alta, cerca de la mitad de la cancha",
+      "marca": [
+       52,
+       34
+      ]
+     }
+    ],
+    "correcta": 1,
+    "explicacion": "Con 10 no hay que encerrarse: un bloque medio-bajo y compacto deja al 9 y a un medio cerca para ganar la segunda jugada y respirar. Hundida en el área, cada despeje vuelve porque el 9 queda muy lejos; alta y con uno menos, la espalda queda expuesta.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.1",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "El rival marca al hombre en toda la cancha y R6 persigue al 8. ¿Hacia dónde debe moverse el 8 para complicar a los marcadores?",
+    "frame": {
+     "texto": "El DCD tiene el balón. El rival marca al hombre: cada uno de nuestros jugadores tiene un par pegado.",
+     "eq": [
+      {
+       "r": "DCD",
+       "x": 42,
+       "y": 46
+      },
+      {
+       "r": "6",
+       "x": 50,
+       "y": 34
+      },
+      {
+       "r": "LD",
+       "x": 58,
+       "y": 63
+      },
+      {
+       "r": "10",
+       "x": 76,
+       "y": 20
+      },
+      {
+       "r": "8",
+       "x": 75,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 86,
+       "y": 65
+      },
+      {
+       "r": "9",
+       "x": 86,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9b",
+       "x": 45,
+       "y": 44
+      },
+      {
+       "r": "R5",
+       "x": 53,
+       "y": 32
+      },
+      {
+       "r": "R6",
+       "x": 78,
+       "y": 47
+      },
+      {
+       "r": "RMI",
+       "x": 62,
+       "y": 60
+      },
+      {
+       "r": "RLI",
+       "x": 85,
+       "y": 61
+      },
+      {
+       "r": "RDCD",
+       "x": 88,
+       "y": 32
+      },
+      {
+       "r": "RMD",
+       "x": 78,
+       "y": 22
+      }
+     ],
+     "balon": [
+      43,
+      46
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        45,
+        44
+       ],
+       "a": [
+        43,
+        45
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 70,
+       "y": 43.16,
+       "w": 15,
+       "h": 11,
+       "c": "c",
+       "txt": "bolsillo"
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "Quedarse fijo en su sitio esperando el pase",
+      "marca": [
+       74,
+       51
+      ]
+     },
+     {
+      "texto": "Acercarse al DCD para tocar corto y horizontal",
+      "marca": [
+       50,
+       50
+      ]
+     },
+     {
+      "texto": "Salir a la banda mientras el ED entra por dentro",
+      "marca": [
+       82,
+       58
+      ]
+     }
+    ],
+    "correcta": 2,
+    "explicacion": "Contra la marca al hombre hacen daño las rotaciones: si el 8 sale y el ED entra, R6 y RLI deben decidir si persiguen o intercambian, y en esa duda aparece el espacio. Quedarse fijo le facilita la tarea a R6, y acercarse a tocar corto sin movimiento no desordena a nadie.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.1",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "Atacamos agrupados por la izquierda, cerca de la esquina. ¿Dónde debe quedarse el 6 mientras dura el ataque?",
+    "frame": {
+     "texto": "Ataque relacional por la izquierda: LI, EI, 10 y 9 se juntan cerca del balón. R9 se queda arriba, cerca de nuestros centrales.",
+     "eq": [
+      {
+       "r": "LI",
+       "x": 86,
+       "y": 6
+      },
+      {
+       "r": "EI",
+       "x": 92,
+       "y": 12
+      },
+      {
+       "r": "10",
+       "x": 82,
+       "y": 14
+      },
+      {
+       "r": "9",
+       "x": 94,
+       "y": 26
+      },
+      {
+       "r": "6",
+       "x": 68,
+       "y": 26
+      },
+      {
+       "r": "DCI",
+       "x": 46,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 46,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLD",
+       "x": 89,
+       "y": 9
+      },
+      {
+       "r": "RMD",
+       "x": 83,
+       "y": 8
+      },
+      {
+       "r": "R6",
+       "x": 78,
+       "y": 24
+      },
+      {
+       "r": "RDCD",
+       "x": 97,
+       "y": 30
+      },
+      {
+       "r": "R9",
+       "x": 52,
+       "y": 34
+      },
+      {
+       "r": "RMI",
+       "x": 64,
+       "y": 50
+      }
+     ],
+     "balon": [
+      87,
+      7
+     ],
+     "flechas": [],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Delante de los centrales, por el centro, de vigilancia",
+      "marca": [
+       58,
+       34
+      ]
+     },
+     {
+      "texto": "Sumarse a la agrupación cerca del balón",
+      "marca": [
+       80,
+       20
+      ]
+     },
+     {
+      "texto": "Llegar al área para el remate",
+      "marca": [
+       92,
+       40
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "Perder el balón en una zona congestionada es normal en el juego relacional; lo grave es que nadie quede de vigilancia. El 6 por delante de los centrales frena la contra por el centro; si se suma a la agrupación o va al remate, los dos centrales quedan solos y separados ante R9.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.2",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "El rival se defiende en 1-4-5-1 y solo su 9 sale a presionar. ¿Dónde debe ubicarse tu 6 para la salida?",
+    "frame": {
+     "texto": "Saque del POR. Delante, un único punta (R9) entre los dos centrales; por detrás, una línea de cinco volantes rivales.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 20
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 48
+      },
+      {
+       "r": "6",
+       "x": 32,
+       "y": 38
+      },
+      {
+       "r": "LI",
+       "x": 28,
+       "y": 5
+      },
+      {
+       "r": "LD",
+       "x": 28,
+       "y": 63
+      },
+      {
+       "r": "10",
+       "x": 36,
+       "y": 20
+      },
+      {
+       "r": "8",
+       "x": 36,
+       "y": 48
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 18,
+       "y": 34
+      },
+      {
+       "r": "RMD",
+       "x": 38,
+       "y": 10
+      },
+      {
+       "r": "R8",
+       "x": 40,
+       "y": 24
+      },
+      {
+       "r": "R6",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R10",
+       "x": 40,
+       "y": 44
+      },
+      {
+       "r": "RMI",
+       "x": 38,
+       "y": 58
+      }
+     ],
+     "balon": [
+      4,
+      34
+     ],
+     "flechas": [],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Bajar entre los centrales para formar línea de tres",
+      "marca": [
+       9,
+       34
+      ]
+     },
+     {
+      "texto": "Por delante de los centrales, a la espalda del R9",
+      "marca": [
+       25,
+       30
+      ]
+     },
+     {
+      "texto": "Alejarse a la altura de los volantes y que la salida sea larga",
+      "marca": [
+       38,
+       34
+      ]
+     }
+    ],
+    "correcta": 1,
+    "explicacion": "Contra una sola punta, POR y dos centrales ya suman 3v1: el 6 se queda delante y da la línea de pase interior. Bajarlo le quita un hombre al medio, donde el 1-4-5-1 está poblado, y renunciar a la salida corta no tiene sentido con superioridad.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.3",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "Tu LI se metió por dentro junto al 6. ¿Dónde debe estar el EI?",
+    "frame": {
+     "texto": "Balón en el LD, lado derecho. El LI abandonó la banda y juega por dentro; el EI está a media altura.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 28,
+       "y": 18
+      },
+      {
+       "r": "DCD",
+       "x": 28,
+       "y": 38
+      },
+      {
+       "r": "LD",
+       "x": 32,
+       "y": 58
+      },
+      {
+       "r": "LI",
+       "x": 42,
+       "y": 24
+      },
+      {
+       "r": "6",
+       "x": 42,
+       "y": 40
+      },
+      {
+       "r": "10",
+       "x": 64,
+       "y": 20
+      },
+      {
+       "r": "8",
+       "x": 60,
+       "y": 48
+      },
+      {
+       "r": "EI",
+       "x": 64,
+       "y": 12
+      },
+      {
+       "r": "9",
+       "x": 76,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RMD",
+       "x": 60,
+       "y": 10
+      },
+      {
+       "r": "R5",
+       "x": 58,
+       "y": 27
+      },
+      {
+       "r": "RLD",
+       "x": 74,
+       "y": 10
+      },
+      {
+       "r": "RDCD",
+       "x": 76,
+       "y": 27
+      },
+      {
+       "r": "RDCI",
+       "x": 76,
+       "y": 41
+      }
+     ],
+     "balon": [
+      32,
+      58
+     ],
+     "flechas": [],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Abierto en la banda, a la altura de la defensa rival",
+      "marca": [
+       72,
+       3
+      ]
+     },
+     {
+      "texto": "Por dentro, en el carril interior junto al 10",
+      "marca": [
+       55,
+       20
+      ]
+     },
+     {
+      "texto": "Correr ya a la espalda de la defensa",
+      "marca": [
+       86,
+       14
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "Si el lateral entra, el extremo sostiene la amplitud: así fija al RLD y nadie deja el carril vacío. Meterse también deja la banda izquierda sin nadie para la pérdida, y salir ya a la espalda lo deja en posición de fuera de juego y lejos de la jugada.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.5",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "Juegas 1-3-4-3 y el rival presiona en 1-4-4-2. ¿Dónde debe ubicarse tu 6?",
+    "frame": {
+     "texto": "El DC tiene el balón. Tres centrales contra los dos delanteros rivales (R9 y R9b); R5 y R6 vigilan el medio.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 18
+      },
+      {
+       "r": "DC",
+       "x": 10,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 50
+      },
+      {
+       "r": "6",
+       "x": 20,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 30,
+       "y": 44
+      },
+      {
+       "r": "MI",
+       "x": 26,
+       "y": 4
+      },
+      {
+       "r": "MD",
+       "x": 26,
+       "y": 64
+      },
+      {
+       "r": "9",
+       "x": 58,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 22,
+       "y": 26
+      },
+      {
+       "r": "R9b",
+       "x": 22,
+       "y": 42
+      },
+      {
+       "r": "R5",
+       "x": 34,
+       "y": 30
+      },
+      {
+       "r": "R6",
+       "x": 34,
+       "y": 40
+      },
+      {
+       "r": "RDCD",
+       "x": 58,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 58,
+       "y": 40
+      }
+     ],
+     "balon": [
+      10,
+      34
+     ],
+     "flechas": [],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Bajar entre DCI y DC para salir con cuatro",
+      "marca": [
+       10,
+       26
+      ]
+     },
+     {
+      "texto": "Subir a la última línea rival, junto al 9",
+      "marca": [
+       52,
+       26
+      ]
+     },
+     {
+      "texto": "En la línea de medios, delante del DCI y fuera del alcance del R9",
+      "marca": [
+       30,
+       20
+      ]
+     }
+    ],
+    "correcta": 2,
+    "explicacion": "Los tres centrales ya dan el 3v2 (4v2 con el portero), así que el 6 se queda en el medio para progresar junto al 8. Bajarlo deja al doble pivote en inferioridad contra R5 y R6; subirlo a la última línea vacía el medio.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.5",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "El DCD va a jugar con el LD y el RMI está cerca. ¿Dónde debe recibir el LD?",
+    "frame": {
+     "texto": "El DCD tiene el balón abierto a la derecha. El RMI vigila al LD y R9b presiona por dentro.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 12,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 56
+      },
+      {
+       "r": "6",
+       "x": 22,
+       "y": 34
+      },
+      {
+       "r": "LD",
+       "x": 24,
+       "y": 62
+      },
+      {
+       "r": "8",
+       "x": 36,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 22,
+       "y": 26
+      },
+      {
+       "r": "R9b",
+       "x": 22,
+       "y": 42
+      },
+      {
+       "r": "RMI",
+       "x": 30,
+       "y": 56
+      },
+      {
+       "r": "R6",
+       "x": 34,
+       "y": 40
+      },
+      {
+       "r": "RLI",
+       "x": 54,
+       "y": 60
+      }
+     ],
+     "balon": [
+      14,
+      56
+     ],
+     "flechas": [],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Bajar pegado a la línea a recibir al pie, de espaldas",
+      "marca": [
+       20,
+       66
+      ]
+     },
+     {
+      "texto": "Alto y abierto, por fuera del RMI, perfilado hacia dentro",
+      "marca": [
+       38,
+       65
+      ]
+     },
+     {
+      "texto": "Meterse al carril interior, entre R9b y R6",
+      "marca": [
+       24,
+       47
+      ]
+     }
+    ],
+    "correcta": 1,
+    "explicacion": "Arriba y por fuera del RMI recibe de lado, mirando dentro, y con el 8 como apoyo interior. Pegado a la línea y de espaldas, el RMI lo encierra contra la banda; por dentro se mete en la zona de R9b y R6.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.7",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "Pase del POR al DCD: es la señal de la rotación contra el hombre a hombre. ¿Hacia dónde debe moverse el 8?",
+    "frame": {
+     "texto": "Cada azul tiene su par. Tras el pase al DCD, el LD arranca hacia dentro y el ED baja.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 10,
+       "y": 48
+      },
+      {
+       "r": "6",
+       "x": 22,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 22
+      },
+      {
+       "r": "8",
+       "x": 38,
+       "y": 44
+      },
+      {
+       "r": "LD",
+       "x": 26,
+       "y": 64
+      },
+      {
+       "r": "ED",
+       "x": 55,
+       "y": 65
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 14,
+       "y": 47
+      },
+      {
+       "r": "R10",
+       "x": 25,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 41,
+       "y": 22
+      },
+      {
+       "r": "R6",
+       "x": 41,
+       "y": 44
+      },
+      {
+       "r": "REI",
+       "x": 29,
+       "y": 62
+      },
+      {
+       "r": "RLI",
+       "x": 58,
+       "y": 63
+      }
+     ],
+     "balon": [
+      4,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        4,
+        34
+       ],
+       "a": [
+        10,
+        48
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        26,
+        64
+       ],
+       "a": [
+        30,
+        46
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        55,
+        65
+       ],
+       "a": [
+        50,
+        56
+       ]
+      }
+     ],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Bajar en corto hacia el DCD a pedirla al pie",
+      "marca": [
+       20,
+       42
+      ]
+     },
+     {
+      "texto": "Al carril interior derecho, al espacio donde entra el LD",
+      "marca": [
+       34,
+       50
+      ]
+     },
+     {
+      "texto": "Abrirse a la banda y arrastrar al R6 con él",
+      "marca": [
+       42,
+       64
+      ]
+     }
+    ],
+    "correcta": 2,
+    "explicacion": "Moverse solo sirve si vacía un espacio para otro: el 8 se lleva al R6 a la banda y el LD queda libre por dentro. Bajar en corto no vacía nada y R6 lo sigue encima; ir al carril interior le ocupa al LD el espacio que buscaba.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.8",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "El 10 va a recibir en el bolsillo izquierdo y el R5 cierra por dentro. ¿Hacia dónde debe orientar el control?",
+    "frame": {
+     "texto": "Pase del DCI al 10, entre la línea de medios y la de defensas. El R5 sale a presionarlo desde dentro.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 40,
+       "y": 20
+      },
+      {
+       "r": "6",
+       "x": 46,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 52,
+       "y": 4
+      },
+      {
+       "r": "10",
+       "x": 67,
+       "y": 22
+      },
+      {
+       "r": "EI",
+       "x": 74,
+       "y": 3
+      },
+      {
+       "r": "9",
+       "x": 74,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 50,
+       "y": 28
+      },
+      {
+       "r": "RMD",
+       "x": 62,
+       "y": 14
+      },
+      {
+       "r": "R5",
+       "x": 62,
+       "y": 27
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 41
+      },
+      {
+       "r": "RLD",
+       "x": 75,
+       "y": 14
+      },
+      {
+       "r": "RDCD",
+       "x": 75,
+       "y": 27
+      },
+      {
+       "r": "RDCI",
+       "x": 75,
+       "y": 41
+      }
+     ],
+     "balon": [
+      40,
+      20
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        40,
+        20
+       ],
+       "a": [
+        66,
+        22
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        62,
+        27
+       ],
+       "a": [
+        65,
+        24
+       ]
+      }
+     ],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Girar hacia fuera, lejos del R5, con el EI de apoyo",
+      "marca": [
+       70,
+       11
+      ]
+     },
+     {
+      "texto": "Girar hacia dentro, hacia el carril central",
+      "marca": [
+       72,
+       30
+      ]
+     },
+     {
+      "texto": "Conducir de espaldas hacia atrás, hacia el DCI",
+      "marca": [
+       56,
+       18
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "Con el R5 cerrando por dentro, el 10 escanea antes y se perfila para girar al lado contrario de la presión, donde el RLD queda en 2v1 con el EI. Girar hacia dentro es meterse en el R5 y el RDCD; volver de espaldas regala la ventaja del bolsillo.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.9",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "La sobrecarga está en la derecha y el DCI va a cambiar de orientación al EI. ¿A qué punto debe ir el pase?",
+    "frame": {
+     "texto": "Juego por la derecha para atraer al rival; el balón vuelve al DCI. En el lado débil, el EI está solo frente al RLD.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 30,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 30,
+       "y": 46
+      },
+      {
+       "r": "6",
+       "x": 40,
+       "y": 36
+      },
+      {
+       "r": "LI",
+       "x": 40,
+       "y": 6
+      },
+      {
+       "r": "EI",
+       "x": 70,
+       "y": 4
+      },
+      {
+       "r": "8",
+       "x": 52,
+       "y": 48
+      },
+      {
+       "r": "LD",
+       "x": 46,
+       "y": 62
+      },
+      {
+       "r": "ED",
+       "x": 62,
+       "y": 64
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 36,
+       "y": 28
+      },
+      {
+       "r": "RMD",
+       "x": 54,
+       "y": 20
+      },
+      {
+       "r": "R5",
+       "x": 50,
+       "y": 32
+      },
+      {
+       "r": "RLD",
+       "x": 70,
+       "y": 12
+      },
+      {
+       "r": "RDCD",
+       "x": 70,
+       "y": 30
+      },
+      {
+       "r": "RMI",
+       "x": 54,
+       "y": 58
+      }
+     ],
+     "balon": [
+      30,
+      22
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 44,
+       "y": 40,
+       "w": 26,
+       "h": 28,
+       "c": "c",
+       "txt": "lado fuerte"
+      }
+     ]
+    },
+    "opciones": [
+     {
+      "texto": "Bombeado, que el EI tenga que frenar y esperar el balón",
+      "marca": [
+       64,
+       5
+      ]
+     },
+     {
+      "texto": "Tenso, al espacio por delante del EI",
+      "marca": [
+       76,
+       5
+      ]
+     },
+     {
+      "texto": "Corto al LI, para que cambie él más tarde",
+      "marca": [
+       42,
+       11
+      ]
+     }
+    ],
+    "correcta": 1,
+    "explicacion": "Tenso y por delante, el EI (en línea con el RLD, habilitado) ataca el espacio de cara antes de que el rival bascule. El globo hacia atrás le da tiempo al RLD para llegar, y el pase al LI retrasa el cambio y deja que el bloque se reacomode.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.10",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "El pase del DCI llega al 9, que baja de espaldas. ¿Adónde debe descargar el 9?",
+    "frame": {
+     "texto": "El R8 tapa la línea de pase directa del DCI al 10. El 9 baja a ofrecerse con el RDCD encima.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 20
+      },
+      {
+       "r": "6",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "LI",
+       "x": 30,
+       "y": 4
+      },
+      {
+       "r": "10",
+       "x": 36,
+       "y": 17
+      },
+      {
+       "r": "8",
+       "x": 40,
+       "y": 48
+      },
+      {
+       "r": "9",
+       "x": 46,
+       "y": 30
+      },
+      {
+       "r": "EI",
+       "x": 62,
+       "y": 4
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 8
+      },
+      {
+       "r": "R9",
+       "x": 24,
+       "y": 30
+      },
+      {
+       "r": "R8",
+       "x": 28,
+       "y": 18
+      },
+      {
+       "r": "R6",
+       "x": 44,
+       "y": 40
+      },
+      {
+       "r": "RDCD",
+       "x": 50,
+       "y": 30
+      },
+      {
+       "r": "RLD",
+       "x": 64,
+       "y": 8
+      }
+     ],
+     "balon": [
+      14,
+      20
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        14,
+        20
+       ],
+       "a": [
+        46,
+        30
+       ]
+      }
+     ],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Controlar, girarse y lanzar al EI",
+      "marca": [
+       58,
+       12
+      ]
+     },
+     {
+      "texto": "Devolverla atrás al DCI",
+      "marca": [
+       18,
+       22
+      ]
+     },
+     {
+      "texto": "De primera, al pie del 10, que queda de cara",
+      "marca": [
+       38,
+       20
+      ]
+     }
+    ],
+    "correcta": 2,
+    "explicacion": "Es el tercer hombre: el 10 que no podía recibir del DCI recibe del 9, de cara y con el R8 ya superado. Controlar para girar le da tiempo al RDCD, que está encima, y devolverla al DCI no supera ninguna línea.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.11",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "Tu 9 pierde por altura con los centrales rivales, pero el RLD es lento. ¿A qué punto debe ir el balón largo del POR?",
+    "frame": {
+     "texto": "El rival presiona alto con tres y empareja el medio. Toca jugar directo; el EI está frente al RLD, lateral lento.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 10,
+       "y": 18
+      },
+      {
+       "r": "DCD",
+       "x": 10,
+       "y": 50
+      },
+      {
+       "r": "6",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 58,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 58,
+       "y": 42
+      },
+      {
+       "r": "9",
+       "x": 64,
+       "y": 34
+      },
+      {
+       "r": "EI",
+       "x": 70,
+       "y": 12
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 14,
+       "y": 34
+      },
+      {
+       "r": "RED",
+       "x": 17,
+       "y": 20
+      },
+      {
+       "r": "R8",
+       "x": 54,
+       "y": 28
+      },
+      {
+       "r": "RLD",
+       "x": 73,
+       "y": 10
+      },
+      {
+       "r": "RDCD",
+       "x": 68,
+       "y": 29
+      },
+      {
+       "r": "RDCI",
+       "x": 67,
+       "y": 38
+      }
+     ],
+     "balon": [
+      4,
+      34
+     ],
+     "flechas": [],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "A la espalda del RLD, para que el EI la ataque",
+      "marca": [
+       84,
+       8
+      ]
+     },
+     {
+      "texto": "Al 9, a disputarla con el RDCD por arriba",
+      "marca": [
+       62,
+       30
+      ]
+     },
+     {
+      "texto": "Renunciar al largo: corto al DCI, presionado por el RED",
+      "marca": [
+       14,
+       13
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "El juego directo se dirige al duelo que puedes ganar: la carrera del EI contra un lateral lento, y con el 10 cerca para pelear la segunda jugada. Insistir con el 9 es perder el salto, y salir corto contra tres presionadores emparejados regala el balón cerca del arco.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.11",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "El DCI juega largo al 9 con LI y LD muy altos. ¿Dónde debe estar el 6 en ese momento?",
+    "frame": {
+     "texto": "Balón largo del DCI hacia el 9. El 10 y el 8 rodean la zona de caída; el R9 y el RED se quedan arriba.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 10,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 28,
+       "y": 20
+      },
+      {
+       "r": "DCD",
+       "x": 30,
+       "y": 48
+      },
+      {
+       "r": "6",
+       "x": 40,
+       "y": 44
+      },
+      {
+       "r": "LI",
+       "x": 62,
+       "y": 6
+      },
+      {
+       "r": "LD",
+       "x": 62,
+       "y": 62
+      },
+      {
+       "r": "10",
+       "x": 58,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 58,
+       "y": 42
+      },
+      {
+       "r": "9",
+       "x": 64,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 36,
+       "y": 30
+      },
+      {
+       "r": "RED",
+       "x": 40,
+       "y": 12
+      },
+      {
+       "r": "R6",
+       "x": 51,
+       "y": 37
+      },
+      {
+       "r": "RDCD",
+       "x": 68,
+       "y": 29
+      },
+      {
+       "r": "RDCI",
+       "x": 67,
+       "y": 38
+      }
+     ],
+     "balon": [
+      28,
+      20
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        28,
+        20
+       ],
+       "a": [
+        64,
+        34
+       ]
+      }
+     ],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Dentro del diamante, entre el 10 y el 8",
+      "marca": [
+       58,
+       34
+      ]
+     },
+     {
+      "texto": "Arriba, al lado del 9, a pelear el primer balón",
+      "marca": [
+       72,
+       42
+      ]
+     },
+     {
+      "texto": "Por detrás del balón, delante de los centrales",
+      "marca": [
+       46,
+       34
+      ]
+     }
+    ],
+    "correcta": 2,
+    "explicacion": "Perder el duelo aéreo es normal; lo grave es no proteger la pérdida. El 6 se queda por detrás del balón, cerrando el centro delante de los centrales; metido en el diamante o arriba con el 9, el rival gana la segunda y contraataca contra dos.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "1.12",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "El 9 baja a flotar entre líneas. ¿Dónde debe estar el 8?",
+    "frame": {
+     "texto": "El DCI tiene el balón. El 9 deja la última línea y el RDCD tiene que decidir si lo sigue.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 34,
+       "y": 22
+      },
+      {
+       "r": "6",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "LD",
+       "x": 50,
+       "y": 62
+      },
+      {
+       "r": "10",
+       "x": 62,
+       "y": 18
+      },
+      {
+       "r": "8",
+       "x": 62,
+       "y": 50
+      },
+      {
+       "r": "ED",
+       "x": 74,
+       "y": 64
+      },
+      {
+       "r": "9",
+       "x": 75,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 48,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 60,
+       "y": 24
+      },
+      {
+       "r": "R6",
+       "x": 58,
+       "y": 36
+      },
+      {
+       "r": "R10",
+       "x": 60,
+       "y": 44
+      },
+      {
+       "r": "RDCD",
+       "x": 76,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 76,
+       "y": 40
+      },
+      {
+       "r": "RLI",
+       "x": 76,
+       "y": 58
+      }
+     ],
+     "balon": [
+      34,
+      22
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        75,
+        34
+       ],
+       "a": [
+        66,
+        32
+       ]
+      }
+     ],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "También entre líneas, junto al 9",
+      "marca": [
+       66,
+       40
+      ]
+     },
+     {
+      "texto": "En la última línea, fijando al RDCI en el carril interior",
+      "marca": [
+       74,
+       46
+      ]
+     },
+     {
+      "texto": "Bajar a la altura del 6 a pedirla al pie",
+      "marca": [
+       50,
+       46
+      ]
+     }
+    ],
+    "correcta": 1,
+    "explicacion": "Un solo jugador flota y los demás fijan o protegen: el 8 ocupa la última línea (habilitado) para que el RDCI no pueda salir y, si el RDCD persigue al 9, ataca ese hueco. Si flotan varios a la vez se amontonan y se pierden referencias y balance.",
+    "nivel": 3
+   }
+  },
+  {
+   "lid": "2.1",
+   "pregunta": {
+    "tipo": "situacion",
+    "enunciado": "Atacas por la izquierda y el rival deja arriba al R9 y al REI. ¿Dónde se ubica el 6 para dar el \"uno más\" de la rest defence?",
+    "frame": {
+     "texto": "LI y LD están incorporados al ataque. Detrás del balón solo quedan DCI y DCD frente a los dos puntas rivales.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 48,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 48,
+       "y": 44
+      },
+      {
+       "r": "6",
+       "x": 72,
+       "y": 36
+      },
+      {
+       "r": "LI",
+       "x": 82,
+       "y": 5
+      },
+      {
+       "r": "EI",
+       "x": 88,
+       "y": 14
+      },
+      {
+       "r": "10",
+       "x": 80,
+       "y": 22
+      },
+      {
+       "r": "9",
+       "x": 93,
+       "y": 33
+      },
+      {
+       "r": "8",
+       "x": 82,
+       "y": 46
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 54,
+       "y": 32
+      },
+      {
+       "r": "REI",
+       "x": 56,
+       "y": 52
+      },
+      {
+       "r": "RLD",
+       "x": 86,
+       "y": 12
+      },
+      {
+       "r": "R6",
+       "x": 82,
+       "y": 30
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 28
+      },
+      {
+       "r": "RDCI",
+       "x": 96,
+       "y": 40
+      }
+     ],
+     "balon": [
+      82,
+      5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        82,
+        5
+       ],
+       "a": [
+        80,
+        22
+       ]
+      }
+     ],
+     "zonas": []
+    },
+    "opciones": [
+     {
+      "texto": "Delante de los centrales, entre el R9 y el REI",
+      "marca": [
+       60,
+       40
+      ]
+     },
+     {
+      "texto": "Encima del REI, marcándolo al hombre",
+      "marca": [
+       58,
+       50
+      ]
+     },
+     {
+      "texto": "Sumarse al ataque en el borde del área",
+      "marca": [
+       86,
+       40
+      ]
+     }
+    ],
+    "correcta": 0,
+    "explicacion": "Contra dos puntas, la rest defence necesita tres: los centrales vigilan a R9 y REI y el 6 es el sobrante que cierra el centro y llega a cualquiera de los dos. Doblar al REI deja al R9 en 1v1, y sumarse al ataque deja un 2v2 a la espalda.",
+    "nivel": 3
+   }
+  }
+ ]
+}

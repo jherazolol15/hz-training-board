@@ -1,0 +1,12726 @@
+{
+ "tipo": "errores",
+ "lote": "l09",
+ "items": [
+  {
+   "lid": "5.1",
+   "titulo": "Todos al mismo punto",
+   "error": "Todos los rematadores atacan el mismo sitio del área. Se estorban entre ellos y el portero rival sale con facilidad.",
+   "correccion": "Cada rematador tiene su zona y su momento: primer palo, punto de caída, segundo palo y uno que llega tarde al punto penal. Así siempre queda alguien libre.",
+   "framesError": [
+    {
+     "texto": "El ED cobra el córner y DCI, DCD, el 8 y el EI corren todos hacia el mismo punto de caída.",
+     "eq": [
+      {
+       "r": "ED",
+       "x": 104.5,
+       "y": 67.5
+      },
+      {
+       "r": "9",
+       "x": 103,
+       "y": 36
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 30
+      },
+      {
+       "r": "DCI",
+       "x": 92,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 94,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 94,
+       "y": 40
+      },
+      {
+       "r": "EI",
+       "x": 97,
+       "y": 47
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 104.5,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 100,
+       "y": 41
+      },
+      {
+       "r": "R6",
+       "x": 100,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 94,
+       "y": 23.5
+      },
+      {
+       "r": "RDCI",
+       "x": 95.5,
+       "y": 27.5
+      },
+      {
+       "r": "R8",
+       "x": 95.5,
+       "y": 40.5
+      },
+      {
+       "r": "RLI",
+       "x": 98.5,
+       "y": 47.5
+      }
+     ],
+     "balon": [
+      104.5,
+      67.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        104.5,
+        67.5
+       ],
+       "a": [
+        101,
+        32.5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        92,
+        22
+       ],
+       "a": [
+        98.5,
+        31
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        94,
+        26
+       ],
+       "a": [
+        99.5,
+        31.5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        94,
+        40
+       ],
+       "a": [
+        99.5,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        97,
+        47
+       ],
+       "a": [
+        98.5,
+        36
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        104.5,
+        34
+       ],
+       "a": [
+        101.5,
+        32.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 97,
+       "y": 29,
+       "w": 5,
+       "h": 9,
+       "c": "b",
+       "txt": "todos al mismo sitio"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "Los cuatro se amontonan y se tapan entre ellos. El RPOR sale entre el tumulto y despeja con los puños.",
+     "eq": [
+      {
+       "r": "ED",
+       "x": 104.5,
+       "y": 67.5
+      },
+      {
+       "r": "9",
+       "x": 103,
+       "y": 36
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 30
+      },
+      {
+       "r": "DCI",
+       "x": 98.5,
+       "y": 31
+      },
+      {
+       "r": "DCD",
+       "x": 99.5,
+       "y": 31.5
+      },
+      {
+       "r": "8",
+       "x": 99.5,
+       "y": 34
+      },
+      {
+       "r": "EI",
+       "x": 98.5,
+       "y": 36
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 101.5,
+       "y": 32.5
+      },
+      {
+       "r": "R9",
+       "x": 100,
+       "y": 39
+      },
+      {
+       "r": "R6",
+       "x": 100,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 95.5,
+       "y": 25.5
+      },
+      {
+       "r": "RDCI",
+       "x": 97,
+       "y": 29.5
+      },
+      {
+       "r": "R8",
+       "x": 97,
+       "y": 38.5
+      },
+      {
+       "r": "RLI",
+       "x": 98.5,
+       "y": 47.5
+      }
+     ],
+     "balon": [
+      101,
+      32.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        101,
+        32.5
+       ],
+       "a": [
+        87,
+        40
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 97,
+       "y": 29,
+       "w": 5,
+       "h": 9,
+       "c": "b",
+       "txt": "todos al mismo sitio"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Mismo córner, pero con zonas repartidas: el 8 ataca el primer palo, el DCD el punto de caída, el DCI el segundo palo y el EI llega tarde al punto penal.",
+     "eq": [
+      {
+       "r": "ED",
+       "x": 104.5,
+       "y": 67.5
+      },
+      {
+       "r": "9",
+       "x": 103,
+       "y": 36
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 30
+      },
+      {
+       "r": "DCI",
+       "x": 92,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 94,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 94,
+       "y": 40
+      },
+      {
+       "r": "EI",
+       "x": 97,
+       "y": 47
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 104.5,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 100,
+       "y": 41
+      },
+      {
+       "r": "R6",
+       "x": 100,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 94,
+       "y": 23.5
+      },
+      {
+       "r": "RDCI",
+       "x": 95.5,
+       "y": 27.5
+      },
+      {
+       "r": "R8",
+       "x": 95.5,
+       "y": 40.5
+      },
+      {
+       "r": "RLI",
+       "x": 98.5,
+       "y": 47.5
+      }
+     ],
+     "balon": [
+      104.5,
+      67.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        104.5,
+        67.5
+       ],
+       "a": [
+        99,
+        32
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        94,
+        40
+       ],
+       "a": [
+        99.5,
+        40
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        94,
+        26
+       ],
+       "a": [
+        98.5,
+        32
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        92,
+        22
+       ],
+       "a": [
+        100,
+        27
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        97,
+        47
+       ],
+       "a": [
+        94,
+        38
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 98,
+       "y": 37.5,
+       "w": 4,
+       "h": 5,
+       "c": "a",
+       "txt": "1.er palo"
+      },
+      {
+       "x": 96.5,
+       "y": 30,
+       "w": 4,
+       "h": 4,
+       "c": "a",
+       "txt": "punto de caída"
+      },
+      {
+       "x": 98,
+       "y": 24,
+       "w": 4,
+       "h": 5,
+       "c": "a",
+       "txt": "2.º palo"
+      },
+      {
+       "x": 91.5,
+       "y": 35.5,
+       "w": 5,
+       "h": 5,
+       "c": "c",
+       "txt": "llegada tarde"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "Las marcas no alcanzan a seguir a todos: el DCD llega libre y remata en el punto de caída, con el 8 y el DCI atentos en los palos.",
+     "eq": [
+      {
+       "r": "ED",
+       "x": 104.5,
+       "y": 67.5
+      },
+      {
+       "r": "9",
+       "x": 103,
+       "y": 36
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 30
+      },
+      {
+       "r": "DCI",
+       "x": 100,
+       "y": 27
+      },
+      {
+       "r": "DCD",
+       "x": 98.5,
+       "y": 32
+      },
+      {
+       "r": "8",
+       "x": 99.5,
+       "y": 40
+      },
+      {
+       "r": "EI",
+       "x": 94,
+       "y": 38
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 104.5,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 100,
+       "y": 41
+      },
+      {
+       "r": "R6",
+       "x": 100,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 96.5,
+       "y": 25
+      },
+      {
+       "r": "RDCI",
+       "x": 97,
+       "y": 30
+      },
+      {
+       "r": "R8",
+       "x": 98,
+       "y": 41
+      },
+      {
+       "r": "RLI",
+       "x": 97,
+       "y": 45
+      }
+     ],
+     "balon": [
+      99,
+      32
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        99,
+        32
+       ],
+       "a": [
+        105,
+        31
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 98,
+       "y": 37.5,
+       "w": 4,
+       "h": 5,
+       "c": "a",
+       "txt": "1.er palo"
+      },
+      {
+       "x": 96.5,
+       "y": 30,
+       "w": 4,
+       "h": 4,
+       "c": "a",
+       "txt": "punto de caída"
+      },
+      {
+       "x": 98,
+       "y": 24,
+       "w": 4,
+       "h": 5,
+       "c": "a",
+       "txt": "2.º palo"
+      },
+      {
+       "x": 91.5,
+       "y": 35.5,
+       "w": 5,
+       "h": 5,
+       "c": "c",
+       "txt": "llegada tarde"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "5.1",
+   "titulo": "Nadie en el rechace ni atrás",
+   "error": "Con el córner en el aire, el 6, el LI y el LD también suben. Cuando el rival despeja, nadie gana el rechace y el RED sale solo al contragolpe.",
+   "correccion": "El 6 se queda en la frontal para el rechace y LI y LD se quedan con el RED. El despeje vuelve a ser nuestro y no hay contragolpe.",
+   "framesError": [
+    {
+     "texto": "En el saque, el 6 se mete al área y LI y LD suben a sumarse. El RED queda a su espalda.",
+     "eq": [
+      {
+       "r": "ED",
+       "x": 104.5,
+       "y": 67.5
+      },
+      {
+       "r": "9",
+       "x": 103,
+       "y": 36
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 94,
+       "y": 26
+      },
+      {
+       "r": "EI",
+       "x": 97,
+       "y": 47
+      },
+      {
+       "r": "6",
+       "x": 85,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 57,
+       "y": 22
+      },
+      {
+       "r": "LD",
+       "x": 57,
+       "y": 46
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 104.5,
+       "y": 34
+      },
+      {
+       "r": "R6",
+       "x": 100,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 94,
+       "y": 23.5
+      },
+      {
+       "r": "RDCI",
+       "x": 95.5,
+       "y": 27.5
+      },
+      {
+       "r": "R10",
+       "x": 87,
+       "y": 36
+      },
+      {
+       "r": "RED",
+       "x": 62,
+       "y": 34
+      }
+     ],
+     "balon": [
+      104.5,
+      67.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        104.5,
+        67.5
+       ],
+       "a": [
+        100,
+        35
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        85,
+        34
+       ],
+       "a": [
+        92,
+        33
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        57,
+        22
+       ],
+       "a": [
+        68,
+        21
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        57,
+        46
+       ],
+       "a": [
+        68,
+        47
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 88.5,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área grande"
+      },
+      {
+       "x": 83,
+       "y": 29,
+       "w": 5,
+       "h": 10,
+       "c": "c",
+       "txt": "rechace"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El R6 despeja a la frontal; el R10 la recibe sin nadie cerca y lanza al RED, que corre solo hacia nuestro arco.",
+     "eq": [
+      {
+       "r": "ED",
+       "x": 104.5,
+       "y": 67.5
+      },
+      {
+       "r": "9",
+       "x": 103,
+       "y": 36
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 94,
+       "y": 26
+      },
+      {
+       "r": "EI",
+       "x": 97,
+       "y": 47
+      },
+      {
+       "r": "6",
+       "x": 92,
+       "y": 33
+      },
+      {
+       "r": "LI",
+       "x": 68,
+       "y": 21
+      },
+      {
+       "r": "LD",
+       "x": 68,
+       "y": 47
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 104.5,
+       "y": 34
+      },
+      {
+       "r": "R6",
+       "x": 100,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 94,
+       "y": 23.5
+      },
+      {
+       "r": "RDCI",
+       "x": 95.5,
+       "y": 27.5
+      },
+      {
+       "r": "R10",
+       "x": 87,
+       "y": 36
+      },
+      {
+       "r": "RED",
+       "x": 62,
+       "y": 34
+      }
+     ],
+     "balon": [
+      100,
+      35
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        100,
+        35
+       ],
+       "a": [
+        87,
+        36
+       ]
+      },
+      {
+       "t": "pase",
+       "de": [
+        87,
+        36
+       ],
+       "a": [
+        52,
+        31
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        62,
+        34
+       ],
+       "a": [
+        52,
+        31
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 82,
+       "y": 29,
+       "w": 6,
+       "h": 12,
+       "c": "b",
+       "txt": "rechace vacío"
+      },
+      {
+       "x": 42,
+       "y": 22,
+       "w": 24,
+       "h": 20,
+       "c": "b",
+       "txt": "RED solo"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Mismo córner: el 6 se queda en la frontal atento al rechace, y LI y LD se quedan atrás con el RED, dos contra uno.",
+     "eq": [
+      {
+       "r": "ED",
+       "x": 104.5,
+       "y": 67.5
+      },
+      {
+       "r": "9",
+       "x": 103,
+       "y": 36
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 94,
+       "y": 26
+      },
+      {
+       "r": "EI",
+       "x": 97,
+       "y": 47
+      },
+      {
+       "r": "6",
+       "x": 85,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 57,
+       "y": 22
+      },
+      {
+       "r": "LD",
+       "x": 57,
+       "y": 46
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 104.5,
+       "y": 34
+      },
+      {
+       "r": "R6",
+       "x": 100,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 94,
+       "y": 23.5
+      },
+      {
+       "r": "RDCI",
+       "x": 95.5,
+       "y": 27.5
+      },
+      {
+       "r": "R10",
+       "x": 87,
+       "y": 36
+      },
+      {
+       "r": "RED",
+       "x": 62,
+       "y": 34
+      }
+     ],
+     "balon": [
+      104.5,
+      67.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        104.5,
+        67.5
+       ],
+       "a": [
+        100,
+        35
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 88.5,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área grande"
+      },
+      {
+       "x": 83,
+       "y": 29,
+       "w": 5,
+       "h": 10,
+       "c": "c",
+       "txt": "rechace"
+      },
+      {
+       "x": 54,
+       "y": 18,
+       "w": 10,
+       "h": 32,
+       "c": "c",
+       "txt": "vigilancia"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El R6 despeja a la frontal, pero el 6 ya está ahí y llega antes que el R10.",
+     "eq": [
+      {
+       "r": "ED",
+       "x": 104.5,
+       "y": 67.5
+      },
+      {
+       "r": "9",
+       "x": 103,
+       "y": 36
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 94,
+       "y": 26
+      },
+      {
+       "r": "EI",
+       "x": 97,
+       "y": 47
+      },
+      {
+       "r": "6",
+       "x": 85,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 57,
+       "y": 22
+      },
+      {
+       "r": "LD",
+       "x": 57,
+       "y": 46
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 104.5,
+       "y": 34
+      },
+      {
+       "r": "R6",
+       "x": 100,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 94,
+       "y": 23.5
+      },
+      {
+       "r": "RDCI",
+       "x": 95.5,
+       "y": 27.5
+      },
+      {
+       "r": "R10",
+       "x": 87,
+       "y": 36
+      },
+      {
+       "r": "RED",
+       "x": 62,
+       "y": 34
+      }
+     ],
+     "balon": [
+      100,
+      35
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        100,
+        35
+       ],
+       "a": [
+        86,
+        35
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        85,
+        34
+       ],
+       "a": [
+        86,
+        35
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 83,
+       "y": 29,
+       "w": 5,
+       "h": 10,
+       "c": "a",
+       "txt": "rechace"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El 6 vuelve a meter el balón al área, hacia el EI. Atrás, el RED sigue vigilado por LI y LD.",
+     "eq": [
+      {
+       "r": "ED",
+       "x": 104.5,
+       "y": 67.5
+      },
+      {
+       "r": "9",
+       "x": 103,
+       "y": 36
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 94,
+       "y": 26
+      },
+      {
+       "r": "EI",
+       "x": 97,
+       "y": 47
+      },
+      {
+       "r": "6",
+       "x": 86,
+       "y": 35
+      },
+      {
+       "r": "LI",
+       "x": 57,
+       "y": 22
+      },
+      {
+       "r": "LD",
+       "x": 57,
+       "y": 46
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 104.5,
+       "y": 34
+      },
+      {
+       "r": "R6",
+       "x": 100,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 94,
+       "y": 23.5
+      },
+      {
+       "r": "RDCI",
+       "x": 95.5,
+       "y": 27.5
+      },
+      {
+       "r": "R10",
+       "x": 87.5,
+       "y": 33
+      },
+      {
+       "r": "RED",
+       "x": 62,
+       "y": 34
+      }
+     ],
+     "balon": [
+      86,
+      35
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        86,
+        35
+       ],
+       "a": [
+        97,
+        46.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 94,
+       "y": 42,
+       "w": 7,
+       "h": 8,
+       "c": "a",
+       "txt": "segunda opción"
+      },
+      {
+       "x": 54,
+       "y": 18,
+       "w": 10,
+       "h": 32,
+       "c": "c",
+       "txt": "vigilancia"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "5.2",
+   "titulo": "El zonal espera el balón",
+   "error": "El defensor zonal se queda quieto en su sitio esperando que el balón le llegue. El rematador rival llega lanzado y cabecea por delante de él.",
+   "correccion": "El zonal ataca el balón dentro de su zona: da un paso adelante, llega primero y despeja hacia fuera.",
+   "framesError": [
+    {
+     "texto": "Centro al primer palo. El EI, zonal de esa zona, se queda quieto esperando que el balón le llegue, mientras el RDCI arranca desde atrás.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 1.5,
+       "y": 33
+      },
+      {
+       "r": "9",
+       "x": 1,
+       "y": 38.5
+      },
+      {
+       "r": "EI",
+       "x": 5,
+       "y": 41
+      },
+      {
+       "r": "DCD",
+       "x": 5,
+       "y": 35
+      },
+      {
+       "r": "DCI",
+       "x": 5,
+       "y": 29
+      },
+      {
+       "r": "6",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LD",
+       "x": 11,
+       "y": 43
+      },
+      {
+       "r": "8",
+       "x": 10,
+       "y": 37
+      }
+     ],
+     "rv": [
+      {
+       "r": "REI",
+       "x": 0.5,
+       "y": 67.5
+      },
+      {
+       "r": "RDCI",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "RDCD",
+       "x": 13,
+       "y": 37
+      },
+      {
+       "r": "R10",
+       "x": 3,
+       "y": 31
+      },
+      {
+       "r": "R8",
+       "x": 20,
+       "y": 34
+      }
+     ],
+     "balon": [
+      0.5,
+      67.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        0.5,
+        67.5
+       ],
+       "a": [
+        7,
+        42.5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        14,
+        44
+       ],
+       "a": [
+        7.5,
+        42.8
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área grande"
+      },
+      {
+       "x": 0,
+       "y": 37.66,
+       "w": 6,
+       "h": 6,
+       "c": "c",
+       "txt": "1.er palo"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El RDCI se adelanta al EI, que seguía esperando, y cabecea hacia el arco.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 1.5,
+       "y": 33
+      },
+      {
+       "r": "9",
+       "x": 1,
+       "y": 38.5
+      },
+      {
+       "r": "EI",
+       "x": 5,
+       "y": 41
+      },
+      {
+       "r": "DCD",
+       "x": 5,
+       "y": 35
+      },
+      {
+       "r": "DCI",
+       "x": 5,
+       "y": 29
+      },
+      {
+       "r": "6",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LD",
+       "x": 9,
+       "y": 44
+      },
+      {
+       "r": "8",
+       "x": 10,
+       "y": 37
+      }
+     ],
+     "rv": [
+      {
+       "r": "REI",
+       "x": 0.5,
+       "y": 67.5
+      },
+      {
+       "r": "RDCI",
+       "x": 7.5,
+       "y": 42.8
+      },
+      {
+       "r": "RDCD",
+       "x": 13,
+       "y": 37
+      },
+      {
+       "r": "R10",
+       "x": 3,
+       "y": 31
+      },
+      {
+       "r": "R8",
+       "x": 20,
+       "y": 34
+      }
+     ],
+     "balon": [
+      7,
+      42.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        7,
+        42.5
+       ],
+       "a": [
+        0,
+        34
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 4.5,
+       "y": 39,
+       "w": 5,
+       "h": 7,
+       "c": "b",
+       "txt": "llega primero el rival"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Mismo centro: el EI no espera, sale hacia delante a atacar el balón dentro de su zona.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 1.5,
+       "y": 33
+      },
+      {
+       "r": "9",
+       "x": 1,
+       "y": 38.5
+      },
+      {
+       "r": "EI",
+       "x": 5,
+       "y": 41
+      },
+      {
+       "r": "DCD",
+       "x": 5,
+       "y": 35
+      },
+      {
+       "r": "DCI",
+       "x": 5,
+       "y": 29
+      },
+      {
+       "r": "6",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LD",
+       "x": 11,
+       "y": 43
+      },
+      {
+       "r": "8",
+       "x": 10,
+       "y": 37
+      }
+     ],
+     "rv": [
+      {
+       "r": "REI",
+       "x": 0.5,
+       "y": 67.5
+      },
+      {
+       "r": "RDCI",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "RDCD",
+       "x": 13,
+       "y": 37
+      },
+      {
+       "r": "R10",
+       "x": 3,
+       "y": 31
+      },
+      {
+       "r": "R8",
+       "x": 20,
+       "y": 34
+      }
+     ],
+     "balon": [
+      0.5,
+      67.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        0.5,
+        67.5
+       ],
+       "a": [
+        7,
+        42.5
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        5,
+        41
+       ],
+       "a": [
+        7,
+        42.3
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        14,
+        44
+       ],
+       "a": [
+        9,
+        43.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área grande"
+      },
+      {
+       "x": 3.5,
+       "y": 38.5,
+       "w": 6,
+       "h": 7,
+       "c": "a",
+       "txt": "zona del EI"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El EI llega primero y despeja de cabeza hacia fuera y hacia la banda, lejos del RDCI.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 1.5,
+       "y": 33
+      },
+      {
+       "r": "9",
+       "x": 1,
+       "y": 38.5
+      },
+      {
+       "r": "EI",
+       "x": 7,
+       "y": 42.3
+      },
+      {
+       "r": "DCD",
+       "x": 5,
+       "y": 35
+      },
+      {
+       "r": "DCI",
+       "x": 5,
+       "y": 29
+      },
+      {
+       "r": "6",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LD",
+       "x": 10,
+       "y": 44
+      },
+      {
+       "r": "8",
+       "x": 10,
+       "y": 37
+      }
+     ],
+     "rv": [
+      {
+       "r": "REI",
+       "x": 0.5,
+       "y": 67.5
+      },
+      {
+       "r": "RDCI",
+       "x": 9,
+       "y": 43.5
+      },
+      {
+       "r": "RDCD",
+       "x": 13,
+       "y": 37
+      },
+      {
+       "r": "R10",
+       "x": 3,
+       "y": 31
+      },
+      {
+       "r": "R8",
+       "x": 20,
+       "y": 34
+      }
+     ],
+     "balon": [
+      7,
+      42.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        7,
+        42.5
+       ],
+       "a": [
+        18,
+        63
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 3.5,
+       "y": 38.5,
+       "w": 6,
+       "h": 7,
+       "c": "a",
+       "txt": "zona del EI"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "5.2",
+   "titulo": "Despeje al centro",
+   "error": "El defensor despeja, pero corto y hacia el centro del área. El balón cae en un rival que remata de primera.",
+   "correccion": "El despeje va alto, fuerte y hacia la banda, lejos del punto penal. Después la línea sale para alejar a los rivales del arco.",
+   "framesError": [
+    {
+     "texto": "El centro llega al DCD en el área chica. Despeja de cabeza, pero corto y hacia el centro del área.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 1.5,
+       "y": 33
+      },
+      {
+       "r": "9",
+       "x": 1,
+       "y": 38.5
+      },
+      {
+       "r": "EI",
+       "x": 5,
+       "y": 41
+      },
+      {
+       "r": "DCD",
+       "x": 5,
+       "y": 35
+      },
+      {
+       "r": "DCI",
+       "x": 5,
+       "y": 29
+      },
+      {
+       "r": "6",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LD",
+       "x": 11,
+       "y": 43
+      },
+      {
+       "r": "8",
+       "x": 10,
+       "y": 37
+      },
+      {
+       "r": "LI",
+       "x": 11,
+       "y": 27
+      }
+     ],
+     "rv": [
+      {
+       "r": "REI",
+       "x": 0.5,
+       "y": 67.5
+      },
+      {
+       "r": "RDCI",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "RDCD",
+       "x": 13,
+       "y": 37
+      },
+      {
+       "r": "R10",
+       "x": 3,
+       "y": 31
+      },
+      {
+       "r": "R9",
+       "x": 14,
+       "y": 26
+      }
+     ],
+     "balon": [
+      5.5,
+      34.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        5.5,
+        34.5
+       ],
+       "a": [
+        14,
+        35.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área grande"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El balón cae en el RDCD, que remata de primera con el arco de frente. Un despeje al centro es devolverle el balón al rival.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 1.5,
+       "y": 33
+      },
+      {
+       "r": "9",
+       "x": 1,
+       "y": 38.5
+      },
+      {
+       "r": "EI",
+       "x": 5,
+       "y": 41
+      },
+      {
+       "r": "DCD",
+       "x": 5,
+       "y": 35
+      },
+      {
+       "r": "DCI",
+       "x": 5,
+       "y": 29
+      },
+      {
+       "r": "6",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LD",
+       "x": 11,
+       "y": 43
+      },
+      {
+       "r": "8",
+       "x": 10,
+       "y": 37
+      },
+      {
+       "r": "LI",
+       "x": 11,
+       "y": 27
+      }
+     ],
+     "rv": [
+      {
+       "r": "REI",
+       "x": 0.5,
+       "y": 67.5
+      },
+      {
+       "r": "RDCI",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "RDCD",
+       "x": 14,
+       "y": 36.3
+      },
+      {
+       "r": "R10",
+       "x": 3,
+       "y": 31
+      },
+      {
+       "r": "R9",
+       "x": 14,
+       "y": 26
+      }
+     ],
+     "balon": [
+      14,
+      35.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        14,
+        35.5
+       ],
+       "a": [
+        0,
+        36.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 11,
+       "y": 30,
+       "w": 8,
+       "h": 10,
+       "c": "b",
+       "txt": "despeje al centro"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Mismo centro: el DCD despeja alto, fuerte y hacia la banda derecha, lejos del punto penal.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 1.5,
+       "y": 33
+      },
+      {
+       "r": "9",
+       "x": 1,
+       "y": 38.5
+      },
+      {
+       "r": "EI",
+       "x": 5,
+       "y": 41
+      },
+      {
+       "r": "DCD",
+       "x": 5,
+       "y": 35
+      },
+      {
+       "r": "DCI",
+       "x": 5,
+       "y": 29
+      },
+      {
+       "r": "6",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LD",
+       "x": 11,
+       "y": 43
+      },
+      {
+       "r": "8",
+       "x": 10,
+       "y": 37
+      },
+      {
+       "r": "LI",
+       "x": 11,
+       "y": 27
+      }
+     ],
+     "rv": [
+      {
+       "r": "REI",
+       "x": 0.5,
+       "y": 67.5
+      },
+      {
+       "r": "RDCI",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "RDCD",
+       "x": 13,
+       "y": 37
+      },
+      {
+       "r": "R10",
+       "x": 3,
+       "y": 31
+      },
+      {
+       "r": "R9",
+       "x": 14,
+       "y": 26
+      }
+     ],
+     "balon": [
+      5.5,
+      34.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        5.5,
+        34.5
+       ],
+       "a": [
+        16,
+        58
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área grande"
+      },
+      {
+       "x": 12,
+       "y": 55,
+       "w": 10,
+       "h": 10,
+       "c": "a",
+       "txt": "fuera y a la banda"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El balón cae lejos del arco. La línea sale a la vez para alejar a los rematadores y el LD va a disputar el balón en la banda.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 1.5,
+       "y": 33
+      },
+      {
+       "r": "9",
+       "x": 1,
+       "y": 38.5
+      },
+      {
+       "r": "EI",
+       "x": 5,
+       "y": 41
+      },
+      {
+       "r": "DCD",
+       "x": 5,
+       "y": 35
+      },
+      {
+       "r": "DCI",
+       "x": 5,
+       "y": 29
+      },
+      {
+       "r": "6",
+       "x": 8,
+       "y": 34
+      },
+      {
+       "r": "LD",
+       "x": 11,
+       "y": 43
+      },
+      {
+       "r": "8",
+       "x": 10,
+       "y": 37
+      },
+      {
+       "r": "LI",
+       "x": 11,
+       "y": 27
+      }
+     ],
+     "rv": [
+      {
+       "r": "REI",
+       "x": 0.5,
+       "y": 67.5
+      },
+      {
+       "r": "RDCI",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "RDCD",
+       "x": 13,
+       "y": 37
+      },
+      {
+       "r": "R10",
+       "x": 3,
+       "y": 31
+      },
+      {
+       "r": "R9",
+       "x": 14,
+       "y": 26
+      }
+     ],
+     "balon": [
+      16,
+      58
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        5,
+        35
+       ],
+       "a": [
+        14,
+        35
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        5,
+        29
+       ],
+       "a": [
+        14,
+        29
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        8,
+        34
+       ],
+       "a": [
+        16,
+        32
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        10,
+        37
+       ],
+       "a": [
+        17,
+        38
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        11,
+        43
+       ],
+       "a": [
+        15,
+        54
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 12,
+       "y": 55,
+       "w": 10,
+       "h": 10,
+       "c": "a",
+       "txt": "fuera y a la banda"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "5.3",
+   "titulo": "Saque plano y bajo",
+   "error": "El saque de banda sale plano y bajo, se queda corto y el defensor rival se adelanta al 9 para despejar.",
+   "correccion": "El saque va tenso y alto al primer palo. El 9 gana el primer contacto y lo prolonga hacia el segundo palo.",
+   "framesError": [
+    {
+     "texto": "El LD saca con una trayectoria plana y baja que se queda corta antes del primer palo.",
+     "eq": [
+      {
+       "r": "LD",
+       "x": 88,
+       "y": 68
+      },
+      {
+       "r": "9",
+       "x": 97,
+       "y": 46
+      },
+      {
+       "r": "DCI",
+       "x": 95,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 98,
+       "y": 27
+      },
+      {
+       "r": "8",
+       "x": 90,
+       "y": 38
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 36
+      },
+      {
+       "r": "6",
+       "x": 75,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 103.5,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 98.5,
+       "y": 46.5
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 31
+      },
+      {
+       "r": "RDCI",
+       "x": 99,
+       "y": 28.5
+      },
+      {
+       "r": "R6",
+       "x": 91,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 101,
+       "y": 38
+      },
+      {
+       "r": "RED",
+       "x": 62,
+       "y": 30
+      }
+     ],
+     "balon": [
+      88,
+      68
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        88,
+        68
+       ],
+       "a": [
+        94.5,
+        51.5
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        98.5,
+        46.5
+       ],
+       "a": [
+        95,
+        51
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        97,
+        46
+       ],
+       "a": [
+        96,
+        49
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 88.5,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área grande"
+      },
+      {
+       "x": 92,
+       "y": 48,
+       "w": 6,
+       "h": 6,
+       "c": "b",
+       "txt": "se queda corto"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El R9 llega antes que el 9 y despeja hacia la banda: el saque largo no generó nada.",
+     "eq": [
+      {
+       "r": "LD",
+       "x": 88,
+       "y": 68
+      },
+      {
+       "r": "9",
+       "x": 96,
+       "y": 49
+      },
+      {
+       "r": "DCI",
+       "x": 95,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 98,
+       "y": 27
+      },
+      {
+       "r": "8",
+       "x": 90,
+       "y": 38
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 36
+      },
+      {
+       "r": "6",
+       "x": 75,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 103.5,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 95,
+       "y": 51
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 31
+      },
+      {
+       "r": "RDCI",
+       "x": 99,
+       "y": 28.5
+      },
+      {
+       "r": "R6",
+       "x": 91,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 101,
+       "y": 38
+      },
+      {
+       "r": "RED",
+       "x": 62,
+       "y": 30
+      }
+     ],
+     "balon": [
+      94.5,
+      51.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        94.5,
+        51.5
+       ],
+       "a": [
+        80,
+        66
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 92,
+       "y": 48,
+       "w": 6,
+       "h": 6,
+       "c": "b",
+       "txt": "se queda corto"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Mismo saque, ahora tenso y alto, directo a la cabeza del 9 en el primer palo.",
+     "eq": [
+      {
+       "r": "LD",
+       "x": 88,
+       "y": 68
+      },
+      {
+       "r": "9",
+       "x": 97,
+       "y": 46
+      },
+      {
+       "r": "DCI",
+       "x": 95,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 98,
+       "y": 27
+      },
+      {
+       "r": "8",
+       "x": 90,
+       "y": 38
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 36
+      },
+      {
+       "r": "6",
+       "x": 75,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 103.5,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 98.5,
+       "y": 46.5
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 31
+      },
+      {
+       "r": "RDCI",
+       "x": 99,
+       "y": 28.5
+      },
+      {
+       "r": "R6",
+       "x": 91,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 101,
+       "y": 38
+      },
+      {
+       "r": "RED",
+       "x": 62,
+       "y": 30
+      }
+     ],
+     "balon": [
+      88,
+      68
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        88,
+        68
+       ],
+       "a": [
+        97,
+        45.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 88.5,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área grande"
+      },
+      {
+       "x": 95,
+       "y": 42,
+       "w": 6,
+       "h": 8,
+       "c": "a",
+       "txt": "primer palo"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El 9 gana el primer contacto delante del R9 y prolonga hacia el segundo palo, donde llegan el DCD y el DCI.",
+     "eq": [
+      {
+       "r": "LD",
+       "x": 88,
+       "y": 68
+      },
+      {
+       "r": "9",
+       "x": 97,
+       "y": 46
+      },
+      {
+       "r": "DCI",
+       "x": 95,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 98,
+       "y": 27
+      },
+      {
+       "r": "8",
+       "x": 90,
+       "y": 38
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 36
+      },
+      {
+       "r": "6",
+       "x": 75,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 103.5,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 98.5,
+       "y": 46.5
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 31
+      },
+      {
+       "r": "RDCI",
+       "x": 99,
+       "y": 28.5
+      },
+      {
+       "r": "R6",
+       "x": 91,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 101,
+       "y": 38
+      },
+      {
+       "r": "RED",
+       "x": 62,
+       "y": 30
+      }
+     ],
+     "balon": [
+      97,
+      45.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        97,
+        45.5
+       ],
+       "a": [
+        100.5,
+        30
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        98,
+        27
+       ],
+       "a": [
+        100.5,
+        29.6
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        95,
+        30
+       ],
+       "a": [
+        99,
+        32
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 95,
+       "y": 42,
+       "w": 6,
+       "h": 8,
+       "c": "a",
+       "txt": "primer palo"
+      },
+      {
+       "x": 98,
+       "y": 24,
+       "w": 5,
+       "h": 10,
+       "c": "a",
+       "txt": "2.º palo"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "5.3",
+   "titulo": "El 9 remata de espaldas",
+   "error": "El 9 recibe en el primer palo de espaldas al arco e intenta girarse para rematar. Sin ángulo y con la marca encima, el remate sale flojo.",
+   "correccion": "El 9 no remata: peina el balón para prolongarlo hacia el segundo palo, donde el DCD y el DCI llegan de frente.",
+   "framesError": [
+    {
+     "texto": "Saque largo y tenso al primer palo: el 9 lo recibe de espaldas al arco.",
+     "eq": [
+      {
+       "r": "LD",
+       "x": 88,
+       "y": 68
+      },
+      {
+       "r": "9",
+       "x": 97,
+       "y": 46
+      },
+      {
+       "r": "DCI",
+       "x": 95,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 98,
+       "y": 27
+      },
+      {
+       "r": "8",
+       "x": 90,
+       "y": 38
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 36
+      },
+      {
+       "r": "6",
+       "x": 75,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 103.5,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 98.5,
+       "y": 46.5
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 31
+      },
+      {
+       "r": "RDCI",
+       "x": 99,
+       "y": 28.5
+      },
+      {
+       "r": "R6",
+       "x": 91,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 101,
+       "y": 38
+      },
+      {
+       "r": "RED",
+       "x": 62,
+       "y": 30
+      }
+     ],
+     "balon": [
+      88,
+      68
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        88,
+        68
+       ],
+       "a": [
+        97,
+        45.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 88.5,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área grande"
+      },
+      {
+       "x": 95,
+       "y": 42,
+       "w": 6,
+       "h": 8,
+       "c": "a",
+       "txt": "primer palo"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El 9 intenta girarse para rematar de espaldas, el R9 se le echa encima y el balón sale flojo a las manos del RPOR.",
+     "eq": [
+      {
+       "r": "LD",
+       "x": 88,
+       "y": 68
+      },
+      {
+       "r": "9",
+       "x": 97,
+       "y": 46
+      },
+      {
+       "r": "DCI",
+       "x": 95,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 98,
+       "y": 27
+      },
+      {
+       "r": "8",
+       "x": 90,
+       "y": 38
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 36
+      },
+      {
+       "r": "6",
+       "x": 75,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 103.5,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 98.5,
+       "y": 46.5
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 31
+      },
+      {
+       "r": "RDCI",
+       "x": 99,
+       "y": 28.5
+      },
+      {
+       "r": "R6",
+       "x": 91,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 101,
+       "y": 38
+      },
+      {
+       "r": "RED",
+       "x": 62,
+       "y": 30
+      }
+     ],
+     "balon": [
+      97,
+      45.5
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        98.5,
+        46.5
+       ],
+       "a": [
+        97.6,
+        45.8
+       ]
+      },
+      {
+       "t": "pase",
+       "de": [
+        97,
+        45.5
+       ],
+       "a": [
+        103.3,
+        38.8
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        103.5,
+        34
+       ],
+       "a": [
+        103.3,
+        38.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 95,
+       "y": 43,
+       "w": 5,
+       "h": 6,
+       "c": "b",
+       "txt": "de espaldas"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Mismo saque al primer palo. El DCD y el DCI se preparan para atacar el segundo palo.",
+     "eq": [
+      {
+       "r": "LD",
+       "x": 88,
+       "y": 68
+      },
+      {
+       "r": "9",
+       "x": 97,
+       "y": 46
+      },
+      {
+       "r": "DCI",
+       "x": 95,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 98,
+       "y": 27
+      },
+      {
+       "r": "8",
+       "x": 90,
+       "y": 38
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 36
+      },
+      {
+       "r": "6",
+       "x": 75,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 103.5,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 98.5,
+       "y": 46.5
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 31
+      },
+      {
+       "r": "RDCI",
+       "x": 99,
+       "y": 28.5
+      },
+      {
+       "r": "R6",
+       "x": 91,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 101,
+       "y": 38
+      },
+      {
+       "r": "RED",
+       "x": 62,
+       "y": 30
+      }
+     ],
+     "balon": [
+      88,
+      68
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        88,
+        68
+       ],
+       "a": [
+        97,
+        45.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 88.5,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área grande"
+      },
+      {
+       "x": 95,
+       "y": 42,
+       "w": 6,
+       "h": 8,
+       "c": "a",
+       "txt": "primer palo"
+      },
+      {
+       "x": 98,
+       "y": 24,
+       "w": 5,
+       "h": 10,
+       "c": "a",
+       "txt": "2.º palo"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "En vez de girarse, el 9 peina el balón y prolonga su trayectoria hacia el segundo palo.",
+     "eq": [
+      {
+       "r": "LD",
+       "x": 88,
+       "y": 68
+      },
+      {
+       "r": "9",
+       "x": 97,
+       "y": 46
+      },
+      {
+       "r": "DCI",
+       "x": 95,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 98,
+       "y": 27
+      },
+      {
+       "r": "8",
+       "x": 90,
+       "y": 38
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 36
+      },
+      {
+       "r": "6",
+       "x": 75,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 103.5,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 98.5,
+       "y": 46.5
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 31
+      },
+      {
+       "r": "RDCI",
+       "x": 99,
+       "y": 28.5
+      },
+      {
+       "r": "R6",
+       "x": 91,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 101,
+       "y": 38
+      },
+      {
+       "r": "RED",
+       "x": 62,
+       "y": 30
+      }
+     ],
+     "balon": [
+      97,
+      45.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        97,
+        45.5
+       ],
+       "a": [
+        101,
+        30
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        98,
+        27
+       ],
+       "a": [
+        101,
+        29.6
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        95,
+        30
+       ],
+       "a": [
+        99.5,
+        32.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 98,
+       "y": 24,
+       "w": 5,
+       "h": 10,
+       "c": "a",
+       "txt": "2.º palo"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El DCD llega de frente y remata en el segundo palo, con el DCI cerca por si hay rechace.",
+     "eq": [
+      {
+       "r": "LD",
+       "x": 88,
+       "y": 68
+      },
+      {
+       "r": "9",
+       "x": 97,
+       "y": 46
+      },
+      {
+       "r": "DCI",
+       "x": 99.5,
+       "y": 32.5
+      },
+      {
+       "r": "DCD",
+       "x": 101,
+       "y": 29.6
+      },
+      {
+       "r": "8",
+       "x": 90,
+       "y": 38
+      },
+      {
+       "r": "10",
+       "x": 102,
+       "y": 36
+      },
+      {
+       "r": "6",
+       "x": 75,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 103.8,
+       "y": 33.5
+      },
+      {
+       "r": "R9",
+       "x": 98.5,
+       "y": 46.5
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 31
+      },
+      {
+       "r": "RDCI",
+       "x": 100,
+       "y": 29
+      },
+      {
+       "r": "R6",
+       "x": 91,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 101,
+       "y": 38
+      },
+      {
+       "r": "RED",
+       "x": 62,
+       "y": 30
+      }
+     ],
+     "balon": [
+      101,
+      30
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        101,
+        30
+       ],
+       "a": [
+        105,
+        31
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 98,
+       "y": 24,
+       "w": 5,
+       "h": 10,
+       "c": "a",
+       "txt": "2.º palo"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "5.4",
+   "titulo": "Pegado a la barrera",
+   "error": "El 9 se pega a la barrera, a menos de 1 m, para tapar al portero. Aunque el tiro entre, el gol se anula y el rival saca un tiro libre indirecto.",
+   "correccion": "El 9 se coloca a 1 m o más de la barrera. Desde ahí sigue tapando la visión del portero y el gol vale.",
+   "framesError": [
+    {
+     "texto": "Tiro libre directo: el 10 le pega para superar la barrera mientras el 9 está pegado a ella, a poco más de medio metro.",
+     "eq": [
+      {
+       "r": "10",
+       "x": 82,
+       "y": 29
+      },
+      {
+       "r": "ED",
+       "x": 82,
+       "y": 31.5
+      },
+      {
+       "r": "9",
+       "x": 92.4,
+       "y": 29.5
+      },
+      {
+       "r": "8",
+       "x": 88,
+       "y": 40
+      },
+      {
+       "r": "DCI",
+       "x": 94,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 94,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 92.3,
+       "y": 30.1
+      },
+      {
+       "r": "R10",
+       "x": 92.1,
+       "y": 30.9
+      },
+      {
+       "r": "R8",
+       "x": 92.0,
+       "y": 31.6
+      },
+      {
+       "r": "RED",
+       "x": 91.9,
+       "y": 32.3
+      },
+      {
+       "r": "RPOR",
+       "x": 103.5,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 25
+      },
+      {
+       "r": "RDCI",
+       "x": 96,
+       "y": 42
+      }
+     ],
+     "balon": [
+      83,
+      30
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        83,
+        30
+       ],
+       "a": [
+        104.8,
+        37.2
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 88.5,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área grande"
+      },
+      {
+       "x": 91.4,
+       "y": 28.5,
+       "w": 2,
+       "h": 2,
+       "c": "b",
+       "txt": "a menos de 1 m"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El balón entra, pero no vale: en el cobro el 9 estaba a menos de 1 m de la barrera. Tiro libre indirecto para el rival.",
+     "eq": [
+      {
+       "r": "10",
+       "x": 82,
+       "y": 29
+      },
+      {
+       "r": "ED",
+       "x": 82,
+       "y": 31.5
+      },
+      {
+       "r": "9",
+       "x": 92.4,
+       "y": 29.5
+      },
+      {
+       "r": "8",
+       "x": 88,
+       "y": 40
+      },
+      {
+       "r": "DCI",
+       "x": 94,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 94,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 92.3,
+       "y": 30.1
+      },
+      {
+       "r": "R10",
+       "x": 92.1,
+       "y": 30.9
+      },
+      {
+       "r": "R8",
+       "x": 92.0,
+       "y": 31.6
+      },
+      {
+       "r": "RED",
+       "x": 91.9,
+       "y": 32.3
+      },
+      {
+       "r": "RPOR",
+       "x": 103.6,
+       "y": 35.4
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 25
+      },
+      {
+       "r": "RDCI",
+       "x": 96,
+       "y": 42
+      }
+     ],
+     "balon": [
+      104.8,
+      37.2
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 91.4,
+       "y": 28.5,
+       "w": 2,
+       "h": 2,
+       "c": "b",
+       "txt": "infracción"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Mismo tiro libre, pero el 9 se coloca a algo más de 1 m del extremo de la barrera: sigue tapando la visión del RPOR sin infringir la regla.",
+     "eq": [
+      {
+       "r": "10",
+       "x": 82,
+       "y": 29
+      },
+      {
+       "r": "ED",
+       "x": 82,
+       "y": 31.5
+      },
+      {
+       "r": "9",
+       "x": 92.5,
+       "y": 28.8
+      },
+      {
+       "r": "8",
+       "x": 88,
+       "y": 40
+      },
+      {
+       "r": "DCI",
+       "x": 94,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 94,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 92.3,
+       "y": 30.1
+      },
+      {
+       "r": "R10",
+       "x": 92.1,
+       "y": 30.9
+      },
+      {
+       "r": "R8",
+       "x": 92.0,
+       "y": 31.6
+      },
+      {
+       "r": "RED",
+       "x": 91.9,
+       "y": 32.3
+      },
+      {
+       "r": "RPOR",
+       "x": 103.5,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 25
+      },
+      {
+       "r": "RDCI",
+       "x": 96,
+       "y": 42
+      }
+     ],
+     "balon": [
+      83,
+      30
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        83,
+        30
+       ],
+       "a": [
+        104.8,
+        37.2
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 88.5,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área grande"
+      },
+      {
+       "x": 91.5,
+       "y": 27.6,
+       "w": 2,
+       "h": 2.2,
+       "c": "a",
+       "txt": "1 m o más"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El balón entra y el gol vale. Respetar la distancia no le quita al 9 su trabajo de tapar al portero.",
+     "eq": [
+      {
+       "r": "10",
+       "x": 82,
+       "y": 29
+      },
+      {
+       "r": "ED",
+       "x": 82,
+       "y": 31.5
+      },
+      {
+       "r": "9",
+       "x": 92.5,
+       "y": 28.8
+      },
+      {
+       "r": "8",
+       "x": 88,
+       "y": 40
+      },
+      {
+       "r": "DCI",
+       "x": 94,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 94,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 92.3,
+       "y": 30.1
+      },
+      {
+       "r": "R10",
+       "x": 92.1,
+       "y": 30.9
+      },
+      {
+       "r": "R8",
+       "x": 92.0,
+       "y": 31.6
+      },
+      {
+       "r": "RED",
+       "x": 91.9,
+       "y": 32.3
+      },
+      {
+       "r": "RPOR",
+       "x": 103.6,
+       "y": 35.4
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 25
+      },
+      {
+       "r": "RDCI",
+       "x": 96,
+       "y": 42
+      }
+     ],
+     "balon": [
+      104.8,
+      37.2
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 91.5,
+       "y": 27.6,
+       "w": 2,
+       "h": 2.2,
+       "c": "a",
+       "txt": "1 m o más"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "5.4",
+   "titulo": "Nadie ataca el rechace",
+   "error": "Cuando sale el tiro, los rematadores se quedan mirando. El portero da rebote y un defensor rival llega primero.",
+   "correccion": "En el golpeo, los rematadores corren hacia el portero. Si da rebote, llegamos antes al segundo remate.",
+   "framesError": [
+    {
+     "texto": "El 10 tira al arco y DCI, DCD, el 8 y el 9 se quedan quietos viendo el tiro.",
+     "eq": [
+      {
+       "r": "10",
+       "x": 82,
+       "y": 29
+      },
+      {
+       "r": "ED",
+       "x": 82,
+       "y": 31.5
+      },
+      {
+       "r": "9",
+       "x": 92.5,
+       "y": 28.8
+      },
+      {
+       "r": "8",
+       "x": 88,
+       "y": 40
+      },
+      {
+       "r": "DCI",
+       "x": 94,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 94,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 92.3,
+       "y": 30.1
+      },
+      {
+       "r": "R10",
+       "x": 92.1,
+       "y": 30.9
+      },
+      {
+       "r": "R8",
+       "x": 92.0,
+       "y": 31.6
+      },
+      {
+       "r": "RED",
+       "x": 91.9,
+       "y": 32.3
+      },
+      {
+       "r": "RPOR",
+       "x": 103.5,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 25
+      },
+      {
+       "r": "RDCI",
+       "x": 96,
+       "y": 42
+      }
+     ],
+     "balon": [
+      83,
+      30
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        83,
+        30
+       ],
+       "a": [
+        103.5,
+        35.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 88.5,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área grande"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El RPOR rechaza hacia delante y el RDCI, que sí reaccionó, llega primero y despeja.",
+     "eq": [
+      {
+       "r": "10",
+       "x": 82,
+       "y": 29
+      },
+      {
+       "r": "ED",
+       "x": 82,
+       "y": 31.5
+      },
+      {
+       "r": "9",
+       "x": 92.5,
+       "y": 28.8
+      },
+      {
+       "r": "8",
+       "x": 88,
+       "y": 40
+      },
+      {
+       "r": "DCI",
+       "x": 94,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 94,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 92.3,
+       "y": 30.1
+      },
+      {
+       "r": "R10",
+       "x": 92.1,
+       "y": 30.9
+      },
+      {
+       "r": "R8",
+       "x": 92.0,
+       "y": 31.6
+      },
+      {
+       "r": "RED",
+       "x": 91.9,
+       "y": 32.3
+      },
+      {
+       "r": "RPOR",
+       "x": 103.5,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 97,
+       "y": 26.5
+      },
+      {
+       "r": "RDCI",
+       "x": 97.5,
+       "y": 40.5
+      }
+     ],
+     "balon": [
+      103.5,
+      35.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        103.5,
+        35.5
+       ],
+       "a": [
+        99.5,
+        38.5
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        97.5,
+        40.5
+       ],
+       "a": [
+        99.3,
+        38.8
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 98,
+       "y": 32,
+       "w": 7,
+       "h": 8,
+       "c": "b",
+       "txt": "rechace sin dueño"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Mismo tiro, pero en el golpeo DCI, DCD, el 8 y el 9 arrancan hacia el portero.",
+     "eq": [
+      {
+       "r": "10",
+       "x": 82,
+       "y": 29
+      },
+      {
+       "r": "ED",
+       "x": 82,
+       "y": 31.5
+      },
+      {
+       "r": "9",
+       "x": 92.5,
+       "y": 28.8
+      },
+      {
+       "r": "8",
+       "x": 88,
+       "y": 40
+      },
+      {
+       "r": "DCI",
+       "x": 94,
+       "y": 22
+      },
+      {
+       "r": "DCD",
+       "x": 94,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 92.3,
+       "y": 30.1
+      },
+      {
+       "r": "R10",
+       "x": 92.1,
+       "y": 30.9
+      },
+      {
+       "r": "R8",
+       "x": 92.0,
+       "y": 31.6
+      },
+      {
+       "r": "RED",
+       "x": 91.9,
+       "y": 32.3
+      },
+      {
+       "r": "RPOR",
+       "x": 103.5,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 96,
+       "y": 25
+      },
+      {
+       "r": "RDCI",
+       "x": 96,
+       "y": 42
+      }
+     ],
+     "balon": [
+      83,
+      30
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        83,
+        30
+       ],
+       "a": [
+        103.5,
+        35.5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        94,
+        22
+       ],
+       "a": [
+        99,
+        29
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        94,
+        44
+       ],
+       "a": [
+        99,
+        39
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        88,
+        40
+       ],
+       "a": [
+        94,
+        38
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        92.5,
+        28.8
+       ],
+       "a": [
+        96,
+        28
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 88.5,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área grande"
+      },
+      {
+       "x": 98,
+       "y": 32,
+       "w": 7,
+       "h": 8,
+       "c": "a",
+       "txt": "rechace del portero"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El RPOR da rebote y el DCD, que salió en el golpeo, está a un paso del balón y por delante del RDCI.",
+     "eq": [
+      {
+       "r": "10",
+       "x": 82,
+       "y": 29
+      },
+      {
+       "r": "ED",
+       "x": 82,
+       "y": 31.5
+      },
+      {
+       "r": "9",
+       "x": 96,
+       "y": 28
+      },
+      {
+       "r": "8",
+       "x": 94,
+       "y": 38
+      },
+      {
+       "r": "DCI",
+       "x": 99,
+       "y": 29
+      },
+      {
+       "r": "DCD",
+       "x": 99,
+       "y": 39
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 92.3,
+       "y": 30.1
+      },
+      {
+       "r": "R10",
+       "x": 92.1,
+       "y": 30.9
+      },
+      {
+       "r": "R8",
+       "x": 92.0,
+       "y": 31.6
+      },
+      {
+       "r": "RED",
+       "x": 91.9,
+       "y": 32.3
+      },
+      {
+       "r": "RPOR",
+       "x": 103.5,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 97,
+       "y": 26.5
+      },
+      {
+       "r": "RDCI",
+       "x": 97.5,
+       "y": 40.5
+      }
+     ],
+     "balon": [
+      103.5,
+      35.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        103.5,
+        35.5
+       ],
+       "a": [
+        99.5,
+        38.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 98,
+       "y": 32,
+       "w": 7,
+       "h": 8,
+       "c": "a",
+       "txt": "rechace del portero"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El DCD llega primero al segundo remate y lo empuja al arco.",
+     "eq": [
+      {
+       "r": "10",
+       "x": 82,
+       "y": 29
+      },
+      {
+       "r": "ED",
+       "x": 82,
+       "y": 31.5
+      },
+      {
+       "r": "9",
+       "x": 96,
+       "y": 28
+      },
+      {
+       "r": "8",
+       "x": 94,
+       "y": 38
+      },
+      {
+       "r": "DCI",
+       "x": 99,
+       "y": 29
+      },
+      {
+       "r": "DCD",
+       "x": 99.4,
+       "y": 38.6
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 92.3,
+       "y": 30.1
+      },
+      {
+       "r": "R10",
+       "x": 92.1,
+       "y": 30.9
+      },
+      {
+       "r": "R8",
+       "x": 92.0,
+       "y": 31.6
+      },
+      {
+       "r": "RED",
+       "x": 91.9,
+       "y": 32.3
+      },
+      {
+       "r": "RPOR",
+       "x": 104,
+       "y": 35
+      },
+      {
+       "r": "RDCD",
+       "x": 97,
+       "y": 26.5
+      },
+      {
+       "r": "RDCI",
+       "x": 98.5,
+       "y": 39.5
+      }
+     ],
+     "balon": [
+      99.5,
+      38.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        99.5,
+        38.5
+       ],
+       "a": [
+        105,
+        31.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 98,
+       "y": 32,
+       "w": 7,
+       "h": 8,
+       "c": "a",
+       "txt": "rechace del portero"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "5.5",
+   "titulo": "Entrar al área antes del golpeo",
+   "error": "Un compañero entra al área antes de que el lanzador le pegue al balón. Si el portero ataja y él mete el rebote, el gol no vale y hay tiro libre indirecto para el rival.",
+   "correccion": "Todos esperan fuera del área y de la medialuna hasta el golpeo y arrancan justo cuando sale el balón. Llegan igual al rebote y el gol vale.",
+   "framesError": [
+    {
+     "texto": "El 9 va a cobrar el penal, pero el 8 ya pisó el área antes del golpeo.",
+     "eq": [
+      {
+       "r": "9",
+       "x": 93.2,
+       "y": 33.5
+      },
+      {
+       "r": "8",
+       "x": 90.5,
+       "y": 27.5
+      },
+      {
+       "r": "10",
+       "x": 87.8,
+       "y": 42
+      },
+      {
+       "r": "6",
+       "x": 72,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 60,
+       "y": 28
+      },
+      {
+       "r": "DCD",
+       "x": 60,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 104.8,
+       "y": 34
+      },
+      {
+       "r": "RDCD",
+       "x": 85.5,
+       "y": 30
+      },
+      {
+       "r": "RDCI",
+       "x": 85.5,
+       "y": 38
+      },
+      {
+       "r": "R6",
+       "x": 84,
+       "y": 34
+      },
+      {
+       "r": "RED",
+       "x": 60,
+       "y": 20
+      }
+     ],
+     "balon": [
+      94,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        94,
+        34
+       ],
+       "a": [
+        104.3,
+        31.5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        90.5,
+        27.5
+       ],
+       "a": [
+        96,
+        29.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 88.5,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "nadie entra hasta el golpeo"
+      },
+      {
+       "x": 88.5,
+       "y": 24,
+       "w": 3.5,
+       "h": 6,
+       "c": "b",
+       "txt": "entró antes"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El RPOR ataja y el rebote le cae al 8. Aunque lo meta, no vale: entró antes de tiempo y el rival saca tiro libre indirecto.",
+     "eq": [
+      {
+       "r": "9",
+       "x": 93.2,
+       "y": 33.5
+      },
+      {
+       "r": "8",
+       "x": 96,
+       "y": 29.5
+      },
+      {
+       "r": "10",
+       "x": 87.8,
+       "y": 42
+      },
+      {
+       "r": "6",
+       "x": 72,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 60,
+       "y": 28
+      },
+      {
+       "r": "DCD",
+       "x": 60,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 104.3,
+       "y": 31.8
+      },
+      {
+       "r": "RDCD",
+       "x": 85.5,
+       "y": 30
+      },
+      {
+       "r": "RDCI",
+       "x": 85.5,
+       "y": 38
+      },
+      {
+       "r": "R6",
+       "x": 84,
+       "y": 34
+      },
+      {
+       "r": "RED",
+       "x": 60,
+       "y": 20
+      }
+     ],
+     "balon": [
+      104.3,
+      31.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        104.3,
+        31.5
+       ],
+       "a": [
+        96.5,
+        30
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 94,
+       "y": 26,
+       "w": 5,
+       "h": 7,
+       "c": "b",
+       "txt": "gol anulado"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Mismo penal: el 8 y el 10 esperan en el borde, fuera del área y de la medialuna, y arrancan en el momento en que el 9 le pega.",
+     "eq": [
+      {
+       "r": "9",
+       "x": 93.2,
+       "y": 33.5
+      },
+      {
+       "r": "8",
+       "x": 87.8,
+       "y": 26
+      },
+      {
+       "r": "10",
+       "x": 87.8,
+       "y": 42
+      },
+      {
+       "r": "6",
+       "x": 72,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 60,
+       "y": 28
+      },
+      {
+       "r": "DCD",
+       "x": 60,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 104.8,
+       "y": 34
+      },
+      {
+       "r": "RDCD",
+       "x": 85.5,
+       "y": 30
+      },
+      {
+       "r": "RDCI",
+       "x": 85.5,
+       "y": 38
+      },
+      {
+       "r": "R6",
+       "x": 84,
+       "y": 34
+      },
+      {
+       "r": "RED",
+       "x": 60,
+       "y": 20
+      }
+     ],
+     "balon": [
+      94,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        94,
+        34
+       ],
+       "a": [
+        104.3,
+        31.5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        87.8,
+        26
+       ],
+       "a": [
+        95,
+        29.5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        87.8,
+        42
+       ],
+       "a": [
+        94,
+        38.5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        85.5,
+        30
+       ],
+       "a": [
+        90,
+        30.5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        85.5,
+        38
+       ],
+       "a": [
+        90,
+        37
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 88.5,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "nadie entra hasta el golpeo"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El RPOR ataja, pero el 8, que salió en el golpeo, llega primero al rebote.",
+     "eq": [
+      {
+       "r": "9",
+       "x": 93.2,
+       "y": 33.5
+      },
+      {
+       "r": "8",
+       "x": 95,
+       "y": 29.5
+      },
+      {
+       "r": "10",
+       "x": 94,
+       "y": 38.5
+      },
+      {
+       "r": "6",
+       "x": 72,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 60,
+       "y": 28
+      },
+      {
+       "r": "DCD",
+       "x": 60,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 104.3,
+       "y": 31.8
+      },
+      {
+       "r": "RDCD",
+       "x": 90,
+       "y": 30.5
+      },
+      {
+       "r": "RDCI",
+       "x": 90,
+       "y": 37
+      },
+      {
+       "r": "R6",
+       "x": 84,
+       "y": 34
+      },
+      {
+       "r": "RED",
+       "x": 60,
+       "y": 20
+      }
+     ],
+     "balon": [
+      104.3,
+      31.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        104.3,
+        31.5
+       ],
+       "a": [
+        96.5,
+        30
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        95,
+        29.5
+       ],
+       "a": [
+        96.2,
+        29.9
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 94,
+       "y": 26,
+       "w": 5,
+       "h": 7,
+       "c": "a",
+       "txt": "rebote"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El 8 empuja el rebote y esta vez el gol vale.",
+     "eq": [
+      {
+       "r": "9",
+       "x": 93.2,
+       "y": 33.5
+      },
+      {
+       "r": "8",
+       "x": 96.2,
+       "y": 29.9
+      },
+      {
+       "r": "10",
+       "x": 94,
+       "y": 38.5
+      },
+      {
+       "r": "6",
+       "x": 72,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 60,
+       "y": 28
+      },
+      {
+       "r": "DCD",
+       "x": 60,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 104,
+       "y": 33
+      },
+      {
+       "r": "RDCD",
+       "x": 90,
+       "y": 30.5
+      },
+      {
+       "r": "RDCI",
+       "x": 90,
+       "y": 37
+      },
+      {
+       "r": "R6",
+       "x": 84,
+       "y": 34
+      },
+      {
+       "r": "RED",
+       "x": 60,
+       "y": 20
+      }
+     ],
+     "balon": [
+      96.5,
+      30
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        96.5,
+        30
+       ],
+       "a": [
+        105,
+        36.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 94,
+       "y": 26,
+       "w": 5,
+       "h": 7,
+       "c": "a",
+       "txt": "rebote"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "5.5",
+   "titulo": "Portero adelantado en el penal",
+   "error": "En un penal en contra, nuestro portero se adelanta con los dos pies antes del golpeo para achicar. Si ataja, el penal se repite.",
+   "correccion": "El portero espera con al menos parte de un pie sobre la línea hasta el golpeo y solo entonces reacciona. Así la atajada vale.",
+   "framesError": [
+    {
+     "texto": "Penal en contra: cuando el R9 llega al balón, nuestro POR ya está casi 2 m por delante de la línea.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 1.8,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 19.5,
+       "y": 38
+      },
+      {
+       "r": "DCI",
+       "x": 19.5,
+       "y": 30
+      },
+      {
+       "r": "6",
+       "x": 21,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 24,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 12.3,
+       "y": 34.8
+      },
+      {
+       "r": "R8",
+       "x": 17.2,
+       "y": 42
+      },
+      {
+       "r": "R10",
+       "x": 17.2,
+       "y": 26
+      },
+      {
+       "r": "R6",
+       "x": 33,
+       "y": 34
+      },
+      {
+       "r": "RDCI",
+       "x": 45,
+       "y": 40
+      },
+      {
+       "r": "RDCD",
+       "x": 45,
+       "y": 28
+      }
+     ],
+     "balon": [
+      11,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        11,
+        34
+       ],
+       "a": [
+        0.8,
+        31.6
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área"
+      },
+      {
+       "x": 0,
+       "y": 31,
+       "w": 3,
+       "h": 6,
+       "c": "b",
+       "txt": "los dos pies fuera"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El POR ataja, pero se había adelantado antes del golpeo: el árbitro manda repetir el penal.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 1.0,
+       "y": 31.8
+      },
+      {
+       "r": "DCD",
+       "x": 19.5,
+       "y": 38
+      },
+      {
+       "r": "DCI",
+       "x": 19.5,
+       "y": 30
+      },
+      {
+       "r": "6",
+       "x": 21,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 24,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 12.3,
+       "y": 34.8
+      },
+      {
+       "r": "R8",
+       "x": 17.2,
+       "y": 42
+      },
+      {
+       "r": "R10",
+       "x": 17.2,
+       "y": 26
+      },
+      {
+       "r": "R6",
+       "x": 33,
+       "y": 34
+      },
+      {
+       "r": "RDCI",
+       "x": 45,
+       "y": 40
+      },
+      {
+       "r": "RDCD",
+       "x": 45,
+       "y": 28
+      }
+     ],
+     "balon": [
+      0.8,
+      31.6
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 29,
+       "w": 3,
+       "h": 8,
+       "c": "b",
+       "txt": "se repite"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Mismo penal: el POR espera con parte de un pie sobre la línea hasta que el R9 le pega al balón.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 0.2,
+       "y": 34
+      },
+      {
+       "r": "DCD",
+       "x": 19.5,
+       "y": 38
+      },
+      {
+       "r": "DCI",
+       "x": 19.5,
+       "y": 30
+      },
+      {
+       "r": "6",
+       "x": 21,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 24,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 12.3,
+       "y": 34.8
+      },
+      {
+       "r": "R8",
+       "x": 17.2,
+       "y": 42
+      },
+      {
+       "r": "R10",
+       "x": 17.2,
+       "y": 26
+      },
+      {
+       "r": "R6",
+       "x": 33,
+       "y": 34
+      },
+      {
+       "r": "RDCI",
+       "x": 45,
+       "y": 40
+      },
+      {
+       "r": "RDCD",
+       "x": 45,
+       "y": 28
+      }
+     ],
+     "balon": [
+      11,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        11,
+        34
+       ],
+       "a": [
+        0.8,
+        31.6
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "área"
+      },
+      {
+       "x": 0,
+       "y": 31,
+       "w": 1.2,
+       "h": 6,
+       "c": "a",
+       "txt": "pie en la línea"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "Reacciona en el golpeo, se lanza hacia el balón y ataja. Como respetó la regla, la atajada vale.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 0.7,
+       "y": 31.9
+      },
+      {
+       "r": "DCD",
+       "x": 19.5,
+       "y": 38
+      },
+      {
+       "r": "DCI",
+       "x": 19.5,
+       "y": 30
+      },
+      {
+       "r": "6",
+       "x": 21,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 24,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 12.3,
+       "y": 34.8
+      },
+      {
+       "r": "R8",
+       "x": 17.2,
+       "y": 42
+      },
+      {
+       "r": "R10",
+       "x": 17.2,
+       "y": 26
+      },
+      {
+       "r": "R6",
+       "x": 33,
+       "y": 34
+      },
+      {
+       "r": "RDCI",
+       "x": 45,
+       "y": 40
+      },
+      {
+       "r": "RDCD",
+       "x": 45,
+       "y": 28
+      }
+     ],
+     "balon": [
+      0.8,
+      31.6
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 29,
+       "w": 3,
+       "h": 8,
+       "c": "a",
+       "txt": "atajada válida"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "5.6",
+   "titulo": "Balón largo sin segunda jugada",
+   "error": "El saque de meta va largo a la torre, pero el 8 y el ED se quedan lejos. El 9 gana el duelo y el segundo balón es para el rival.",
+   "correccion": "Mientras el balón vuela, el 8 y el ED se acercan a la torre. Cuando el 9 prolonga, llegan antes al segundo balón.",
+   "framesError": [
+    {
+     "texto": "Saque de meta largo del DCD hacia el 9, que hace de torre junto al RLI. El 8 y el ED se quedan donde estaban.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 3,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 5,
+       "y": 38
+      },
+      {
+       "r": "6",
+       "x": 24,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 36,
+       "y": 44
+      },
+      {
+       "r": "9",
+       "x": 52,
+       "y": 58
+      },
+      {
+       "r": "ED",
+       "x": 58,
+       "y": 64
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 21,
+       "y": 34
+      },
+      {
+       "r": "RED",
+       "x": 18,
+       "y": 24
+      },
+      {
+       "r": "REI",
+       "x": 18,
+       "y": 44
+      },
+      {
+       "r": "RLI",
+       "x": 54,
+       "y": 61
+      },
+      {
+       "r": "RDCI",
+       "x": 60,
+       "y": 44
+      },
+      {
+       "r": "RDCD",
+       "x": 60,
+       "y": 26
+      },
+      {
+       "r": "R10",
+       "x": 40,
+       "y": 45
+      }
+     ],
+     "balon": [
+      5,
+      38
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        5,
+        38
+       ],
+       "a": [
+        52.5,
+        58.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "rivales fuera hasta que el balón esté en juego"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El 9 gana el duelo aéreo y prolonga, pero ninguno de los nuestros está cerca: el RDCI se queda con el segundo balón.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 3,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 5,
+       "y": 38
+      },
+      {
+       "r": "6",
+       "x": 24,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 36,
+       "y": 44
+      },
+      {
+       "r": "9",
+       "x": 52,
+       "y": 58
+      },
+      {
+       "r": "ED",
+       "x": 58,
+       "y": 64
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 21,
+       "y": 34
+      },
+      {
+       "r": "RED",
+       "x": 18,
+       "y": 24
+      },
+      {
+       "r": "REI",
+       "x": 18,
+       "y": 44
+      },
+      {
+       "r": "RLI",
+       "x": 53.5,
+       "y": 59.5
+      },
+      {
+       "r": "RDCI",
+       "x": 60,
+       "y": 44
+      },
+      {
+       "r": "RDCD",
+       "x": 60,
+       "y": 26
+      },
+      {
+       "r": "R10",
+       "x": 40,
+       "y": 45
+      }
+     ],
+     "balon": [
+      52.5,
+      58.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        52.5,
+        58.5
+       ],
+       "a": [
+        57,
+        53.5
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        60,
+        44
+       ],
+       "a": [
+        57.5,
+        52.8
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 53,
+       "y": 48,
+       "w": 10,
+       "h": 9,
+       "c": "b",
+       "txt": "segunda jugada vacía"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Mismo saque largo, pero mientras el balón vuela el 8 y el ED se acercan al 9 para esperar la prolongación.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 3,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 5,
+       "y": 38
+      },
+      {
+       "r": "6",
+       "x": 24,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 36,
+       "y": 44
+      },
+      {
+       "r": "9",
+       "x": 52,
+       "y": 58
+      },
+      {
+       "r": "ED",
+       "x": 58,
+       "y": 64
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 21,
+       "y": 34
+      },
+      {
+       "r": "RED",
+       "x": 18,
+       "y": 24
+      },
+      {
+       "r": "REI",
+       "x": 18,
+       "y": 44
+      },
+      {
+       "r": "RLI",
+       "x": 54,
+       "y": 61
+      },
+      {
+       "r": "RDCI",
+       "x": 60,
+       "y": 44
+      },
+      {
+       "r": "RDCD",
+       "x": 60,
+       "y": 26
+      },
+      {
+       "r": "R10",
+       "x": 40,
+       "y": 45
+      }
+     ],
+     "balon": [
+      5,
+      38
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        5,
+        38
+       ],
+       "a": [
+        52.5,
+        58.5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        36,
+        44
+       ],
+       "a": [
+        46,
+        50
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        58,
+        64
+       ],
+       "a": [
+        58,
+        55.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "rivales fuera hasta que el balón esté en juego"
+      },
+      {
+       "x": 53,
+       "y": 48,
+       "w": 10,
+       "h": 9,
+       "c": "a",
+       "txt": "segunda jugada"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El 9 prolonga hacia el ED, que está a dos pasos; el RDCI sale tarde.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 3,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 5,
+       "y": 38
+      },
+      {
+       "r": "6",
+       "x": 24,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 46,
+       "y": 50
+      },
+      {
+       "r": "9",
+       "x": 52,
+       "y": 58
+      },
+      {
+       "r": "ED",
+       "x": 58,
+       "y": 55.5
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 21,
+       "y": 34
+      },
+      {
+       "r": "RED",
+       "x": 18,
+       "y": 24
+      },
+      {
+       "r": "REI",
+       "x": 18,
+       "y": 44
+      },
+      {
+       "r": "RLI",
+       "x": 53.5,
+       "y": 59.5
+      },
+      {
+       "r": "RDCI",
+       "x": 60,
+       "y": 44
+      },
+      {
+       "r": "RDCD",
+       "x": 60,
+       "y": 26
+      },
+      {
+       "r": "R10",
+       "x": 40,
+       "y": 45
+      }
+     ],
+     "balon": [
+      52.5,
+      58.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        52.5,
+        58.5
+       ],
+       "a": [
+        57,
+        53.5
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        60,
+        44
+       ],
+       "a": [
+        59,
+        49
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 53,
+       "y": 48,
+       "w": 10,
+       "h": 9,
+       "c": "a",
+       "txt": "segunda jugada"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El ED controla y conduce hacia delante con el 8 de apoyo: la segunda jugada es nuestra.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 3,
+       "y": 30
+      },
+      {
+       "r": "DCD",
+       "x": 5,
+       "y": 38
+      },
+      {
+       "r": "6",
+       "x": 24,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 46,
+       "y": 50
+      },
+      {
+       "r": "9",
+       "x": 52,
+       "y": 58
+      },
+      {
+       "r": "ED",
+       "x": 57.3,
+       "y": 54
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 21,
+       "y": 34
+      },
+      {
+       "r": "RED",
+       "x": 18,
+       "y": 24
+      },
+      {
+       "r": "REI",
+       "x": 18,
+       "y": 44
+      },
+      {
+       "r": "RLI",
+       "x": 53.5,
+       "y": 59.5
+      },
+      {
+       "r": "RDCI",
+       "x": 59,
+       "y": 49
+      },
+      {
+       "r": "RDCD",
+       "x": 60,
+       "y": 26
+      },
+      {
+       "r": "R10",
+       "x": 40,
+       "y": 45
+      }
+     ],
+     "balon": [
+      57,
+      53.5
+     ],
+     "flechas": [
+      {
+       "t": "conduccion",
+       "de": [
+        57,
+        53.5
+       ],
+       "a": [
+        66,
+        52
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        46,
+        50
+       ],
+       "a": [
+        55,
+        46
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 53,
+       "y": 48,
+       "w": 10,
+       "h": 9,
+       "c": "a",
+       "txt": "segunda jugada"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "5.6",
+   "titulo": "Presionar al lanzador del saque de banda",
+   "error": "Ante un saque de banda rival, el extremo se pega al lanzador en vez de tomar a un receptor. Incumple la distancia mínima de 2 m y, además, deja libre al RED, que recibe y avanza.",
+   "correccion": "El extremo se separa del lanzador y toma al receptor más cercano, y el 10 cierra al otro. Sin pase corto libre, el rival lanza largo y el DCI anticipa.",
+   "framesError": [
+    {
+     "texto": "Saque de banda rival. El EI se pega al RLD, a menos de 2 m, y nadie toma al RED.",
+     "eq": [
+      {
+       "r": "EI",
+       "x": 41,
+       "y": 1.5
+      },
+      {
+       "r": "LI",
+       "x": 28,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 44,
+       "y": 16
+      },
+      {
+       "r": "DCI",
+       "x": 26,
+       "y": 19.5
+      },
+      {
+       "r": "6",
+       "x": 36,
+       "y": 26
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLD",
+       "x": 40,
+       "y": 0
+      },
+      {
+       "r": "RED",
+       "x": 33,
+       "y": 5
+      },
+      {
+       "r": "R8",
+       "x": 45,
+       "y": 8
+      },
+      {
+       "r": "R9",
+       "x": 29,
+       "y": 17
+      },
+      {
+       "r": "R10",
+       "x": 40,
+       "y": 22
+      }
+     ],
+     "balon": [
+      40,
+      0
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        40,
+        0
+       ],
+       "a": [
+        33.5,
+        5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 38,
+       "y": 0,
+       "w": 5,
+       "h": 3.5,
+       "c": "b",
+       "txt": "a menos de 2 m"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El RED recibe solo, se gira y avanza por la banda; el EI, junto al lanzador, ya no participa.",
+     "eq": [
+      {
+       "r": "EI",
+       "x": 41,
+       "y": 1.5
+      },
+      {
+       "r": "LI",
+       "x": 28,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 44,
+       "y": 16
+      },
+      {
+       "r": "DCI",
+       "x": 26,
+       "y": 19.5
+      },
+      {
+       "r": "6",
+       "x": 36,
+       "y": 26
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLD",
+       "x": 40,
+       "y": 0
+      },
+      {
+       "r": "RED",
+       "x": 33,
+       "y": 5
+      },
+      {
+       "r": "R8",
+       "x": 45,
+       "y": 8
+      },
+      {
+       "r": "R9",
+       "x": 29,
+       "y": 17
+      },
+      {
+       "r": "R10",
+       "x": 40,
+       "y": 22
+      }
+     ],
+     "balon": [
+      33.5,
+      5
+     ],
+     "flechas": [
+      {
+       "t": "conduccion",
+       "de": [
+        33.5,
+        5
+       ],
+       "a": [
+        27,
+        2.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 20,
+       "y": 0,
+       "w": 16,
+       "h": 12,
+       "c": "b",
+       "txt": "receptor libre"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Misma situación: antes del saque, el EI deja al lanzador y se pone a la espalda del RED; el 10 se cierra sobre el R8.",
+     "eq": [
+      {
+       "r": "EI",
+       "x": 41,
+       "y": 1.5
+      },
+      {
+       "r": "LI",
+       "x": 28,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 44,
+       "y": 16
+      },
+      {
+       "r": "DCI",
+       "x": 26,
+       "y": 19.5
+      },
+      {
+       "r": "6",
+       "x": 36,
+       "y": 26
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLD",
+       "x": 40,
+       "y": 0
+      },
+      {
+       "r": "RED",
+       "x": 33,
+       "y": 5
+      },
+      {
+       "r": "R8",
+       "x": 45,
+       "y": 8
+      },
+      {
+       "r": "R9",
+       "x": 29,
+       "y": 17
+      },
+      {
+       "r": "R10",
+       "x": 40,
+       "y": 22
+      }
+     ],
+     "balon": [
+      40,
+      0
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        41,
+        1.5
+       ],
+       "a": [
+        32,
+        4.2
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        44,
+        16
+       ],
+       "a": [
+        43.5,
+        9.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 38,
+       "y": 0,
+       "w": 5,
+       "h": 3.5,
+       "c": "c",
+       "txt": "2 m mínimo"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "Sin un receptor corto libre, el RLD lanza más largo hacia el R9 y el DCI sale a anticipar.",
+     "eq": [
+      {
+       "r": "EI",
+       "x": 32,
+       "y": 4.2
+      },
+      {
+       "r": "LI",
+       "x": 28,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 43.5,
+       "y": 9.5
+      },
+      {
+       "r": "DCI",
+       "x": 26,
+       "y": 19.5
+      },
+      {
+       "r": "6",
+       "x": 36,
+       "y": 26
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLD",
+       "x": 40,
+       "y": 0
+      },
+      {
+       "r": "RED",
+       "x": 33,
+       "y": 5
+      },
+      {
+       "r": "R8",
+       "x": 45,
+       "y": 8
+      },
+      {
+       "r": "R9",
+       "x": 29,
+       "y": 17
+      },
+      {
+       "r": "R10",
+       "x": 40,
+       "y": 22
+      }
+     ],
+     "balon": [
+      40,
+      0
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        40,
+        0
+       ],
+       "a": [
+        31,
+        15.5
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        26,
+        19.5
+       ],
+       "a": [
+        31.2,
+        15.6
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 28,
+       "y": 12,
+       "w": 7,
+       "h": 7,
+       "c": "a",
+       "txt": "anticipación"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El DCI llega antes que el R9, recupera y apoya con el 6.",
+     "eq": [
+      {
+       "r": "EI",
+       "x": 32,
+       "y": 4.2
+      },
+      {
+       "r": "LI",
+       "x": 28,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 43.5,
+       "y": 9.5
+      },
+      {
+       "r": "DCI",
+       "x": 31.2,
+       "y": 15.6
+      },
+      {
+       "r": "6",
+       "x": 36,
+       "y": 26
+      }
+     ],
+     "rv": [
+      {
+       "r": "RLD",
+       "x": 40,
+       "y": 0
+      },
+      {
+       "r": "RED",
+       "x": 33,
+       "y": 5
+      },
+      {
+       "r": "R8",
+       "x": 45,
+       "y": 8
+      },
+      {
+       "r": "R9",
+       "x": 29,
+       "y": 17
+      },
+      {
+       "r": "R10",
+       "x": 40,
+       "y": 22
+      }
+     ],
+     "balon": [
+      31,
+      15.5
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        31,
+        15.5
+       ],
+       "a": [
+        36,
+        25.5
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 28,
+       "y": 12,
+       "w": 7,
+       "h": 7,
+       "c": "a",
+       "txt": "robo"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "t1",
+   "titulo": "Mirar solo el balón",
+   "error": "El 6 sigue con los ojos el pase del DCI y no mira a su espalda. Recibe sin saber que el R9 llega y queda encerrado.",
+   "correccion": "Antes de que salga el pase, el 6 gira la cabeza, ve al R9 y al 8 libre, y recibe abierto para jugar hacia adelante. En el entrenamiento, una regla obliga a decir un color antes de recibir.",
+   "framesError": [
+    {
+     "texto": "El DCI pasa al 6, que solo mira el balón mientras viene. A su espalda, el R9 sale a presionarlo sin que él lo vea.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "6",
+       "x": 24,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 22,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 36,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 30,
+       "y": 30
+      }
+     ],
+     "balon": [
+      14,
+      24
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        14,
+        24
+       ],
+       "a": [
+        24,
+        34
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        30,
+        30
+       ],
+       "a": [
+        26,
+        32
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": []
+    },
+    {
+     "texto": "El 6 recibe de espaldas, sin información, con el R9 encima: no puede girar y la pérdida está cerca.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "6",
+       "x": 24,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 22,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 36,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 26,
+       "y": 32
+      }
+     ],
+     "balon": [
+      24,
+      34
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 20,
+       "y": 28,
+       "w": 10,
+       "h": 10,
+       "c": "b",
+       "txt": "recibe a ciegas"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Misma situación: mientras el DCI prepara el pase, el 6 mira por encima de los hombros, ve al R9 y se abre hacia la derecha, lejos de él.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "6",
+       "x": 24,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 22,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 36,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 30,
+       "y": 30
+      }
+     ],
+     "balon": [
+      14,
+      24
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        14,
+        24
+       ],
+       "a": [
+        24,
+        40
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        34
+       ],
+       "a": [
+        24,
+        40
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        30,
+        30
+       ],
+       "a": [
+        26,
+        33
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 22,
+       "y": 26,
+       "w": 14,
+       "h": 24,
+       "c": "c",
+       "txt": "lo que ve al escanear"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "Recibe con el perfil abierto, lejos del R9, y ya sabe dónde está el 8: pase entre líneas.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "6",
+       "x": 24,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 22,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 36,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 26,
+       "y": 33
+      }
+     ],
+     "balon": [
+      24,
+      40
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        24,
+        40
+       ],
+       "a": [
+        42,
+        48
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": []
+    },
+    {
+     "texto": "El 8 recibe en el carril interior derecho, a espaldas del R10. Se superó la primera línea de presión.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "6",
+       "x": 24,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 22,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 36,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 26,
+       "y": 33
+      }
+     ],
+     "balon": [
+      42,
+      48
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 38,
+       "y": 43.16,
+       "w": 14,
+       "h": 11,
+       "c": "a",
+       "txt": "carril interior"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "t1",
+   "titulo": "Escanear y jugar siempre atrás",
+   "error": "El 6 ya vio al 8 libre, pero devuelve el balón al DCD por seguridad. El rival gana tiempo y presiona al central.",
+   "correccion": "Si el escaneo muestra un pase que supera una línea, se juega. En la tarea, ese pase suma un punto extra para que valga más que el pase atrás.",
+   "framesError": [
+    {
+     "texto": "El 6 recibe con espacio y el 8 está libre detrás del R10, pero elige devolver al DCD.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "6",
+       "x": 27,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 22,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 36,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 25,
+       "y": 33
+      }
+     ],
+     "balon": [
+      27,
+      40
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        27,
+        40
+       ],
+       "a": [
+        14,
+        44
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        25,
+        33
+       ],
+       "a": [
+        19,
+        40
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        22,
+        50
+       ],
+       "a": [
+        17,
+        47
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": []
+    },
+    {
+     "texto": "El DCD recibe con el REI y el R9 encima. El 8 se quedó sin usar y la salida vuelve a empezar.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "6",
+       "x": 27,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 17,
+       "y": 47
+      },
+      {
+       "r": "R8",
+       "x": 36,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 19,
+       "y": 40
+      }
+     ],
+     "balon": [
+      14,
+      44
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 10,
+       "y": 38,
+       "w": 12,
+       "h": 12,
+       "c": "b",
+       "txt": "presión rival"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Misma situación: el 6 vio al 8 libre y juega el pase entre líneas que supera al R10.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "6",
+       "x": 27,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 22,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 36,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 36,
+       "y": 38
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 25,
+       "y": 33
+      }
+     ],
+     "balon": [
+      27,
+      40
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        27,
+        40
+       ],
+       "a": [
+        42,
+        48
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        36,
+        38
+       ],
+       "a": [
+        38,
+        42
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": []
+    },
+    {
+     "texto": "El 8 recibe detrás de la primera línea y conduce hacia adelante. En la tarea, ese pase vale un punto extra.",
+     "eq": [
+      {
+       "r": "DCI",
+       "x": 14,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 14,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 42,
+       "y": 48
+      },
+      {
+       "r": "ED",
+       "x": 54,
+       "y": 63
+      },
+      {
+       "r": "9",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "6",
+       "x": 27,
+       "y": 40
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 22,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 22,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 36,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 38,
+       "y": 42
+      },
+      {
+       "r": "RLI",
+       "x": 62,
+       "y": 58
+      },
+      {
+       "r": "R9",
+       "x": 25,
+       "y": 33
+      }
+     ],
+     "balon": [
+      42,
+      48
+     ],
+     "flechas": [
+      {
+       "t": "conduccion",
+       "de": [
+        42,
+        48
+       ],
+       "a": [
+        50,
+        50
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 38,
+       "y": 43.16,
+       "w": 14,
+       "h": 11,
+       "c": "a",
+       "txt": "línea superada: +1"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "t2",
+   "titulo": "Espacio demasiado grande",
+   "error": "Para trabajar el pase bajo presión, el 4 contra 4 + 3 se juega en 60 × 40 m (unos 218 m² por jugador). Los rivales nunca llegan a tiempo y no hay presión que resolver.",
+   "correccion": "Se reduce el área a 40 × 30 m (unos 109 m² por jugador) sin tocar nada más. El rival llega encima y cada recepción exige decidir rápido.",
+   "framesError": [
+    {
+     "texto": "Tarea de pase bajo presión en 60 × 40 m: el 6 juega un pase largo al 8 y el R9 casi no alcanza a presionar.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 39.8,
+       "y": 34.0
+      },
+      {
+       "r": "10",
+       "x": 54.8,
+       "y": 22.0
+      },
+      {
+       "r": "8",
+       "x": 54.8,
+       "y": 46.0
+      },
+      {
+       "r": "9",
+       "x": 72.8,
+       "y": 34.0
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 14.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 53.5
+      },
+      {
+       "r": "C3",
+       "x": 30.8,
+       "y": 34.0
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 45.8,
+       "y": 28.7
+      },
+      {
+       "r": "R8",
+       "x": 60.8,
+       "y": 26.0
+      },
+      {
+       "r": "R10",
+       "x": 60.8,
+       "y": 42.0
+      },
+      {
+       "r": "R6",
+       "x": 69.8,
+       "y": 36.7
+      }
+     ],
+     "balon": [
+      39.8,
+      34.0
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        39.8,
+        34.0
+       ],
+       "a": [
+        54.8,
+        46.0
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        45.8,
+        28.7
+       ],
+       "a": [
+        43,
+        31
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": [
+      {
+       "t": "cono",
+       "x": 22.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 82.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 22.5,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 82.5,
+       "y": 54
+      },
+      {
+       "t": "mini",
+       "x": 82.5,
+       "y": 34
+      }
+     ]
+    },
+    {
+     "texto": "El 8 recibe con unos 7 m libres a su alrededor. Hay tiempo de sobra: la técnica bajo presión no aparece.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 39.8,
+       "y": 34.0
+      },
+      {
+       "r": "10",
+       "x": 54.8,
+       "y": 22.0
+      },
+      {
+       "r": "8",
+       "x": 54.8,
+       "y": 46.0
+      },
+      {
+       "r": "9",
+       "x": 72.8,
+       "y": 34.0
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 14.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 53.5
+      },
+      {
+       "r": "C3",
+       "x": 30.8,
+       "y": 34.0
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 43,
+       "y": 31
+      },
+      {
+       "r": "R8",
+       "x": 60.8,
+       "y": 26.0
+      },
+      {
+       "r": "R10",
+       "x": 60.8,
+       "y": 42.0
+      },
+      {
+       "r": "R6",
+       "x": 69.8,
+       "y": 36.7
+      }
+     ],
+     "balon": [
+      54.8,
+      46.0
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 50,
+       "y": 40,
+       "w": 12,
+       "h": 12,
+       "c": "b",
+       "txt": "sin presión"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 22.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 82.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 22.5,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 82.5,
+       "y": 54
+      },
+      {
+       "t": "mini",
+       "x": 82.5,
+       "y": 34
+      }
+     ]
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Misma tarea y mismo momento, ahora en 40 × 30 m: el 6 pasa al 8 y el R10 sale a presionarlo enseguida.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 54,
+       "y": 25
+      },
+      {
+       "r": "8",
+       "x": 54,
+       "y": 43
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 19.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 48.5
+      },
+      {
+       "r": "C3",
+       "x": 38,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 48,
+       "y": 30
+      },
+      {
+       "r": "R8",
+       "x": 58,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 58,
+       "y": 40
+      },
+      {
+       "r": "R6",
+       "x": 64,
+       "y": 36
+      }
+     ],
+     "balon": [
+      44,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        44,
+        34
+       ],
+       "a": [
+        54,
+        43
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        48,
+        30
+       ],
+       "a": [
+        46,
+        32
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        58,
+        40
+       ],
+       "a": [
+        56,
+        42
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 32.5,
+       "y": 19,
+       "w": 40,
+       "h": 30,
+       "c": "c",
+       "txt": "40 × 30 m ≈ 109 m²/jugador"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      },
+      {
+       "t": "mini",
+       "x": 72.5,
+       "y": 34
+      }
+     ]
+    },
+    {
+     "texto": "El 8 recibe con el R10 a 2 m: tiene que controlar orientado y apoyarse rápido en el comodín C2.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 54,
+       "y": 25
+      },
+      {
+       "r": "8",
+       "x": 54,
+       "y": 43
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 19.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 48.5
+      },
+      {
+       "r": "C3",
+       "x": 38,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 46,
+       "y": 32
+      },
+      {
+       "r": "R8",
+       "x": 58,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 56,
+       "y": 42
+      },
+      {
+       "r": "R6",
+       "x": 64,
+       "y": 36
+      }
+     ],
+     "balon": [
+      54,
+      43
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        54,
+        43
+       ],
+       "a": [
+        52.5,
+        48.5
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      },
+      {
+       "t": "mini",
+       "x": 72.5,
+       "y": 34
+      }
+     ]
+    },
+    {
+     "texto": "El C2 recibe y la jugada sigue. En este espacio, cada pocos segundos hay una decisión bajo presión.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 54,
+       "y": 25
+      },
+      {
+       "r": "8",
+       "x": 54,
+       "y": 43
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 19.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 48.5
+      },
+      {
+       "r": "C3",
+       "x": 38,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 46,
+       "y": 32
+      },
+      {
+       "r": "R8",
+       "x": 58,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 56,
+       "y": 42
+      },
+      {
+       "r": "R6",
+       "x": 64,
+       "y": 36
+      }
+     ],
+     "balon": [
+      52.5,
+      48.5
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 46,
+       "y": 40,
+       "w": 14,
+       "h": 10,
+       "c": "a",
+       "txt": "decidir bajo presión"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      },
+      {
+       "t": "mini",
+       "x": 72.5,
+       "y": 34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lid": "t2",
+   "titulo": "Ejercicio sin rivales ni dirección",
+   "error": "Los siete azules se pasan el balón en el espacio sin oposición ni arco. Repiten pases, pero no tienen nada que leer ni decidir.",
+   "correccion": "Se añaden cuatro rivales y una miniportería. Ahora cada pase depende de dónde presiona el rival y el juego tiene un objetivo, como en el partido.",
+   "framesError": [
+    {
+     "texto": "Circulación sin rivales ni arco: el 6 pasa al 10 sin nadie que lo presione.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 54,
+       "y": 25
+      },
+      {
+       "r": "8",
+       "x": 54,
+       "y": 43
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 19.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 48.5
+      },
+      {
+       "r": "C3",
+       "x": 38,
+       "y": 34
+      }
+     ],
+     "rv": [],
+     "balon": [
+      44,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        44,
+        34
+       ],
+       "a": [
+        54,
+        25
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      }
+     ]
+    },
+    {
+     "texto": "El 10 recibe y vuelve a pasar sin mirar a nadie. No hay dirección ni oposición: lo entrenado casi no pasa al partido.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 54,
+       "y": 25
+      },
+      {
+       "r": "8",
+       "x": 54,
+       "y": 43
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 19.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 48.5
+      },
+      {
+       "r": "C3",
+       "x": 38,
+       "y": 34
+      }
+     ],
+     "rv": [],
+     "balon": [
+      54,
+      25
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        54,
+        25
+       ],
+       "a": [
+        54,
+        43
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 32.5,
+       "y": 19,
+       "w": 40,
+       "h": 30,
+       "c": "b",
+       "txt": "sin oposición ni dirección"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      }
+     ]
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Misma tarea con 4 rivales y miniportería: el 6 pasa al 10 y el R8 sale a presionarlo por dentro. El 9 se desmarca.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 54,
+       "y": 25
+      },
+      {
+       "r": "8",
+       "x": 54,
+       "y": 43
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 19.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 48.5
+      },
+      {
+       "r": "C3",
+       "x": 38,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 49,
+       "y": 33.5
+      },
+      {
+       "r": "R8",
+       "x": 58,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 58,
+       "y": 40
+      },
+      {
+       "r": "R6",
+       "x": 64,
+       "y": 36
+      }
+     ],
+     "balon": [
+      44,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        44,
+        34
+       ],
+       "a": [
+        54,
+        25
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        58,
+        28
+       ],
+       "a": [
+        55,
+        28
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        66,
+        34
+       ],
+       "a": [
+        65,
+        22
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      },
+      {
+       "t": "mini",
+       "x": 72.5,
+       "y": 34
+      }
+     ]
+    },
+    {
+     "texto": "El 10 lee la presión del R8 y busca al 9, que se abrió lejos de él.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 54,
+       "y": 25
+      },
+      {
+       "r": "8",
+       "x": 54,
+       "y": 43
+      },
+      {
+       "r": "9",
+       "x": 65,
+       "y": 22
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 19.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 48.5
+      },
+      {
+       "r": "C3",
+       "x": 38,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 49,
+       "y": 33.5
+      },
+      {
+       "r": "R8",
+       "x": 55,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 58,
+       "y": 40
+      },
+      {
+       "r": "R6",
+       "x": 64,
+       "y": 36
+      }
+     ],
+     "balon": [
+      54,
+      25
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        54,
+        25
+       ],
+       "a": [
+        65,
+        22
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      },
+      {
+       "t": "mini",
+       "x": 72.5,
+       "y": 34
+      }
+     ]
+    },
+    {
+     "texto": "El 9 recibe y remata a la miniportería: hubo rival, decisión y dirección.",
+     "eq": [
+      {
+       "r": "6",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "10",
+       "x": 54,
+       "y": 25
+      },
+      {
+       "r": "8",
+       "x": 54,
+       "y": 43
+      },
+      {
+       "r": "9",
+       "x": 65,
+       "y": 22
+      },
+      {
+       "r": "C1",
+       "x": 52.5,
+       "y": 19.5
+      },
+      {
+       "r": "C2",
+       "x": 52.5,
+       "y": 48.5
+      },
+      {
+       "r": "C3",
+       "x": 38,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 49,
+       "y": 33.5
+      },
+      {
+       "r": "R8",
+       "x": 55,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 58,
+       "y": 40
+      },
+      {
+       "r": "R6",
+       "x": 64,
+       "y": 36
+      }
+     ],
+     "balon": [
+      65,
+      22
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        65,
+        22
+       ],
+       "a": [
+        72.5,
+        34
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 60,
+       "y": 19,
+       "w": 12.5,
+       "h": 30,
+       "c": "a",
+       "txt": "atacar la miniportería"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 19
+      },
+      {
+       "t": "cono",
+       "x": 32.5,
+       "y": 49
+      },
+      {
+       "t": "cono",
+       "x": 72.5,
+       "y": 49
+      },
+      {
+       "t": "mini",
+       "x": 72.5,
+       "y": 34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lid": "t3",
+   "titulo": "Misma carga para todos",
+   "error": "Todos los jugadores del mismo año hacen la misma serie con el mismo descanso. Los de maduración más tardía (grupo B) no llegan y terminan sobrecargados.",
+   "correccion": "Se agrupan por maduración estimada y se ajustan series y descansos: el grupo B hace una serie más corta y descansa más (valores orientativos).",
+   "framesError": [
+    {
+     "texto": "Misma consigna para los ocho: llegar al cono final con el mismo descanso. Los del grupo B se quedan atrás.",
+     "eq": [
+      {
+       "r": "A1",
+       "x": 6,
+       "y": 8
+      },
+      {
+       "r": "A2",
+       "x": 6,
+       "y": 13
+      },
+      {
+       "r": "A3",
+       "x": 6,
+       "y": 18
+      },
+      {
+       "r": "A4",
+       "x": 6,
+       "y": 23
+      },
+      {
+       "r": "B1",
+       "x": 6,
+       "y": 30
+      },
+      {
+       "r": "B2",
+       "x": 6,
+       "y": 35
+      },
+      {
+       "r": "B3",
+       "x": 6,
+       "y": 40
+      },
+      {
+       "r": "B4",
+       "x": 6,
+       "y": 45
+      }
+     ],
+     "rv": [],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        8
+       ],
+       "a": [
+        38,
+        8
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        13
+       ],
+       "a": [
+        38,
+        13
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        18
+       ],
+       "a": [
+        38,
+        18
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        23
+       ],
+       "a": [
+        38,
+        23
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        30
+       ],
+       "a": [
+        30,
+        30
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        35
+       ],
+       "a": [
+        30,
+        35
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        40
+       ],
+       "a": [
+        30,
+        40
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        45
+       ],
+       "a": [
+        30,
+        45
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 2,
+       "y": 5,
+       "w": 40,
+       "h": 43,
+       "c": "b",
+       "txt": "misma serie para todos"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 8
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 8
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 13
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 13
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 18
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 18
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 23
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 23
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 30
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 30
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 35
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 35
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 45
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 45
+      }
+     ]
+    },
+    {
+     "texto": "Al terminar la serie, los del grupo B no alcanzaron el cono: la carga fue demasiado alta para ellos.",
+     "eq": [
+      {
+       "r": "A1",
+       "x": 38,
+       "y": 8
+      },
+      {
+       "r": "A2",
+       "x": 38,
+       "y": 13
+      },
+      {
+       "r": "A3",
+       "x": 38,
+       "y": 18
+      },
+      {
+       "r": "A4",
+       "x": 38,
+       "y": 23
+      },
+      {
+       "r": "B1",
+       "x": 30,
+       "y": 30
+      },
+      {
+       "r": "B2",
+       "x": 30,
+       "y": 35
+      },
+      {
+       "r": "B3",
+       "x": 30,
+       "y": 40
+      },
+      {
+       "r": "B4",
+       "x": 30,
+       "y": 45
+      }
+     ],
+     "rv": [],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 26,
+       "y": 27,
+       "w": 16,
+       "h": 21,
+       "c": "b",
+       "txt": "se quedan atrás"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 8
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 8
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 13
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 13
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 18
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 18
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 23
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 23
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 30
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 30
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 35
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 35
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 45
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 45
+      }
+     ]
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Mismo grupo y misma tarea, pero separados por maduración estimada: el grupo A corre hasta el cono final y el grupo B hasta uno más cercano.",
+     "eq": [
+      {
+       "r": "A1",
+       "x": 6,
+       "y": 8
+      },
+      {
+       "r": "A2",
+       "x": 6,
+       "y": 13
+      },
+      {
+       "r": "A3",
+       "x": 6,
+       "y": 18
+      },
+      {
+       "r": "A4",
+       "x": 6,
+       "y": 23
+      },
+      {
+       "r": "B1",
+       "x": 6,
+       "y": 30
+      },
+      {
+       "r": "B2",
+       "x": 6,
+       "y": 35
+      },
+      {
+       "r": "B3",
+       "x": 6,
+       "y": 40
+      },
+      {
+       "r": "B4",
+       "x": 6,
+       "y": 45
+      }
+     ],
+     "rv": [],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        8
+       ],
+       "a": [
+        38,
+        8
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        13
+       ],
+       "a": [
+        38,
+        13
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        18
+       ],
+       "a": [
+        38,
+        18
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        23
+       ],
+       "a": [
+        38,
+        23
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        30
+       ],
+       "a": [
+        26,
+        30
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        35
+       ],
+       "a": [
+        26,
+        35
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        40
+       ],
+       "a": [
+        26,
+        40
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        45
+       ],
+       "a": [
+        26,
+        45
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 2,
+       "y": 5,
+       "w": 40,
+       "h": 21,
+       "c": "c",
+       "txt": "grupo A: maduración avanzada"
+      },
+      {
+       "x": 2,
+       "y": 27,
+       "w": 40,
+       "h": 21,
+       "c": "c",
+       "txt": "grupo B: maduración tardía"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 8
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 8
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 13
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 13
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 18
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 18
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 23
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 23
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 30
+      },
+      {
+       "t": "cono",
+       "x": 26,
+       "y": 30
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 35
+      },
+      {
+       "t": "cono",
+       "x": 26,
+       "y": 35
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 26,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 45
+      },
+      {
+       "t": "cono",
+       "x": 26,
+       "y": 45
+      }
+     ]
+    },
+    {
+     "texto": "Los dos grupos completan su serie. El grupo B descansa más antes de la siguiente (orientativo).",
+     "eq": [
+      {
+       "r": "A1",
+       "x": 38,
+       "y": 8
+      },
+      {
+       "r": "A2",
+       "x": 38,
+       "y": 13
+      },
+      {
+       "r": "A3",
+       "x": 38,
+       "y": 18
+      },
+      {
+       "r": "A4",
+       "x": 38,
+       "y": 23
+      },
+      {
+       "r": "B1",
+       "x": 26,
+       "y": 30
+      },
+      {
+       "r": "B2",
+       "x": 26,
+       "y": 35
+      },
+      {
+       "r": "B3",
+       "x": 26,
+       "y": 40
+      },
+      {
+       "r": "B4",
+       "x": 26,
+       "y": 45
+      }
+     ],
+     "rv": [],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 2,
+       "y": 27,
+       "w": 28,
+       "h": 21,
+       "c": "a",
+       "txt": "serie corta + más descanso"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 8
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 8
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 13
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 13
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 18
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 18
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 23
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 23
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 30
+      },
+      {
+       "t": "cono",
+       "x": 26,
+       "y": 30
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 35
+      },
+      {
+       "t": "cono",
+       "x": 26,
+       "y": 35
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 26,
+       "y": 40
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 45
+      },
+      {
+       "t": "cono",
+       "x": 26,
+       "y": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lid": "t3",
+   "titulo": "Saltarse el calentamiento preventivo",
+   "error": "Como falta tiempo, el grupo pasa directo al 4 contra 4 + porteros y la estación del FIFA 11+ queda vacía.",
+   "correccion": "El calentamiento preventivo es la primera parte fija de la sesión: FIFA 11+ (u 11+ Kids en menores de 13), unos 15–20 min, y después el 4 contra 4. Si falta tiempo se recorta otra parte.",
+   "framesError": [
+    {
+     "texto": "Sin calentamiento: el 4 contra 4 + porteros arranca a máxima intensidad y nadie pasa por la estación del 11+.",
+     "eq": [
+      {
+       "r": "PA",
+       "x": 45,
+       "y": 17
+      },
+      {
+       "r": "A1",
+       "x": 52,
+       "y": 10
+      },
+      {
+       "r": "A2",
+       "x": 52,
+       "y": 24
+      },
+      {
+       "r": "A3",
+       "x": 60,
+       "y": 17
+      },
+      {
+       "r": "A4",
+       "x": 66,
+       "y": 11
+      }
+     ],
+     "rv": [
+      {
+       "r": "RP",
+       "x": 73,
+       "y": 17
+      },
+      {
+       "r": "R1",
+       "x": 58,
+       "y": 11
+      },
+      {
+       "r": "R2",
+       "x": 58,
+       "y": 23
+      },
+      {
+       "r": "R3",
+       "x": 66,
+       "y": 21
+      },
+      {
+       "r": "R4",
+       "x": 54,
+       "y": 17
+      }
+     ],
+     "balon": [
+      60,
+      17
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        60,
+        17
+       ],
+       "a": [
+        52,
+        24
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 2,
+       "y": 4,
+       "w": 40,
+       "h": 22,
+       "c": "b",
+       "txt": "estación saltada"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 44,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 74,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 44,
+       "y": 30
+      },
+      {
+       "t": "cono",
+       "x": 74,
+       "y": 30
+      },
+      {
+       "t": "porteria",
+       "x": 44,
+       "y": 17
+      },
+      {
+       "t": "porteria",
+       "x": 74,
+       "y": 17
+      }
+     ]
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Misma sesión: los diez empiezan por la estación del 11+ (u 11+ Kids si son menores de 13).",
+     "eq": [
+      {
+       "r": "A1",
+       "x": 6,
+       "y": 6
+      },
+      {
+       "r": "A2",
+       "x": 3,
+       "y": 6
+      },
+      {
+       "r": "A3",
+       "x": 6,
+       "y": 10.5
+      },
+      {
+       "r": "A4",
+       "x": 3,
+       "y": 10.5
+      },
+      {
+       "r": "PA",
+       "x": 6,
+       "y": 15
+      }
+     ],
+     "rv": [
+      {
+       "r": "RP",
+       "x": 3,
+       "y": 15
+      },
+      {
+       "r": "R1",
+       "x": 6,
+       "y": 19.5
+      },
+      {
+       "r": "R2",
+       "x": 3,
+       "y": 19.5
+      },
+      {
+       "r": "R3",
+       "x": 6,
+       "y": 24
+      },
+      {
+       "r": "R4",
+       "x": 3,
+       "y": 24
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        6
+       ],
+       "a": [
+        38,
+        6
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        3,
+        6
+       ],
+       "a": [
+        35,
+        6
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        10.5
+       ],
+       "a": [
+        38,
+        10.5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        3,
+        10.5
+       ],
+       "a": [
+        35,
+        10.5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        15
+       ],
+       "a": [
+        38,
+        15
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        3,
+        15
+       ],
+       "a": [
+        35,
+        15
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        19.5
+       ],
+       "a": [
+        38,
+        19.5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        3,
+        19.5
+       ],
+       "a": [
+        35,
+        19.5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        6,
+        24
+       ],
+       "a": [
+        38,
+        24
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        3,
+        24
+       ],
+       "a": [
+        35,
+        24
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 2,
+       "y": 4,
+       "w": 40,
+       "h": 22,
+       "c": "c",
+       "txt": "FIFA 11+ / 11+ Kids"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 44,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 74,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 44,
+       "y": 30
+      },
+      {
+       "t": "cono",
+       "x": 74,
+       "y": 30
+      },
+      {
+       "t": "porteria",
+       "x": 44,
+       "y": 17
+      },
+      {
+       "t": "porteria",
+       "x": 74,
+       "y": 17
+      }
+     ]
+    },
+    {
+     "texto": "Tras unos 15–20 min de 11+, cada uno va a su puesto del 4 contra 4.",
+     "eq": [
+      {
+       "r": "A1",
+       "x": 38,
+       "y": 6
+      },
+      {
+       "r": "A2",
+       "x": 35,
+       "y": 6
+      },
+      {
+       "r": "A3",
+       "x": 38,
+       "y": 10.5
+      },
+      {
+       "r": "A4",
+       "x": 35,
+       "y": 10.5
+      },
+      {
+       "r": "PA",
+       "x": 38,
+       "y": 15
+      }
+     ],
+     "rv": [
+      {
+       "r": "RP",
+       "x": 35,
+       "y": 15
+      },
+      {
+       "r": "R1",
+       "x": 38,
+       "y": 19.5
+      },
+      {
+       "r": "R2",
+       "x": 35,
+       "y": 19.5
+      },
+      {
+       "r": "R3",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "r": "R4",
+       "x": 35,
+       "y": 24
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        38,
+        6
+       ],
+       "a": [
+        52,
+        10
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        35,
+        6
+       ],
+       "a": [
+        52,
+        24
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        38,
+        10.5
+       ],
+       "a": [
+        60,
+        17
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        35,
+        10.5
+       ],
+       "a": [
+        66,
+        11
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        38,
+        15
+       ],
+       "a": [
+        45,
+        17
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        35,
+        15
+       ],
+       "a": [
+        73,
+        17
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        38,
+        19.5
+       ],
+       "a": [
+        58,
+        11
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        35,
+        19.5
+       ],
+       "a": [
+        58,
+        23
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        38,
+        24
+       ],
+       "a": [
+        66,
+        21
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        35,
+        24
+       ],
+       "a": [
+        54,
+        17
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": [
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 44,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 74,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 44,
+       "y": 30
+      },
+      {
+       "t": "cono",
+       "x": 74,
+       "y": 30
+      },
+      {
+       "t": "porteria",
+       "x": 44,
+       "y": 17
+      },
+      {
+       "t": "porteria",
+       "x": 74,
+       "y": 17
+      }
+     ]
+    },
+    {
+     "texto": "Ahora sí, el 4 contra 4 + porteros a intensidad de partido, con el cuerpo preparado.",
+     "eq": [
+      {
+       "r": "PA",
+       "x": 45,
+       "y": 17
+      },
+      {
+       "r": "A1",
+       "x": 52,
+       "y": 10
+      },
+      {
+       "r": "A2",
+       "x": 52,
+       "y": 24
+      },
+      {
+       "r": "A3",
+       "x": 60,
+       "y": 17
+      },
+      {
+       "r": "A4",
+       "x": 66,
+       "y": 11
+      }
+     ],
+     "rv": [
+      {
+       "r": "RP",
+       "x": 73,
+       "y": 17
+      },
+      {
+       "r": "R1",
+       "x": 58,
+       "y": 11
+      },
+      {
+       "r": "R2",
+       "x": 58,
+       "y": 23
+      },
+      {
+       "r": "R3",
+       "x": 66,
+       "y": 21
+      },
+      {
+       "r": "R4",
+       "x": 54,
+       "y": 17
+      }
+     ],
+     "balon": [
+      60,
+      17
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 44,
+       "y": 4,
+       "w": 30,
+       "h": 26,
+       "c": "a",
+       "txt": "4 contra 4 tras el 11+"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 6
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 10.5
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 15
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 19.5
+      },
+      {
+       "t": "cono",
+       "x": 8,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 18,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 28,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 38,
+       "y": 24
+      },
+      {
+       "t": "cono",
+       "x": 44,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 74,
+       "y": 4
+      },
+      {
+       "t": "cono",
+       "x": 44,
+       "y": 30
+      },
+      {
+       "t": "cono",
+       "x": 74,
+       "y": 30
+      },
+      {
+       "t": "porteria",
+       "x": 44,
+       "y": 17
+      },
+      {
+       "t": "porteria",
+       "x": 74,
+       "y": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lid": "t4",
+   "titulo": "Agua solo cuando la piden",
+   "error": "El juego sigue sin pausas y solo bebe el jugador que ya está agotado y sale por su cuenta. El resto del grupo no se hidrata.",
+   "correccion": "Pausas de hidratación programadas para todo el grupo: el entrenador detiene el bloque a la hora prevista y todos van a la sombra, tengan sed o no.",
+   "framesError": [
+    {
+     "texto": "Bloque sin pausas: el 6 juega con el DCI y el 9, ya agotado, se va solo hacia el agua.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 29,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 38,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 38,
+       "y": 42
+      },
+      {
+       "r": "6",
+       "x": 47,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 55,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 55,
+       "y": 24
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 76,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 52,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "RDCD",
+       "x": 68,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 42
+      }
+     ],
+     "balon": [
+      47,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        47,
+        34
+       ],
+       "a": [
+        38,
+        26
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        66,
+        34
+       ],
+       "a": [
+        74,
+        44
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 82,
+       "y": 54,
+       "w": 14,
+       "h": 12,
+       "c": "c",
+       "txt": "hidratación a la sombra"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 54
+      },
+      {
+       "t": "porteria",
+       "x": 27.5,
+       "y": 34
+      },
+      {
+       "t": "porteria",
+       "x": 77.5,
+       "y": 34
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 66
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 66
+      }
+     ]
+    },
+    {
+     "texto": "El 9 llega a la sombra por su cuenta y el resto sigue jugando sin beber.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 29,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 38,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 38,
+       "y": 42
+      },
+      {
+       "r": "6",
+       "x": 47,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 55,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 55,
+       "y": 24
+      },
+      {
+       "r": "9",
+       "x": 74,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 76,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 52,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "RDCD",
+       "x": 68,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 42
+      }
+     ],
+     "balon": [
+      38,
+      26
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        74,
+        44
+       ],
+       "a": [
+        85,
+        57
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 82,
+       "y": 54,
+       "w": 14,
+       "h": 12,
+       "c": "c",
+       "txt": "hidratación a la sombra"
+      },
+      {
+       "x": 27.5,
+       "y": 14,
+       "w": 50,
+       "h": 40,
+       "c": "b",
+       "txt": "sin pausas programadas"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 54
+      },
+      {
+       "t": "porteria",
+       "x": 27.5,
+       "y": 34
+      },
+      {
+       "t": "porteria",
+       "x": 77.5,
+       "y": 34
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 66
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 66
+      }
+     ]
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Misma situación: al cumplirse el tiempo del bloque, el entrenador para el juego y todos caminan a la sombra.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 29,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 38,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 38,
+       "y": 42
+      },
+      {
+       "r": "6",
+       "x": 47,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 55,
+       "y": 44
+      },
+      {
+       "r": "10",
+       "x": 55,
+       "y": 24
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 76,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 52,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "RDCD",
+       "x": 68,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 42
+      }
+     ],
+     "balon": [
+      47,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        29,
+        34
+       ],
+       "a": [
+        84,
+        56
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        38,
+        26
+       ],
+       "a": [
+        87,
+        56
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        38,
+        42
+       ],
+       "a": [
+        90,
+        56
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        47,
+        34
+       ],
+       "a": [
+        93,
+        56
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        55,
+        44
+       ],
+       "a": [
+        84,
+        59
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        55,
+        24
+       ],
+       "a": [
+        87,
+        59
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        66,
+        34
+       ],
+       "a": [
+        90,
+        59
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        76,
+        34
+       ],
+       "a": [
+        93,
+        59
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        44,
+        34
+       ],
+       "a": [
+        84,
+        62
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        52,
+        28
+       ],
+       "a": [
+        87,
+        62
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        52,
+        40
+       ],
+       "a": [
+        90,
+        62
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        60,
+        34
+       ],
+       "a": [
+        93,
+        62
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        68,
+        26
+       ],
+       "a": [
+        84,
+        65
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        68,
+        42
+       ],
+       "a": [
+        87,
+        65
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 82,
+       "y": 54,
+       "w": 14,
+       "h": 12,
+       "c": "c",
+       "txt": "hidratación a la sombra"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 54
+      },
+      {
+       "t": "porteria",
+       "x": 27.5,
+       "y": 34
+      },
+      {
+       "t": "porteria",
+       "x": 77.5,
+       "y": 34
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 66
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 66
+      }
+     ]
+    },
+    {
+     "texto": "Los catorce beben a la vez, cada uno de su botella marcada, y luego vuelven al siguiente bloque.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 84,
+       "y": 56
+      },
+      {
+       "r": "DCI",
+       "x": 87,
+       "y": 56
+      },
+      {
+       "r": "DCD",
+       "x": 90,
+       "y": 56
+      },
+      {
+       "r": "6",
+       "x": 93,
+       "y": 56
+      },
+      {
+       "r": "8",
+       "x": 84,
+       "y": 59
+      },
+      {
+       "r": "10",
+       "x": 87,
+       "y": 59
+      },
+      {
+       "r": "9",
+       "x": 90,
+       "y": 59
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 93,
+       "y": 59
+      },
+      {
+       "r": "R9",
+       "x": 84,
+       "y": 62
+      },
+      {
+       "r": "R8",
+       "x": 87,
+       "y": 62
+      },
+      {
+       "r": "R10",
+       "x": 90,
+       "y": 62
+      },
+      {
+       "r": "R6",
+       "x": 93,
+       "y": 62
+      },
+      {
+       "r": "RDCD",
+       "x": 84,
+       "y": 65
+      },
+      {
+       "r": "RDCI",
+       "x": 87,
+       "y": 65
+      }
+     ],
+     "balon": [
+      47,
+      34
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 82,
+       "y": 54,
+       "w": 14,
+       "h": 12,
+       "c": "a",
+       "txt": "pausa para todo el grupo"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 54
+      },
+      {
+       "t": "porteria",
+       "x": 27.5,
+       "y": 34
+      },
+      {
+       "t": "porteria",
+       "x": 77.5,
+       "y": 34
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 66
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 66
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lid": "t4",
+   "titulo": "Volver al juego con síntomas de calor",
+   "error": "El 8 sale a la sombra con síntomas de calor y, a los pocos minutos, el entrenador lo deja volver porque dice que ya está bien.",
+   "correccion": "El jugador con síntomas de calor no vuelve a entrenar ese día: se queda a la sombra acompañado y se avisa a su familia. El juego sigue sin él.",
+   "framesError": [
+    {
+     "texto": "El 8 está a la sombra con síntomas de calor. Dice que ya se siente bien y el entrenador lo manda de vuelta al juego.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 29,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 38,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 38,
+       "y": 42
+      },
+      {
+       "r": "6",
+       "x": 47,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 86,
+       "y": 58
+      },
+      {
+       "r": "10",
+       "x": 55,
+       "y": 24
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 76,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 52,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "RDCD",
+       "x": 68,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 42
+      }
+     ],
+     "balon": [
+      47,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        86,
+        58
+       ],
+       "a": [
+        70,
+        48
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 82,
+       "y": 54,
+       "w": 14,
+       "h": 12,
+       "c": "c",
+       "txt": "hidratación a la sombra"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 54
+      },
+      {
+       "t": "porteria",
+       "x": 27.5,
+       "y": 34
+      },
+      {
+       "t": "porteria",
+       "x": 77.5,
+       "y": 34
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 66
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 66
+      }
+     ]
+    },
+    {
+     "texto": "El 8 vuelve a jugar en pleno calor: se expone a que los síntomas empeoren.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 29,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 38,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 38,
+       "y": 42
+      },
+      {
+       "r": "6",
+       "x": 47,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 70,
+       "y": 48
+      },
+      {
+       "r": "10",
+       "x": 55,
+       "y": 24
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 76,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 52,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "RDCD",
+       "x": 68,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 42
+      }
+     ],
+     "balon": [
+      47,
+      34
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 82,
+       "y": 54,
+       "w": 14,
+       "h": 12,
+       "c": "c",
+       "txt": "hidratación a la sombra"
+      },
+      {
+       "x": 64,
+       "y": 42,
+       "w": 12,
+       "h": 12,
+       "c": "b",
+       "txt": "vuelve con síntomas"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 54
+      },
+      {
+       "t": "porteria",
+       "x": 27.5,
+       "y": 34
+      },
+      {
+       "t": "porteria",
+       "x": 77.5,
+       "y": 34
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 66
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 66
+      }
+     ]
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Misma situación: el 8 está a la sombra con síntomas de calor. No vuelve al juego ese día.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 29,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 38,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 38,
+       "y": 42
+      },
+      {
+       "r": "6",
+       "x": 47,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 86,
+       "y": 58
+      },
+      {
+       "r": "10",
+       "x": 55,
+       "y": 24
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 76,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 52,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "RDCD",
+       "x": 68,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 42
+      }
+     ],
+     "balon": [
+      47,
+      34
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 82,
+       "y": 54,
+       "w": 14,
+       "h": 12,
+       "c": "c",
+       "txt": "no vuelve hoy"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 54
+      },
+      {
+       "t": "porteria",
+       "x": 27.5,
+       "y": 34
+      },
+      {
+       "t": "porteria",
+       "x": 77.5,
+       "y": 34
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 66
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 66
+      }
+     ]
+    },
+    {
+     "texto": "El juego sigue sin él. El 8 se queda a la sombra acompañado y se avisa a su familia.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 29,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 38,
+       "y": 26
+      },
+      {
+       "r": "DCD",
+       "x": 38,
+       "y": 42
+      },
+      {
+       "r": "6",
+       "x": 47,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 86,
+       "y": 58
+      },
+      {
+       "r": "10",
+       "x": 55,
+       "y": 24
+      },
+      {
+       "r": "9",
+       "x": 66,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RPOR",
+       "x": 76,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 52,
+       "y": 28
+      },
+      {
+       "r": "R10",
+       "x": 52,
+       "y": 40
+      },
+      {
+       "r": "R6",
+       "x": 60,
+       "y": 34
+      },
+      {
+       "r": "RDCD",
+       "x": 68,
+       "y": 26
+      },
+      {
+       "r": "RDCI",
+       "x": 68,
+       "y": 42
+      }
+     ],
+     "balon": [
+      47,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        47,
+        34
+       ],
+       "a": [
+        38,
+        26
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 82,
+       "y": 54,
+       "w": 14,
+       "h": 12,
+       "c": "c",
+       "txt": "aviso a la familia"
+      }
+     ],
+     "material": [
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 14
+      },
+      {
+       "t": "cono",
+       "x": 27.5,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 77.5,
+       "y": 54
+      },
+      {
+       "t": "porteria",
+       "x": 27.5,
+       "y": 34
+      },
+      {
+       "t": "porteria",
+       "x": 77.5,
+       "y": 34
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 54
+      },
+      {
+       "t": "cono",
+       "x": 82,
+       "y": 66
+      },
+      {
+       "t": "cono",
+       "x": 96,
+       "y": 66
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lid": "t5",
+   "titulo": "Abrirse tarde en el saque de meta",
+   "error": "El POR ya tiene el balón listo para el saque de meta, pero los defensores todavía caminan hacia sus puestos. La salida se retrasa y, con las reglas 2026/27, el árbitro puede iniciar una cuenta atrás de 5 s.",
+   "correccion": "La estructura se coloca mientras el balón vuelve al portero: cuando el POR lo pone en el área de meta, centrales y laterales ya están abiertos y se saca enseguida.",
+   "framesError": [
+    {
+     "texto": "Saque de meta: el POR espera con el balón colocado mientras los centrales y los laterales vuelven caminando a su sitio.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 20,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 20,
+       "y": 44
+      },
+      {
+       "r": "6",
+       "x": 27,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 32,
+       "y": 12
+      },
+      {
+       "r": "LD",
+       "x": 32,
+       "y": 56
+      },
+      {
+       "r": "10",
+       "x": 40,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 40,
+       "y": 42
+      },
+      {
+       "r": "9",
+       "x": 55,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 19,
+       "y": 18
+      },
+      {
+       "r": "REI",
+       "x": 19,
+       "y": 50
+      },
+      {
+       "r": "R9",
+       "x": 20,
+       "y": 30
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 28,
+       "y": 26
+      }
+     ],
+     "balon": [
+      5,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        20,
+        24
+       ],
+       "a": [
+        16,
+        23
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        20,
+        44
+       ],
+       "a": [
+        16,
+        45
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        27,
+        34
+       ],
+       "a": [
+        24,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        32,
+        12
+       ],
+       "a": [
+        29,
+        10
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        32,
+        56
+       ],
+       "a": [
+        29,
+        58
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        40,
+        26
+       ],
+       "a": [
+        37,
+        25
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        40,
+        42
+       ],
+       "a": [
+        37,
+        43
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        55,
+        34
+       ],
+       "a": [
+        52,
+        34
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "rivales fuera del área"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "La estructura sigue sin estar lista. Si el árbitro considera que se retrasa, cuenta 5 s y, si no se saca, córner para el rival.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 16,
+       "y": 23
+      },
+      {
+       "r": "DCD",
+       "x": 16,
+       "y": 45
+      },
+      {
+       "r": "6",
+       "x": 24,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 29,
+       "y": 10
+      },
+      {
+       "r": "LD",
+       "x": 29,
+       "y": 58
+      },
+      {
+       "r": "10",
+       "x": 37,
+       "y": 25
+      },
+      {
+       "r": "8",
+       "x": 37,
+       "y": 43
+      },
+      {
+       "r": "9",
+       "x": 52,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 19,
+       "y": 18
+      },
+      {
+       "r": "REI",
+       "x": 19,
+       "y": 50
+      },
+      {
+       "r": "R9",
+       "x": 20,
+       "y": 30
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 28,
+       "y": 26
+      }
+     ],
+     "balon": [
+      5,
+      34
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "b",
+       "txt": "cuenta atrás de 5 s"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Misma situación, pero nadie camina: cada jugador corre a su puesto sin esperar a que el POR termine de colocar el balón.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 20,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 20,
+       "y": 44
+      },
+      {
+       "r": "6",
+       "x": 27,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 32,
+       "y": 12
+      },
+      {
+       "r": "LD",
+       "x": 32,
+       "y": 56
+      },
+      {
+       "r": "10",
+       "x": 40,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 40,
+       "y": 42
+      },
+      {
+       "r": "9",
+       "x": 55,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 19,
+       "y": 18
+      },
+      {
+       "r": "REI",
+       "x": 19,
+       "y": 50
+      },
+      {
+       "r": "R9",
+       "x": 20,
+       "y": 30
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 28,
+       "y": 26
+      }
+     ],
+     "balon": [
+      5,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        20,
+        24
+       ],
+       "a": [
+        8,
+        21
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        20,
+        44
+       ],
+       "a": [
+        8,
+        47
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        27,
+        34
+       ],
+       "a": [
+        19,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        32,
+        12
+       ],
+       "a": [
+        22,
+        5
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        32,
+        56
+       ],
+       "a": [
+        22,
+        63
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        40,
+        26
+       ],
+       "a": [
+        32,
+        24
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        40,
+        42
+       ],
+       "a": [
+        32,
+        44
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        55,
+        34
+       ],
+       "a": [
+        48,
+        34
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 13.84,
+       "w": 16.5,
+       "h": 40.32,
+       "c": "c",
+       "txt": "rivales fuera del área"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "Estructura lista: el POR saca corto al DCI. Al moverse el balón ya está en juego y los rivales pueden entrar al área.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 8,
+       "y": 21
+      },
+      {
+       "r": "DCD",
+       "x": 8,
+       "y": 47
+      },
+      {
+       "r": "6",
+       "x": 19,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 22,
+       "y": 5
+      },
+      {
+       "r": "LD",
+       "x": 22,
+       "y": 63
+      },
+      {
+       "r": "10",
+       "x": 32,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 32,
+       "y": 44
+      },
+      {
+       "r": "9",
+       "x": 48,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 19,
+       "y": 18
+      },
+      {
+       "r": "REI",
+       "x": 19,
+       "y": 50
+      },
+      {
+       "r": "R9",
+       "x": 20,
+       "y": 30
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 28,
+       "y": 26
+      }
+     ],
+     "balon": [
+      5,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        5,
+        34
+       ],
+       "a": [
+        8,
+        21
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        19,
+        18
+       ],
+       "a": [
+        14,
+        19
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 16.5,
+       "y": 14,
+       "w": 22,
+       "h": 40,
+       "c": "a",
+       "txt": "estructura lista antes"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "El DCI recibe con tiempo para elegir. El POR no puede volver a tocar el balón hasta que lo toque otro, y aquí ya lo tocó el DCI.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 5,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 8,
+       "y": 21
+      },
+      {
+       "r": "DCD",
+       "x": 8,
+       "y": 47
+      },
+      {
+       "r": "6",
+       "x": 19,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 22,
+       "y": 5
+      },
+      {
+       "r": "LD",
+       "x": 22,
+       "y": 63
+      },
+      {
+       "r": "10",
+       "x": 32,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 32,
+       "y": 44
+      },
+      {
+       "r": "9",
+       "x": 48,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "RED",
+       "x": 14,
+       "y": 19
+      },
+      {
+       "r": "REI",
+       "x": 19,
+       "y": 50
+      },
+      {
+       "r": "R9",
+       "x": 20,
+       "y": 30
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 28,
+       "y": 26
+      }
+     ],
+     "balon": [
+      8,
+      21
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 16.5,
+       "y": 14,
+       "w": 22,
+       "h": 40,
+       "c": "a",
+       "txt": "estructura lista antes"
+      }
+     ],
+     "material": []
+    }
+   ]
+  },
+  {
+   "lid": "t5",
+   "titulo": "Portero que retiene el balón",
+   "error": "El POR atrapa el balón y se queda con él en las manos esperando a que su equipo suba. El rival también se reorganiza y, si pasa de 8 s, el árbitro da córner al rival.",
+   "correccion": "El POR reanuda antes de 8 s: suelta el balón al suelo y juega con el pie, o lo pone en juego enseguida, mientras el rival todavía está desordenado.",
+   "framesError": [
+    {
+     "texto": "El POR tiene el balón en las manos y espera a que todos suban. Los rivales aprovechan para volver a su sitio.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 6,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 10,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 10,
+       "y": 44
+      },
+      {
+       "r": "6",
+       "x": 18,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 16,
+       "y": 10
+      },
+      {
+       "r": "LD",
+       "x": 16,
+       "y": 58
+      },
+      {
+       "r": "10",
+       "x": 28,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 28,
+       "y": 42
+      },
+      {
+       "r": "9",
+       "x": 40,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 14,
+       "y": 32
+      },
+      {
+       "r": "RED",
+       "x": 24,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 24,
+       "y": 52
+      },
+      {
+       "r": "R10",
+       "x": 24,
+       "y": 38
+      },
+      {
+       "r": "R8",
+       "x": 24,
+       "y": 28
+      }
+     ],
+     "balon": [
+      6,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        10,
+        24
+       ],
+       "a": [
+        20,
+        20
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        10,
+        44
+       ],
+       "a": [
+        20,
+        48
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        16,
+        10
+       ],
+       "a": [
+        28,
+        6
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        16,
+        58
+       ],
+       "a": [
+        28,
+        62
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        18,
+        34
+       ],
+       "a": [
+        28,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        28,
+        26
+       ],
+       "a": [
+        40,
+        24
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        28,
+        42
+       ],
+       "a": [
+        40,
+        44
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        40,
+        34
+       ],
+       "a": [
+        52,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        14,
+        32
+       ],
+       "a": [
+        24,
+        32
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        38
+       ],
+       "a": [
+        32,
+        40
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        28
+       ],
+       "a": [
+        32,
+        26
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        16
+       ],
+       "a": [
+        30,
+        18
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        52
+       ],
+       "a": [
+        30,
+        50
+       ]
+      }
+     ],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 24,
+       "w": 12,
+       "h": 20,
+       "c": "b",
+       "txt": "balón retenido"
+      }
+     ],
+     "material": []
+    },
+    {
+     "texto": "Todos subieron, pero el rival ya está ordenado. Si el POR retuvo el balón más de 8 s, el árbitro concede córner al rival.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 6,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 20,
+       "y": 20
+      },
+      {
+       "r": "DCD",
+       "x": 20,
+       "y": 48
+      },
+      {
+       "r": "6",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 28,
+       "y": 6
+      },
+      {
+       "r": "LD",
+       "x": 28,
+       "y": 62
+      },
+      {
+       "r": "10",
+       "x": 40,
+       "y": 24
+      },
+      {
+       "r": "8",
+       "x": 40,
+       "y": 44
+      },
+      {
+       "r": "9",
+       "x": 52,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 24,
+       "y": 32
+      },
+      {
+       "r": "R10",
+       "x": 32,
+       "y": 40
+      },
+      {
+       "r": "R8",
+       "x": 32,
+       "y": 26
+      },
+      {
+       "r": "RED",
+       "x": 30,
+       "y": 18
+      },
+      {
+       "r": "REI",
+       "x": 30,
+       "y": 50
+      }
+     ],
+     "balon": [
+      6,
+      34
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 0,
+       "y": 24,
+       "w": 12,
+       "h": 20,
+       "c": "b",
+       "txt": "más de 8 s: córner rival"
+      }
+     ],
+     "material": []
+    }
+   ],
+   "framesCorreccion": [
+    {
+     "texto": "Misma situación: el POR suelta enseguida el balón al suelo y conduce, mientras el DCD se abre.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 6,
+       "y": 34
+      },
+      {
+       "r": "DCI",
+       "x": 10,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 10,
+       "y": 44
+      },
+      {
+       "r": "6",
+       "x": 18,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 16,
+       "y": 10
+      },
+      {
+       "r": "LD",
+       "x": 16,
+       "y": 58
+      },
+      {
+       "r": "10",
+       "x": 28,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 28,
+       "y": 42
+      },
+      {
+       "r": "9",
+       "x": 40,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 14,
+       "y": 32
+      },
+      {
+       "r": "RED",
+       "x": 24,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 24,
+       "y": 52
+      },
+      {
+       "r": "R10",
+       "x": 24,
+       "y": 38
+      },
+      {
+       "r": "R8",
+       "x": 24,
+       "y": 28
+      }
+     ],
+     "balon": [
+      6,
+      34
+     ],
+     "flechas": [
+      {
+       "t": "conduccion",
+       "de": [
+        6,
+        34
+       ],
+       "a": [
+        9,
+        36
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        10,
+        44
+       ],
+       "a": [
+        12,
+        52
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        14,
+        32
+       ],
+       "a": [
+        16,
+        32
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": []
+    },
+    {
+     "texto": "Sin esperar, el POR pasa al DCD abierto. Ya no puede volver a tomar el balón con las manos.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 9,
+       "y": 36
+      },
+      {
+       "r": "DCI",
+       "x": 10,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 52
+      },
+      {
+       "r": "6",
+       "x": 18,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 16,
+       "y": 10
+      },
+      {
+       "r": "LD",
+       "x": 16,
+       "y": 58
+      },
+      {
+       "r": "10",
+       "x": 28,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 28,
+       "y": 42
+      },
+      {
+       "r": "9",
+       "x": 40,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 16,
+       "y": 32
+      },
+      {
+       "r": "RED",
+       "x": 24,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 24,
+       "y": 52
+      },
+      {
+       "r": "R10",
+       "x": 24,
+       "y": 38
+      },
+      {
+       "r": "R8",
+       "x": 24,
+       "y": 28
+      }
+     ],
+     "balon": [
+      9,
+      36
+     ],
+     "flechas": [
+      {
+       "t": "pase",
+       "de": [
+        9,
+        36
+       ],
+       "a": [
+        12,
+        52
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        24,
+        52
+       ],
+       "a": [
+        18,
+        52
+       ]
+      }
+     ],
+     "zonas": [],
+     "material": []
+    },
+    {
+     "texto": "El DCD recibe y la salida empieza antes de que el rival se reorganice.",
+     "eq": [
+      {
+       "r": "POR",
+       "x": 9,
+       "y": 36
+      },
+      {
+       "r": "DCI",
+       "x": 10,
+       "y": 24
+      },
+      {
+       "r": "DCD",
+       "x": 12,
+       "y": 52
+      },
+      {
+       "r": "6",
+       "x": 18,
+       "y": 34
+      },
+      {
+       "r": "LI",
+       "x": 16,
+       "y": 10
+      },
+      {
+       "r": "LD",
+       "x": 16,
+       "y": 58
+      },
+      {
+       "r": "10",
+       "x": 28,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 28,
+       "y": 42
+      },
+      {
+       "r": "9",
+       "x": 40,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R9",
+       "x": 16,
+       "y": 32
+      },
+      {
+       "r": "RED",
+       "x": 24,
+       "y": 16
+      },
+      {
+       "r": "REI",
+       "x": 18,
+       "y": 52
+      },
+      {
+       "r": "R10",
+       "x": 24,
+       "y": 38
+      },
+      {
+       "r": "R8",
+       "x": 24,
+       "y": 28
+      }
+     ],
+     "balon": [
+      12,
+      52
+     ],
+     "flechas": [],
+     "zonas": [
+      {
+       "x": 16.5,
+       "y": 14,
+       "w": 22,
+       "h": 40,
+       "c": "a",
+       "txt": "rival aún desordenado"
+      }
+     ],
+     "material": []
+    }
+   ]
+  }
+ ]
+}

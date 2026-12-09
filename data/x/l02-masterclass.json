@@ -1,0 +1,5137 @@
+{
+ "tipo": "recursos",
+ "lote": "l02",
+ "seleccion": [
+  "https://www.thefa.com/bootroom/resources/coaching/how-england-u15s-play-out-from-the-back",
+  "https://www.fifatrainingcentre.com/en/game/game-insights/building-from-goal-kicks.php",
+  "https://es.coachesvoice.com/analisis-las-variables-tacticas-de-pep-guardiola",
+  "https://es.coachesvoice.com/cv/roberto-de-zerbi-variables-tacticas/",
+  "https://www.uefa.com/uefachampionsleague/news/02ab-22018a8bfba6-a4a2da1afe31-1000--champions-league-performance-insights-how-porto-beat-the-pre/",
+  "https://fr.uefa.com/uefachampionsleague/news/0295-1cf23f131450-a7fbf2264d6a-1000--champions-league-performance-insights-man-marking-and-ho",
+  "https://www.uefa.com/uefachampionsleague/news/028a-1a1bf5c2d303-4a5106d81f09-1000--champions-league-performance-insights-setting-the-press",
+  "https://www.premierleague.com/en/news/4244321",
+  "https://learning.coachesvoice.com/cv/mikel-arteta-arsenal-pep-guardiola/",
+  "https://learning.coachesvoice.com/cv/arne-slot-liverpool-tactics/",
+  "https://www.laliga.com/en-US/news/analysis-how-hansi-flick-and-the-defensive-duo-of-inigo-martinez-and-pau-cubarsi-are-keeping-laliga-ea-sports-leaders-fc-barcelonas-opponents-offside",
+  "https://www.fifatrainingcentre.com/en/practice/elite-sessions/clubs-and-academies/dutch-academies/nec-nijmegen-u19-denying-central-progression-in-a-4-4-2-versus-a-4-3-3.php",
+  "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/building-up-in-a-back-three-and-exploiting-inside-channels.php",
+  "https://www.fifatrainingcentre.com/en/game/tournaments/fu20wc/morocco-1-4-3-3-build-up-v-spain-1-4-2-2-high-press.php",
+  "https://www.fifatrainingcentre.com/en/game/tournaments/fcwc/2025/team-analyses/tsg-roundtable-analysing-solutions-against-teams-that-press-high.php",
+  "https://www.premierleague.com/en/news/4244274",
+  "https://www.bundesliga.com/en/bundesliga/news/xabi-alonso-bayer-leverkusen-tactics-25350",
+  "https://www.noticiasrcn.com/deportes/idea-de-juego-de-nestor-lorenzo-seleccion-colombia-422961",
+  "https://www.youtube.com/watch?v=wDRVk4qvDX0",
+  "https://es.coachesvoice.com/cv/cesc-fabregas-clase-magistral-entrenador/",
+  "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/press-and-regain/4v4-plus-4-small-sided-game-pressing-and-defensive-shape.php",
+  "https://www.premierleague.com/en/news/4243787",
+  "https://www.premierleague.com/en/news/4243851",
+  "https://www.premierleague.com/en/news/4243812"
+ ],
+ "items": [
+  {
+   "url": "https://www.thefa.com/bootroom/resources/coaching/how-england-u15s-play-out-from-the-back",
+   "pizarra": {
+    "titulo": "Saque corto para atraer y superar la presión",
+    "frames": [
+     {
+      "texto": "Saque de meta corto: los centrales abren dentro del área y el rival espera fuera. El portero toca al DCI para invitar a presionar.",
+      "eq": [
+       {
+        "r": "POR",
+        "x": 5,
+        "y": 34
+       },
+       {
+        "r": "DCI",
+        "x": 7,
+        "y": 22
+       },
+       {
+        "r": "DCD",
+        "x": 7,
+        "y": 46
+       },
+       {
+        "r": "6",
+        "x": 21,
+        "y": 34
+       },
+       {
+        "r": "LI",
+        "x": 20,
+        "y": 6
+       },
+       {
+        "r": "LD",
+        "x": 20,
+        "y": 62
+       },
+       {
+        "r": "8",
+        "x": 34,
+        "y": 24
+       },
+       {
+        "r": "10",
+        "x": 34,
+        "y": 44
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 18,
+        "y": 38
+       },
+       {
+        "r": "RED",
+        "x": 19,
+        "y": 22
+       },
+       {
+        "r": "REI",
+        "x": 19,
+        "y": 48
+       },
+       {
+        "r": "R8",
+        "x": 26,
+        "y": 31
+       },
+       {
+        "r": "R6",
+        "x": 38,
+        "y": 26
+       }
+      ],
+      "balon": [
+       5,
+       34
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         5,
+         34
+        ],
+        "a": [
+         7,
+         22
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         19,
+         22
+        ],
+        "a": [
+         12,
+         21
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         18,
+         38
+        ],
+        "a": [
+         8,
+         29
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 0,
+        "y": 13.84,
+        "w": 16.5,
+        "h": 40.32,
+        "c": "c",
+        "txt": "Rivales fuera hasta que el balón esté en juego"
+       }
+      ]
+     },
+     {
+      "texto": "El RED muerde al DCI y el R9 tapa la vuelta al portero. Al saltar el extremo, queda libre el LI a su espalda.",
+      "eq": [
+       {
+        "r": "POR",
+        "x": 5,
+        "y": 34
+       },
+       {
+        "r": "DCI",
+        "x": 7,
+        "y": 22
+       },
+       {
+        "r": "DCD",
+        "x": 7,
+        "y": 46
+       },
+       {
+        "r": "6",
+        "x": 21,
+        "y": 34
+       },
+       {
+        "r": "LI",
+        "x": 20,
+        "y": 6
+       },
+       {
+        "r": "LD",
+        "x": 20,
+        "y": 62
+       },
+       {
+        "r": "8",
+        "x": 34,
+        "y": 24
+       },
+       {
+        "r": "10",
+        "x": 34,
+        "y": 44
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 8,
+        "y": 29
+       },
+       {
+        "r": "RED",
+        "x": 12,
+        "y": 21
+       },
+       {
+        "r": "REI",
+        "x": 19,
+        "y": 48
+       },
+       {
+        "r": "R8",
+        "x": 26,
+        "y": 31
+       },
+       {
+        "r": "R6",
+        "x": 38,
+        "y": 26
+       }
+      ],
+      "balon": [
+       7,
+       22
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         7,
+         22
+        ],
+        "a": [
+         20,
+         6
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 17,
+        "y": 0,
+        "w": 17,
+        "h": 13.84,
+        "c": "a",
+        "txt": "Espacio que deja el extremo"
+       }
+      ]
+     },
+     {
+      "texto": "Presión superada: el LI recibe de cara con campo por delante y el 8 queda como apoyo por dentro. Si el rival hubiera cerrado todo, un balón largo bien jugado también es válido.",
+      "eq": [
+       {
+        "r": "POR",
+        "x": 5,
+        "y": 34
+       },
+       {
+        "r": "DCI",
+        "x": 7,
+        "y": 22
+       },
+       {
+        "r": "DCD",
+        "x": 7,
+        "y": 46
+       },
+       {
+        "r": "6",
+        "x": 21,
+        "y": 34
+       },
+       {
+        "r": "LI",
+        "x": 20,
+        "y": 6
+       },
+       {
+        "r": "LD",
+        "x": 20,
+        "y": 62
+       },
+       {
+        "r": "8",
+        "x": 34,
+        "y": 24
+       },
+       {
+        "r": "10",
+        "x": 34,
+        "y": 44
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 8,
+        "y": 29
+       },
+       {
+        "r": "RED",
+        "x": 12,
+        "y": 21
+       },
+       {
+        "r": "REI",
+        "x": 19,
+        "y": 48
+       },
+       {
+        "r": "R8",
+        "x": 26,
+        "y": 31
+       },
+       {
+        "r": "R6",
+        "x": 38,
+        "y": 26
+       }
+      ],
+      "balon": [
+       20,
+       6
+      ],
+      "flechas": [],
+      "zonas": [
+       {
+        "x": 22,
+        "y": 0,
+        "w": 24,
+        "h": 20,
+        "c": "a",
+        "txt": "Atacar el espacio"
+       }
+      ]
+     }
+    ],
+    "claves": [
+     "El saque corto no es un fin: sirve para atraer rivales y encontrar al que queda libre detrás de la presión.",
+     "En formativas conviene entrenar la salida contra presión alta, sin castigar el balón largo cuando está bien elegido.",
+     "Cuando el jugador joven se equivoca construyendo, la reacción del entrenador en la banda decide si se atreve a intentarlo otra vez."
+    ]
+   }
+  },
+  {
+   "url": "https://www.fifatrainingcentre.com/en/game/game-insights/building-from-goal-kicks.php",
+   "pizarra": {
+    "titulo": "El portero como jugador extra en el saque de meta",
+    "frames": [
+     {
+      "texto": "Saque de meta: los centrales reciben dentro del área (permitido desde 2019) y tres rivales esperan fuera para presionar.",
+      "eq": [
+       {
+        "r": "POR",
+        "x": 5,
+        "y": 34
+       },
+       {
+        "r": "DCI",
+        "x": 6,
+        "y": 22
+       },
+       {
+        "r": "DCD",
+        "x": 6,
+        "y": 46
+       },
+       {
+        "r": "6",
+        "x": 21,
+        "y": 34
+       },
+       {
+        "r": "LI",
+        "x": 18,
+        "y": 5
+       },
+       {
+        "r": "LD",
+        "x": 18,
+        "y": 63
+       },
+       {
+        "r": "8",
+        "x": 34,
+        "y": 24
+       },
+       {
+        "r": "10",
+        "x": 34,
+        "y": 44
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 18,
+        "y": 34
+       },
+       {
+        "r": "REI",
+        "x": 20,
+        "y": 48
+       },
+       {
+        "r": "RED",
+        "x": 20,
+        "y": 20
+       },
+       {
+        "r": "R8",
+        "x": 26,
+        "y": 32
+       },
+       {
+        "r": "R6",
+        "x": 38,
+        "y": 26
+       }
+      ],
+      "balon": [
+       5,
+       34
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         5,
+         34
+        ],
+        "a": [
+         6,
+         46
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         20,
+         48
+        ],
+        "a": [
+         11,
+         46
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 0,
+        "y": 13.84,
+        "w": 16.5,
+        "h": 40.32,
+        "c": "c",
+        "txt": "Se puede recibir dentro del área"
+       }
+      ]
+     },
+     {
+      "texto": "El REI salta sobre el DCD. El portero se ofrece como jugador de campo y recibe el pase atrás.",
+      "eq": [
+       {
+        "r": "POR",
+        "x": 5,
+        "y": 34
+       },
+       {
+        "r": "DCI",
+        "x": 6,
+        "y": 22
+       },
+       {
+        "r": "DCD",
+        "x": 6,
+        "y": 46
+       },
+       {
+        "r": "6",
+        "x": 21,
+        "y": 34
+       },
+       {
+        "r": "LI",
+        "x": 18,
+        "y": 5
+       },
+       {
+        "r": "LD",
+        "x": 18,
+        "y": 63
+       },
+       {
+        "r": "8",
+        "x": 34,
+        "y": 24
+       },
+       {
+        "r": "10",
+        "x": 34,
+        "y": 44
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 18,
+        "y": 34
+       },
+       {
+        "r": "REI",
+        "x": 11,
+        "y": 46
+       },
+       {
+        "r": "RED",
+        "x": 20,
+        "y": 20
+       },
+       {
+        "r": "R8",
+        "x": 26,
+        "y": 32
+       },
+       {
+        "r": "R6",
+        "x": 38,
+        "y": 26
+       }
+      ],
+      "balon": [
+       6,
+       46
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         6,
+         46
+        ],
+        "a": [
+         4,
+         34
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         18,
+         34
+        ],
+        "a": [
+         10,
+         36
+        ]
+       }
+      ]
+     },
+     {
+      "texto": "El R9 va al portero: ya hay 4 de los nuestros (POR, DCI, DCD, 6) contra 3 que presionan. El portero cambia el balón al DCI libre.",
+      "eq": [
+       {
+        "r": "POR",
+        "x": 4,
+        "y": 34
+       },
+       {
+        "r": "DCI",
+        "x": 6,
+        "y": 22
+       },
+       {
+        "r": "DCD",
+        "x": 6,
+        "y": 46
+       },
+       {
+        "r": "6",
+        "x": 21,
+        "y": 34
+       },
+       {
+        "r": "LI",
+        "x": 18,
+        "y": 5
+       },
+       {
+        "r": "LD",
+        "x": 18,
+        "y": 63
+       },
+       {
+        "r": "8",
+        "x": 34,
+        "y": 24
+       },
+       {
+        "r": "10",
+        "x": 34,
+        "y": 44
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 10,
+        "y": 36
+       },
+       {
+        "r": "REI",
+        "x": 11,
+        "y": 46
+       },
+       {
+        "r": "RED",
+        "x": 20,
+        "y": 20
+       },
+       {
+        "r": "R8",
+        "x": 26,
+        "y": 32
+       },
+       {
+        "r": "R6",
+        "x": 38,
+        "y": 26
+       }
+      ],
+      "balon": [
+       4,
+       34
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         4,
+         34
+        ],
+        "a": [
+         6,
+         22
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         20,
+         20
+        ],
+        "a": [
+         13,
+         22
+        ]
+       }
+      ]
+     },
+     {
+      "texto": "El DCI recibe con ventaja y el carril del LI queda abierto. Si el rival sube a todos, toca mezclar con un balón largo.",
+      "eq": [
+       {
+        "r": "POR",
+        "x": 4,
+        "y": 34
+       },
+       {
+        "r": "DCI",
+        "x": 6,
+        "y": 22
+       },
+       {
+        "r": "DCD",
+        "x": 6,
+        "y": 46
+       },
+       {
+        "r": "6",
+        "x": 21,
+        "y": 34
+       },
+       {
+        "r": "LI",
+        "x": 18,
+        "y": 5
+       },
+       {
+        "r": "LD",
+        "x": 18,
+        "y": 63
+       },
+       {
+        "r": "8",
+        "x": 34,
+        "y": 24
+       },
+       {
+        "r": "10",
+        "x": 34,
+        "y": 44
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 10,
+        "y": 36
+       },
+       {
+        "r": "REI",
+        "x": 11,
+        "y": 46
+       },
+       {
+        "r": "RED",
+        "x": 13,
+        "y": 22
+       },
+       {
+        "r": "R8",
+        "x": 26,
+        "y": 32
+       },
+       {
+        "r": "R6",
+        "x": 38,
+        "y": 26
+       }
+      ],
+      "balon": [
+       6,
+       22
+      ],
+      "flechas": [],
+      "zonas": [
+       {
+        "x": 14,
+        "y": 0,
+        "w": 20,
+        "h": 13.84,
+        "c": "a",
+        "txt": "Salida por fuera"
+       }
+      ]
+     }
+    ],
+    "claves": [
+     "Con la regla vigente desde 2019, los compañeros pueden recibir el saque de meta dentro del área.",
+     "El portero cuenta como un jugador de campo más: con él se gana superioridad ante una presión de tres.",
+     "No es solo salir corto: lo ideal es alternar corto y largo según cómo presione el rival.",
+     "El panel ordena la distribución del portero en cinco opciones; conviene revisarlas en el video."
+    ]
+   }
+  },
+  {
+   "url": "https://es.coachesvoice.com/analisis-las-variables-tacticas-de-pep-guardiola",
+   "pizarra": {
+    "titulo": "Lateral por dentro y tercer hombre",
+    "frames": [
+     {
+      "texto": "El LI se mete por dentro a la altura del 6 y el LD cierra como tercer central: el 1-4-3-3 pasa a 3+2 atrás y el EI da la amplitud.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 12,
+        "y": 24
+       },
+       {
+        "r": "DCD",
+        "x": 12,
+        "y": 44
+       },
+       {
+        "r": "LD",
+        "x": 20,
+        "y": 62
+       },
+       {
+        "r": "LI",
+        "x": 22,
+        "y": 6
+       },
+       {
+        "r": "6",
+        "x": 24,
+        "y": 38
+       },
+       {
+        "r": "8",
+        "x": 40,
+        "y": 30
+       },
+       {
+        "r": "EI",
+        "x": 52,
+        "y": 6
+       },
+       {
+        "r": "9",
+        "x": 52,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 24,
+        "y": 28
+       },
+       {
+        "r": "R10",
+        "x": 22,
+        "y": 44
+       },
+       {
+        "r": "R8",
+        "x": 43,
+        "y": 30
+       },
+       {
+        "r": "R6",
+        "x": 36,
+        "y": 42
+       },
+       {
+        "r": "RMD",
+        "x": 36,
+        "y": 10
+       },
+       {
+        "r": "RDCD",
+        "x": 55,
+        "y": 28
+       }
+      ],
+      "balon": [
+       12,
+       24
+      ],
+      "flechas": [
+       {
+        "t": "desmarque",
+        "de": [
+         22,
+         6
+        ],
+        "a": [
+         26,
+         22
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         20,
+         62
+        ],
+        "a": [
+         16,
+         56
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         24,
+         28
+        ],
+        "a": [
+         19,
+         23
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 13.84,
+        "y": 13.84,
+        "w": 40,
+        "h": 11,
+        "c": "c",
+        "txt": "Lateral por dentro"
+       }
+      ]
+     },
+     {
+      "texto": "El R9 tapa el pase directo al LI. El 8 baja a apoyar arrastrando a su marcador y recibe del DCI.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 12,
+        "y": 24
+       },
+       {
+        "r": "DCD",
+        "x": 12,
+        "y": 44
+       },
+       {
+        "r": "LD",
+        "x": 16,
+        "y": 56
+       },
+       {
+        "r": "LI",
+        "x": 26,
+        "y": 22
+       },
+       {
+        "r": "6",
+        "x": 24,
+        "y": 38
+       },
+       {
+        "r": "8",
+        "x": 40,
+        "y": 30
+       },
+       {
+        "r": "EI",
+        "x": 52,
+        "y": 6
+       },
+       {
+        "r": "9",
+        "x": 52,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 19,
+        "y": 23
+       },
+       {
+        "r": "R10",
+        "x": 22,
+        "y": 44
+       },
+       {
+        "r": "R8",
+        "x": 43,
+        "y": 30
+       },
+       {
+        "r": "R6",
+        "x": 36,
+        "y": 42
+       },
+       {
+        "r": "RMD",
+        "x": 36,
+        "y": 10
+       },
+       {
+        "r": "RDCD",
+        "x": 55,
+        "y": 28
+       }
+      ],
+      "balon": [
+       12,
+       24
+      ],
+      "flechas": [
+       {
+        "t": "desmarque",
+        "de": [
+         40,
+         30
+        ],
+        "a": [
+         34,
+         34
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         43,
+         30
+        ],
+        "a": [
+         37,
+         33
+        ]
+       },
+       {
+        "t": "pase",
+        "de": [
+         12,
+         24
+        ],
+        "a": [
+         34,
+         34
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 12,
+        "y": 20,
+        "w": 14,
+        "h": 6,
+        "c": "b",
+        "txt": "Pase directo tapado"
+       }
+      ]
+     },
+     {
+      "texto": "Tercer hombre: el 8 descarga de primera al LI, que recibe de frente y lejos de su marcador.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 12,
+        "y": 24
+       },
+       {
+        "r": "DCD",
+        "x": 12,
+        "y": 44
+       },
+       {
+        "r": "LD",
+        "x": 16,
+        "y": 56
+       },
+       {
+        "r": "LI",
+        "x": 26,
+        "y": 22
+       },
+       {
+        "r": "6",
+        "x": 24,
+        "y": 38
+       },
+       {
+        "r": "8",
+        "x": 34,
+        "y": 34
+       },
+       {
+        "r": "EI",
+        "x": 52,
+        "y": 6
+       },
+       {
+        "r": "9",
+        "x": 52,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 19,
+        "y": 23
+       },
+       {
+        "r": "R10",
+        "x": 22,
+        "y": 44
+       },
+       {
+        "r": "R8",
+        "x": 37,
+        "y": 33
+       },
+       {
+        "r": "R6",
+        "x": 36,
+        "y": 42
+       },
+       {
+        "r": "RMD",
+        "x": 36,
+        "y": 10
+       },
+       {
+        "r": "RDCD",
+        "x": 55,
+        "y": 28
+       }
+      ],
+      "balon": [
+       34,
+       34
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         34,
+         34
+        ],
+        "a": [
+         26,
+         22
+        ]
+       }
+      ]
+     },
+     {
+      "texto": "El LI recibe de frente y puede conducir hacia el espacio que dejó el R8 al seguir al 8: salida limpia con superioridad por dentro.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 12,
+        "y": 24
+       },
+       {
+        "r": "DCD",
+        "x": 12,
+        "y": 44
+       },
+       {
+        "r": "LD",
+        "x": 16,
+        "y": 56
+       },
+       {
+        "r": "LI",
+        "x": 26,
+        "y": 22
+       },
+       {
+        "r": "6",
+        "x": 24,
+        "y": 38
+       },
+       {
+        "r": "8",
+        "x": 34,
+        "y": 34
+       },
+       {
+        "r": "EI",
+        "x": 52,
+        "y": 6
+       },
+       {
+        "r": "9",
+        "x": 52,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 19,
+        "y": 23
+       },
+       {
+        "r": "R10",
+        "x": 22,
+        "y": 44
+       },
+       {
+        "r": "R8",
+        "x": 37,
+        "y": 33
+       },
+       {
+        "r": "R6",
+        "x": 36,
+        "y": 42
+       },
+       {
+        "r": "RMD",
+        "x": 36,
+        "y": 10
+       },
+       {
+        "r": "RDCD",
+        "x": 55,
+        "y": 28
+       }
+      ],
+      "balon": [
+       26,
+       22
+      ],
+      "flechas": [],
+      "zonas": [
+       {
+        "x": 28,
+        "y": 12,
+        "w": 16,
+        "h": 16,
+        "c": "a",
+        "txt": "Espacio liberado"
+       }
+      ]
+     }
+    ],
+    "claves": [
+     "La salida corta busca un hombre más que la primera presión rival (+1).",
+     "Si el pase directo está tapado, se llega al jugador libre a través de un tercero que descarga.",
+     "Meter un lateral o un extremo por dentro transforma el 1-4-3-3 en un 3-2-2-3 con cinco por delante.",
+     "Tras pérdida: contrapresión inmediata y, si no se recupera, repliegue en 4-1-4-1 que pasa a 4-4-2."
+    ]
+   }
+  },
+  {
+   "url": "https://es.coachesvoice.com/cv/roberto-de-zerbi-variables-tacticas/",
+   "pizarra": {
+    "titulo": "Pivotes bajos que invitan y atacar el espacio liberado",
+    "frames": [
+     {
+      "texto": "El portero se suma como tercer central y los dos pivotes se quedan bajos, muy cerca de él: es una invitación a que el rival salte.",
+      "eq": [
+       {
+        "r": "POR",
+        "x": 6,
+        "y": 34
+       },
+       {
+        "r": "DCI",
+        "x": 10,
+        "y": 16
+       },
+       {
+        "r": "DCD",
+        "x": 10,
+        "y": 52
+       },
+       {
+        "r": "6",
+        "x": 20,
+        "y": 29
+       },
+       {
+        "r": "5",
+        "x": 21,
+        "y": 39
+       },
+       {
+        "r": "10",
+        "x": 46,
+        "y": 50
+       },
+       {
+        "r": "9",
+        "x": 52,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 16,
+        "y": 34
+       },
+       {
+        "r": "R8",
+        "x": 36,
+        "y": 28
+       },
+       {
+        "r": "R6",
+        "x": 36,
+        "y": 40
+       },
+       {
+        "r": "RED",
+        "x": 24,
+        "y": 16
+       },
+       {
+        "r": "REI",
+        "x": 24,
+        "y": 54
+       },
+       {
+        "r": "RDCI",
+        "x": 55,
+        "y": 38
+       },
+       {
+        "r": "RDCD",
+        "x": 55,
+        "y": 28
+       }
+      ],
+      "balon": [
+       6,
+       34
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         6,
+         34
+        ],
+        "a": [
+         10,
+         52
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         36,
+         28
+        ],
+        "a": [
+         25,
+         28
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         36,
+         40
+        ],
+        "a": [
+         25,
+         37
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 4,
+        "y": 10,
+        "w": 8,
+        "h": 48,
+        "c": "c",
+        "txt": "Línea de 3 con el portero"
+       }
+      ]
+     },
+     {
+      "texto": "Los medios rivales mordieron el anzuelo: detrás de ellos se abre un gran espacio. El 9 baja a ese hueco y el DCD lo busca.",
+      "eq": [
+       {
+        "r": "POR",
+        "x": 6,
+        "y": 34
+       },
+       {
+        "r": "DCI",
+        "x": 10,
+        "y": 16
+       },
+       {
+        "r": "DCD",
+        "x": 10,
+        "y": 52
+       },
+       {
+        "r": "6",
+        "x": 20,
+        "y": 29
+       },
+       {
+        "r": "5",
+        "x": 21,
+        "y": 39
+       },
+       {
+        "r": "10",
+        "x": 46,
+        "y": 50
+       },
+       {
+        "r": "9",
+        "x": 52,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 16,
+        "y": 34
+       },
+       {
+        "r": "R8",
+        "x": 25,
+        "y": 28
+       },
+       {
+        "r": "R6",
+        "x": 25,
+        "y": 37
+       },
+       {
+        "r": "RED",
+        "x": 24,
+        "y": 16
+       },
+       {
+        "r": "REI",
+        "x": 24,
+        "y": 54
+       },
+       {
+        "r": "RDCI",
+        "x": 55,
+        "y": 38
+       },
+       {
+        "r": "RDCD",
+        "x": 55,
+        "y": 28
+       }
+      ],
+      "balon": [
+       10,
+       52
+      ],
+      "flechas": [
+       {
+        "t": "presion",
+        "de": [
+         24,
+         54
+        ],
+        "a": [
+         16,
+         52
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         52,
+         34
+        ],
+        "a": [
+         40,
+         36
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         55,
+         38
+        ],
+        "a": [
+         46,
+         37
+        ]
+       },
+       {
+        "t": "pase",
+        "de": [
+         10,
+         52
+        ],
+        "a": [
+         40,
+         36
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 28,
+        "y": 18,
+        "w": 24,
+        "h": 34,
+        "c": "a",
+        "txt": "Espacio liberado"
+       }
+      ]
+     },
+     {
+      "texto": "Primera línea superada. El 9 recibe y conecta con el 10, que ataca el espacio libre de cara.",
+      "eq": [
+       {
+        "r": "POR",
+        "x": 6,
+        "y": 34
+       },
+       {
+        "r": "DCI",
+        "x": 10,
+        "y": 16
+       },
+       {
+        "r": "DCD",
+        "x": 10,
+        "y": 52
+       },
+       {
+        "r": "6",
+        "x": 20,
+        "y": 29
+       },
+       {
+        "r": "5",
+        "x": 21,
+        "y": 39
+       },
+       {
+        "r": "10",
+        "x": 46,
+        "y": 50
+       },
+       {
+        "r": "9",
+        "x": 40,
+        "y": 36
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 16,
+        "y": 34
+       },
+       {
+        "r": "R8",
+        "x": 25,
+        "y": 28
+       },
+       {
+        "r": "R6",
+        "x": 25,
+        "y": 37
+       },
+       {
+        "r": "RED",
+        "x": 24,
+        "y": 16
+       },
+       {
+        "r": "REI",
+        "x": 16,
+        "y": 52
+       },
+       {
+        "r": "RDCI",
+        "x": 46,
+        "y": 37
+       },
+       {
+        "r": "RDCD",
+        "x": 55,
+        "y": 28
+       }
+      ],
+      "balon": [
+       40,
+       36
+      ],
+      "flechas": [
+       {
+        "t": "desmarque",
+        "de": [
+         46,
+         50
+        ],
+        "a": [
+         38,
+         46
+        ]
+       },
+       {
+        "t": "pase",
+        "de": [
+         40,
+         36
+        ],
+        "a": [
+         38,
+         46
+        ]
+       }
+      ]
+     },
+     {
+      "texto": "El 10 queda de frente con media cancha despejada: cinco rivales ya quedaron por detrás del balón y solo los dos centrales le salen al paso.",
+      "eq": [
+       {
+        "r": "POR",
+        "x": 6,
+        "y": 34
+       },
+       {
+        "r": "DCI",
+        "x": 10,
+        "y": 16
+       },
+       {
+        "r": "DCD",
+        "x": 10,
+        "y": 52
+       },
+       {
+        "r": "6",
+        "x": 20,
+        "y": 29
+       },
+       {
+        "r": "5",
+        "x": 21,
+        "y": 39
+       },
+       {
+        "r": "10",
+        "x": 38,
+        "y": 46
+       },
+       {
+        "r": "9",
+        "x": 40,
+        "y": 36
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 16,
+        "y": 34
+       },
+       {
+        "r": "R8",
+        "x": 25,
+        "y": 28
+       },
+       {
+        "r": "R6",
+        "x": 25,
+        "y": 37
+       },
+       {
+        "r": "RED",
+        "x": 24,
+        "y": 16
+       },
+       {
+        "r": "REI",
+        "x": 16,
+        "y": 52
+       },
+       {
+        "r": "RDCI",
+        "x": 46,
+        "y": 37
+       },
+       {
+        "r": "RDCD",
+        "x": 55,
+        "y": 28
+       }
+      ],
+      "balon": [
+       38,
+       46
+      ],
+      "flechas": [],
+      "zonas": [
+       {
+        "x": 40,
+        "y": 30,
+        "w": 22,
+        "h": 30,
+        "c": "a",
+        "txt": "Atacar"
+       }
+      ]
+     }
+    ],
+    "claves": [
+     "El portero actúa como tercer central para dar superioridad en la primera línea.",
+     "El doble pivote se coloca bajo a propósito: atrae la presión rival y vacía el espacio de detrás.",
+     "Si un lado se cierra, el cambio de orientación lleva el balón al lado débil.",
+     "Superada la primera línea, delantero y mediapunta se conectan en el espacio que dejó el rival."
+    ]
+   }
+  },
+  {
+   "url": "https://www.uefa.com/uefachampionsleague/news/02ab-22018a8bfba6-a4a2da1afe31-1000--champions-league-performance-insights-how-porto-beat-the-pre/",
+   "pizarra": {
+    "titulo": "Rotar los medios contra la presión al hombre",
+    "frames": [
+     {
+      "texto": "Rival marcando al hombre. Rotación: el 8 baja y se lleva a su marcador; el 6 sube al hueco que queda entre líneas.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 14,
+        "y": 24
+       },
+       {
+        "r": "DCD",
+        "x": 14,
+        "y": 44
+       },
+       {
+        "r": "6",
+        "x": 26,
+        "y": 34
+       },
+       {
+        "r": "8",
+        "x": 36,
+        "y": 24
+       },
+       {
+        "r": "10",
+        "x": 36,
+        "y": 46
+       },
+       {
+        "r": "9",
+        "x": 50,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 20,
+        "y": 30
+       },
+       {
+        "r": "R10",
+        "x": 29,
+        "y": 34
+       },
+       {
+        "r": "R8",
+        "x": 39,
+        "y": 25
+       },
+       {
+        "r": "R6",
+        "x": 39,
+        "y": 46
+       },
+       {
+        "r": "RDCD",
+        "x": 52,
+        "y": 28
+       },
+       {
+        "r": "RDCI",
+        "x": 52,
+        "y": 40
+       }
+      ],
+      "balon": [
+       14,
+       24
+      ],
+      "flechas": [
+       {
+        "t": "desmarque",
+        "de": [
+         36,
+         24
+        ],
+        "a": [
+         26,
+         16
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         39,
+         25
+        ],
+        "a": [
+         29,
+         17
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         26,
+         34
+        ],
+        "a": [
+         42,
+         24
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         29,
+         34
+        ],
+        "a": [
+         35,
+         30
+        ]
+       }
+      ]
+     },
+     {
+      "texto": "El R10 persigue tarde. El 6, que escaneó antes de recibir, ya sabe que está libre: el DCI le pasa entre líneas.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 14,
+        "y": 24
+       },
+       {
+        "r": "DCD",
+        "x": 14,
+        "y": 44
+       },
+       {
+        "r": "6",
+        "x": 42,
+        "y": 24
+       },
+       {
+        "r": "8",
+        "x": 26,
+        "y": 16
+       },
+       {
+        "r": "10",
+        "x": 36,
+        "y": 46
+       },
+       {
+        "r": "9",
+        "x": 50,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 20,
+        "y": 30
+       },
+       {
+        "r": "R10",
+        "x": 35,
+        "y": 30
+       },
+       {
+        "r": "R8",
+        "x": 29,
+        "y": 17
+       },
+       {
+        "r": "R6",
+        "x": 39,
+        "y": 46
+       },
+       {
+        "r": "RDCD",
+        "x": 52,
+        "y": 28
+       },
+       {
+        "r": "RDCI",
+        "x": 52,
+        "y": 40
+       }
+      ],
+      "balon": [
+       14,
+       24
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         14,
+         24
+        ],
+        "a": [
+         42,
+         24
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 38,
+        "y": 16,
+        "w": 12,
+        "h": 16,
+        "c": "a",
+        "txt": "Entre líneas"
+       }
+      ]
+     },
+     {
+      "texto": "El 6 conduce hacia el RDCD para obligarlo a salir de su sitio.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 14,
+        "y": 24
+       },
+       {
+        "r": "DCD",
+        "x": 14,
+        "y": 44
+       },
+       {
+        "r": "6",
+        "x": 42,
+        "y": 24
+       },
+       {
+        "r": "8",
+        "x": 26,
+        "y": 16
+       },
+       {
+        "r": "10",
+        "x": 36,
+        "y": 46
+       },
+       {
+        "r": "9",
+        "x": 50,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 20,
+        "y": 30
+       },
+       {
+        "r": "R10",
+        "x": 35,
+        "y": 30
+       },
+       {
+        "r": "R8",
+        "x": 29,
+        "y": 17
+       },
+       {
+        "r": "R6",
+        "x": 39,
+        "y": 46
+       },
+       {
+        "r": "RDCD",
+        "x": 52,
+        "y": 28
+       },
+       {
+        "r": "RDCI",
+        "x": 52,
+        "y": 40
+       }
+      ],
+      "balon": [
+       42,
+       24
+      ],
+      "flechas": [
+       {
+        "t": "conduccion",
+        "de": [
+         42,
+         24
+        ],
+        "a": [
+         46,
+         27
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         52,
+         28
+        ],
+        "a": [
+         49,
+         26
+        ]
+       }
+      ]
+     },
+     {
+      "texto": "Al salir el central, se abre el hueco entre centrales para el 9: la conducción manipuló el espacio.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 14,
+        "y": 24
+       },
+       {
+        "r": "DCD",
+        "x": 14,
+        "y": 44
+       },
+       {
+        "r": "6",
+        "x": 46,
+        "y": 27
+       },
+       {
+        "r": "8",
+        "x": 26,
+        "y": 16
+       },
+       {
+        "r": "10",
+        "x": 36,
+        "y": 46
+       },
+       {
+        "r": "9",
+        "x": 50,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 20,
+        "y": 30
+       },
+       {
+        "r": "R10",
+        "x": 35,
+        "y": 30
+       },
+       {
+        "r": "R8",
+        "x": 29,
+        "y": 17
+       },
+       {
+        "r": "R6",
+        "x": 39,
+        "y": 46
+       },
+       {
+        "r": "RDCD",
+        "x": 49,
+        "y": 26
+       },
+       {
+        "r": "RDCI",
+        "x": 52,
+        "y": 40
+       }
+      ],
+      "balon": [
+       46,
+       27
+      ],
+      "flechas": [],
+      "zonas": [
+       {
+        "x": 50,
+        "y": 29,
+        "w": 8,
+        "h": 10,
+        "c": "a",
+        "txt": "Hueco para el 9"
+       }
+      ]
+     }
+    ],
+    "claves": [
+     "Contra el marcaje individual, un medio baja y otro sube: el rival tiene que decidir si persigue o entrega la marca.",
+     "El objetivo es recibir entre líneas, de cara y con el marcador llegando tarde.",
+     "Conducir hacia un rival lo obliga a salir y abre espacios para un compañero.",
+     "Mirar antes de recibir (escaneo) permite saber de antemano si se puede girar."
+    ]
+   }
+  },
+  {
+   "url": "https://fr.uefa.com/uefachampionsleague/news/0295-1cf23f131450-a7fbf2264d6a-1000--champions-league-performance-insights-man-marking-and-ho",
+   "pizarra": {
+    "titulo": "Superar el marcaje al hombre con rotación y pared",
+    "frames": [
+     {
+      "texto": "El rival marca uno contra uno y espera su señal: el pase al lateral. Cuando el DCI juega con el LI, el carrilero rival salta.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 14,
+        "y": 22
+       },
+       {
+        "r": "DCD",
+        "x": 14,
+        "y": 46
+       },
+       {
+        "r": "LI",
+        "x": 22,
+        "y": 6
+       },
+       {
+        "r": "6",
+        "x": 24,
+        "y": 30
+       },
+       {
+        "r": "8",
+        "x": 36,
+        "y": 24
+       },
+       {
+        "r": "EI",
+        "x": 46,
+        "y": 13
+       },
+       {
+        "r": "9",
+        "x": 50,
+        "y": 32
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 18,
+        "y": 27
+       },
+       {
+        "r": "R6",
+        "x": 28,
+        "y": 31
+       },
+       {
+        "r": "R8",
+        "x": 39,
+        "y": 25
+       },
+       {
+        "r": "RCAD",
+        "x": 42,
+        "y": 6
+       },
+       {
+        "r": "RDCD",
+        "x": 49,
+        "y": 14
+       },
+       {
+        "r": "RDC",
+        "x": 53,
+        "y": 32
+       }
+      ],
+      "balon": [
+       14,
+       22
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         14,
+         22
+        ],
+        "a": [
+         22,
+         6
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         42,
+         6
+        ],
+        "a": [
+         33,
+         6
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 18,
+        "y": 0,
+        "w": 10,
+        "h": 12,
+        "c": "b",
+        "txt": "Disparador de la presión"
+       }
+      ]
+     },
+     {
+      "texto": "Rotación: el EI viene corto y su central lo sigue. El LI juega rápido con él antes de que llegue la presión.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 14,
+        "y": 22
+       },
+       {
+        "r": "DCD",
+        "x": 14,
+        "y": 46
+       },
+       {
+        "r": "LI",
+        "x": 22,
+        "y": 6
+       },
+       {
+        "r": "6",
+        "x": 24,
+        "y": 30
+       },
+       {
+        "r": "8",
+        "x": 36,
+        "y": 24
+       },
+       {
+        "r": "EI",
+        "x": 46,
+        "y": 13
+       },
+       {
+        "r": "9",
+        "x": 50,
+        "y": 32
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 18,
+        "y": 27
+       },
+       {
+        "r": "R6",
+        "x": 28,
+        "y": 31
+       },
+       {
+        "r": "R8",
+        "x": 39,
+        "y": 25
+       },
+       {
+        "r": "RCAD",
+        "x": 33,
+        "y": 6
+       },
+       {
+        "r": "RDCD",
+        "x": 49,
+        "y": 14
+       },
+       {
+        "r": "RDC",
+        "x": 53,
+        "y": 32
+       }
+      ],
+      "balon": [
+       22,
+       6
+      ],
+      "flechas": [
+       {
+        "t": "desmarque",
+        "de": [
+         46,
+         13
+        ],
+        "a": [
+         38,
+         14
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         49,
+         14
+        ],
+        "a": [
+         41,
+         15
+        ]
+       },
+       {
+        "t": "pase",
+        "de": [
+         22,
+         6
+        ],
+        "a": [
+         38,
+         14
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         33,
+         6
+        ],
+        "a": [
+         27,
+         6
+        ]
+       }
+      ]
+     },
+     {
+      "texto": "Pared: el LI se desmarca a la espalda del carrilero que saltó y el EI se la devuelve de primera.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 14,
+        "y": 22
+       },
+       {
+        "r": "DCD",
+        "x": 14,
+        "y": 46
+       },
+       {
+        "r": "LI",
+        "x": 22,
+        "y": 6
+       },
+       {
+        "r": "6",
+        "x": 24,
+        "y": 30
+       },
+       {
+        "r": "8",
+        "x": 36,
+        "y": 24
+       },
+       {
+        "r": "EI",
+        "x": 38,
+        "y": 14
+       },
+       {
+        "r": "9",
+        "x": 50,
+        "y": 32
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 18,
+        "y": 27
+       },
+       {
+        "r": "R6",
+        "x": 28,
+        "y": 31
+       },
+       {
+        "r": "R8",
+        "x": 39,
+        "y": 25
+       },
+       {
+        "r": "RCAD",
+        "x": 27,
+        "y": 6
+       },
+       {
+        "r": "RDCD",
+        "x": 41,
+        "y": 15
+       },
+       {
+        "r": "RDC",
+        "x": 53,
+        "y": 32
+       }
+      ],
+      "balon": [
+       38,
+       14
+      ],
+      "flechas": [
+       {
+        "t": "desmarque",
+        "de": [
+         22,
+         6
+        ],
+        "a": [
+         42,
+         5
+        ]
+       },
+       {
+        "t": "pase",
+        "de": [
+         38,
+         14
+        ],
+        "a": [
+         42,
+         5
+        ]
+       }
+      ]
+     },
+     {
+      "texto": "El LI queda solo a la espalda de la presión: dos rivales superados con una combinación de dos toques.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 14,
+        "y": 22
+       },
+       {
+        "r": "DCD",
+        "x": 14,
+        "y": 46
+       },
+       {
+        "r": "LI",
+        "x": 42,
+        "y": 5
+       },
+       {
+        "r": "6",
+        "x": 24,
+        "y": 30
+       },
+       {
+        "r": "8",
+        "x": 36,
+        "y": 24
+       },
+       {
+        "r": "EI",
+        "x": 38,
+        "y": 14
+       },
+       {
+        "r": "9",
+        "x": 50,
+        "y": 32
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 18,
+        "y": 27
+       },
+       {
+        "r": "R6",
+        "x": 28,
+        "y": 31
+       },
+       {
+        "r": "R8",
+        "x": 39,
+        "y": 25
+       },
+       {
+        "r": "RCAD",
+        "x": 27,
+        "y": 6
+       },
+       {
+        "r": "RDCD",
+        "x": 41,
+        "y": 15
+       },
+       {
+        "r": "RDC",
+        "x": 53,
+        "y": 32
+       }
+      ],
+      "balon": [
+       42,
+       5
+      ],
+      "flechas": [],
+      "zonas": [
+       {
+        "x": 42,
+        "y": 0,
+        "w": 24,
+        "h": 13.84,
+        "c": "a",
+        "txt": "Espalda del carrilero"
+       }
+      ]
+     }
+    ],
+    "claves": [
+     "La Atalanta presiona emparejada y salta cuando el balón llega al lateral: ese pase es su señal.",
+     "El Barça desarma el emparejamiento rotando posiciones: quien viene corto arrastra a su marca y libera otro espacio.",
+     "Combinaciones a uno o dos toques y desmarques a la espalda castigan al rival que salta.",
+     "El artículo repasa qué necesita un equipo para sostener el marcaje individual; úsalo para evaluar si tu plantel puede aplicarlo."
+    ]
+   }
+  },
+  {
+   "url": "https://www.uefa.com/uefachampionsleague/news/028a-1a1bf5c2d303-4a5106d81f09-1000--champions-league-performance-insights-setting-the-press",
+   "pizarra": {
+    "titulo": "Presión zonal o presión al hombre en la salida rival",
+    "frames": [
+     {
+      "texto": "Presión zonal: nuestro 1-4-3-3 espera la salida con distancias cortas entre líneas. Saca el RPOR hacia su central derecho.",
+      "eq": [
+       {
+        "r": "9",
+        "x": 89,
+        "y": 34
+       },
+       {
+        "r": "EI",
+        "x": 83,
+        "y": 14
+       },
+       {
+        "r": "ED",
+        "x": 83,
+        "y": 54
+       },
+       {
+        "r": "8",
+        "x": 76,
+        "y": 26
+       },
+       {
+        "r": "10",
+        "x": 76,
+        "y": 42
+       },
+       {
+        "r": "6",
+        "x": 66,
+        "y": 34
+       },
+       {
+        "r": "DCD",
+        "x": 52,
+        "y": 36
+       }
+      ],
+      "rv": [
+       {
+        "r": "RPOR",
+        "x": 101,
+        "y": 34
+       },
+       {
+        "r": "RDCD",
+        "x": 94,
+        "y": 22
+       },
+       {
+        "r": "RDCI",
+        "x": 94,
+        "y": 46
+       },
+       {
+        "r": "RLD",
+        "x": 86,
+        "y": 6
+       },
+       {
+        "r": "R6",
+        "x": 84,
+        "y": 34
+       },
+       {
+        "r": "R8",
+        "x": 80,
+        "y": 48
+       },
+       {
+        "r": "R9",
+        "x": 56,
+        "y": 34
+       }
+      ],
+      "balon": [
+       101,
+       34
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         101,
+         34
+        ],
+        "a": [
+         94,
+         22
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         89,
+         34
+        ],
+        "a": [
+         92,
+         28
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         83,
+         14
+        ],
+        "a": [
+         86,
+         12
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         76,
+         26
+        ],
+        "a": [
+         79,
+         30
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         76,
+         42
+        ],
+        "a": [
+         77,
+         38
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         66,
+         34
+        ],
+        "a": [
+         67,
+         31
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         83,
+         54
+        ],
+        "a": [
+         82,
+         46
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 64,
+        "y": 10,
+        "w": 30,
+        "h": 48,
+        "c": "c",
+        "txt": "bloque compacto"
+       }
+      ]
+     },
+     {
+      "texto": "Todo el bloque bascula junto hacia el balón: cada uno vigila su zona y tiene un compañero cerca para el apoyo inmediato.",
+      "eq": [
+       {
+        "r": "9",
+        "x": 92,
+        "y": 28
+       },
+       {
+        "r": "EI",
+        "x": 86,
+        "y": 12
+       },
+       {
+        "r": "ED",
+        "x": 82,
+        "y": 46
+       },
+       {
+        "r": "8",
+        "x": 79,
+        "y": 30
+       },
+       {
+        "r": "10",
+        "x": 77,
+        "y": 38
+       },
+       {
+        "r": "6",
+        "x": 67,
+        "y": 31
+       },
+       {
+        "r": "DCD",
+        "x": 54,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "RPOR",
+        "x": 101,
+        "y": 34
+       },
+       {
+        "r": "RDCD",
+        "x": 94,
+        "y": 22
+       },
+       {
+        "r": "RDCI",
+        "x": 94,
+        "y": 46
+       },
+       {
+        "r": "RLD",
+        "x": 86,
+        "y": 6
+       },
+       {
+        "r": "R6",
+        "x": 84,
+        "y": 32
+       },
+       {
+        "r": "R8",
+        "x": 80,
+        "y": 48
+       },
+       {
+        "r": "R9",
+        "x": 56,
+        "y": 34
+       }
+      ],
+      "balon": [
+       94,
+       22
+      ],
+      "flechas": [
+       {
+        "t": "presion",
+        "de": [
+         92,
+         28
+        ],
+        "a": [
+         92,
+         24
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         82,
+         46
+        ],
+        "a": [
+         91,
+         45
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         79,
+         30
+        ],
+        "a": [
+         82,
+         33
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         77,
+         38
+        ],
+        "a": [
+         79,
+         46
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         86,
+         12
+        ],
+        "a": [
+         87,
+         8
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 64,
+        "y": 8,
+        "w": 32,
+        "h": 44,
+        "c": "c",
+        "txt": "distancias fijas"
+       }
+      ]
+     },
+     {
+      "texto": "Al hombre: cada uno salta sobre su par y el juego se corta en origen. El precio: atrás el DCD queda en 1v1 con mucho espacio.",
+      "eq": [
+       {
+        "r": "9",
+        "x": 92,
+        "y": 24
+       },
+       {
+        "r": "EI",
+        "x": 87,
+        "y": 8
+       },
+       {
+        "r": "ED",
+        "x": 91,
+        "y": 45
+       },
+       {
+        "r": "8",
+        "x": 82,
+        "y": 33
+       },
+       {
+        "r": "10",
+        "x": 79,
+        "y": 46
+       },
+       {
+        "r": "6",
+        "x": 67,
+        "y": 31
+       },
+       {
+        "r": "DCD",
+        "x": 54,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "RPOR",
+        "x": 101,
+        "y": 34
+       },
+       {
+        "r": "RDCD",
+        "x": 94,
+        "y": 22
+       },
+       {
+        "r": "RDCI",
+        "x": 94,
+        "y": 46
+       },
+       {
+        "r": "RLD",
+        "x": 86,
+        "y": 6
+       },
+       {
+        "r": "R6",
+        "x": 84,
+        "y": 32
+       },
+       {
+        "r": "R8",
+        "x": 80,
+        "y": 48
+       },
+       {
+        "r": "R9",
+        "x": 56,
+        "y": 34
+       }
+      ],
+      "balon": [
+       94,
+       22
+      ],
+      "flechas": [],
+      "zonas": [
+       {
+        "x": 38,
+        "y": 18,
+        "w": 24,
+        "h": 32,
+        "c": "b",
+        "txt": "1v1 a la espalda"
+       }
+      ]
+     }
+    ],
+    "claves": [
+     "En la presión zonal el bloque se mueve unido, con distancias cortas y ayuda inmediata detrás de quien salta.",
+     "La presión al hombre corta la salida en su origen, pero deja duelos 1v1 en la última línea.",
+     "Buena parte de las pérdidas aparece en la primera fase de salida: conviene ensayar una solución para cada tipo de presión."
+    ]
+   }
+  },
+  {
+   "url": "https://www.premierleague.com/en/news/4244321",
+   "pizarra": {
+    "titulo": "Contrapresión: cerca del balón al atacar, cerca al perderlo",
+    "frames": [
+     {
+      "texto": "Atacamos por la derecha con varios jugadores cerca del balón. El pase del ED al 9 lo corta el RDCI.",
+      "eq": [
+       {
+        "r": "ED",
+        "x": 86,
+        "y": 56
+       },
+       {
+        "r": "8",
+        "x": 80,
+        "y": 46
+       },
+       {
+        "r": "LD",
+        "x": 76,
+        "y": 63
+       },
+       {
+        "r": "9",
+        "x": 92,
+        "y": 38
+       },
+       {
+        "r": "10",
+        "x": 82,
+        "y": 28
+       },
+       {
+        "r": "6",
+        "x": 70,
+        "y": 38
+       }
+      ],
+      "rv": [
+       {
+        "r": "RLI",
+        "x": 88,
+        "y": 60
+       },
+       {
+        "r": "RDCI",
+        "x": 92,
+        "y": 46
+       },
+       {
+        "r": "RDCD",
+        "x": 93,
+        "y": 30
+       },
+       {
+        "r": "R6",
+        "x": 82,
+        "y": 40
+       },
+       {
+        "r": "REI",
+        "x": 78,
+        "y": 58
+       }
+      ],
+      "balon": [
+       86,
+       56
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         86,
+         56
+        ],
+        "a": [
+         91,
+         45
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 72,
+        "y": 36,
+        "w": 24,
+        "h": 32,
+        "c": "c",
+        "txt": "cerca del balón"
+       }
+      ]
+     },
+     {
+      "texto": "Pérdida: los más cercanos saltan de inmediato sobre el poseedor y cierran sus pases cortos. Si fallamos, queda espacio a la espalda.",
+      "eq": [
+       {
+        "r": "ED",
+        "x": 86,
+        "y": 56
+       },
+       {
+        "r": "8",
+        "x": 80,
+        "y": 46
+       },
+       {
+        "r": "LD",
+        "x": 76,
+        "y": 63
+       },
+       {
+        "r": "9",
+        "x": 92,
+        "y": 38
+       },
+       {
+        "r": "10",
+        "x": 82,
+        "y": 28
+       },
+       {
+        "r": "6",
+        "x": 70,
+        "y": 38
+       }
+      ],
+      "rv": [
+       {
+        "r": "RLI",
+        "x": 88,
+        "y": 60
+       },
+       {
+        "r": "RDCI",
+        "x": 91,
+        "y": 45
+       },
+       {
+        "r": "RDCD",
+        "x": 93,
+        "y": 30
+       },
+       {
+        "r": "R6",
+        "x": 82,
+        "y": 40
+       },
+       {
+        "r": "REI",
+        "x": 78,
+        "y": 58
+       }
+      ],
+      "balon": [
+       91,
+       45
+      ],
+      "flechas": [
+       {
+        "t": "presion",
+        "de": [
+         92,
+         38
+        ],
+        "a": [
+         91,
+         42
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         86,
+         56
+        ],
+        "a": [
+         89,
+         49
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         80,
+         46
+        ],
+        "a": [
+         84,
+         44
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         70,
+         38
+        ],
+        "a": [
+         78,
+         40
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         76,
+         63
+        ],
+        "a": [
+         80,
+         58
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         82,
+         28
+        ],
+        "a": [
+         86,
+         30
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 40,
+        "y": 14,
+        "w": 28,
+        "h": 40,
+        "c": "b",
+        "txt": "espalda expuesta"
+       }
+      ]
+     },
+     {
+      "texto": "El RDCI, encerrado, intenta salir con un pase apurado al R6 y el 8 lo intercepta.",
+      "eq": [
+       {
+        "r": "ED",
+        "x": 89,
+        "y": 49
+       },
+       {
+        "r": "8",
+        "x": 84,
+        "y": 44
+       },
+       {
+        "r": "LD",
+        "x": 80,
+        "y": 58
+       },
+       {
+        "r": "9",
+        "x": 91,
+        "y": 42
+       },
+       {
+        "r": "10",
+        "x": 86,
+        "y": 30
+       },
+       {
+        "r": "6",
+        "x": 78,
+        "y": 40
+       }
+      ],
+      "rv": [
+       {
+        "r": "RLI",
+        "x": 87,
+        "y": 58
+       },
+       {
+        "r": "RDCI",
+        "x": 91,
+        "y": 45
+       },
+       {
+        "r": "RDCD",
+        "x": 93,
+        "y": 30
+       },
+       {
+        "r": "R6",
+        "x": 82,
+        "y": 40
+       },
+       {
+        "r": "REI",
+        "x": 79,
+        "y": 60
+       }
+      ],
+      "balon": [
+       91,
+       45
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         91,
+         45
+        ],
+        "a": [
+         84,
+         42
+        ]
+       }
+      ],
+      "zonas": []
+     },
+     {
+      "texto": "Robo a unos 20 m del arco: atacamos ya, antes de que el rival se ordene. Si no se puede robar, la alternativa es retrasar o replegar.",
+      "eq": [
+       {
+        "r": "ED",
+        "x": 89,
+        "y": 49
+       },
+       {
+        "r": "8",
+        "x": 84,
+        "y": 42
+       },
+       {
+        "r": "LD",
+        "x": 80,
+        "y": 58
+       },
+       {
+        "r": "9",
+        "x": 91,
+        "y": 42
+       },
+       {
+        "r": "10",
+        "x": 86,
+        "y": 30
+       },
+       {
+        "r": "6",
+        "x": 78,
+        "y": 40
+       }
+      ],
+      "rv": [
+       {
+        "r": "RLI",
+        "x": 87,
+        "y": 58
+       },
+       {
+        "r": "RDCI",
+        "x": 90,
+        "y": 45
+       },
+       {
+        "r": "RDCD",
+        "x": 93,
+        "y": 32
+       },
+       {
+        "r": "R6",
+        "x": 82,
+        "y": 40
+       },
+       {
+        "r": "REI",
+        "x": 80,
+        "y": 60
+       }
+      ],
+      "balon": [
+       84,
+       42
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         84,
+         42
+        ],
+        "a": [
+         88,
+         30
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         91,
+         42
+        ],
+        "a": [
+         97,
+         36
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 88,
+        "y": 24,
+        "w": 17,
+        "h": 20,
+        "c": "a",
+        "txt": "finalizar"
+       }
+      ]
+     }
+    ],
+    "claves": [
+     "La contrapresión se prepara atacando: hay que tener varios jugadores cerca del balón cuando se pierde.",
+     "Bien hecha permite robar arriba y atacar a una defensa desordenada.",
+     "Riesgos: espacio a la espalda y desgaste físico.",
+     "Si no hay opción real de robo, retrasar al rival o replegar también son respuestas válidas."
+    ]
+   }
+  },
+  {
+   "url": "https://learning.coachesvoice.com/cv/mikel-arteta-arsenal-pep-guardiola/",
+   "pizarra": {
+    "titulo": "Del 1-4-3-3 al 2-3-5 con laterales por dentro",
+    "frames": [
+     {
+      "texto": "Salida en 1-4-3-3. Los dos laterales se meten por dentro junto al 6 y los interiores suben a los carriles interiores.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 30,
+        "y": 26
+       },
+       {
+        "r": "DCD",
+        "x": 30,
+        "y": 42
+       },
+       {
+        "r": "LI",
+        "x": 34,
+        "y": 8
+       },
+       {
+        "r": "LD",
+        "x": 34,
+        "y": 60
+       },
+       {
+        "r": "6",
+        "x": 40,
+        "y": 34
+       },
+       {
+        "r": "10",
+        "x": 50,
+        "y": 24
+       },
+       {
+        "r": "8",
+        "x": 50,
+        "y": 44
+       },
+       {
+        "r": "EI",
+        "x": 62,
+        "y": 4
+       },
+       {
+        "r": "ED",
+        "x": 62,
+        "y": 64
+       },
+       {
+        "r": "9",
+        "x": 66,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 48,
+        "y": 32
+       },
+       {
+        "r": "R6",
+        "x": 58,
+        "y": 26
+       },
+       {
+        "r": "R8",
+        "x": 58,
+        "y": 42
+       },
+       {
+        "r": "RLD",
+        "x": 68,
+        "y": 10
+       },
+       {
+        "r": "RDCD",
+        "x": 72,
+        "y": 28
+       },
+       {
+        "r": "RDCI",
+        "x": 72,
+        "y": 42
+       },
+       {
+        "r": "RLI",
+        "x": 68,
+        "y": 58
+       },
+       {
+        "r": "RPOR",
+        "x": 100,
+        "y": 34
+       }
+      ],
+      "balon": [
+       30,
+       26
+      ],
+      "flechas": [
+       {
+        "t": "desmarque",
+        "de": [
+         34,
+         8
+        ],
+        "a": [
+         42,
+         24
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         34,
+         60
+        ],
+        "a": [
+         42,
+         44
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         50,
+         24
+        ],
+        "a": [
+         60,
+         14
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         50,
+         44
+        ],
+        "a": [
+         64,
+         50
+        ]
+       }
+      ],
+      "zonas": []
+     },
+     {
+      "texto": "Queda un 2-3-5: dos centrales, una línea de tres con los laterales y el 6, y cinco arriba ocupando los cinco carriles.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 30,
+        "y": 26
+       },
+       {
+        "r": "DCD",
+        "x": 30,
+        "y": 42
+       },
+       {
+        "r": "LI",
+        "x": 42,
+        "y": 24
+       },
+       {
+        "r": "LD",
+        "x": 42,
+        "y": 44
+       },
+       {
+        "r": "6",
+        "x": 42,
+        "y": 34
+       },
+       {
+        "r": "10",
+        "x": 60,
+        "y": 14
+       },
+       {
+        "r": "8",
+        "x": 64,
+        "y": 50
+       },
+       {
+        "r": "EI",
+        "x": 62,
+        "y": 4
+       },
+       {
+        "r": "ED",
+        "x": 62,
+        "y": 64
+       },
+       {
+        "r": "9",
+        "x": 66,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 48,
+        "y": 32
+       },
+       {
+        "r": "R6",
+        "x": 58,
+        "y": 26
+       },
+       {
+        "r": "R8",
+        "x": 58,
+        "y": 42
+       },
+       {
+        "r": "RLD",
+        "x": 68,
+        "y": 10
+       },
+       {
+        "r": "RDCD",
+        "x": 72,
+        "y": 28
+       },
+       {
+        "r": "RDCI",
+        "x": 72,
+        "y": 42
+       },
+       {
+        "r": "RLI",
+        "x": 68,
+        "y": 58
+       },
+       {
+        "r": "RPOR",
+        "x": 100,
+        "y": 34
+       }
+      ],
+      "balon": [
+       30,
+       26
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         30,
+         26
+        ],
+        "a": [
+         42,
+         24
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 42,
+        "y": 0,
+        "w": 26,
+        "h": 13.84,
+        "c": "c",
+        "txt": "carril 1"
+       },
+       {
+        "x": 42,
+        "y": 54.16,
+        "w": 26,
+        "h": 13.84,
+        "c": "c",
+        "txt": "carril 5"
+       }
+      ]
+     },
+     {
+      "texto": "El EI tiene encima al RLD, así que el LI no busca el pase directo: juega al 10, que atrae al RLD hacia dentro, mientras el EI se prepara para atacar la espalda.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 30,
+        "y": 26
+       },
+       {
+        "r": "DCD",
+        "x": 30,
+        "y": 42
+       },
+       {
+        "r": "LI",
+        "x": 42,
+        "y": 24
+       },
+       {
+        "r": "LD",
+        "x": 42,
+        "y": 44
+       },
+       {
+        "r": "6",
+        "x": 42,
+        "y": 34
+       },
+       {
+        "r": "10",
+        "x": 60,
+        "y": 14
+       },
+       {
+        "r": "8",
+        "x": 64,
+        "y": 50
+       },
+       {
+        "r": "EI",
+        "x": 62,
+        "y": 4
+       },
+       {
+        "r": "ED",
+        "x": 62,
+        "y": 64
+       },
+       {
+        "r": "9",
+        "x": 66,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 48,
+        "y": 32
+       },
+       {
+        "r": "R6",
+        "x": 58,
+        "y": 26
+       },
+       {
+        "r": "R8",
+        "x": 58,
+        "y": 42
+       },
+       {
+        "r": "RLD",
+        "x": 68,
+        "y": 10
+       },
+       {
+        "r": "RDCD",
+        "x": 72,
+        "y": 28
+       },
+       {
+        "r": "RDCI",
+        "x": 72,
+        "y": 42
+       },
+       {
+        "r": "RLI",
+        "x": 68,
+        "y": 58
+       },
+       {
+        "r": "RPOR",
+        "x": 100,
+        "y": 34
+       }
+      ],
+      "balon": [
+       42,
+       24
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         42,
+         24
+        ],
+        "a": [
+         60,
+         14
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         68,
+         10
+        ],
+        "a": [
+         63,
+         17
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         62,
+         4
+        ],
+        "a": [
+         66,
+         4
+        ]
+       }
+      ],
+      "zonas": []
+     },
+     {
+      "texto": "El 10 toca de primera hacia el carril exterior: el EI, tercer hombre, recibe libre a la espalda del RLD.",
+      "eq": [
+       {
+        "r": "DCI",
+        "x": 30,
+        "y": 26
+       },
+       {
+        "r": "DCD",
+        "x": 30,
+        "y": 42
+       },
+       {
+        "r": "LI",
+        "x": 44,
+        "y": 24
+       },
+       {
+        "r": "LD",
+        "x": 42,
+        "y": 44
+       },
+       {
+        "r": "6",
+        "x": 42,
+        "y": 34
+       },
+       {
+        "r": "10",
+        "x": 60,
+        "y": 14
+       },
+       {
+        "r": "8",
+        "x": 64,
+        "y": 50
+       },
+       {
+        "r": "EI",
+        "x": 66,
+        "y": 4
+       },
+       {
+        "r": "ED",
+        "x": 62,
+        "y": 64
+       },
+       {
+        "r": "9",
+        "x": 68,
+        "y": 34
+       }
+      ],
+      "rv": [
+       {
+        "r": "R9",
+        "x": 46,
+        "y": 30
+       },
+       {
+        "r": "R6",
+        "x": 58,
+        "y": 24
+       },
+       {
+        "r": "R8",
+        "x": 58,
+        "y": 40
+       },
+       {
+        "r": "RLD",
+        "x": 63,
+        "y": 17
+       },
+       {
+        "r": "RDCD",
+        "x": 72,
+        "y": 28
+       },
+       {
+        "r": "RDCI",
+        "x": 72,
+        "y": 42
+       },
+       {
+        "r": "RLI",
+        "x": 68,
+        "y": 58
+       },
+       {
+        "r": "RPOR",
+        "x": 100,
+        "y": 34
+       }
+      ],
+      "balon": [
+       60,
+       14
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         60,
+         14
+        ],
+        "a": [
+         78,
+         6
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         66,
+         4
+        ],
+        "a": [
+         78,
+         6
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 66,
+        "y": 0,
+        "w": 22,
+        "h": 13.84,
+        "c": "a",
+        "txt": "espacio del EI"
+       }
+      ]
+     }
+    ],
+    "claves": [
+     "Arteta evolucionó hacia un 2-3-5: los laterales se meten por dentro junto al pivote y los interiores suben.",
+     "Cinco jugadores arriba fijan a la última línea rival en los cinco carriles.",
+     "El tercer hombre (pase a un apoyo que juega de primera) sirve para liberar al extremo.",
+     "Sin balón, el equipo se ordena en 1-4-4-2 para encerrar al rival contra la banda."
+    ]
+   }
+  },
+  {
+   "url": "https://learning.coachesvoice.com/cv/arne-slot-liverpool-tactics/",
+   "pizarra": {
+    "titulo": "Presión 4-2-4 con extremos por dentro y ataque tras robo",
+    "frames": [
+     {
+      "texto": "Presión en 4-2-4: los extremos se cierran por dentro y tapan los pases interiores; el 6 y el 10 protegen el centro. Al central solo le queda la banda.",
+      "eq": [
+       {
+        "r": "EI",
+        "x": 86,
+        "y": 20
+       },
+       {
+        "r": "9",
+        "x": 90,
+        "y": 30
+       },
+       {
+        "r": "8",
+        "x": 89,
+        "y": 42
+       },
+       {
+        "r": "ED",
+        "x": 84,
+        "y": 48
+       },
+       {
+        "r": "6",
+        "x": 72,
+        "y": 30
+       },
+       {
+        "r": "10",
+        "x": 72,
+        "y": 40
+       },
+       {
+        "r": "LI",
+        "x": 66,
+        "y": 10
+       },
+       {
+        "r": "LD",
+        "x": 66,
+        "y": 58
+       }
+      ],
+      "rv": [
+       {
+        "r": "RPOR",
+        "x": 101,
+        "y": 34
+       },
+       {
+        "r": "RDCD",
+        "x": 95,
+        "y": 24
+       },
+       {
+        "r": "RDCI",
+        "x": 95,
+        "y": 44
+       },
+       {
+        "r": "RLD",
+        "x": 86,
+        "y": 6
+       },
+       {
+        "r": "RLI",
+        "x": 86,
+        "y": 62
+       },
+       {
+        "r": "R6",
+        "x": 84,
+        "y": 32
+       }
+      ],
+      "balon": [
+       95,
+       24
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         95,
+         24
+        ],
+        "a": [
+         86,
+         6
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 78,
+        "y": 0,
+        "w": 20,
+        "h": 13.84,
+        "c": "a",
+        "txt": "trampa en banda"
+       }
+      ]
+     },
+     {
+      "texto": "Al llegar el balón al lateral, el EI salta de dentro hacia fuera, el 9 tapa el pase atrás y el 6 se acerca al R6.",
+      "eq": [
+       {
+        "r": "EI",
+        "x": 86,
+        "y": 20
+       },
+       {
+        "r": "9",
+        "x": 90,
+        "y": 30
+       },
+       {
+        "r": "8",
+        "x": 89,
+        "y": 42
+       },
+       {
+        "r": "ED",
+        "x": 84,
+        "y": 48
+       },
+       {
+        "r": "6",
+        "x": 72,
+        "y": 30
+       },
+       {
+        "r": "10",
+        "x": 72,
+        "y": 40
+       },
+       {
+        "r": "LI",
+        "x": 66,
+        "y": 10
+       },
+       {
+        "r": "LD",
+        "x": 66,
+        "y": 58
+       }
+      ],
+      "rv": [
+       {
+        "r": "RPOR",
+        "x": 101,
+        "y": 34
+       },
+       {
+        "r": "RDCD",
+        "x": 95,
+        "y": 24
+       },
+       {
+        "r": "RDCI",
+        "x": 95,
+        "y": 44
+       },
+       {
+        "r": "RLD",
+        "x": 86,
+        "y": 6
+       },
+       {
+        "r": "RLI",
+        "x": 86,
+        "y": 62
+       },
+       {
+        "r": "R6",
+        "x": 84,
+        "y": 30
+       }
+      ],
+      "balon": [
+       86,
+       6
+      ],
+      "flechas": [
+       {
+        "t": "presion",
+        "de": [
+         86,
+         20
+        ],
+        "a": [
+         88,
+         9
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         90,
+         30
+        ],
+        "a": [
+         93,
+         24
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         72,
+         30
+        ],
+        "a": [
+         82,
+         22
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         72,
+         40
+        ],
+        "a": [
+         78,
+         34
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         66,
+         10
+        ],
+        "a": [
+         74,
+         10
+        ]
+       }
+      ],
+      "zonas": []
+     },
+     {
+      "texto": "Encerrado, el RLD fuerza un pase hacia dentro y el 6 lo intercepta.",
+      "eq": [
+       {
+        "r": "EI",
+        "x": 88,
+        "y": 9
+       },
+       {
+        "r": "9",
+        "x": 93,
+        "y": 24
+       },
+       {
+        "r": "8",
+        "x": 89,
+        "y": 42
+       },
+       {
+        "r": "ED",
+        "x": 84,
+        "y": 48
+       },
+       {
+        "r": "6",
+        "x": 82,
+        "y": 22
+       },
+       {
+        "r": "10",
+        "x": 78,
+        "y": 34
+       },
+       {
+        "r": "LI",
+        "x": 74,
+        "y": 10
+       },
+       {
+        "r": "LD",
+        "x": 66,
+        "y": 58
+       }
+      ],
+      "rv": [
+       {
+        "r": "RPOR",
+        "x": 101,
+        "y": 34
+       },
+       {
+        "r": "RDCD",
+        "x": 95,
+        "y": 24
+       },
+       {
+        "r": "RDCI",
+        "x": 95,
+        "y": 44
+       },
+       {
+        "r": "RLD",
+        "x": 86,
+        "y": 6
+       },
+       {
+        "r": "RLI",
+        "x": 86,
+        "y": 62
+       },
+       {
+        "r": "R6",
+        "x": 84,
+        "y": 28
+       }
+      ],
+      "balon": [
+       86,
+       6
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         86,
+         6
+        ],
+        "a": [
+         83,
+         22
+        ]
+       }
+      ],
+      "zonas": []
+     },
+     {
+      "texto": "Robo alto y ataque inmediato: el 6 conduce hacia el área mientras el 8 y el ED atacan el espacio antes de que el rival se reorganice.",
+      "eq": [
+       {
+        "r": "EI",
+        "x": 88,
+        "y": 9
+       },
+       {
+        "r": "9",
+        "x": 93,
+        "y": 24
+       },
+       {
+        "r": "8",
+        "x": 89,
+        "y": 42
+       },
+       {
+        "r": "ED",
+        "x": 84,
+        "y": 48
+       },
+       {
+        "r": "6",
+        "x": 83,
+        "y": 22
+       },
+       {
+        "r": "10",
+        "x": 78,
+        "y": 34
+       },
+       {
+        "r": "LI",
+        "x": 74,
+        "y": 10
+       },
+       {
+        "r": "LD",
+        "x": 66,
+        "y": 58
+       }
+      ],
+      "rv": [
+       {
+        "r": "RPOR",
+        "x": 101,
+        "y": 34
+       },
+       {
+        "r": "RDCD",
+        "x": 95,
+        "y": 26
+       },
+       {
+        "r": "RDCI",
+        "x": 95,
+        "y": 42
+       },
+       {
+        "r": "RLD",
+        "x": 86,
+        "y": 8
+       },
+       {
+        "r": "RLI",
+        "x": 86,
+        "y": 60
+       },
+       {
+        "r": "R6",
+        "x": 85,
+        "y": 27
+       }
+      ],
+      "balon": [
+       83,
+       22
+      ],
+      "flechas": [
+       {
+        "t": "conduccion",
+        "de": [
+         83,
+         22
+        ],
+        "a": [
+         88,
+         26
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         89,
+         42
+        ],
+        "a": [
+         96,
+         38
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         84,
+         48
+        ],
+        "a": [
+         94,
+         46
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 88.5,
+        "y": 13.84,
+        "w": 16.5,
+        "h": 40.32,
+        "c": "a",
+        "txt": "atacar ya"
+       }
+      ]
+     }
+    ],
+    "claves": [
+     "Un pivote profundo que apoya a los centrales y dos medios que cuidan el centro dan equilibrio mientras se ataca.",
+     "Con balón, los extremos abiertos buscan el 1v1.",
+     "En presión el equipo forma un 4-2-4 con los extremos por dentro, invitando al rival a jugar por fuera.",
+     "Tras recuperar, la idea es atacar de inmediato."
+    ]
+   }
+  },
+  {
+   "url": "https://www.laliga.com/en-US/news/analysis-how-hansi-flick-and-the-defensive-duo-of-inigo-martinez-and-pau-cubarsi-are-keeping-laliga-ea-sports-leaders-fc-barcelonas-opponents-offside",
+   "pizarra": {
+    "titulo": "Línea alta y trampa del fuera de juego",
+    "frames": [
+     {
+      "texto": "Defendemos con la línea cerca de mitad de campo. El 6 presiona al poseedor y el DCI, que manda la línea, ordena subir.",
+      "eq": [
+       {
+        "r": "POR",
+        "x": 32,
+        "y": 34
+       },
+       {
+        "r": "LI",
+        "x": 45,
+        "y": 10
+       },
+       {
+        "r": "DCI",
+        "x": 45,
+        "y": 27
+       },
+       {
+        "r": "DCD",
+        "x": 45,
+        "y": 41
+       },
+       {
+        "r": "LD",
+        "x": 45,
+        "y": 58
+       },
+       {
+        "r": "6",
+        "x": 60,
+        "y": 34
+       },
+       {
+        "r": "8",
+        "x": 62,
+        "y": 46
+       }
+      ],
+      "rv": [
+       {
+        "r": "R8",
+        "x": 68,
+        "y": 34
+       },
+       {
+        "r": "R9",
+        "x": 47,
+        "y": 30
+       },
+       {
+        "r": "RED",
+        "x": 46,
+        "y": 18
+       },
+       {
+        "r": "REI",
+        "x": 47,
+        "y": 52
+       },
+       {
+        "r": "R10",
+        "x": 72,
+        "y": 46
+       }
+      ],
+      "balon": [
+       68,
+       34
+      ],
+      "flechas": [
+       {
+        "t": "presion",
+        "de": [
+         60,
+         34
+        ],
+        "a": [
+         64,
+         36
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         45,
+         10
+        ],
+        "a": [
+         50,
+         10
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         45,
+         27
+        ],
+        "a": [
+         50,
+         27
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         45,
+         41
+        ],
+        "a": [
+         50,
+         41
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         45,
+         58
+        ],
+        "a": [
+         50,
+         58
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 32,
+        "y": 10,
+        "w": 13,
+        "h": 48,
+        "c": "b",
+        "txt": "espacio a la espalda"
+       }
+      ]
+     },
+     {
+      "texto": "La línea sube a la vez. En el momento del pase el R9 queda más cerca de nuestro arco que la línea: está en fuera de juego.",
+      "eq": [
+       {
+        "r": "POR",
+        "x": 32,
+        "y": 34
+       },
+       {
+        "r": "LI",
+        "x": 50,
+        "y": 10
+       },
+       {
+        "r": "DCI",
+        "x": 50,
+        "y": 27
+       },
+       {
+        "r": "DCD",
+        "x": 50,
+        "y": 41
+       },
+       {
+        "r": "LD",
+        "x": 50,
+        "y": 58
+       },
+       {
+        "r": "6",
+        "x": 64,
+        "y": 36
+       },
+       {
+        "r": "8",
+        "x": 64,
+        "y": 44
+       }
+      ],
+      "rv": [
+       {
+        "r": "R8",
+        "x": 67,
+        "y": 34
+       },
+       {
+        "r": "R9",
+        "x": 47,
+        "y": 30
+       },
+       {
+        "r": "RED",
+        "x": 47,
+        "y": 18
+       },
+       {
+        "r": "REI",
+        "x": 48,
+        "y": 52
+       },
+       {
+        "r": "R10",
+        "x": 72,
+        "y": 46
+       }
+      ],
+      "balon": [
+       67,
+       34
+      ],
+      "flechas": [
+       {
+        "t": "pase",
+        "de": [
+         67,
+         34
+        ],
+        "a": [
+         38,
+         30
+        ]
+       },
+       {
+        "t": "desmarque",
+        "de": [
+         47,
+         30
+        ],
+        "a": [
+         38,
+         30
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 46,
+        "y": 0,
+        "w": 4,
+        "h": 68,
+        "c": "c",
+        "txt": "fuera de juego"
+       }
+      ]
+     },
+     {
+      "texto": "El R9 recibe solo, pero el asistente señala fuera de juego. Sin sincronización (un defensor que no sube) esta misma jugada sería un mano a mano.",
+      "eq": [
+       {
+        "r": "POR",
+        "x": 34,
+        "y": 34
+       },
+       {
+        "r": "LI",
+        "x": 48,
+        "y": 12
+       },
+       {
+        "r": "DCI",
+        "x": 48,
+        "y": 28
+       },
+       {
+        "r": "DCD",
+        "x": 48,
+        "y": 40
+       },
+       {
+        "r": "LD",
+        "x": 48,
+        "y": 56
+       },
+       {
+        "r": "6",
+        "x": 62,
+        "y": 34
+       },
+       {
+        "r": "8",
+        "x": 62,
+        "y": 44
+       }
+      ],
+      "rv": [
+       {
+        "r": "R8",
+        "x": 66,
+        "y": 34
+       },
+       {
+        "r": "R9",
+        "x": 38,
+        "y": 30
+       },
+       {
+        "r": "RED",
+        "x": 44,
+        "y": 18
+       },
+       {
+        "r": "REI",
+        "x": 46,
+        "y": 51
+       },
+       {
+        "r": "R10",
+        "x": 72,
+        "y": 46
+       }
+      ],
+      "balon": [
+       38,
+       30
+      ],
+      "flechas": [],
+      "zonas": []
+     }
+    ],
+    "claves": [
+     "Una línea casi en mitad de campo reduce el espacio del rival, pero deja mucho terreno a la espalda.",
+     "Un central da la orden y los cuatro suben a la vez; la comunicación es permanente.",
+     "Sin presión sobre el balón ni sincronización, la trampa se convierte en una ocasión del rival."
+    ]
+   }
+  },
+  {
+   "url": "https://www.fifatrainingcentre.com/en/practice/elite-sessions/clubs-and-academies/dutch-academies/nec-nijmegen-u19-denying-central-progression-in-a-4-4-2-versus-a-4-3-3.php",
+   "pizarra": {
+    "titulo": "1-4-4-2 contra 1-4-3-3: negar la progresión por dentro",
+    "frames": [
+     {
+      "texto": "Los puntas presionan con carrera curva: el 9 llega al central desde dentro y el 9b tapa al R6 con su sombra. El central solo puede jugar fuera.",
+      "eq": [
+       {
+        "r": "9",
+        "x": 88,
+        "y": 32
+       },
+       {
+        "r": "9b",
+        "x": 88,
+        "y": 42
+       },
+       {
+        "r": "MI",
+        "x": 76,
+        "y": 10
+       },
+       {
+        "r": "6",
+        "x": 72,
+        "y": 26
+       },
+       {
+        "r": "8",
+        "x": 72,
+        "y": 40
+       },
+       {
+        "r": "MD",
+        "x": 76,
+        "y": 58
+       }
+      ],
+      "rv": [
+       {
+        "r": "RPOR",
+        "x": 101,
+        "y": 34
+       },
+       {
+        "r": "RDCD",
+        "x": 94,
+        "y": 24
+       },
+       {
+        "r": "RDCI",
+        "x": 94,
+        "y": 44
+       },
+       {
+        "r": "R6",
+        "x": 84,
+        "y": 34
+       },
+       {
+        "r": "R8",
+        "x": 80,
+        "y": 20
+       },
+       {
+        "r": "R10",
+        "x": 80,
+        "y": 46
+       },
+       {
+        "r": "RLD",
+        "x": 86,
+        "y": 6
+       }
+      ],
+      "balon": [
+       94,
+       24
+      ],
+      "flechas": [
+       {
+        "t": "presion",
+        "de": [
+         88,
+         32
+        ],
+        "a": [
+         92,
+         27
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         88,
+         42
+        ],
+        "a": [
+         87,
+         36
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         72,
+         40
+        ],
+        "a": [
+         72,
+         36
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         76,
+         58
+        ],
+        "a": [
+         76,
+         52
+        ]
+       },
+       {
+        "t": "pase",
+        "de": [
+         94,
+         24
+        ],
+        "a": [
+         86,
+         6
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 78,
+        "y": 26,
+        "w": 12,
+        "h": 16,
+        "c": "c",
+        "txt": "centro negado"
+       }
+      ]
+     },
+     {
+      "texto": "Balón en el lateral: el MI salta a presionar y el bloque bascula. El RLD busca dentro al R8.",
+      "eq": [
+       {
+        "r": "9",
+        "x": 92,
+        "y": 27
+       },
+       {
+        "r": "9b",
+        "x": 87,
+        "y": 36
+       },
+       {
+        "r": "MI",
+        "x": 76,
+        "y": 10
+       },
+       {
+        "r": "6",
+        "x": 72,
+        "y": 26
+       },
+       {
+        "r": "8",
+        "x": 72,
+        "y": 36
+       },
+       {
+        "r": "MD",
+        "x": 76,
+        "y": 52
+       }
+      ],
+      "rv": [
+       {
+        "r": "RPOR",
+        "x": 101,
+        "y": 34
+       },
+       {
+        "r": "RDCD",
+        "x": 94,
+        "y": 24
+       },
+       {
+        "r": "RDCI",
+        "x": 94,
+        "y": 44
+       },
+       {
+        "r": "R6",
+        "x": 84,
+        "y": 34
+       },
+       {
+        "r": "R8",
+        "x": 80,
+        "y": 20
+       },
+       {
+        "r": "R10",
+        "x": 80,
+        "y": 44
+       },
+       {
+        "r": "RLD",
+        "x": 86,
+        "y": 6
+       }
+      ],
+      "balon": [
+       86,
+       6
+      ],
+      "flechas": [
+       {
+        "t": "presion",
+        "de": [
+         76,
+         10
+        ],
+        "a": [
+         82,
+         8
+        ]
+       },
+       {
+        "t": "pase",
+        "de": [
+         86,
+         6
+        ],
+        "a": [
+         80,
+         20
+        ]
+       }
+      ],
+      "zonas": []
+     },
+     {
+      "texto": "Salto del mediocentro: el 6 sale fuerte al R8, el 8 cierra el centro y el 9 vuelve presionando por detrás. Rival encerrado en la banda.",
+      "eq": [
+       {
+        "r": "9",
+        "x": 92,
+        "y": 27
+       },
+       {
+        "r": "9b",
+        "x": 87,
+        "y": 36
+       },
+       {
+        "r": "MI",
+        "x": 82,
+        "y": 8
+       },
+       {
+        "r": "6",
+        "x": 72,
+        "y": 26
+       },
+       {
+        "r": "8",
+        "x": 72,
+        "y": 36
+       },
+       {
+        "r": "MD",
+        "x": 76,
+        "y": 52
+       }
+      ],
+      "rv": [
+       {
+        "r": "RPOR",
+        "x": 101,
+        "y": 34
+       },
+       {
+        "r": "RDCD",
+        "x": 94,
+        "y": 24
+       },
+       {
+        "r": "RDCI",
+        "x": 94,
+        "y": 44
+       },
+       {
+        "r": "R6",
+        "x": 84,
+        "y": 34
+       },
+       {
+        "r": "R8",
+        "x": 80,
+        "y": 20
+       },
+       {
+        "r": "R10",
+        "x": 80,
+        "y": 44
+       },
+       {
+        "r": "RLD",
+        "x": 86,
+        "y": 6
+       }
+      ],
+      "balon": [
+       80,
+       20
+      ],
+      "flechas": [
+       {
+        "t": "presion",
+        "de": [
+         72,
+         26
+        ],
+        "a": [
+         78,
+         21
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         92,
+         27
+        ],
+        "a": [
+         84,
+         22
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         72,
+         36
+        ],
+        "a": [
+         74,
+         30
+        ]
+       },
+       {
+        "t": "presion",
+        "de": [
+         82,
+         8
+        ],
+        "a": [
+         81,
+         15
+        ]
+       }
+      ],
+      "zonas": [
+       {
+        "x": 72,
+        "y": 4,
+        "w": 16,
+        "h": 22,
+        "c": "a",
+        "txt": "zona de robo"
+       }
+      ]
+     }
+    ],
+    "claves": [
+     "En la sesión se progresa de 6v6 a 8v8 con porteros y luego a 11v11.",
+     "Los puntas presionan con carrera curva para dejar al mediocentro rival en su sombra y llevar el juego hacia fuera.",
+     "El mediocentro salta sobre el interior que recibe y su compañero cierra el centro.",
+     "Objetivo: que el 1-4-3-3 rival no pueda progresar por dentro."
+    ]
+   }
+  }
+ ]
+}

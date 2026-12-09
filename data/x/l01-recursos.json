@@ -1,0 +1,1382 @@
+{
+ "tipo": "recursos",
+ "lote": "l01",
+ "items": [
+  {
+   "url": "https://www.thefa.com/bootroom/resources/coaching/how-england-u15s-play-out-from-the-back",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.4"
+    },
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fifatrainingcentre.com/en/game/game-insights/building-from-goal-kicks.php",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.4"
+    },
+    {
+     "k": "leccion",
+     "id": "5.6"
+    },
+    {
+     "k": "abp",
+     "id": "meta-of-1"
+    },
+    {
+     "k": "abp",
+     "id": "meta-of-2"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fifatrainingcentre.com/en/practice/elite-sessions/goalkeeper/goalkeepersbuildup.php",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.4"
+    },
+    {
+     "k": "leccion",
+     "id": "1.2"
+    }
+   ]
+  },
+  {
+   "url": "https://es.coachesvoice.com/cv/roberto-de-zerbi-variables-tacticas/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.4"
+    },
+    {
+     "k": "leccion",
+     "id": "1.9"
+    },
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ]
+  },
+  {
+   "url": "https://learning.coachesvoice.com/?p=59417",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "leccion",
+     "id": "2.1"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ]
+  },
+  {
+   "url": "https://es.coachesvoice.com/analisis-las-variables-tacticas-de-pep-guardiola",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.10"
+    },
+    {
+     "k": "leccion",
+     "id": "1.3"
+    },
+    {
+     "k": "leccion",
+     "id": "2.2"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ]
+  },
+  {
+   "url": "https://es.coachesvoice.com/cv/cesc-fabregas-clase-magistral-entrenador/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.1"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wDRVk4qvDX0",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.15"
+    },
+    {
+     "k": "leccion",
+     "id": "3.3"
+    },
+    {
+     "k": "formacion",
+     "id": "343"
+    }
+   ]
+  },
+  {
+   "url": "https://learning.coachesvoice.com/cv/mikel-arteta-arsenal-pep-guardiola/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.3"
+    },
+    {
+     "k": "leccion",
+     "id": "1.10"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    },
+    {
+     "k": "formacion",
+     "id": "442"
+    }
+   ]
+  },
+  {
+   "url": "https://learning.coachesvoice.com/cv/arne-slot-liverpool-tactics/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.1"
+    },
+    {
+     "k": "leccion",
+     "id": "2.1"
+    },
+    {
+     "k": "leccion",
+     "id": "4.1"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ]
+  },
+  {
+   "url": "https://www.uefa.com/uefachampionsleague/news/028a-1a1bf5c2d303-4a5106d81f09-1000--champions-league-performance-insights-setting-the-press",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.1"
+    },
+    {
+     "k": "leccion",
+     "id": "3.3"
+    },
+    {
+     "k": "leccion",
+     "id": "1.7"
+    }
+   ]
+  },
+  {
+   "url": "https://fr.uefa.com/uefachampionsleague/news/0295-1cf23f131450-a7fbf2264d6a-1000--champions-league-performance-insights-man-marking-and-ho",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.7"
+    },
+    {
+     "k": "leccion",
+     "id": "3.3"
+    },
+    {
+     "k": "formacion",
+     "id": "343"
+    }
+   ]
+  },
+  {
+   "url": "https://www.uefa.com/uefachampionsleague/news/02a1-1fceb8b0716e-5ad137580ad0-1000--champions-league-performance-insights-finding-solutions-to-m",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.7"
+    }
+   ]
+  },
+  {
+   "url": "https://www.uefa.com/uefachampionsleague/news/02ab-22018a8bfba6-a4a2da1afe31-1000--champions-league-performance-insights-how-porto-beat-the-pre/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.7"
+    },
+    {
+     "k": "leccion",
+     "id": "t1"
+    },
+    {
+     "k": "movimiento",
+     "id": "desmarque-apoyo"
+    }
+   ]
+  },
+  {
+   "url": "https://www.premierleague.com/en/news/4244321",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "2.2"
+    },
+    {
+     "k": "leccion",
+     "id": "2.3"
+    },
+    {
+     "k": "movimiento",
+     "id": "contrapresion"
+    }
+   ]
+  },
+  {
+   "url": "https://www.premierleague.com/en/news/4243812",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m2"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ]
+  },
+  {
+   "url": "https://www.premierleague.com/en/news/4244274",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.3"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ]
+  },
+  {
+   "url": "https://www.sportbible.com/football/pep-lijnders-gives-masterclass-on-liverpools-win-against-barcelona-20220429",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "2.2"
+    },
+    {
+     "k": "leccion",
+     "id": "3.1"
+    },
+    {
+     "k": "movimiento",
+     "id": "contrapresion"
+    }
+   ]
+  },
+  {
+   "url": "https://www.noticiasrcn.com/deportes/idea-de-juego-de-nestor-lorenzo-seleccion-colombia-422961",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.11"
+    },
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    },
+    {
+     "k": "formacion",
+     "id": "4141"
+    }
+   ]
+  },
+  {
+   "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/11799925/el-aporte-de-alberto-gamero-a-millonarios-proceso-tres-anos",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.1"
+    },
+    {
+     "k": "formacion",
+     "id": "4231"
+    }
+   ]
+  },
+  {
+   "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/12991822/reyes-detallo-los-secretos-de-su-junior-campeon",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "2.1"
+    },
+    {
+     "k": "leccion",
+     "id": "5.5"
+    }
+   ]
+  },
+  {
+   "url": "https://es.coachesvoice.com/?p=60811",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.1"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ]
+  },
+  {
+   "url": "https://es.coachesvoice.com/?p=60124",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.2"
+    },
+    {
+     "k": "formacion",
+     "id": "442"
+    },
+    {
+     "k": "movimiento",
+     "id": "basculacion"
+    }
+   ]
+  },
+  {
+   "url": "https://www.audible.com.au/podcast/Tactica-y-Sistemas/episodes/B09WCNMF6B",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    }
+   ]
+  },
+  {
+   "url": "https://www.skysports.com/football/news/11096/12997384/fernando-dinizs-innovative-tactics-with-fluminense-can-he-win-the-copa-libertadores-and-change-football-too",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.1"
+    },
+    {
+     "k": "leccion",
+     "id": "1.9"
+    },
+    {
+     "k": "movimiento",
+     "id": "pared"
+    }
+   ]
+  },
+  {
+   "url": "https://spielverlagerung.com/2016/03/07/how-to-create-a-game-model/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    },
+    {
+     "k": "leccion",
+     "id": "t2"
+    }
+   ]
+  },
+  {
+   "url": "https://spielverlagerung.com/2014/11/26/juego-de-posicion-a-short-explanation/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.1"
+    },
+    {
+     "k": "leccion",
+     "id": "m1"
+    }
+   ]
+  },
+  {
+   "url": "https://spielverlagerung.com/2014/10/07/counter-or-gegenpressing/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "2.2"
+    },
+    {
+     "k": "movimiento",
+     "id": "contrapresion"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fcbarcelona.es/es/noticias/1475196/los-fundamentos-del-futbol-barca",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.1"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fcbarcelona.es/es/noticias/724106/el-rondo-no-engana",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.1"
+    }
+   ]
+  },
+  {
+   "url": "https://www.skysports.com/football/news/11096/13209170/inside-the-ecuador-club-producing-world-class-talent",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    },
+    {
+     "k": "leccion",
+     "id": "m3"
+    }
+   ]
+  },
+  {
+   "url": "https://www.primicias.ec/deportes/ligapro/independiente-del-valle/joaquin-papa-objetivos-metodologia-estructura-idea-juego-115645/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bundesliga.com/en/bundesliga/news/xabi-alonso-bayer-leverkusen-tactics-25350",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "2.5"
+    },
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "formacion",
+     "id": "343"
+    }
+   ]
+  },
+  {
+   "url": "https://learning.coachesvoice.com/cv/xabi-alonso-tactics-bayer-leverkusen-2022-23/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "2.5"
+    },
+    {
+     "k": "formacion",
+     "id": "343"
+    }
+   ]
+  },
+  {
+   "url": "https://www.laliga.com/en-US/news/analysis-how-hansi-flick-and-the-defensive-duo-of-inigo-martinez-and-pau-cubarsi-are-keeping-laliga-ea-sports-leaders-fc-barcelonas-opponents-offside",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.6"
+    },
+    {
+     "k": "leccion",
+     "id": "3.1"
+    },
+    {
+     "k": "movimiento",
+     "id": "achique"
+    }
+   ]
+  },
+  {
+   "url": "https://www.thefa.com/learning/interviews/carlo-ancelotti/be-flexible-in-your-thinking",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    }
+   ]
+  },
+  {
+   "url": "https://learning.coachesvoice.com/cv/carlo-ancelotti-real-madrid/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    }
+   ]
+  },
+  {
+   "url": "https://learning.coachesvoice.com/cv/modern-goalkeeper-football-tactics-explained-alisson-ederson-ter-stegen/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.4"
+    }
+   ]
+  },
+  {
+   "url": "https://editorial.uefa.com/resources/0285-190a81f7e091-323e8bfbc968-1000/uefa_goalkeeper_coaching_en.pdf",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.7"
+    },
+    {
+     "k": "leccion",
+     "id": "1.4"
+    }
+   ]
+  },
+  {
+   "url": "https://www.skysports.com/football/news/11095/12901841/joao-nuno-fonseca-interview-roberto-de-zerbis-tactical-evolution-and-the-trends-set-to-change-football-coaching",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    },
+    {
+     "k": "leccion",
+     "id": "t2"
+    }
+   ]
+  },
+  {
+   "url": "https://podcasts.apple.com/podcast/id1227699368",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.1"
+    },
+    {
+     "k": "leccion",
+     "id": "m1"
+    }
+   ]
+  },
+  {
+   "url": "https://learning.coachesvoice.com",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    },
+    {
+     "k": "leccion",
+     "id": "m1"
+    }
+   ]
+  },
+  {
+   "url": "https://es.coachesvoice.com",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m1"
+    },
+    {
+     "k": "leccion",
+     "id": "m3"
+    }
+   ]
+  },
+  {
+   "url": "https://podcasts.apple.com/us/podcast/the-coaches-voice-podcast/id1600087670",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    }
+   ]
+  },
+  {
+   "url": "https://spielverlagerung.com/tactical-theory/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m1"
+    },
+    {
+     "k": "leccion",
+     "id": "1.1"
+    }
+   ]
+  },
+  {
+   "url": "https://breakingthelines.com/@btl/some-tactics-obsessed-football-youtubers-to-watch",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m1"
+    },
+    {
+     "k": "leccion",
+     "id": "1.1"
+    }
+   ]
+  },
+  {
+   "url": "https://www.elespectador.com/deportes/futbol-colombiano/juan-carlos-osorio-la-rotacion-y-los-otros-principios-que-ahora-aplica-en-america/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m2"
+    },
+    {
+     "k": "leccion",
+     "id": "m3"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    },
+    {
+     "k": "formacion",
+     "id": "343"
+    }
+   ]
+  },
+  {
+   "url": "https://learning.coachesvoice.com/cv/4-3-3-formation-klopp-arteta-xavi/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.1"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ]
+  },
+  {
+   "url": "https://www.premierleague.com/en/news/4243787",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.5"
+    },
+    {
+     "k": "formacion",
+     "id": "442"
+    }
+   ]
+  },
+  {
+   "url": "https://learning.coachesvoice.com/cv/4-4-2-football-tactics-ferguson-simeone-hasenhuttl-dyche/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.2"
+    },
+    {
+     "k": "leccion",
+     "id": "3.5"
+    },
+    {
+     "k": "formacion",
+     "id": "442"
+    }
+   ]
+  },
+  {
+   "url": "https://www.premierleague.com/en/news/4243786",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.8"
+    },
+    {
+     "k": "leccion",
+     "id": "1.1"
+    },
+    {
+     "k": "formacion",
+     "id": "442"
+    }
+   ]
+  },
+  {
+   "url": "https://www.premierleague.com/en/news/4244158",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.2"
+    },
+    {
+     "k": "leccion",
+     "id": "3.4"
+    },
+    {
+     "k": "formacion",
+     "id": "451"
+    }
+   ]
+  },
+  {
+   "url": "https://jobsinfootball.com/blog/tactics/4-5-1-formation/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.2"
+    },
+    {
+     "k": "formacion",
+     "id": "451"
+    }
+   ]
+  },
+  {
+   "url": "https://www.premierleague.com/en/news/4243851",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "formacion",
+     "id": "4141"
+    }
+   ]
+  },
+  {
+   "url": "https://learning.coachesvoice.com/cv/3-2-4-1-formation-tactics-explained/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.8"
+    },
+    {
+     "k": "formacion",
+     "id": "4141"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ]
+  },
+  {
+   "url": "https://www.premierleague.com/en/news/4244194",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "2.5"
+    },
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "formacion",
+     "id": "343"
+    }
+   ]
+  },
+  {
+   "url": "https://jobsinfootball.com/blog/tactics/3-4-3-formation/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "2.5"
+    },
+    {
+     "k": "formacion",
+     "id": "343"
+    }
+   ]
+  },
+  {
+   "url": "https://www.soccercoachingpro.com/?p=5952",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "2.5"
+    },
+    {
+     "k": "leccion",
+     "id": "1.12"
+    },
+    {
+     "k": "formacion",
+     "id": "3412"
+    },
+    {
+     "k": "movimiento",
+     "id": "desmarque-ruptura"
+    }
+   ]
+  },
+  {
+   "url": "https://www.premierleague.com/en/news/4244123",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "2.5"
+    },
+    {
+     "k": "leccion",
+     "id": "3.4"
+    },
+    {
+     "k": "formacion",
+     "id": "3412"
+    }
+   ]
+  },
+  {
+   "url": "https://learning.coachesvoice.com/gian-piero-gasperini-atalanta-serie-a-inter-milan/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.3"
+    },
+    {
+     "k": "leccion",
+     "id": "2.5"
+    },
+    {
+     "k": "formacion",
+     "id": "343"
+    },
+    {
+     "k": "formacion",
+     "id": "3412"
+    }
+   ]
+  },
+  {
+   "url": "https://learning.coachesvoice.com/cv/formations-football-tactics-explained-best-most-used/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    },
+    {
+     "k": "leccion",
+     "id": "e1"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fifatrainingcentre.com",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "m1"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fifatrainingcentre.com/en/practice/grassroots/grassroots-and-youth-football-essentials/grassroots-coaching-essentials/an-introduction-to-play-practice-play.php",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "t1"
+    }
+   ]
+  },
+  {
+   "url": "https://fifatrainingcentre.com/en/practice/talent-coach-programme/training-framework/scales-of-the-game.php",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t1"
+    },
+    {
+     "k": "leccion",
+     "id": "m1"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fifatrainingcentre.com/media/native/world-cup-2022/Enhanced%20Football%20Intelligence%20EN.pdf",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.13"
+    },
+    {
+     "k": "leccion",
+     "id": "1.8"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fifatrainingcentre.com/en/game/tournaments/fcwc/2025/team-analyses/tsg-roundtable-analysing-solutions-against-teams-that-press-high.php",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.4"
+    },
+    {
+     "k": "leccion",
+     "id": "1.11"
+    },
+    {
+     "k": "leccion",
+     "id": "1.7"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fifatrainingcentre.com/en/game/tournaments/fcwc/2025/team-analyses/tsg-roundtable-inverting-full-backs-goal-kick-routines-and-goalkeeper-distribution.php",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.3"
+    },
+    {
+     "k": "leccion",
+     "id": "5.6"
+    },
+    {
+     "k": "leccion",
+     "id": "1.4"
+    },
+    {
+     "k": "abp",
+     "id": "meta-of-1"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fifatrainingcentre.com/en/game/tournaments/fcwc/2025/team-analyses/increased-use-of-high-press-and-pressing-strategies.php",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.1"
+    },
+    {
+     "k": "leccion",
+     "id": "5.6"
+    },
+    {
+     "k": "abp",
+     "id": "meta-of-1"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fifatrainingcentre.com/en/game/tournaments/fu20wc/morocco-1-4-3-3-build-up-v-spain-1-4-2-2-high-press.php",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.5"
+    },
+    {
+     "k": "formacion",
+     "id": "442"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/building-up-in-a-back-three-and-exploiting-inside-channels.php",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.15"
+    },
+    {
+     "k": "leccion",
+     "id": "2.1"
+    },
+    {
+     "k": "movimiento",
+     "id": "incrustacion-6"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fifatrainingcentre.com/en/practice/elite-sessions/clubs-and-academies/dutch-academies/nec-nijmegen-u19-denying-central-progression-in-a-4-4-2-versus-a-4-3-3.php",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.1"
+    },
+    {
+     "k": "leccion",
+     "id": "1.5"
+    },
+    {
+     "k": "formacion",
+     "id": "442"
+    },
+    {
+     "k": "movimiento",
+     "id": "presion-orientada"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/press-and-regain/4v4-plus-4-small-sided-game-pressing-and-defensive-shape.php",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.5"
+    },
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "movimiento",
+     "id": "basculacion"
+    }
+   ]
+  },
+  {
+   "url": "https://www.theifab.com/law-changes/2025-26/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t5"
+    },
+    {
+     "k": "leccion",
+     "id": "1.4"
+    }
+   ]
+  },
+  {
+   "url": "https://www.theifab.com/news/the-ifab-introduces-further-measures-to-improve-match-flow-and-player-behaviour",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t5"
+    },
+    {
+     "k": "leccion",
+     "id": "5.6"
+    },
+    {
+     "k": "leccion",
+     "id": "5.3"
+    }
+   ]
+  },
+  {
+   "url": "https://www.uefa.com/news-media/news/02a9-219e9938ce03-97a84993f054-1000--mind-your-head-uefa-s-age-by-age-guide-to-safer-heading/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    },
+    {
+     "k": "leccion",
+     "id": "3.6"
+    }
+   ]
+  },
+  {
+   "url": "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "url": "https://uefa.com/development/coaches/uefa-coaching-licences/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    }
+   ]
+  },
+  {
+   "url": "https://www.champions-journal.com/500/picking-the-trends",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "3.3"
+    },
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.13"
+    },
+    {
+     "k": "movimiento",
+     "id": "centro-pase-atras"
+    }
+   ]
+  },
+  {
+   "url": "https://indd.adobe.com/view/publication/f2775b56-3f10-48b1-af79-55026873e9a5/l7c5/publication-web-resources/pdf/UCL_Tech-Report_2023-24_Digital.pdf",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "1.13"
+    },
+    {
+     "k": "leccion",
+     "id": "3.1"
+    }
+   ]
+  },
+  {
+   "url": "https://www.conmebol.com/wp-content/uploads/2022/01/Manual-Juvenil-Esp.pdf",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    },
+    {
+     "k": "leccion",
+     "id": "m1"
+    },
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "url": "https://cdn.conmebol.com/wp-content/uploads/2026/07/Licencia-de-Entrenadores-CONMEBOL-2026portugues.pdf",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    }
+   ]
+  },
+  {
+   "url": "https://www.thefa.com/bootroom/resources/coaching/the-fas-4-corner-model",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    },
+    {
+     "k": "leccion",
+     "id": "t1"
+    }
+   ]
+  },
+  {
+   "url": "https://www.ussoccer.com/us-way/player-development/game/game-formats",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t5"
+    },
+    {
+     "k": "leccion",
+     "id": "1.4"
+    },
+    {
+     "k": "leccion",
+     "id": "t2"
+    }
+   ]
+  },
+  {
+   "url": "https://inside.fifa.com/es/news/futbol-con-futuro-colombia-lanza-un-ambicioso-proyecto-con-apoyo-de-la-fifa",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    }
+   ]
+  },
+  {
+   "url": "https://www.mindeporte.gov.co/files/a146eea2-f473-4426-9ecc-28e6ddbecad9/a146f77e-2a46-4e68-93f2-863920ea9f6d/Reglamento-JIN-2026-futbol.pdf",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "e2"
+    }
+   ]
+  },
+  {
+   "url": "https://doi.org/10.3389/fpsyg.2020.553813",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t1"
+    }
+   ]
+  },
+  {
+   "url": "https://doi.org/10.3389/fspor.2025.1592536",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "url": "https://opus.lib.uts.edu.au/handle/10453/18335",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "url": "https://doi.org/10.1007/s40279-017-0834-8",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "url": "https://doi.org/10.3389/fspor.2022.975900",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "url": "https://www.gssiweb.org/sports-science-exchange/article/sse-158-hydration-and-thermal-strain-in-youth-sports-responses-and-recommendations-to-minimize-clinical-risk-and-optimize-performance-in-the-heat",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t4"
+    },
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10819496/",
+   "relacionados": [
+    {
+     "k": "leccion",
+     "id": "t4"
+    }
+   ]
+  }
+ ]
+}
