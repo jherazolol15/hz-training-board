@@ -1,0 +1,723 @@
+{
+ "tipo": "investigacion",
+ "lote": "i01",
+ "items": [
+  {
+   "id": "corners-revision-sistematica",
+   "titulo": "Córners: qué dicen 21 estudios sobre cómo atacarlos y defenderlos",
+   "idea": "En el córner, mover a 3–4 atacantes con envíos indirectos al segundo palo y defender en mixto cuidando el primer palo se asocia con mejores resultados.",
+   "area": "tactica",
+   "tipo_estudio": "Revisión sistemática (un trabajo que reúne y evalúa con un método fijo todos los estudios publicados sobre un tema), siguiendo la guía PRISMA.",
+   "pregunta": "¿Qué patrones técnicos y tácticos del córner, en ataque y en defensa, se relacionan con rematar o con recibir gol en el fútbol masculino?",
+   "muestra": "21 estudios de fútbol masculino encontrados en Web of Science y Scopus (búsqueda de marzo de 2025).",
+   "metodo": "Los autores buscaron, filtraron y resumieron los estudios sobre córners, y evaluaron la calidad de cada uno con una lista de 13 puntos.",
+   "hallazgos": [
+    "En un partido se cobran alrededor de 10 córners.",
+    "La mayoría de los envíos cae en la zona central entre el área chica y el punto penal.",
+    "Atacar el córner con 3–4 jugadores en movimiento y con envíos indirectos al segundo palo se asoció con más remates a puerta.",
+    "Defender con marcaje mixto y jugadores tapando el primer palo se asoció con menos goles en contra; un estudio citado (Pulling y Newton) registró 1 gol en 148 córners con dos hombres en el primer palo frente a 8 en 159 con otra organización.",
+    "Solo dos de los estudios revisados analizaron qué pasa en la transición cuando se pierde el balón después del córner."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es una revisión sistemática con control de calidad, pero junta estudios observacionales que dividen el área de formas distintas y casi no tienen en cuenta el contexto, así que los resultados son tendencias y no reglas firmes.",
+   "limites": [
+    "Cada estudio dividió las zonas del área a su manera, por lo que comparar cifras entre ellos es difícil.",
+    "Casi no se consideró el marcador ni el minuto del partido.",
+    "Solo incluye fútbol masculino, artículos en inglés y dos bases de datos."
+   ],
+   "para_ti": [
+    "Para Profesional, Sub-23 y Sub-20 de Jaguares: el córner ensayado con 3–4 atacantes en movimiento y un envío indirecto al segundo palo tiene respaldo como opción principal, no como única.",
+    "En defensa, el mixto con dos jugadores fijos en el primer palo es una base razonable para todo el club; en Sub-13 y Sub-15 de Los Calidosos conviene enseñar primero los roles (zonal que ataca el balón, marcador que no pierde a su hombre) antes que la jugada completa.",
+    "Casi nadie ha estudiado la pérdida tras el córner: trabaje la vigilancia de los que se quedan atrás, porque ahí el riesgo no está medido.",
+    "En Baby Fútbol el córner es solo una excusa para jugar al primer y segundo palo; no tiene sentido montar bloqueos ni marcajes complejos."
+   ],
+   "al_campo": {
+    "titulo": "Córner contra córner: ataque dinámico vs defensa mixta",
+    "descripcion": "Medio campo con portería y portero. Ataca un grupo de 6 (lanzador, 3–4 que se mueven, 1 en el rechace) contra 6 defensores más portero en mixto: 2 fijos en el primer palo, 2 zonales en el área chica y 2 marcando. El ataque suma 1 punto por remate a puerta y 3 por gol; la defensa suma 1 punto por despeje y 2 si tras recuperar saca el balón en conducción o pase más allá de una línea a 30 m. Tras cada córner se juegan 8 segundos de transición para que la vigilancia del ataque también trabaje. Cambian roles cada bloque.",
+    "dosis": "3 bloques de 6 córners por equipo, 1 minuto entre córners y 3 minutos de pausa con hidratación a la sombra entre bloques; en Montería, programarlo a primera hora o al final de la tarde."
+   },
+   "claves": [
+    "córner",
+    "saque de esquina",
+    "balón parado",
+    "marcaje mixto",
+    "primer palo",
+    "segundo palo",
+    "corner kick",
+    "set piece",
+    "mixed marking",
+    "systematic review"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.1"
+    },
+    {
+     "k": "leccion",
+     "id": "5.2"
+    },
+    {
+     "k": "abp",
+     "id": "cor-of-2"
+    },
+    {
+     "k": "abp",
+     "id": "cor-def-2"
+    }
+   ],
+   "original": {
+    "titulo": "Technical–Tactical Analysis of Corner Kicks in Male Soccer: A Systematic Review",
+    "autores": "Plakias S, Armatas V, Giakas G",
+    "anio": 2025,
+    "revista": "Applied Sciences 15(9):4984",
+    "url": "https://doi.org/10.3390/app15094984",
+    "doi": "10.3390/app15094984",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-11"
+  },
+  {
+   "id": "contrapresion-rest-defence-premier",
+   "titulo": "Contrapresión y vigilancia: lo que protege de verdad al perder el balón arriba",
+   "idea": "Dejar más jugadores en la zona de vigilancia se asoció con menos remates y menos metros concedidos tras perder en campo rival, y contrapresionar no aumentó los remates en contra pero sí el terreno cedido.",
+   "area": "tactica",
+   "tipo_estudio": "Estudio observacional de una temporada completa de una liga, con reglas de clasificación acordadas con entrenadores y analistas.",
+   "pregunta": "¿Cómo se relacionan la contrapresión y la organización de la defensa de vigilancia (rest defence) con lo que concede un equipo después de perder el balón?",
+   "muestra": "Los 380 partidos de la Premier League 2020/21, con 12.460 secuencias de posesión.",
+   "metodo": "Se definió la defensa de vigilancia (rest defence: los jugadores que quedan detrás del balón mientras se ataca) contando cuántos había en la zona de vigilancia, con reglas pactadas con entrenadores y analistas, y se clasificaron las acciones de contrapresión para relacionarlas con remates y terreno concedido.",
+   "hallazgos": [
+    "Con más jugadores en la zona de vigilancia, el rival remató menos y avanzó menos tras una pérdida en el último tercio rival.",
+    "La forma de organizar la vigilancia no se relacionó con que el equipo decidiera contrapresionar, al contrario de lo que esperaban los entrenadores consultados.",
+    "Contrapresionar no hizo subir los remates concedidos, pero sí el terreno que el rival logró ganar.",
+    "La contrapresión funcionó mejor contra rivales de nivel bajo y medio que contra los mejores equipos."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "La muestra es muy grande (toda una temporada), pero es una sola liga y una sola temporada, con reglas de clasificación propias y resultados que son asociaciones.",
+   "limites": [
+    "Datos de una sola liga y una sola temporada.",
+    "Las reglas para clasificar contrapresión y vigilancia son de los autores; otros podrían definirlas distinto.",
+    "Muestra relaciones, no demuestra causa y efecto."
+   ],
+   "para_ti": [
+    "En Profesional y Sub-23, cuando el 1-4-3-3 ataca en campo rival, asegure primero el número en la vigilancia (centrales, pivote y un lateral) antes de pedir más gente arriba: en el estudio, más jugadores en esa zona se relacionaron con conceder menos remates y menos metros.",
+    "La contrapresión no es gratis: puede costar metros. Úsela con convicción, pero sabiendo que contra los rivales más fuertes del torneo rinde menos y la vigilancia tiene que estar lista.",
+    "En Sub-15 y Sub-17 enseñe las dos cosas como un mismo hábito: mientras atacamos, alguien ya está pensando en la pérdida; en Sub-13 y Baby Fútbol basta con la regla 'siempre queda alguien atrás'.",
+    "Con el calor de Montería, una vigilancia bien ocupada ahorra carreras largas hacia atrás que una contrapresión fallida obliga a hacer."
+   ],
+   "al_campo": {
+    "titulo": "Ataque en último tercio con vigilancia contada",
+    "descripcion": "Campo de 60 x 50 m dividido en dos mitades, con portería y portero en cada lado. El equipo A (7 jugadores) ataca en la mitad rival contra 5 defensores; detrás, en su propia mitad, deja un número fijo de jugadores de vigilancia frente a 2 delanteros rivales que esperan. Se alternan rondas con 2 y con 3 en vigilancia. Al perder, el equipo A elige: contrapresionar 5 segundos o replegar. El equipo B cuenta 1 punto si cruza la mitad con el balón y 2 si remata. El equipo A suma 1 punto por recuperación en campo rival y 2 por gol. Al final se comparan los puntos concedidos con 2 y con 3 en vigilancia.",
+    "dosis": "4 series de 4 minutos con 2 minutos de pausa e hidratación; en horas de mucho calor, bajar a 3 series y ampliar la pausa a 3 minutos."
+   },
+   "claves": [
+    "contrapresión",
+    "rest defence",
+    "defensa de vigilancia",
+    "transición defensiva",
+    "pérdida en último tercio",
+    "counterpressing",
+    "gegenpressing",
+    "Premier League",
+    "performance analysis"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "2.2"
+    },
+    {
+     "k": "leccion",
+     "id": "2.1"
+    },
+    {
+     "k": "movimiento",
+     "id": "contrapresion"
+    },
+    {
+     "k": "movimiento",
+     "id": "vigilancia"
+    }
+   ],
+   "original": {
+    "titulo": "A rule-based approach to classify counterpressing – analysis of its risks and relationship with rest defence",
+    "autores": "Peters A, Parmar N, Davies M, James N",
+    "anio": 2025,
+    "revista": "International Journal of Performance Analysis in Sport",
+    "url": "https://doi.org/10.1080/24748668.2025.2473799",
+    "doi": "10.1080/24748668.2025.2473799",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-11"
+  },
+  {
+   "id": "rest-defence-bundesliga-tracking",
+   "titulo": "Defensa de vigilancia: la clave es recuperar rápido tras la pérdida",
+   "idea": "En la Bundesliga, lo que más se relacionó con frenar el contraataque tras perder arriba fue recuperar el balón lo antes posible, apoyado por una vigilancia con superioridad y control del espacio profundo.",
+   "area": "analisis",
+   "tipo_estudio": "Estudio de métodos mixtos: entrevistas a expertos más datos de tracking y un modelo de machine learning.",
+   "pregunta": "¿Qué factores hacen que la defensa de vigilancia tenga éxito tras perder el balón en el último tercio rival?",
+   "muestra": "Entrevistas a 7 entrenadores profesionales y datos de 153 partidos de la Bundesliga 2020/21, con 2.951 situaciones de pérdida.",
+   "metodo": "Los entrenadores ayudaron a definir la defensa de vigilancia; luego se usaron datos de tracking (registro de la posición de todos los jugadores y del balón durante el partido) y de eventos. Se contó como éxito recuperar en 12 segundos y como fracaso un remate rival en ese tiempo, y un modelo de machine learning (programa que aprende patrones a partir de muchos datos) intentó predecir el resultado.",
+   "hallazgos": [
+    "Los defensores de vigilancia tuvieron en promedio una superioridad de 1,69 (±1,00) jugadores sobre los atacantes rivales.",
+    "El atacante rival controlaba cerca del 11,5 % del espacio de esa zona.",
+    "El 97 % de las situaciones terminaron bien para el equipo que perdió el balón: el fracaso es raro, pero cuando ocurre sale caro.",
+    "Recuperar el balón lo más rápido posible después de perderlo fue el factor de éxito más importante.",
+    "Controlar los espacios a la espalda y vigilar a los contraatacantes más peligrosos también influyeron."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Combina la opinión de entrenadores con una muestra grande de datos de tracking, pero es una sola liga y una sola temporada, y el modelo distingue mal los pocos casos de fracaso.",
+   "limites": [
+    "El modelo predice bien el éxito pero casi no distingue los fracasos (AUC de 0,60, poco mejor que adivinar).",
+    "Solo una liga, una temporada y nivel de élite."
+   ],
+   "para_ti": [
+    "Para Profesional y Sub-23 de Jaguares: la vigilancia funciona como red de seguridad, pero el estudio apunta a que el factor principal es la reacción inmediata tras la pérdida; entrene ambas cosas juntas.",
+    "Con el 1-4-3-3, buscar tener un jugador de más atrás que los delanteros rivales que se quedan arriba es una referencia útil, sin volverla una cifra fija.",
+    "En Sub-17 y Sub-20, la tarea de vigilancia debe incluir quién cuida la espalda y a quién se marca cuando el rival deja a su jugador más rápido arriba.",
+    "En formativas (Sub-13, Sub-15) la idea se resume en reaccionar rápido al perder y no dejar solo al último defensor; los números de la Bundesliga no aplican tal cual."
+   ],
+   "al_campo": {
+    "titulo": "Pérdida provocada con reloj de 12 segundos",
+    "descripcion": "Medio campo más 15 m, con portería grande y portero defendida por el equipo A y dos mini porterías en la línea de medio campo. El equipo A (8 jugadores, 3 de ellos en vigilancia) ataca contra 6 rivales; 2 delanteros rivales esperan cerca de medio campo. Cuando el entrenador grita o el A pierde el balón, arranca un conteo de 12 segundos: el A suma 2 puntos si recupera en ese tiempo y 1 si evita el remate; el rival suma 3 si remata o anota en las mini porterías. Rote a los jugadores de vigilancia en cada serie.",
+    "dosis": "5 series de 3 minutos con 2 minutos de pausa activa e hidratación; en el calor de Montería, limitar a 4 series si la sesión es en horas centrales."
+   },
+   "claves": [
+    "defensa de vigilancia",
+    "rest defence",
+    "transición defensiva",
+    "recuperación tras pérdida",
+    "tracking",
+    "machine learning",
+    "contraataque",
+    "counterattack prevention",
+    "Bundesliga"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "2.1"
+    },
+    {
+     "k": "leccion",
+     "id": "2.4"
+    },
+    {
+     "k": "movimiento",
+     "id": "vigilancia"
+    },
+    {
+     "k": "movimiento",
+     "id": "contrapresion"
+    }
+   ],
+   "original": {
+    "titulo": "The Success Factors of Rest Defense in Soccer – A Mixed-Methods Approach of Expert Interviews, Tracking Data, and Machine Learning",
+    "autores": "Forcher L, Forcher L, Altmann S, Jekauc D, Kempe M",
+    "anio": 2023,
+    "revista": "Journal of Sports Science and Medicine 22(4):707–725",
+    "url": "https://doi.org/10.52082/jssm.2023.707",
+    "doi": "10.52082/jssm.2023.707",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-11"
+  },
+  {
+   "id": "compacidad-cerca-del-balon",
+   "titulo": "Compacidad: lo que cuenta es cerrar cerca del balón",
+   "idea": "En la Bundesliga, las defensas que recuperaron el balón se diferenciaron por tener a los 5 defensores más cercanos al balón más juntos, no por la compacidad del bloque entero.",
+   "area": "tactica",
+   "tipo_estudio": "Estudio observacional con datos de tracking de una liga profesional.",
+   "pregunta": "¿Un equipo más compacto defiende con más éxito, y qué tipo de compacidad importa?",
+   "muestra": "153 partidos de la Bundesliga 2020/21.",
+   "metodo": "Con datos de tracking y de eventos se compararon el área ocupada, la dispersión del equipo y de subgrupos, y las distancias entre líneas, en jugadas defensivas que terminaron en recuperación y en las que no.",
+   "hallazgos": [
+    "La compacidad de todo el equipo casi no cambió entre defensas exitosas y no exitosas.",
+    "Las distancias entre líneas tampoco marcaron diferencias claras.",
+    "El grupo de los 5 defensores más cercanos al balón ocupaba menos área y estaba menos disperso cuando la defensa terminaba en recuperación.",
+    "Las diferencias encontradas fueron pequeñas, así que la compacidad cerca del balón ayuda, pero no lo explica todo."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "La muestra de partidos con tracking es amplia, pero los efectos son pequeños, es una sola liga y el diseño solo muestra asociación.",
+   "limites": [
+    "Los efectos encontrados son pequeños.",
+    "Solo fútbol profesional alemán.",
+    "Muestra asociación, no causa."
+   ],
+   "para_ti": [
+    "Para Profesional, Sub-23 y Sub-20: en el bloque medio 1-4-5-1 que sale del 1-4-3-3, corrija primero la distancia entre los jugadores cercanos al balón antes que la del bloque completo.",
+    "Al corregir en video, mire a los cinco más próximos a la pelota: si están juntos y cerrando, es buena señal aunque el lado débil se vea abierto.",
+    "En Sub-15 y Sub-17 de Los Calidosos, esto se enseña con el principio de cobertura: el que presiona nunca está solo; en Sub-13 y Baby Fútbol, con juegos de pocos jugadores donde ayudar al compañero es la regla.",
+    "No sirve para concluir que la distancia entre líneas da igual; solo que en este estudio no fue lo que separó las defensas exitosas."
+   ],
+   "al_campo": {
+    "titulo": "Los cinco cerca: juego de recuperación en zona",
+    "descripcion": "Campo de 50 x 40 m con dos porterías y porteros, 8 contra 8. El equipo que defiende suma 2 puntos si recupera el balón y en 6 segundos lo lleva a una de dos zonas laterales de medio campo, y 1 punto si recupera sin progresar. El entrenador congela el juego unas 4 veces por serie: si los 5 defensores más cercanos al balón caben dentro de un cuadrado de conos de 20 x 20 m que se coloca alrededor del balón, el equipo gana 1 punto extra; si no, lo pierde. El equipo que ataca suma 3 puntos por gol.",
+    "dosis": "4 series de 4 minutos con 2 minutos de pausa e hidratación a la sombra; con mucho calor, 3 series o espacio algo más corto para reducir carreras."
+   },
+   "claves": [
+    "compacidad",
+    "bloque defensivo",
+    "basculación",
+    "distancia entre líneas",
+    "presión cerca del balón",
+    "compactness",
+    "defensive success",
+    "tracking data",
+    "Bundesliga"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.2"
+    },
+    {
+     "k": "leccion",
+     "id": "3.5"
+    },
+    {
+     "k": "movimiento",
+     "id": "basculacion"
+    },
+    {
+     "k": "movimiento",
+     "id": "presion-orientada"
+    }
+   ],
+   "original": {
+    "titulo": "Is a compact organization important for defensive success in elite soccer? – Analysis based on player tracking data",
+    "autores": "Forcher L, Forcher L, Altmann S, Jekauc D, Kempe M",
+    "anio": 2024,
+    "revista": "International Journal of Sports Science & Coaching 19(2):757–768",
+    "url": "https://doi.org/10.1177/17479541231172695",
+    "doi": "10.1177/17479541231172695",
+    "acceso": "pago"
+   },
+   "revisado": "2026-12-11"
+  },
+  {
+   "id": "defender-442-o-532-juveniles",
+   "titulo": "¿Defender con línea de 4 o de 5? Diferencias pequeñas en juveniles",
+   "idea": "En un experimento con juveniles, defender en 1-5-3-2 dejó al equipo algo más junto y empujó al rival a jugar más estrecho que en 1-4-4-2, pero las diferencias fueron pequeñas.",
+   "area": "tactica",
+   "tipo_estudio": "Estudio experimental con tareas de ataque contra defensa en 11 contra 11.",
+   "pregunta": "¿Cambia el comportamiento táctico colectivo de defensores y atacantes cuando se defiende en 1-4-4-2 o en 1-5-3-2?",
+   "muestra": "69 futbolistas juveniles (la edad exacta no figura en la ficha consultada) en 72 ensayos de ataque contra defensa.",
+   "metodo": "Se jugaron ataques 11 contra 11 con la defensa organizada en 1-4-4-2 o en 1-5-3-2; las posiciones se registraron con un sistema de posicionamiento local y se analizaron también las redes de pases (quién le pasa a quién y cuántas veces).",
+   "hallazgos": [
+    "En 1-5-3-2 el equipo defensor quedó menos disperso (−0,69 m) y más cerca entre medios y delanteros (−0,81 m) y entre defensas y delanteros (−1,29 m) que en 1-4-4-2.",
+    "Contra la línea de 5, el equipo atacante ocupó menos ancho (−1,78 m), le devolvió menos balones al portero y su red de pases quedó menos conectada.",
+    "Los laterales del equipo atacante fueron los más afectados: recibieron más pases y ganaron protagonismo.",
+    "Los autores ven el 1-5-3-2 como una forma más conservadora de defender, aunque las diferencias son pequeñas."
+   ],
+   "solidez": "baja",
+   "solidez_motivo": "Es un experimento bien controlado, pero con una sola población de juveniles, tareas de entrenamiento y no partidos oficiales, y diferencias de menos de dos metros entre sistemas.",
+   "limites": [
+    "Las diferencias entre los dos sistemas fueron pequeñas.",
+    "Se midió en tareas experimentales, no en partidos oficiales.",
+    "Juveniles de un contexto concreto; no se sabe si se repite en adultos."
+   ],
+   "para_ti": [
+    "Para Sub-17, Sub-20 y Sub-23: cambiar de línea de 4 a línea de 5 para defender no transforma por sí solo el comportamiento del bloque; los principios (cobertura, basculación, distancias) pesan más que el dibujo.",
+    "Si Jaguares cierra un partido con línea de 5, prepare a los extremos y carrileros para los laterales rivales, que según el estudio pasan a recibir más balón.",
+    "En Los Calidosos el modelo es 1-4-3-3 con bloque medio 1-4-5-1: en Sub-13 y Sub-15 no hace falta enseñar la línea de 5; vale más consolidar una sola estructura defensiva.",
+    "Para Profesional sirve como dato orientativo, no como prueba: las cifras vienen de juveniles en tareas controladas."
+   ],
+   "al_campo": {
+    "titulo": "Mismo ataque, dos defensas: línea de 4 vs línea de 5",
+    "descripcion": "Tres cuartos de campo con portería y portero. Ataca un 1-4-3-3 completo (portero más 10) contra una defensa de 10 más portero que alterna cada serie entre 1-4-4-2 y 1-5-3-2. El ataque empieza en su campo con el balón en el portero o un central; suma 1 punto si un lateral recibe en el último tercio, 2 por remate y 3 por gol. La defensa suma 2 puntos por recuperación y 1 si obliga al ataque a jugar hacia atrás al portero. Al final se comparan los puntos de cada sistema y se pregunta a los jugadores qué cambió.",
+    "dosis": "4 series de 5 minutos (2 con cada sistema) con 3 minutos de pausa, hidratación y corrección; en horas de calor fuerte, 4 series de 4 minutos."
+   },
+   "claves": [
+    "1-4-4-2",
+    "1-5-3-2",
+    "línea de 5",
+    "sistema defensivo",
+    "comportamiento táctico colectivo",
+    "juveniles",
+    "4-4-2",
+    "5-3-2",
+    "defensive formation",
+    "passing networks"
+   ],
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "442"
+    },
+    {
+     "k": "formacion",
+     "id": "532"
+    },
+    {
+     "k": "leccion",
+     "id": "3.2"
+    },
+    {
+     "k": "leccion",
+     "id": "3.5"
+    }
+   ],
+   "original": {
+    "titulo": "Defending in 4-4-2 or 5-3-2 formation? small differences in footballers' collective tactical behaviours",
+    "autores": "Low B, et al.",
+    "anio": 2022,
+    "revista": "Journal of Sports Sciences 40(3):351–363",
+    "url": "https://doi.org/10.1080/02640414.2021.1993655",
+    "doi": "10.1080/02640414.2021.1993655",
+    "acceso": "pago"
+   },
+   "revisado": "2026-12-11"
+  },
+  {
+   "id": "contraataque-vs-combinativo-premier",
+   "titulo": "En la Premier, el contraataque creó más ocasiones que el ataque combinativo",
+   "idea": "Atacar rápido y en profundidad justo después de robar, antes de que el rival se reorganice, se asoció con muchas más ocasiones de gol que la posesión lenta de pases cortos.",
+   "area": "tactica",
+   "tipo_estudio": "Estudio observacional de partidos con regresión logística multinivel (un modelo estadístico que calcula cuánto cambia la probabilidad de un resultado según cada factor, teniendo en cuenta que las posesiones se agrupan por partido y equipo).",
+   "pregunta": "¿Qué tipo de ataque (contraataque, ataque rápido, combinativo o directo) y qué variables de contexto se relacionan con crear ocasiones de gol en la Premier League?",
+   "muestra": "20 partidos elegidos al azar de la Premier League 2017/18, con 1.971 posesiones de juego abierto.",
+   "metodo": "Observación sistemática de cada posesión, clasificándola por tipo de ataque: contraataque (robo en juego, ritmo alto y avance en profundidad sin que el rival se reorganice), ataque rápido (pocos pases, penetrantes y a ritmo alto), combinativo (muchos pases cortos no penetrantes a ritmo lento) y directo (pase largo de defensas a delanteros). Luego se relacionó cada tipo con la creación de ocasiones.",
+   "hallazgos": [
+    "El ataque más usado fue el rápido (36,0 %), seguido del combinativo (29,6 %), el directo (24,1 %) y el contraataque (9,5 %).",
+    "El contraataque fue unas 3,4 veces más probable de terminar en ocasión de gol que el ataque combinativo.",
+    "El ataque directo, con pelotazo de defensas a delanteros, fue menos eficaz que el combinativo para crear ocasiones.",
+    "Jugar de local aumentó la probabilidad de generar ocasiones, alrededor de 1,5 veces.",
+    "Cuando la posesión arrancó con una acción que rompía líneas dentro de los 3 primeros segundos, hubo más ocasiones (12,4 % frente a 5,5 %, en datos descriptivos)."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Analiza casi 2.000 posesiones con un modelo estadístico adecuado, pero solo de 20 partidos de una liga y una temporada, y es observacional: muestra asociaciones, no causas.",
+   "limites": [
+    "Solo 20 partidos de una liga, así que el estilo de la Premier puede no trasladarse a otras competencias.",
+    "Es un estudio observacional: no prueba que contraatacar cause las ocasiones, solo que van juntos."
+   ],
+   "para_ti": [
+    "Para el Profesional y la Sub-23 de Jaguares, el dato respalda entrenar la salida tras robo con intención vertical: los primeros segundos después de recuperar valen oro.",
+    "En Sub-17 y Sub-20 conviene enseñar a leer cuándo el rival está desordenado para acelerar y cuándo no, para que el contraataque sea una decisión y no un reflejo.",
+    "En Sub-13 y Sub-15, más que perseguir el dato, se trabaja el hábito de mirar adelante al robar; en Baby Fútbol basta con juegos de recuperar y atacar portería.",
+    "No significa dejar de construir desde atrás en el 1-4-3-3: el combinativo sigue siendo la base; el estudio sugiere que, cuando hay contraataque disponible, vale la pena aprovecharlo."
+   ],
+   "al_campo": {
+    "titulo": "Roba y ataca en 6 segundos",
+    "descripcion": "Campo de 40 x 35 m con dos porterías y porteros. 6 contra 6 más un comodín para quien tiene el balón. Si un equipo roba en juego y remata en 6 segundos o menos, el gol vale 3; si termina tras una posesión más larga, vale 1. Un pase hacia adelante en los 3 primeros segundos tras el robo da 1 punto extra aunque no haya remate. El entrenador cuenta en voz alta los segundos tras cada robo.",
+    "dosis": "4 series de 4 minutos con 2 minutos de pausa e hidratación a la sombra; en Montería, programar en las horas más frescas y reducir a 3 series en Sub-13 y Sub-15."
+   },
+   "claves": [
+    "contraataque",
+    "ataque rápido",
+    "ataque combinativo",
+    "ocasiones de gol",
+    "Premier League",
+    "counterattack",
+    "playing tactics",
+    "offensive effectiveness",
+    "multilevel analysis"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "4.1"
+    },
+    {
+     "k": "leccion",
+     "id": "4.2"
+    },
+    {
+     "k": "movimiento",
+     "id": "salida-tras-robo"
+    }
+   ],
+   "original": {
+    "titulo": "Playing tactics, contextual variables and offensive effectiveness in English Premier League soccer matches. A multilevel analysis",
+    "autores": "González-Rodenas J, Aranda-Malaves R, Tudela-Desantes A, et al.",
+    "anio": 2020,
+    "revista": "PLoS ONE 15(2):e0226978",
+    "url": "https://doi.org/10.1371/journal.pone.0226978",
+    "doi": "10.1371/journal.pone.0226978",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-11"
+  },
+  {
+   "id": "ocasiones-gol-youth-league-sub19",
+   "titulo": "Sub-19 de élite: el ataque organizado y el balón parado pesan mucho en las ocasiones",
+   "idea": "En la UEFA Youth League, los ataques organizados crearon más remates que los contraataques, el balón parado aportó una parte grande y atacar sin presión inmediata y con una acción penetrante se asoció con más remates.",
+   "area": "analisis",
+   "tipo_estudio": "Estudio observacional de partidos con regresión logística (un modelo que estima qué factores aumentan o reducen la probabilidad de un resultado).",
+   "pregunta": "¿Qué indicadores tácticos y variables de situación se relacionan con las ocasiones de gol en el fútbol Sub-19 de élite europeo?",
+   "muestra": "18 partidos de la fase de eliminación directa de la UEFA Youth League 2023/24, entre equipos Sub-19 de élite, con 319 remates finales: 181 en juego abierto y 138 de balón parado.",
+   "metodo": "Observación y codificación de cada jugada que terminó en remate con el programa Hudl Sportscode, y análisis de qué factores se asociaban al tipo de ataque y a la ocasión.",
+   "hallazgos": [
+    "El juego abierto generó más remates que el balón parado, pero el balón parado aportó una porción grande: 138 de 319 remates.",
+    "Los ataques organizados crearon más ocasiones que los contraataques.",
+    "Los remates fueron más frecuentes cuando el ataque empezó sin presión inmediata del rival y cuando hubo una acción penetrante.",
+    "Una acción penetrante al inicio hizo mucho más probable que la jugada fuera un contraataque.",
+    "Los equipos que iban ganando contraatacaban más."
+   ],
+   "solidez": "baja",
+   "solidez_motivo": "Solo 18 partidos de una temporada y de la fase eliminatoria, sin control del nivel del rival ni datos individuales; es útil porque es de juveniles, pero la muestra es pequeña.",
+   "limites": [
+    "Una sola temporada y solo fase eliminatoria: 18 de los 23 partidos de esa fase.",
+    "No hay datos individuales de jugadores ni control del nivel del rival."
+   ],
+   "para_ti": [
+    "Es de los pocos estudios en edad juvenil, así que es especialmente útil para la Sub-17 y la Sub-20 de Los Calidosos y como referencia para la Sub-23.",
+    "Es coherente con un 1-4-3-3 que construye: en esta élite juvenil el ataque organizado produjo más ocasiones que el contraataque, y los remates llegaron más cuando hubo una acción que rompió líneas.",
+    "El balón parado aportó 138 de los 319 remates: en Sub-17, Sub-20 y Sub-23 merece minutos fijos cada semana, no solo el día antes del partido.",
+    "En Sub-13 y Sub-15 la lección es más sencilla: recibir sin presión encima (buen perfil y desmarque) y buscar el pase o la conducción que supere a un rival."
+   ],
+   "al_campo": {
+    "titulo": "Ataque organizado con pase que rompe línea",
+    "descripcion": "Medio campo, 8 atacantes (dos centrales, tres medios y tres delanteros del 1-4-3-3) contra 6 defensores más portero, que al robar atacan dos miniporterías en la mitad de la cancha. Los atacantes inician desde el central sin presión inmediata. Gol normal vale 1; gol tras un pase o conducción que supere una línea defensiva vale 2. Cada 4 ataques se juega un córner o tiro libre lateral ensayado que vale doble si termina en remate a puerta.",
+    "dosis": "3 bloques de 6 minutos con 2 minutos de pausa e hidratación; en el calor de Montería, rotar defensores y bajar a 2 bloques en Sub-15."
+   },
+   "claves": [
+    "ocasiones de gol",
+    "fútbol juvenil",
+    "Sub-19",
+    "balón parado",
+    "ataque organizado",
+    "goal-scoring opportunities",
+    "UEFA Youth League",
+    "tactical indicators",
+    "set pieces"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "1.13"
+    },
+    {
+     "k": "leccion",
+     "id": "4.1"
+    },
+    {
+     "k": "leccion",
+     "id": "1.1"
+    }
+   ],
+   "original": {
+    "titulo": "Tactical Indicators and Situational Variables Affecting Goal-Scoring Opportunities in the UEFA Youth League 2023–2024",
+    "autores": "Armatas V, Plakias S, Drikos S, Mitrotasios M",
+    "anio": 2025,
+    "revista": "Applied Sciences 15(8):4532",
+    "url": "https://doi.org/10.3390/app15084532",
+    "doi": "10.3390/app15084532",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-11"
+  },
+  {
+   "id": "mas-pases-menos-tiempo-campeones",
+   "titulo": "Campeones del mundo: muchos pases, pero rápidos",
+   "idea": "En las posesiones que nacen atrás, más pases se asociaron con más goles, pero las posesiones más largas en tiempo se asociaron con menos: la clave es pasar mucho y a ritmo alto.",
+   "area": "tactica",
+   "tipo_estudio": "Estudio observacional con regresión logística de efectos mixtos (un modelo que estima la probabilidad de gol según cada factor y tiene en cuenta que las posesiones se agrupan por partido y selección).",
+   "pregunta": "¿Cómo se relacionan el número de pases y la duración de la posesión con la probabilidad de gol en las selecciones campeonas del mundo?",
+   "muestra": "4.465 posesiones iniciadas en zona defensiva por Francia, Alemania y España en los Mundiales 2010, 2014 y 2018.",
+   "metodo": "Se registró en cada posesión el número de pases, su duración y la presencia de defensores rivales, y se relacionaron con terminar en gol, en remate o en tener que volver el balón atrás.",
+   "hallazgos": [
+    "Dentro de las posesiones que empiezan atrás, más pases se asociaron con más probabilidad de gol.",
+    "Las posesiones más largas en tiempo se asociaron con menos probabilidad de gol.",
+    "Cada pase de más se asoció con un poco menos de probabilidad de remate: el patrón favorable es sobre goles, no sobre remates.",
+    "Cuantos más pases y más rivales defendiendo en la zona de ataque, más probable fue tener que devolver el balón hacia atrás."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Muestra grande de posesiones y un modelo estadístico adecuado, pero solo de tres selecciones campeonas de élite y de forma observacional.",
+   "limites": [
+    "Solo tres selecciones campeonas de élite, un contexto muy distinto al de un club o una escuela.",
+    "Es observacional y no dice nada sobre fútbol juvenil."
+   ],
+   "para_ti": [
+    "Para el Profesional y la Sub-23 de Jaguares, el mensaje para la salida desde atrás del 1-4-3-3 es tener paciencia en número de pases, pero no en tiempo: tocar rápido.",
+    "En Sub-17 y Sub-20 se puede medir en el entrenamiento: menos toques por jugador y menos segundos por posesión, sin perder el número de pases.",
+    "En Sub-13 y Sub-15 el objetivo es técnico: perfilarse y jugar a uno o dos toques; en Baby Fútbol, juegos de pase con pocas reglas.",
+    "Es una asociación en élite adulta: úselo como guía del ritmo de juego, no como garantía de goles."
+   ],
+   "al_campo": {
+    "titulo": "Salida a ritmo: pases sí, segundos no",
+    "descripcion": "Campo de 50 x 40 m dividido en tres zonas. 7 contra 5 en salida (portero, línea de 4 y dos interiores contra 5 presionadores) y, al cruzar a la zona media, se suma un 3 contra 2 hasta una portería con portero. Puntúa: llegar a la última zona en 12 segundos o menos vale 2; si tarda más, vale 1; gol vale 3. Si el balón se queda más de 3 segundos en un mismo jugador, pierde la posesión.",
+    "dosis": "4 series de 5 minutos con 2 minutos de pausa e hidratación; en Montería, trabajar al inicio de la mañana o al final de la tarde y acortar a 4 minutos por serie en Sub-15."
+   },
+   "claves": [
+    "número de pases",
+    "duración de la posesión",
+    "ritmo de juego",
+    "salida desde atrás",
+    "Mundial",
+    "passes",
+    "possession duration",
+    "World Cup",
+    "goal probability"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "1.1"
+    },
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.10"
+    }
+   ],
+   "original": {
+    "titulo": "Greater numbers of passes and shorter possession durations result in increased likelihood of goals in 2010 to 2018 World Cup Champions",
+    "autores": "Taha T, Ali A",
+    "anio": 2023,
+    "revista": "PLoS ONE 18(1)",
+    "url": "https://doi.org/10.1371/journal.pone.0280030",
+    "doi": "10.1371/journal.pone.0280030",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-11"
+  },
+  {
+   "id": "saque-meta-corto-largo-euro2020",
+   "titulo": "Saque de meta en la Euro 2020: el largo llegó más a campo rival que el corto",
+   "idea": "En la Euro 2020, los saques de meta largos terminaron con más frecuencia en una llegada controlada a campo rival que los cortos, al contrario de lo que esperaban los autores.",
+   "area": "tactica",
+   "tipo_estudio": "Estudio observacional de asociación entre la estrategia de saque de meta y el resultado ofensivo.",
+   "pregunta": "¿Se relaciona sacar de meta en corto o en largo con llegar con éxito a la mitad ofensiva en un torneo de selecciones de élite?",
+   "muestra": "595 saques de meta de los 51 partidos de la Euro 2020.",
+   "metodo": "Cada saque se clasificó como corto (primer toque dentro de la franja del área, hasta 16,5 m) o largo (primer toque más allá). Se consideró éxito mantener el balón hasta la mitad ofensiva y allí lograr tres toques seguidos, un pase adelante exitoso o ganar una falta.",
+   "hallazgos": [
+    "Hubo 282 saques cortos, con 31,6 % de éxito.",
+    "Hubo 313 saques largos, con 39,9 % de éxito.",
+    "En total, el 36 % de los saques de meta fueron exitosos, y la diferencia entre corto y largo fue estadísticamente significativa.",
+    "El resultado fue contrario a la hipótesis de los autores, que esperaban que el saque corto funcionara mejor."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Cubre todos los partidos de un torneo con casi 600 saques, pero es una sola competición de selecciones, sin variables de contexto y con un criterio de éxito que no mide ocasiones.",
+   "limites": [
+    "No tuvo en cuenta el contexto: marcador, minuto ni cómo presionaba el rival.",
+    "Es una sola competición de selecciones adultas; no cubre juveniles ni niveles inferiores.",
+    "El éxito solo mide llegar a campo rival, no si se crearon ocasiones."
+   ],
+   "para_ti": [
+    "No significa abandonar la salida corta del 1-4-3-3: significa tener los dos recursos ensayados y elegir según cómo presiona el rival.",
+    "En el Profesional y la Sub-23, si el rival presiona alto y bien, un saque largo planificado a una zona de segunda jugada es una opción válida; si deja espacios, la salida corta sigue siendo la base.",
+    "En Sub-17 y Sub-20 se entrenan las dos y se les da a los jugadores la señal para decidir; en Baby Fútbol, Sub-13 y Sub-15 priorice la salida corta porque es donde se forma la técnica y la toma de decisiones.",
+    "El estudio no midió ocasiones ni presión rival, así que úselo para abrir el abanico, no para cambiar el modelo."
+   ],
+   "al_campo": {
+    "titulo": "Saque de meta: corto o largo según la presión",
+    "descripcion": "Campo completo o 3/4 de campo. Portero más línea de 4 y tres medios (estructura 1-4-3-3) contra 6 presionadores, con 3 atacantes propios esperando en la mitad rival. Antes de cada saque el entrenador indica en secreto a los presionadores si presionan alto o esperan. El portero elige: corto si hay ventaja, largo a la zona de segunda jugada si la presión es alta. Puntúa igual que el estudio: 1 punto si se llega a la mitad rival y se logran tres toques seguidos, un pase adelante exitoso o una falta; 1 punto extra si la elección (corto o largo) fue coherente con la presión.",
+    "dosis": "3 bloques de 8 saques con 90 segundos de pausa e hidratación entre bloques; en el calor de Montería, rotar a los presionadores cada bloque."
+   },
+   "claves": [
+    "saque de meta",
+    "salida corta",
+    "saque largo",
+    "segunda jugada",
+    "Eurocopa 2020",
+    "goal kick",
+    "short goal kick",
+    "long goal kick",
+    "build-up"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "1.4"
+    },
+    {
+     "k": "abp",
+     "id": "meta-of-1"
+    },
+    {
+     "k": "abp",
+     "id": "meta-of-2"
+    },
+    {
+     "k": "leccion",
+     "id": "5.6"
+    }
+   ],
+   "original": {
+    "titulo": "Association between goal-kick strategies and the offensive outcome in the UEFA Euro 2020",
+    "autores": "de Amorim Mendes MH, Rezende VHS, Praça GM",
+    "anio": 2023,
+    "revista": "Human Movement 24(3):64–70",
+    "url": "https://doi.org/10.5114/hm.2023.125924",
+    "doi": "10.5114/hm.2023.125924",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-11"
+  },
+  {
+   "id": "posesion-no-predice-ganar-revision",
+   "titulo": "Tener más el balón no asegura ganar: lo que dice una revisión de 20 años",
+   "idea": "Tener un porcentaje alto de posesión no se asocia con ganar ni es lo que mejor anticipa el éxito; importa cómo y dónde se tiene y se recupera el balón.",
+   "area": "analisis",
+   "tipo_estudio": "Revisión sistemática (un trabajo que busca con un método fijo todos los estudios publicados sobre un tema y resume lo que encuentran), siguiendo la guía PRISMA 2020.",
+   "pregunta": "¿Qué indicadores de rendimiento relacionados con la posesión del balón se asocian con el éxito en el fútbol?",
+   "muestra": "2.436 registros encontrados en Web of Science, Scopus y PubMed (2000–2020), de los que se analizaron unos 75 estudios, casi todos de fútbol profesional masculino.",
+   "metodo": "Búsqueda sistemática en tres bases de datos, selección de estudios con criterios definidos y síntesis de sus resultados sobre posesión, pases, organización y recuperación del balón.",
+   "hallazgos": [
+    "El porcentaje de posesión no muestra relación con el resultado del partido y no es el mejor indicador para predecir el éxito.",
+    "Según cuánto balón tenga un equipo, cambian su forma de pasar, su organización y los metros que recorre con balón.",
+    "Hay diferencias entre ligas en la estrategia y en la duración de las posesiones.",
+    "Las recuperaciones directas (interceptar o quitar) son más frecuentes y más eficaces para atacar que las indirectas.",
+    "Se recupera más el balón en el tercio defensivo que en el último tercio."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es una revisión sistemática amplia y con resultados consistentes en lo principal, pero los estudios usan definiciones distintas y pocos controlan el contexto, así que no llega a alta.",
+   "limites": [
+    "Los estudios incluidos usan definiciones distintas de posesión e indicadores.",
+    "Pocos estudios tienen en cuenta el contexto: marcador, rival o jugar de local o visitante.",
+    "Casi no hay estudios de fútbol femenino ni juvenil."
+   ],
+   "para_ti": [
+    "Para el Profesional y la Sub-23, deje de mirar el porcentaje de posesión como termómetro del partido; analice qué se hace con el balón y dónde se recupera.",
+    "El 1-4-3-3 de Jaguares y Los Calidosos puede seguir construyendo desde atrás: la posesión es un medio para progresar y llegar, no una meta.",
+    "En Sub-17 y Sub-20 vale la pena enseñar a recuperar de forma directa (anticipar e interceptar) y a atacar enseguida; en Sub-13, Sub-15 y Baby Fútbol, el balón sigue siendo la herramienta para aprender a jugar.",
+    "La evidencia es casi toda de profesionales hombres adultos, así que en formativas es orientación, no regla."
+   ],
+   "al_campo": {
+    "titulo": "Posesión con objetivo: puntúa lo que sirve",
+    "descripcion": "Campo de 45 x 35 m con dos porterías. 7 contra 7 más un comodín. No se puntúa tener el balón: 1 punto por superar la línea media con pase o conducción y control, 2 puntos por recuperación directa (interceptar o quitar) seguida de remate en 8 segundos, 3 puntos por gol. Al final de cada serie, el entrenador pregunta a cada equipo dónde recuperó y qué hizo después.",
+    "dosis": "4 series de 4 minutos con 2 minutos de pausa e hidratación a la sombra; en Montería, en las horas más frescas y con 3 series en Sub-13 y Sub-15."
+   },
+   "claves": [
+    "posesión del balón",
+    "porcentaje de posesión",
+    "indicadores de rendimiento",
+    "recuperación del balón",
+    "revisión sistemática",
+    "ball possession",
+    "performance indicators",
+    "systematic review",
+    "ball recovery"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "1.1"
+    },
+    {
+     "k": "leccion",
+     "id": "e1"
+    },
+    {
+     "k": "leccion",
+     "id": "4.1"
+    }
+   ],
+   "original": {
+    "titulo": "A systematic review about the performance indicators related to ball possession",
+    "autores": "Wang S, Qin Y, Jia Y, Igor KE",
+    "anio": 2022,
+    "revista": "PLoS ONE 17(3):e0265540",
+    "url": "https://doi.org/10.1371/journal.pone.0265540",
+    "doi": "10.1371/journal.pone.0265540",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-11"
+  }
+ ]
+}
