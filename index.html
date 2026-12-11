@@ -45,6 +45,8 @@
     <a href="#modelo" data-v="modelo">Nuestro modelo</a>
     <a href="#consejos" data-v="consejos">Consejos</a>
     <a href="#biblioteca" data-v="biblioteca">Biblioteca</a>
+    <a href="#videos" data-v="videos">Videos</a>
+    <a href="#investigacion" data-v="investigacion">Investigación</a>
     <a href="#colombia" data-v="colombia">Colombia</a>
     <a href="#asistente" data-v="asistente">Asistente IA</a>
     <a href="#proyeccion" data-v="proyeccion">Proyectar</a>
@@ -59,6 +61,7 @@
 <script src="js/views2.js"></script>
 <script src="js/present.js"></script>
 <script src="js/extras.js"></script>
+<script src="js/estudio.js"></script>
 <script>
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost') && !window.claude) navigator.serviceWorker.register('sw.js').catch(() => {});
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); const b = document.createElement('button'); b.className = 'install-btn'; b.textContent = 'Instalar app'; b.onclick = async () => { b.remove(); e.prompt(); try { await e.userChoice; } catch {} }; document.body.appendChild(b); });

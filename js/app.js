@@ -285,6 +285,8 @@
       </div></div>
       ${L.errores && L.errores.length ? `<h2>Errores comunes y corrección</h2><ul class="clean">${L.errores.map(t => `<li>${h(t)}</li>`).join('')}</ul>` : ''}
       <div id="xerr"></div>
+      <div id="xvid"></div>
+      <div id="xinv"></div>
       ${L.roles ? `<h2>Tarjetas de rol</h2><div class="grid">${L.roles.map(r => `<div class="card"><h3>${h(r.puesto)} <span class="tag">${h(r.palabra || '')}</span></h3><div class="xrol" data-p="${h(r.puesto)}"></div>${['ataque', 'defensa', 'transiciones', 'errores'].map(k => r[k] && r[k].length ? `<p class="muted" style="margin:6px 0 2px">${{ ataque: 'Con balón', defensa: 'Sin balón', transiciones: 'Transiciones', errores: 'Errores típicos' }[k]}</p><ul class="clean">${r[k].map(t => `<li>${h(t)}</li>`).join('')}</ul>` : '').join('')}</div>`).join('')}</div>` : ''}
       <h2 id="s-cp">Al campo: ${h(ej.nombre || 'ejercicio')}</h2>
       <div class="two"><div>${ej.frame ? '<div id="eb"></div>' : ''}
@@ -315,6 +317,7 @@
       ${L.fuentes && L.fuentes.length ? `<h2 id="s-fu">Fuentes</h2><ul class="clean">${L.fuentes.map(s => `<li>${url(s.url) ? `<a href="${h(url(s.url))}" target="_blank" rel="noopener">${h(s.titulo || s.url)}</a>` : h(s.titulo)}</li>`).join('')}</ul>` : ''}
       <div class="row" style="justify-content:space-between;margin-top:24px">${prev ? `<a class="btn ghost" href="#${lid2hash(prev.id)}">← ${h(prev.titulo)}</a>` : '<span></span>'}${next ? `<a class="btn" href="#${lid2hash(next.id)}">${h(next.titulo)} →</a>` : ''}</div>`;
     if (window.HZPresent) $('.band', m).appendChild(HZPresent.buttons('leccion', L.id, null, true));
+    if (window.HZE) { HZE.videos($('#xvid', m), { k: 'leccion', id: L.id }); HZE.invRel($('#xinv', m), { k: 'leccion', id: L.id }); }
     if (window.HZX) { HZX.errores($('#xerr', m), L); $$('.xrol', m).forEach(el => HZX.rol(el, el.dataset.p)); }
     if (L.problema && L.problema.frame) boardIn($('#pbB', m), [L.problema.frame], { controls: false });
     const t = $('#pbT', m); if (t) t.onchange = () => { S.P.notas = S.P.notas || {}; S.P.notas[L.id] = t.value.slice(0, 2000); saveP(); };
@@ -353,6 +356,8 @@
     };
   };
 
+  V.videos = m => window.HZE ? HZE.viewVideos(m) : (m.innerHTML = '');
+  V.investigacion = m => window.HZE ? HZE.viewInv(m) : (m.innerHTML = '');
   /* ---------- router ---------- */
   window.HZ = { thumb, D, S, V, h, $, $$, url, lsGet, lsSet, boardIn, quiz, consejoCard, catName, lid2hash, MOM, MOM_ORDER, CATS, VUELTAS, saveP, lp, record, m2, semaforo, countPlayers, NIVELES, lvlBar };
   function route() {
@@ -361,11 +366,13 @@
     let view = hash, L = null;
     if (hash.startsWith('l-')) { L = findL(hash); view = 'academia'; }
     if (hash.startsWith('f-')) view = 'formaciones';
+    if (hash.startsWith('inv-')) view = 'investigacion';
     $$('#nav a').forEach(a => a.classList.toggle('on', a.dataset.v === view));
     const on = $('#nav a.on'); if (on) on.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     try {
       if (L) V.leccion(m, L);
       else if (hash.startsWith('f-') && V.formacion) V.formacion(m, hash.slice(2));
+      else if (hash.startsWith('inv-') && window.HZE) HZE.viewFicha(m, hash.slice(4));
       else (V[hash] || V.inicio)(m);
     } catch (e) { m.innerHTML = `<div class="empty">Algo falló al mostrar esta sección. ${h(e && e.message)}</div>`; console.error(e); }
     window.scrollTo(0, 0);
@@ -377,7 +384,7 @@
     sel.innerHTML = D.categorias.map(c => `<option value="${h(c.id)}">${h(c.nombre)}</option>`).join('');
     sel.value = S.cat; sel.onchange = () => { S.cat = sel.value; lsSet('cat', S.cat); route(); };
     window.addEventListener('hashchange', route);
-    const GROUPS = [['Aprender', ['inicio', 'academia', 'evaluacion']], ['Táctica', ['pizarra', 'formaciones', 'zonas', 'abp']], ['Club', ['modelo', 'laboratorio', 'equipo']], ['Recursos', ['consejos', 'biblioteca', 'colombia', 'asistente', 'proyeccion']]];
+    const GROUPS = [['Aprender', ['inicio', 'academia', 'evaluacion']], ['Táctica', ['pizarra', 'formaciones', 'zonas', 'abp']], ['Club', ['modelo', 'laboratorio', 'equipo']], ['Recursos', ['consejos', 'biblioteca', 'videos', 'investigacion', 'colombia', 'asistente', 'proyeccion']]];
     const names = {}; $$('#nav a').forEach(a => names[a.dataset.v] = a.textContent);
     const dr = $('#drawer'), bg = $('#burger');
     dr.innerHTML = `<div class="dh"><span class="brand">${$('.brand svg') ? $('.brand svg').outerHTML : ''}HZ Training Board</span><button class="x" aria-label="Cerrar menú">×</button></div>` + GROUPS.map(([g, vs]) => `<h4>${g}</h4>` + vs.map(v => `<a href="#${v}" data-v="${v}">${h(names[v] || v)}</a>`).join('')).join('');

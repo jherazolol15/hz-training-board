@@ -28,6 +28,7 @@
       <div class="two"><div class="mvb"></div><div>${m.cuando && m.cuando.length ? `<p class="muted" style="margin:0">Cuándo usarlo</p>${list(m.cuando)}` : ''}${m.claves && m.claves.length ? `<p class="muted" style="margin:0">Claves</p>${list(m.claves)}` : ''}${m.errores && m.errores.length ? `<p class="muted" style="margin:0">Errores</p>${list(m.errores, 'clean dont')}` : ''}${m.categoria ? `<p class="muted">${h(m.categoria)}</p>` : ''}</div></div></div>`;
     const b = boardIn($('.mvb', el), m.frames || []);
     if (window.HZPresent) $('.card', el).appendChild(HZPresent.buttons('movimiento', m.id));
+    if (window.HZE) { const xv = document.createElement('div'); $('.card', el).appendChild(xv); HZE.videos(xv, { k: 'movimiento', id: m.id }, 'Videos de este movimiento'); }
     setTimeout(() => b.play(), 400);
   }
 
@@ -103,6 +104,7 @@
         <div class="row"><button class="btn small" id="cp">Usar como base para una jugada propia</button></div></div>`;
       const b = boardIn($('.ab', el), a.frames || [], { zoom: 'area' }); setTimeout(() => b.play(), 400);
       if (window.HZPresent) $('#cp', el).parentNode.appendChild(HZPresent.buttons('abp', a.id));
+      if (window.HZE) { const xv = document.createElement('div'); $('.card', el).appendChild(xv); HZE.videos(xv, { k: 'abp', id: a.id }, 'Videos de esta jugada'); }
       $('#cp', el).onclick = () => { tab = 'mias'; lsSet('abpT', tab); drawTabs(); builder(clone(a)); };
     };
     const library = () => {

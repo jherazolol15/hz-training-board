@@ -120,6 +120,7 @@
       </div></div>
       <h2>Cruces</h2><div class="tbl"><table class="stack"><thead><tr><th>Contra</th><th>Cómo atacarla y defenderla</th></tr></thead><tbody>${Object.entries(f.cruces || {}).map(([k, t]) => `<tr class="${k === vs ? 'hl' : ''}"><td data-l="Contra"><strong>${h(fName(k))}</strong></td><td data-l="Claves">${h(t)}</td></tr>`).join('')}</tbody></table></div>
       <div id="xcru"></div>
+      <div id="xvid"></div>
       ${f.jugada ? `<h2>Jugada tipo: ${h(f.jugada.titulo)}</h2><div id="jb"></div>` : ''}
       <div class="two"><div><h2>Referentes</h2><ul class="clean">${(f.referentes || []).map(r => `<li><strong>${h(r.nombre)}</strong>: ${h(r.detalle)}</li>`).join('')}</ul></div>
       <div><h2>En Colombia</h2><ul class="clean">${(f.colombia || []).map(r => `<li><strong>${h(r.nombre)}</strong>: ${h(r.detalle)}${r.verificado === false ? ' <span class="tag warn">a confirmar</span>' : ''}</li>`).join('') || '<li class="muted">Sin referentes confirmados.</li>'}</ul></div></div>
@@ -134,6 +135,7 @@
     $('#vs', m).onchange = e => { vs = e.target.value; lsSet('vs:' + id, vs); const i = B.i; B.load(frames(), i); $$('tbody tr', m).forEach(tr => { }); V.formacion(m, id); };
     if (f.jugada) boardIn($('#jb', m), f.jugada.frames || []);
     if (window.HZX) HZX.cruces($('#xcru', m), f, fName);
+    if (window.HZE) HZE.videos($('#xvid', m), { k: 'formacion', id: f.id });
     quiz($('#qz', m), f.evaluacion || [], { lid: 'F' + f.id });
   };
 

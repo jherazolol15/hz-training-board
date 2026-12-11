@@ -10,6 +10,7 @@
     const res = await Promise.allSettled(files.map(f => fetch('data/x/' + String(f).replace(/[^A-Za-z0-9_.-]/g, '')).then(r => r.ok ? r.json() : null)));
     res.forEach(r => {
       const v = r.status === 'fulfilled' ? r.value : null; if (!v || !Array.isArray(v.items)) return;
+      if (v.tipo === 'videos' || v.tipo === 'investigacion') { try { window.HZE && HZE.ingest(v); } catch { } return; }
       v.items.forEach(it => {
         if (v.tipo === 'errores' && it.lid) (X.errores[it.lid] = X.errores[it.lid] || []).push(it);
         if (v.tipo === 'cruces' && it.f && it.vs) ((X.cruces[it.f] = X.cruces[it.f] || {})[it.vs] = X.cruces[it.f][it.vs] || {})[it.modo || 'atacar'] = it;
