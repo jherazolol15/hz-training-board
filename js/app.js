@@ -220,17 +220,18 @@
     $$('[data-vuelta]', m).forEach(a => a.onclick = () => { lsSet('acadV', a.dataset.vuelta); });
     if (!slides.length) return;
     const boards = $$('.car-slide .cs', m).map((el, i) => { const b = new HZBoard(el, { controls: false, horizontal: true, zoom: slides[i].zoom, grid: !!slides[i].grid }); b.load(slides[i].frames || []); return b; });
-    let cur = 0, loop = null;
+    let cur = 0, loop = null, carVisible = true;
+    if ('IntersectionObserver' in window) new IntersectionObserver(es => { carVisible = es[0].isIntersecting; }, { threshold: 0.25 }).observe($('#ct', m));
     const show = (i, scroll) => {
       if (!$('#cn', m)) { clearTimeout(loop); boards.forEach(b => b.stop()); return; }
       cur = (i + slides.length) % slides.length; const s = slides[cur];
       $('#cn', m).innerHTML = `${String(cur + 1).padStart(2, '0')}<small> / ${String(slides.length).padStart(2, '0')}</small>`;
       $('#ctx', m).innerHTML = `<a href="${h(s.href)}">${h(s.t)}</a><p>${h(s.d)}</p>`;
       $('#cpg', m).style.width = ((cur + 1) / slides.length * 100) + '%';
-      if (scroll) $$('.car-slide', m)[cur].scrollIntoView({ block: 'nearest', inline: 'start', behavior: 'smooth' });
+      if (scroll) { const tr = $('#ct', m); tr.scrollTo({ left: cur * tr.clientWidth, behavior: 'smooth' }); }
       boards.forEach((b, k) => { if (k !== cur) b.stop(); });
       clearTimeout(loop); const b = boards[cur]; b.go(0, false);
-      const run = async () => { if (!document.body.contains(m) || location.hash.replace('#', '') && location.hash !== '#inicio') return; await b.play(); loop = setTimeout(() => { if (cur === boards.indexOf(b)) show(cur + 1, true); }, 2200); };
+      const run = async () => { if (!document.body.contains(m) || location.hash.replace('#', '') && location.hash !== '#inicio') return; if (!carVisible) { loop = setTimeout(run, 1500); return; } await b.play(); loop = setTimeout(() => { if (cur === boards.indexOf(b)) show(cur + 1, true); }, 2200); };
       loop = setTimeout(run, 500);
     };
     $('#cpv', m).onclick = () => show(cur - 1, true); $('#cnx', m).onclick = () => show(cur + 1, true);
