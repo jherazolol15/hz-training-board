@@ -10,7 +10,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Principios tácticos",
-   "por_que": "Repasa los principios tácticos ofensivos y defensivos pensando en el entrenador: una buena puerta de entrada al idioma común de la Academia.",
+   "por_que": "Repasa los principios tácticos ofensivos y defensivos pensando en el entrenador: un buen punto de partida para el idioma común de la Academia.",
    "rel": [
     {
      "k": "leccion",
@@ -27,7 +27,7 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Principios defensivos",
-   "por_que": "Webinar de la federación inglesa sobre cómo usar los principios de juego sin balón al entrenar; complementa la mitad defensiva de los diez principios y los principios defensivos de la lección 3.5.",
+   "por_que": "Seminario web (webinar) de la federación inglesa sobre cómo usar los principios de juego sin balón al entrenar; complementa la mitad defensiva de los diez principios y la lección 3.5.",
    "rel": [
     {
      "k": "leccion",
@@ -48,7 +48,7 @@
    "idioma": "pt",
    "inicio": 0,
    "tema": "Principios tácticos",
-   "por_que": "Presentación en portugués, desde un centro universitario brasileño, de los principios tácticos fundamentales; sirve para repasar la base teórica de los diez principios de la lección.",
+   "por_que": "Video en portugués del canal CERFUT UEM sobre los principios tácticos fundamentales del fútbol; sirve para repasar la base teórica de los diez principios de la lección.",
    "rel": [
     {
      "k": "leccion",
@@ -91,6 +91,10 @@
     {
      "k": "leccion",
      "id": "m2"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
     }
    ],
    "verificado": "2026-12-12"
@@ -108,6 +112,10 @@
     {
      "k": "leccion",
      "id": "m2"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
     }
    ],
    "verificado": "2026-12-12"
@@ -125,6 +133,10 @@
     {
      "k": "leccion",
      "id": "m2"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
     }
    ],
    "verificado": "2026-12-12"
@@ -154,7 +166,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Periodización táctica",
-   "por_que": "Xavier Tamariz aclara qué es la periodización táctica, donde el modelo de juego guía todo el entrenamiento; contexto conceptual para escribir el modelo del club.",
+   "por_que": "Xavier Tamariz explica por qué la periodización táctica no es \"periodizar la táctica\" (parte 1); contexto conceptual sobre un enfoque en el que el modelo de juego guía el entrenamiento, útil para escribir el modelo del club.",
    "rel": [
     {
      "k": "leccion",
@@ -205,7 +217,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Salida 3+2",
-   "por_que": "Presenta variantes de la estructura de salida 3+2; sirve para ver una de las formas de la lección y cómo se llega a una línea de tres.",
+   "por_que": "Presenta variantes de la estructura de salida 3+2, una de las formas de la lección; útil también para pensar cómo formar la línea de tres de la lección 1.15.",
    "rel": [
     {
      "k": "leccion",
@@ -231,6 +243,10 @@
     {
      "k": "leccion",
      "id": "1.2"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
     }
    ],
    "verificado": "2026-12-12"
@@ -294,7 +310,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Saque de meta",
-   "por_que": "Diez claves para salir jugando desde el saque de meta: lo trata como jugada que se prepara, como plantea la lección.",
+   "por_que": "Diez claves para salir jugando desde el saque de meta; encaja con la idea de la lección de preparar esa reanudación como una jugada más.",
    "rel": [
     {
      "k": "leccion",
@@ -303,6 +319,10 @@
     {
      "k": "leccion",
      "id": "5.6"
+    },
+    {
+     "k": "abp",
+     "id": "meta-of-1"
     }
    ],
    "verificado": "2026-12-12"
@@ -378,11 +398,15 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Salida vs 1-4-4-2",
-   "por_que": "Aborda la salida de balón en el cruce 1-4-4-2 contra 1-4-3-3, el emparejamiento de la lección; mírelo pensando en cómo crear el 3v2 ante las dos puntas.",
+   "por_que": "Trata la salida de balón en el cruce entre 1-4-4-2 y 1-4-3-3. El título no aclara qué equipo sale, así que puede mostrar el caso inverso; mírelo pensando en el 3v2 ante las dos puntas.",
    "rel": [
     {
      "k": "leccion",
      "id": "1.5"
+    },
+    {
+     "k": "formacion",
+     "id": "442"
     }
    ],
    "verificado": "2026-12-12"
@@ -400,6 +424,10 @@
     {
      "k": "leccion",
      "id": "1.6"
+    },
+    {
+     "k": "formacion",
+     "id": "4231"
     }
    ],
    "verificado": "2026-12-12"
@@ -468,6 +496,10 @@
     {
      "k": "leccion",
      "id": "1.15"
+    },
+    {
+     "k": "movimiento",
+     "id": "incrustacion-6"
     }
    ],
    "verificado": "2026-12-12"
@@ -485,6 +517,10 @@
     {
      "k": "leccion",
      "id": "1.15"
+    },
+    {
+     "k": "movimiento",
+     "id": "incrustacion-6"
     }
    ],
    "verificado": "2026-12-12"
@@ -496,8 +532,8 @@
    "canal": "JB Soccer",
    "idioma": "en",
    "inicio": 0,
-   "tema": "Half-spaces",
-   "por_que": "Explicación táctica de qué son los half-spaces y por qué ese carril interior es tan valioso para recibir y progresar; sirve como introducción visual al concepto de la lección.",
+   "tema": "Carriles interiores (half-spaces)",
+   "por_que": "Explica qué son los half-spaces (carriles interiores entre el centro y la banda) y por qué se valoran para recibir y progresar; buena introducción al concepto de la lección.",
    "rel": [
     {
      "k": "leccion",
@@ -531,11 +567,15 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Sobrecargar para aislar",
-   "por_que": "Propone un objetivo de juego y una idea de sesión para el 'overload to isolate': cargar un lado y atacar al compañero aislado del otro, tal como plantea la lección.",
+   "por_que": "Propone un objetivo de juego y una idea de sesión para el \"overload to isolate\" (sobrecargar un lado para aislar a un compañero en el otro), tal como plantea la lección.",
    "rel": [
     {
      "k": "leccion",
      "id": "1.9"
+    },
+    {
+     "k": "movimiento",
+     "id": "buscar-opuesto"
     }
    ],
    "verificado": "2026-12-12"
@@ -553,6 +593,10 @@
     {
      "k": "leccion",
      "id": "1.9"
+    },
+    {
+     "k": "movimiento",
+     "id": "buscar-opuesto"
     }
    ],
    "verificado": "2026-12-12"
@@ -570,6 +614,10 @@
     {
      "k": "leccion",
      "id": "1.9"
+    },
+    {
+     "k": "movimiento",
+     "id": "buscar-opuesto"
     }
    ],
    "verificado": "2026-12-12"
@@ -582,11 +630,15 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Tercer hombre",
-   "por_que": "Clase magistral de Xavi Hernández en Coaches' Voice sobre su idea táctica en el Barcelona, con el tercer hombre como tema; la voz de un referente explicándolo.",
+   "por_que": "Clase magistral de Xavi Hernández sobre su idea táctica en el Barcelona; el título incluye el tercer hombre entre los temas, contado por un referente.",
    "rel": [
     {
      "k": "leccion",
      "id": "1.10"
+    },
+    {
+     "k": "movimiento",
+     "id": "tercer-hombre"
     }
    ],
    "verificado": "2026-12-12"
@@ -604,6 +656,10 @@
     {
      "k": "leccion",
      "id": "1.10"
+    },
+    {
+     "k": "movimiento",
+     "id": "tercer-hombre"
     }
    ],
    "verificado": "2026-12-12"
@@ -621,6 +677,10 @@
     {
      "k": "leccion",
      "id": "1.10"
+    },
+    {
+     "k": "movimiento",
+     "id": "tercer-hombre"
     }
    ],
    "verificado": "2026-12-12"
@@ -684,7 +744,7 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Jugar entre líneas",
-   "por_que": "Un entrenador explica cómo jugar entre líneas. Sirve para las recepciones en los bolsillos y, en parte, para la lección del jugador libre, aunque no trata los floaters como tal.",
+   "por_que": "Un entrenador explica cómo jugar entre líneas. Sirve para recibir en los bolsillos y, en parte, para la lección del jugador libre, aunque el título no habla de floaters (jugadores que flotan entre zonas).",
    "rel": [
     {
      "k": "leccion",
@@ -727,6 +787,10 @@
     {
      "k": "leccion",
      "id": "1.13"
+    },
+    {
+     "k": "movimiento",
+     "id": "centro-pase-atras"
     }
    ],
    "verificado": "2026-12-12"
@@ -744,6 +808,10 @@
     {
      "k": "leccion",
      "id": "1.13"
+    },
+    {
+     "k": "movimiento",
+     "id": "ocupacion-area"
     }
    ],
    "verificado": "2026-12-12"
@@ -756,7 +824,7 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Finalización bajo presión",
-   "por_que": "Práctica de finalización bajo presión de Michael Carrick; un ejercicio de un entrenador profesional que trabaja justo definir con un defensor encima.",
+   "por_que": "Práctica de finalización bajo presión dirigida por Michael Carrick; por el título, apunta justo al tema de la lección: definir con un defensor encima.",
    "rel": [
     {
      "k": "leccion",
@@ -803,11 +871,11 @@
    "id": "v-iIAbFKTY1Og",
    "yt": "iIAbFKTY1Og",
    "titulo": "EJERCICIOS DE TRANSICION DEFENSIVA (línea de 3)",
-   "canal": "Next Level Football Academy",
+   "canal": "Next Level Football Academy  ",
    "idioma": "es",
    "inicio": 0,
    "tema": "Transición defensiva con línea de 3",
-   "por_que": "Ejercicios en español de transición defensiva específicos para equipos con línea de 3; el material más directo para esta lección.",
+   "por_que": "Ejercicios en español de transición defensiva pensados para equipos con línea de 3; por el título, es el material más directo para esta lección.",
    "rel": [
     {
      "k": "leccion",
@@ -846,6 +914,14 @@
     {
      "k": "leccion",
      "id": "2.5"
+    },
+    {
+     "k": "formacion",
+     "id": "343"
+    },
+    {
+     "k": "movimiento",
+     "id": "basculacion"
     }
    ],
    "verificado": "2026-12-12"
@@ -909,7 +985,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Plan de partido",
-   "por_que": "Ejemplo de entrenamiento táctico preparado para un plan de partido específico; muestra cómo llevar lo analizado a la semana de trabajo.",
+   "por_que": "Ejemplo de entrenamiento táctico pensado para un plan de partido específico; útil para ver cómo se traduce lo analizado del rival en tareas de la semana.",
    "rel": [
     {
      "k": "leccion",

@@ -27,7 +27,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Córner ofensivo",
-   "por_que": "Rutina de córner con centro cerrado (con efecto hacia el arco) al primer palo. Encaja con la peinada en esa zona y, en parte, con el modelo Arsenal; por el título no se ven bloqueos.",
+   "por_que": "Rutina de córner con envío cerrado (con efecto hacia el arco) al primer palo. Sirve para trabajar ese envío; por el título no se sabe si hay peinada ni bloqueos como en el modelo Arsenal.",
    "rel": [
     {
      "k": "abp",
@@ -90,7 +90,7 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Córner ofensivo",
-   "por_que": "Tutorial en inglés sobre el córner en corto: cuándo salir así y cómo mejorar el ángulo del centro. Por el título no se asegura que trabaje el 2v1; úselo como base de la idea.",
+   "por_que": "Tutorial en inglés sobre cómo sacar córners en corto. Por el título no se asegura que trabaje el 2v1 ni el centro posterior; úselo como base de la idea.",
    "rel": [
     {
      "k": "abp",
@@ -162,7 +162,7 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Córner ofensivo",
-   "por_que": "Entrenador de formativas explica cómo enseñar córners más efectivos: ocupación de zonas, momento de las carreras y roles. Complemento general, no una rutina concreta.",
+   "por_que": "El canal Coach Rory Soccer propone cómo enseñar córners más efectivos. Complemento general, no una rutina concreta de estas jugadas.",
    "rel": [
     {
      "k": "abp",
@@ -183,7 +183,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Tiro libre lateral",
-   "por_que": "Rutina de tiro libre lateral en fútbol 11 con centro al área. Encaja con el centro al punto penal; por el título no se sabe si las llegadas son escalonadas como en la jugada.",
+   "por_que": "Rutina de tiro libre lateral con centro al área. Encaja con el centro al punto penal; por el título no se sabe si las llegadas son escalonadas como en la jugada.",
    "rel": [
     {
      "k": "abp",
@@ -200,7 +200,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Tiro libre lateral",
-   "por_que": "Análisis de los tiros libres laterales del Girona: posiciones iniciales y carreras para liberar al rematador. Útil para el centro con llegadas y, si aparecen bloqueos, para la variante en línea.",
+   "por_que": "Análisis de los tiros libres laterales del Girona (temporada 2017/2018). Útil para el centro con llegadas y, si aparecen bloqueos, para la variante en línea.",
    "rel": [
     {
      "k": "abp",
@@ -258,8 +258,8 @@
    "canal": "FUTBOL THERAPIST",
    "idioma": "en",
    "inicio": 0,
-   "tema": "Tiro libre frontal",
-   "por_que": "Análisis en inglés de rutinas de Gianni Vio, especialista italiano en balón parado, con córners y tiros libres. Sirve como banco de engaños y bloqueos; encaja solo en parte con estas jugadas.",
+   "tema": "Rutinas de balón parado",
+   "por_que": "Análisis de rutinas de Gianni Vio, especialista italiano en balón parado, en córners y tiros libres. Sirve como banco de engaños y bloqueos, aunque encaja solo en parte con estas jugadas.",
    "rel": [
     {
      "k": "abp",
@@ -305,7 +305,7 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Tiro libre frontal",
-   "por_que": "Entrenador de formativas muestra tiros libres más inteligentes que el disparo directo: engaños y combinaciones cortas cerca de la barrera. Útil para enseñar ambas jugadas frontales.",
+   "por_que": "Coach Rory propone tiros libres más inteligentes para jugadores jóvenes. Por el título no se conoce la rutina concreta; sirve de apoyo general a las dos jugadas frontales.",
    "rel": [
     {
      "k": "abp",
@@ -347,7 +347,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Saque de banda",
-   "por_que": "Jugada ensayada de saque de banda explicada con pizarra por un canal de táctica y entrenamiento. Útil como modelo de movimientos coordinados para el saque al área; por el título no se sabe si es largo o corto.",
+   "por_que": "Jugada ensayada de saque de banda de un canal de táctica y entrenamiento. Sirve como ejemplo de movimientos coordinados en el saque; por el título no se sabe si es largo o corto.",
    "rel": [
     {
      "k": "abp",
@@ -385,7 +385,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Saque de banda",
-   "por_que": "Repaso de estrategias de saque de banda y por qué valen más de lo que parece: conservar la posesión, cambiar de orientación y sacar rápido. Encaja con el saque corto de seguridad.",
+   "por_que": "Repaso de estrategias de saque de banda y de por qué valen más de lo que parece. Por el título, encaja con el saque corto de seguridad y el saque rápido, sin asegurar el detalle de cada uno.",
    "rel": [
     {
      "k": "abp",
@@ -457,7 +457,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Balón parado defensivo",
-   "por_que": "Consejos generales para defender el balón parado: atacar el balón, orden en el área y salida tras el despeje. Aplica al saque de banda largo en contra, aunque es general.",
+   "por_que": "Consejos generales para defender el balón parado. Aplica al saque de banda largo en contra, aunque por el título no se sabe cuánto trata ese caso.",
    "rel": [
     {
      "k": "abp",
@@ -474,7 +474,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Saque de meta",
-   "por_que": "Explicación de la salida de balón ante presión alta: apoyos del portero y los centrales para encontrar al libre. No es específica del saque de meta, pero aplica al corto a tres.",
+   "por_que": "Explicación de la salida de balón ante presión alta. No es específica del saque de meta, pero sirve para el corto a tres; revise si usa al portero como jugador extra.",
    "rel": [
     {
      "k": "abp",
@@ -495,7 +495,7 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Saque de meta",
-   "por_que": "Análisis en video de cómo el Como construye desde el saque de meta: posiciones iniciales y pases para superar la presión. Buen ejemplo profesional del saque de meta corto.",
+   "por_que": "Análisis en video de cómo el Como construye desde el saque de meta. Buen ejemplo profesional de saque de meta para salir jugando.",
    "rel": [
     {
      "k": "abp",
@@ -515,7 +515,7 @@
    "canal": "CoachXarro",
    "idioma": "es",
    "inicio": 0,
-   "tema": "Saque de meta",
+   "tema": "Segundas jugadas",
    "por_que": "Tarea para atacar el arco a partir de las caídas en segunda jugada (el balón suelto tras la disputa aérea). No es específica del saque de meta, pero sirve para preparar la zona de rechace.",
    "rel": [
     {
@@ -575,7 +575,7 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Córner defensivo",
-   "por_que": "Análisis de un córner Arsenal–Leicester defendido en zona: dónde se ubica cada defensor y cómo se ataca el balón. Ejemplo concreto del sistema zonal.",
+   "por_que": "Análisis de un córner del Arsenal contra el Leicester defendido en zona. Ejemplo concreto del sistema zonal en un partido.",
    "rel": [
     {
      "k": "abp",
@@ -596,11 +596,15 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Córner defensivo",
-   "por_que": "Una academia explica cómo defender córners con un sistema zonal: zonas del área chica y responsabilidades de cada defensor. Va directo a la jugada.",
+   "por_que": "Una academia explica cómo defender córners con un sistema zonal. Va directo a la jugada.",
    "rel": [
     {
      "k": "abp",
      "id": "cor-def-1"
+    },
+    {
+     "k": "leccion",
+     "id": "5.2"
     }
    ],
    "verificado": "2026-12-12"
@@ -651,6 +655,10 @@
     {
      "k": "leccion",
      "id": "5.2"
+    },
+    {
+     "k": "abp",
+     "id": "cor-def-1"
     }
    ],
    "verificado": "2026-12-12"
@@ -668,6 +676,10 @@
     {
      "k": "abp",
      "id": "cor-def-2"
+    },
+    {
+     "k": "leccion",
+     "id": "5.2"
     }
    ],
    "verificado": "2026-12-12"
@@ -689,6 +701,10 @@
     {
      "k": "abp",
      "id": "cor-def-3"
+    },
+    {
+     "k": "leccion",
+     "id": "5.2"
     }
    ],
    "verificado": "2026-12-12"
@@ -701,11 +717,15 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Córner defensivo",
-   "por_que": "Una academia explica cómo defender córners con marcaje individual: emparejamientos y contacto con el rival. Va directo a la jugada.",
+   "por_que": "Una academia explica cómo defender córners con marcaje individual. Va directo a la jugada.",
    "rel": [
     {
      "k": "abp",
      "id": "cor-def-3"
+    },
+    {
+     "k": "leccion",
+     "id": "5.2"
     }
    ],
    "verificado": "2026-12-12"
@@ -738,8 +758,8 @@
    "canal": "Cenafe Escuelas",
    "idioma": "es",
    "inicio": 0,
-   "tema": "Tiro libre",
-   "por_que": "Cómo defender faltas frontales y laterales: barrera, línea defensiva y marcas. Sirve para las dos jugadas de tiro libre en contra.",
+   "tema": "Tiro libre defensivo",
+   "por_que": "Cómo defender faltas frontales y laterales, según el título. Sirve para las dos jugadas de tiro libre en contra; revise qué dice de la barrera y de la línea.",
    "rel": [
     {
      "k": "abp",
@@ -769,6 +789,10 @@
     {
      "k": "abp",
      "id": "tlf-def-1"
+    },
+    {
+     "k": "leccion",
+     "id": "5.4"
     }
    ],
    "verificado": "2026-12-12"
@@ -786,6 +810,10 @@
     {
      "k": "abp",
      "id": "tlf-def-1"
+    },
+    {
+     "k": "leccion",
+     "id": "5.4"
     }
    ],
    "verificado": "2026-12-12"
@@ -798,7 +826,28 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Penales",
-   "por_que": "Consejos para atajar penales: posición, lectura del lanzador y momento de la estirada. Sirve para el trabajo del portero; no cubre el orden de lanzadores de la tanda.",
+   "por_que": "Segunda parte de unos consejos para atajar penales, pensados para el portero. Sirve para el penal en contra; no cubre la tanda (orden de lanzadores ni rutina colectiva).",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "pen-def-1"
+    },
+    {
+     "k": "leccion",
+     "id": "5.5"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-3a6NOPBdONE",
+   "yt": "3a6NOPBdONE",
+   "titulo": "Attention towards the goalkeeper and distraction during penalty shootouts",
+   "canal": "Prof. Dr. Daniel Memmert",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Portero en la tanda de penales",
+   "por_que": "El investigador Daniel Memmert habla de la atención hacia el portero y de la distracción en las tandas de penales. Es un enfoque de investigación, no una rutina de entrenamiento.",
    "rel": [
     {
      "k": "abp",

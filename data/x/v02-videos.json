@@ -15,6 +15,10 @@
     {
      "k": "leccion",
      "id": "2.1"
+    },
+    {
+     "k": "movimiento",
+     "id": "vigilancia"
     }
    ],
    "verificado": "2026-12-12"
@@ -32,6 +36,10 @@
     {
      "k": "leccion",
      "id": "2.1"
+    },
+    {
+     "k": "movimiento",
+     "id": "vigilancia"
     }
    ],
    "verificado": "2026-12-12"
@@ -49,6 +57,10 @@
     {
      "k": "leccion",
      "id": "2.1"
+    },
+    {
+     "k": "movimiento",
+     "id": "vigilancia"
     }
    ],
    "verificado": "2026-12-12"
@@ -61,11 +73,15 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Tareas de presión tras pérdida",
-   "por_que": "Tres tareas de entrenamiento para la presión tras pérdida con la regla de los 3 a 5 segundos; va directo a cómo entrenar la contrapresión.",
+   "por_que": "Tres tareas de presión tras pérdida (gegenpressing, presionar justo al perder) con la regla de los 3 a 5 segundos; va directo a cómo entrenar la contrapresión.",
    "rel": [
     {
      "k": "leccion",
      "id": "2.2"
+    },
+    {
+     "k": "movimiento",
+     "id": "contrapresion"
     }
    ],
    "verificado": "2026-12-12"
@@ -83,6 +99,10 @@
     {
      "k": "leccion",
      "id": "2.2"
+    },
+    {
+     "k": "movimiento",
+     "id": "contrapresion"
     }
    ],
    "verificado": "2026-12-12"
@@ -100,6 +120,10 @@
     {
      "k": "leccion",
      "id": "2.2"
+    },
+    {
+     "k": "movimiento",
+     "id": "contrapresion"
     }
    ],
    "verificado": "2026-12-12"
@@ -121,6 +145,14 @@
     {
      "k": "leccion",
      "id": "2.2"
+    },
+    {
+     "k": "movimiento",
+     "id": "contrapresion"
+    },
+    {
+     "k": "movimiento",
+     "id": "repliegue-intensivo"
     }
    ],
    "verificado": "2026-12-12"
@@ -132,12 +164,16 @@
    "canal": "Pablo Quintas",
    "idioma": "es",
    "inicio": 0,
-   "tema": "Clinic de recuperación defensiva",
+   "tema": "Recuperación defensiva (Cuspinera)",
    "por_que": "Clinic (charla formativa) de Jota Cuspinera sobre la transición ataque-defensa y la recuperación defensiva; material de formación de entrenadores sobre el repliegue.",
    "rel": [
     {
      "k": "leccion",
      "id": "2.3"
+    },
+    {
+     "k": "movimiento",
+     "id": "repliegue-intensivo"
     }
    ],
    "verificado": "2026-12-12"
@@ -176,6 +212,10 @@
     {
      "k": "leccion",
      "id": "2.3"
+    },
+    {
+     "k": "movimiento",
+     "id": "temporizacion"
     }
    ],
    "verificado": "2026-12-12"
@@ -226,11 +266,15 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Presión alta en 4-3-3 del Liverpool",
-   "por_que": "Análisis en español de cómo presionaba alto el Liverpool de Klopp en 4-3-3: modelo de referencia para la presión alta en este sistema.",
+   "por_que": "Análisis en español de cómo presionaba alto el Liverpool de Klopp en 4-3-3: un ejemplo de referencia para la presión alta en este sistema.",
    "rel": [
     {
      "k": "leccion",
      "id": "3.1"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
     }
    ],
    "verificado": "2026-12-12"
@@ -248,6 +292,10 @@
     {
      "k": "leccion",
      "id": "3.1"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
     }
    ],
    "verificado": "2026-12-12"
@@ -265,6 +313,10 @@
     {
      "k": "leccion",
      "id": "3.1"
+    },
+    {
+     "k": "formacion",
+     "id": "433"
     }
    ],
    "verificado": "2026-12-12"
@@ -277,7 +329,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Defender en bloque medio",
-   "por_que": "Explicación en español de la defensa en bloque medio: altura, distancias y cuándo saltar. No confirma el dibujo 1-4-5-1, pero los principios aplican.",
+   "por_que": "Explicación en español de la defensa en bloque medio. El título no confirma el dibujo 1-4-5-1, pero los principios aplican.",
    "rel": [
     {
      "k": "leccion",
@@ -294,7 +346,7 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Bloque medio explicado",
-   "por_que": "Explicación del bloque medio (mid-block): defender el tercio central cerrando el pase interior; base conceptual para el 1-4-5-1.",
+   "por_que": "Explicación del bloque medio (mid-block): defender el tercio central cerrando el pase interior. Base conceptual útil, aunque el título no menciona el 1-4-5-1.",
    "rel": [
     {
      "k": "leccion",
@@ -328,7 +380,7 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Marcaje al hombre de Bielsa",
-   "por_que": "Explica la estrategia de marcaje hombre a hombre de Marcelo Bielsa: el referente más claro de la presión individual en todo el campo.",
+   "por_que": "Explica la estrategia de marcaje hombre a hombre de Marcelo Bielsa, un referente clásico de la presión individual en todo el campo.",
    "rel": [
     {
      "k": "leccion",
@@ -362,7 +414,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Tipos de marcaje",
-   "por_que": "Explica los tipos de marcaje (individual, zonal, mixto) como principio defensivo. Encaja en parte: da la base del marcaje individual, no la presión completa.",
+   "por_que": "Explica cuántos tipos de marcaje hay y el marcaje como principio defensivo. Encaja en parte: da la base del marcaje individual, no la presión completa.",
    "rel": [
     {
      "k": "leccion",
@@ -443,6 +495,10 @@
     {
      "k": "leccion",
      "id": "3.5"
+    },
+    {
+     "k": "movimiento",
+     "id": "cobertura-permuta"
     }
    ],
    "verificado": "2026-12-12"
@@ -455,11 +511,15 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Presión, cobertura y equilibrio",
-   "por_que": "Guía para entrenadores sobre presión, cobertura y equilibrio (pressure, cover, balance), el modelo inglés de los principios defensivos.",
+   "por_que": "Guía para entrenadores sobre presión, cobertura y equilibrio (pressure, cover, balance), la forma inglesa de resumir los principios defensivos.",
    "rel": [
     {
      "k": "leccion",
      "id": "3.5"
+    },
+    {
+     "k": "movimiento",
+     "id": "cobertura-permuta"
     }
    ],
    "verificado": "2026-12-12"
@@ -489,7 +549,7 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Defender centros con línea de 4",
-   "por_que": "Trabajo de una línea de 4 defendiendo centros: posiciones en el área y coordinación de la línea.",
+   "por_que": "Trabajo de una línea de 4 defendiendo centros; útil para la parte de la lección sobre la defensa del área.",
    "rel": [
     {
      "k": "leccion",
@@ -532,6 +592,10 @@
     {
      "k": "leccion",
      "id": "4.2"
+    },
+    {
+     "k": "movimiento",
+     "id": "salida-tras-robo"
     }
    ],
    "verificado": "2026-12-12"
@@ -549,6 +613,10 @@
     {
      "k": "leccion",
      "id": "4.1"
+    },
+    {
+     "k": "movimiento",
+     "id": "salida-tras-robo"
     }
    ],
    "verificado": "2026-12-12"
@@ -566,6 +634,10 @@
     {
      "k": "leccion",
      "id": "4.1"
+    },
+    {
+     "k": "movimiento",
+     "id": "salida-tras-robo"
     }
    ],
    "verificado": "2026-12-12"
@@ -638,6 +710,10 @@
     {
      "k": "leccion",
      "id": "4.3"
+    },
+    {
+     "k": "movimiento",
+     "id": "salida-tras-robo"
     }
    ],
    "verificado": "2026-12-12"
@@ -659,6 +735,10 @@
     {
      "k": "leccion",
      "id": "4.3"
+    },
+    {
+     "k": "movimiento",
+     "id": "salida-tras-robo"
     }
    ],
    "verificado": "2026-12-12"
@@ -693,6 +773,10 @@
     {
      "k": "leccion",
      "id": "5.1"
+    },
+    {
+     "k": "abp",
+     "id": "cor-of-2"
     }
    ],
    "verificado": "2026-12-12"
@@ -705,11 +789,15 @@
    "idioma": "en",
    "inicio": 0,
    "tema": "Estrategias de córner del Arsenal",
-   "por_que": "Una empresa de software de análisis desmenuza las rutinas de córner del Arsenal. Útil para entender cómo se analiza y se diseña cada rol del córner ofensivo.",
+   "por_que": "Una empresa de software de análisis repasa las rutinas de córner del Arsenal; puede servir para ver cómo se reparten los roles del córner ofensivo.",
    "rel": [
     {
      "k": "leccion",
      "id": "5.1"
+    },
+    {
+     "k": "abp",
+     "id": "cor-of-2"
     }
    ],
    "verificado": "2026-12-12"
@@ -727,6 +815,10 @@
     {
      "k": "leccion",
      "id": "5.1"
+    },
+    {
+     "k": "abp",
+     "id": "cor-of-2"
     }
    ],
    "verificado": "2026-12-12"
@@ -761,6 +853,18 @@
     {
      "k": "leccion",
      "id": "5.2"
+    },
+    {
+     "k": "abp",
+     "id": "cor-def-1"
+    },
+    {
+     "k": "abp",
+     "id": "cor-def-2"
+    },
+    {
+     "k": "abp",
+     "id": "cor-def-3"
     }
    ],
    "verificado": "2026-12-12"
@@ -795,6 +899,10 @@
     {
      "k": "leccion",
      "id": "5.3"
+    },
+    {
+     "k": "abp",
+     "id": "ban-of-1"
     }
    ],
    "verificado": "2026-12-12"
@@ -812,6 +920,10 @@
     {
      "k": "leccion",
      "id": "5.3"
+    },
+    {
+     "k": "abp",
+     "id": "ban-of-1"
     }
    ],
    "verificado": "2026-12-12"
@@ -841,7 +953,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Análisis de tiros libres",
-   "por_que": "Capítulo de un curso de análisis táctico dedicado a los tiros libres. Sirve para observar rutinas de ataque y la organización defensiva rival.",
+   "por_que": "Capítulo de un curso de análisis táctico dedicado a los tiros libres. Puede servir para observar rutinas de ataque y cómo se organiza la defensa.",
    "rel": [
     {
      "k": "leccion",
@@ -863,6 +975,10 @@
     {
      "k": "leccion",
      "id": "5.4"
+    },
+    {
+     "k": "abp",
+     "id": "tlf-def-1"
     }
    ],
    "verificado": "2026-12-12"
@@ -880,6 +996,10 @@
     {
      "k": "leccion",
      "id": "5.4"
+    },
+    {
+     "k": "abp",
+     "id": "tlf-def-1"
     }
    ],
    "verificado": "2026-12-12"
@@ -891,12 +1011,16 @@
    "canal": "Sky Sports News",
    "idioma": "en",
    "inicio": 0,
-   "tema": "Psicología de la tanda de penaltis",
-   "por_que": "El investigador Geir Jordet habla de la psicología de la tanda de penaltis. Base para planificar la tanda como parte del plan de partido.",
+   "tema": "Psicología de la tanda de penales",
+   "por_que": "El investigador Geir Jordet habla de la psicología de la tanda de penales. Base para planificar la tanda como parte del plan de partido.",
    "rel": [
     {
      "k": "leccion",
      "id": "5.5"
+    },
+    {
+     "k": "abp",
+     "id": "pen-def-1"
     }
    ],
    "verificado": "2026-12-12"
@@ -908,12 +1032,16 @@
    "canal": "Nudge Podcast",
    "idioma": "en",
    "inicio": 0,
-   "tema": "Técnica del portero en penaltis",
-   "por_que": "Plantea una técnica del portero para atajar penaltis que, según el título, se usa poco. Útil para el trabajo específico del portero en tandas.",
+   "tema": "Técnica del portero en penales",
+   "por_que": "Plantea una técnica del portero para atajar penales que, según el título, se usa poco. Útil para el trabajo específico del portero en tandas.",
    "rel": [
     {
      "k": "leccion",
      "id": "5.5"
+    },
+    {
+     "k": "abp",
+     "id": "pen-def-1"
     }
    ],
    "verificado": "2026-12-12"
@@ -926,11 +1054,15 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Orden en la tanda",
-   "por_que": "Analiza en español si conviene lanzar primero o segundo en la tanda. Encaja en parte: trata una decisión de la tanda, no la rutina del lanzador.",
+   "por_que": "Analiza en español si conviene lanzar primero o segundo en la tanda de penales. Encaja en parte: trata una decisión de la tanda, no la rutina del lanzador.",
    "rel": [
     {
      "k": "leccion",
      "id": "5.5"
+    },
+    {
+     "k": "abp",
+     "id": "pen-def-1"
     }
    ],
    "verificado": "2026-12-12"
@@ -948,6 +1080,10 @@
     {
      "k": "leccion",
      "id": "5.6"
+    },
+    {
+     "k": "abp",
+     "id": "ini-of-1"
     }
    ],
    "verificado": "2026-12-12"
@@ -960,7 +1096,7 @@
    "idioma": "es",
    "inicio": 0,
    "tema": "Presionar el saque de meta",
-   "por_que": "Muestra en español cómo presionar el saque de meta rival; sirve para la lección de reanudaciones y como caso concreto de presión alta.",
+   "por_que": "Trata en español cómo presionar el saque de meta rival; sirve para la lección de reanudaciones y como caso concreto de presión alta.",
    "rel": [
     {
      "k": "leccion",
