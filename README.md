@@ -1,6 +1,6 @@
 # HZ Training Board
 
-Centro académico de táctica y estrategia del fútbol para el cuerpo técnico de Juan Pablo Herazo (Jaguares de Córdoba · Los Calidosos, Montería).
+Centro académico de táctica y estrategia del fútbol para el cuerpo técnico de Juan Pablo Herazo (Jaguares de Córdoba, Montería). El modelo de juego que sigue el sitio es el de Jaguares de Córdoba.
 
 - **App:** https://jherazolol15.github.io/hz-training-board/ — se instala en el celular o el computador (Android/Chrome: "Instalar app"; iPhone/Safari: Compartir → "Agregar a inicio") y funciona sin conexión.
 - **Versión en Claude** (asistente IA y progreso compartido del cuerpo técnico): https://claude.ai/artifact/R14dwrQt21zk8xJbtMVZru

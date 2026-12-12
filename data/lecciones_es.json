@@ -582,7 +582,7 @@
    "cognitivo": "Reasignar el rol tras cada pase; responder preguntas en las congelaciones.",
    "consigna": "Si no tienes ayuda, frena al rival y espera a tu compañero."
   },
-  "colombia": "La Sub-17 campeona sudamericana 2026 (4-0 a Argentina) tiene la misma edad que la juvenil de Los Calidosos: sus duelos y coberturas son un buen material para pausar vídeo y nombrar D1/D2.",
+  "colombia": "La Sub-17 campeona sudamericana 2026 (4-0 a Argentina) es apenas mayor que la categoría 2011 de Jaguares: sus duelos y coberturas son un buen material para pausar vídeo y nombrar D1/D2.",
   "consejos": [
    {
     "autor": "La Masia (FC Barcelona)",
@@ -878,7 +878,7 @@
   "vuelta": 1,
   "ampliacion": false,
   "titulo": "Tarjetas de rol del 1-4-3-3",
-  "resumen": "Qué hace cada puesto del 1-4-3-3 de Los Calidosos en los cuatro momentos del juego, sus errores típicos y una palabra clave.",
+  "resumen": "Qué hace cada puesto del 1-4-3-3 de Jaguares en los cuatro momentos del juego, sus errores típicos y una palabra clave.",
   "concepto": [
    "Una tarjeta de rol resume en pocas líneas los comportamientos observables de un puesto en cada momento: con balón, sin balón y en las dos transiciones. Sirve para que todo el cuerpo técnico corrija con las mismas palabras y para que el jugador sepa qué se espera de él.",
    "La FIFA insiste en 'principios antes que roles rígidos': las tarjetas no encierran al jugador, cuelgan de los principios (m1) y del modelo del club (m3). En La Masia cada jugador conoce también las funciones de los demás puestos, y eso facilita cambiar de sistema.",
@@ -2351,7 +2351,7 @@
   "vuelta": 1,
   "ampliacion": false,
   "titulo": "Construir el modelo de juego del club",
-  "resumen": "Cómo escribir el modelo de juego de Los Calidosos (principios → subprincipios → comportamientos), distinguirlo del diseño de juego y crear un lenguaje común con voces de campo.",
+  "resumen": "Cómo escribir el modelo de juego de Jaguares (principios → subprincipios → comportamientos), distinguirlo del diseño de juego y crear un lenguaje común con voces de campo.",
   "concepto": [
    "El Manual juvenil de CONMEBOL distingue el modelo de juego (la referencia ideal que quiere el club) del diseño de juego (su adaptación a los jugadores y al rival concretos). El modelo cambia poco; el diseño se ajusta cada semana.",
    "La Periodización Táctica organiza el modelo en principios → subprincipios → sub-subprincipios, y pide que todo lo entrenado salga de ahí. René Maric aconseja fijar pocos innegociables, dejar flexible lo demás y traducirlo a consignas cortas por puesto.",
@@ -3116,7 +3116,7 @@
    "cognitivo": "Escanear para poder hablar; responder a la voz sin dudar.",
    "consigna": "Mira antes de hablar; habla antes de que llegue el balón."
   },
-  "colombia": "Lorenzo define a su Selección como un '4-3-3 con variantes': mismo modelo, distinto diseño según el rival. Para Los Calidosos, el modelo de la juvenil debe ser el hilo con Sub-13 y Sub-15.",
+  "colombia": "Lorenzo define a su Selección como un '4-3-3 con variantes': mismo modelo, distinto diseño según el rival. En Jaguares, el modelo de juego debe ser el hilo que une a todas las categorías del club.",
   "consejos": [
    {
     "autor": "René Maric (Spielverlagerung)",
