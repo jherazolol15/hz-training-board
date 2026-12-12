@@ -1,0 +1,1311 @@
+{
+ "tipo": "videos",
+ "lote": "v03",
+ "items": [
+  {
+   "id": "v-VOWz8PW-8rI",
+   "yt": "VOWz8PW-8rI",
+   "titulo": "🟡 SISTEMA DE JUEGO 1-4-3-3 en fútbol | Aprende cómo funciona (CURSO COMPLETO)",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "1-4-3-3",
+   "por_que": "Curso completo de Fútbol Secrets sobre el 1-4-3-3: estructura y funciones por línea. Sirve de repaso general del sistema base de Jaguares de Córdoba (categoría 2011) y de apoyo a las tarjetas de rol.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "433"
+    },
+    {
+     "k": "leccion",
+     "id": "m2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-AojxXlUFXRk",
+   "yt": "AojxXlUFXRk",
+   "titulo": "SISTEMAS DE JUEGO: 1-4-3-3. | VENTAJAS Y DESVENTAJAS",
+   "canal": "Mister Scouting",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "1-4-3-3",
+   "por_que": "Mister Scouting resume ventajas y desventajas del 1-4-3-3. Útil para discutir con el cuerpo técnico qué espacios deja el sistema y cómo compensarlos.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "433"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-8JmzUAqL5lk",
+   "yt": "8JmzUAqL5lk",
+   "titulo": "🟡 SISTEMA DE JUEGO 1-4-4-2 en fútbol | Aprende cómo funciona (CURSO COMPLETO)",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "1-4-4-2",
+   "por_que": "Explicación completa del 1-4-4-2: dos líneas de cuatro y pareja de delanteros. Sirve para conocer el sistema propio o del rival; no trata específicamente cómo presiona la salida de un 1-4-3-3.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "442"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-5VEid48EDac",
+   "yt": "5VEid48EDac",
+   "titulo": "Jordi Cruyff • Manchester United and the 4-4-2 • Masterclass",
+   "canal": "Coaches' Voice",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "1-4-4-2",
+   "por_que": "Clase magistral (masterclass) de Jordi Cruyff en Coaches' Voice sobre el 1-4-4-2 del Manchester United. Aporta la mirada de un exjugador y entrenador sobre los roles; es más relato que clase de pizarra.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "442"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-ZKs3WT620To",
+   "yt": "ZKs3WT620To",
+   "titulo": "The Modern 4-4-2 - Shifting and Defensive Principles",
+   "canal": "Modern Football Analyst",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Basculación en 1-4-4-2",
+   "por_que": "Analiza cómo bascula un 1-4-4-2 moderno y sus principios defensivos. Útil para ver el desplazamiento del bloque hacia el lado del balón con dos líneas de cuatro.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "basculacion"
+    },
+    {
+     "k": "formacion",
+     "id": "442"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-vWHzC2SXtgE",
+   "yt": "vWHzC2SXtgE",
+   "titulo": "SISTEMA DE JUEGO 1-4-5-1 | ¡El más buscado! 🔎👁 (parte 1)",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "1-4-5-1",
+   "por_que": "Primera parte de una explicación del 1-4-5-1 de Fútbol Secrets: cómo se distribuyen los cinco medios. Sirve como base para el bloque medio; existe una segunda parte en el mismo canal.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "451"
+    },
+    {
+     "k": "leccion",
+     "id": "3.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-AL5UTjEAUKE",
+   "yt": "AL5UTjEAUKE",
+   "titulo": "Sistema 4-5-1 fútbol - fase defensiva - movimientos en bloque",
+   "canal": "LONDOBELLO FC",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "1-4-5-1 sin balón",
+   "por_que": "Se centra en la fase defensiva del 1-4-5-1 y en los movimientos del bloque. Encaja con el bloque medio y la basculación; no cubre el ataque con este sistema.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "451"
+    },
+    {
+     "k": "movimiento",
+     "id": "basculacion"
+    },
+    {
+     "k": "leccion",
+     "id": "3.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-k-QiT6kPX9w",
+   "yt": "k-QiT6kPX9w",
+   "titulo": "SISTEMA DE JUEGO 3-4-3 VENTAJAS",
+   "canal": "La pizarra del profe",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "1-3-4-3",
+   "por_que": "La pizarra del profe repasa las ventajas del 1-3-4-3. Por el título, se centra en los puntos fuertes del sistema y no tanto en sus debilidades.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "343"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-zHqPF9CaTWo",
+   "yt": "zHqPF9CaTWo",
+   "titulo": "3-4-3 Formation Explained: Roles and Movement in Football",
+   "canal": "JB Soccer",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "1-3-4-3",
+   "por_que": "JB Soccer explica los roles y movimientos de cada posición en el 1-3-4-3. Útil para preparar tarjetas de rol si en algún momento se juega con línea de tres.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "343"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-qXkERLRFmIs",
+   "yt": "qXkERLRFmIs",
+   "titulo": "SISTEMA DE JUEGO 3-4-1-2 VENTAJAS",
+   "canal": "La pizarra del profe",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "1-3-4-1-2",
+   "por_que": "Ventajas del 1-3-4-1-2: mediapunta detrás de dos delanteros, carrileros y tres centrales. Sirve para conocer el sistema; el enfoque es de pizarra general.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "3412"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-_5imtExRLrY",
+   "yt": "_5imtExRLrY",
+   "titulo": "The analysis of 3-4-1-2 formation! Attacking and defending tactics!",
+   "canal": "Code Football",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "1-3-4-1-2",
+   "por_que": "Code Football analiza el 1-3-4-1-2 en ataque y en defensa, con sus patrones principales. Complementa la visión en español con más detalle de comportamientos sin balón.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "3412"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-NNqh5zOSXoc",
+   "yt": "NNqh5zOSXoc",
+   "titulo": "Sistema de juego 1-4-1-4-1 | Descubre y aprende todos los secretos",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "1-4-1-4-1",
+   "por_que": "Explicación del 1-4-1-4-1 de Fútbol Secrets: pivote único detrás de una línea de cuatro medios. Ayuda a entender la forma que suele tomar un 1-4-3-3 cuando defiende.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "4141"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-tbxvZc6FsHQ",
+   "yt": "tbxvZc6FsHQ",
+   "titulo": "4-1-4-1 Tactics Explained | 4-1-4-1 Strengths & Weaknesses | Formation Principles",
+   "canal": "Football Meta",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "1-4-1-4-1",
+   "por_que": "Fortalezas, debilidades y principios del 1-4-1-4-1. Ayuda a entender cuándo el 1-4-3-3 se convierte en 1-4-1-4-1 al defender en bloque medio.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "4141"
+    },
+    {
+     "k": "leccion",
+     "id": "3.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-5wVuKtfQWxQ",
+   "yt": "5wVuKtfQWxQ",
+   "titulo": "SISTEMA DE JUEGO 1-4-2-3-1 ✅ VENTAJAS E INCONVENIENTES",
+   "canal": "Coaching futbol - Ejercicios y tácticas de futbol",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "1-4-2-3-1",
+   "por_que": "Ventajas e inconvenientes del 1-4-2-3-1 explicados en pizarra: doble pivote, mediapunta y extremos. Útil tanto para usarlo como para preparar partidos contra él.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "4231"
+    },
+    {
+     "k": "leccion",
+     "id": "e1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-dBSCOLBMfZg",
+   "yt": "dBSCOLBMfZg",
+   "titulo": "The 4-2-3-1 Explained! Tactical Strengths & Weaknesses of this Modern Formation!",
+   "canal": "Jack Norbury - Football Coach",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "1-4-2-3-1",
+   "por_que": "Jack Norbury, entrenador, desglosa fortalezas y debilidades tácticas del 1-4-2-3-1 moderno. Buen complemento en inglés con criterio de entrenador.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "4231"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-OZImcYViYPs",
+   "yt": "OZImcYViYPs",
+   "titulo": "SISTEMA DE JUEGO 1-5-3-2 en Fútbol (Completo y Resultadista)",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "1-5-3-2",
+   "por_que": "Explicación completa del 1-5-3-2: línea de cinco, tres medios y dos puntas, con su lectura en ataque y defensa. Sirve para jugar con él o contra él.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "532"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-DU9fCBucbD0",
+   "yt": "DU9fCBucbD0",
+   "titulo": "Why the 5-3-2 Is So Hard to Play Against!",
+   "canal": "Modern Football Analyst",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "1-5-3-2",
+   "por_que": "Modern Football Analyst explica por qué cuesta tanto atacar a un 1-5-3-2. Más útil para la fase defensiva del sistema y para preparar el plan contra un rival que lo use.",
+   "rel": [
+    {
+     "k": "formacion",
+     "id": "532"
+    },
+    {
+     "k": "leccion",
+     "id": "e1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-7U42aUekKMo",
+   "yt": "7U42aUekKMo",
+   "titulo": "Tic-Táctica | ¿Qué son las basculaciones?",
+   "canal": "La Pizarra Del DT",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Basculación",
+   "por_que": "Explica en pizarra qué son las basculaciones: el bloque se desplaza junto hacia el lado del balón para cerrar espacios. Es un concepto puntual; puede ser un video breve.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "basculacion"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-JOHHA8mliNA",
+   "yt": "JOHHA8mliNA",
+   "titulo": "Cobertura defensiva. Concepto y claves para su aprendizaje en el fútbol 🛡️",
+   "canal": "Futbol Studio",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Cobertura defensiva",
+   "por_que": "Futbol Studio explica el concepto de cobertura y las claves para enseñarla. Encaja con la cobertura y el relevo en cadena; la permuta se trata menos según el título.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "cobertura-permuta"
+    },
+    {
+     "k": "leccion",
+     "id": "3.5"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-dxOkx_5OUFs",
+   "yt": "dxOkx_5OUFs",
+   "titulo": "Los 3 tipos de presion dirigida. Pressing",
+   "canal": "Football Avantgarde",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Presión orientada",
+   "por_que": "Describe tres tipos de presión dirigida, es decir, cómo llevar al rival hacia una zona elegida para robar. Encaja con la presión orientada.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "presion-orientada"
+    },
+    {
+     "k": "leccion",
+     "id": "3.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-KMQWMccF83U",
+   "yt": "KMQWMccF83U",
+   "titulo": "What are pressing traps and pressing triggers?",
+   "canal": "Tifo Football by The Athletic",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Trampas y señales de presión",
+   "por_que": "Tifo explica las pressing traps (trampas de presión) y los pressing triggers (señales para saltar a presionar). Sirve para orientar al rival y para elegir el momento del salto.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "presion-orientada"
+    },
+    {
+     "k": "movimiento",
+     "id": "salto-presion"
+    },
+    {
+     "k": "leccion",
+     "id": "3.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-Yj37YZbkuz4",
+   "yt": "Yj37YZbkuz4",
+   "titulo": "Pressing Triggers in Football Explained",
+   "canal": "Coach Reese",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Señales de presión",
+   "por_que": "Coach Reese explica las pressing triggers (señales que activan la presión). Sirve de base para enseñar cuándo saltar a presionar.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "salto-presion"
+    },
+    {
+     "k": "leccion",
+     "id": "3.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-_Ao1H-5YLuQ",
+   "yt": "_Ao1H-5YLuQ",
+   "titulo": "MOMENTOS DE PRESIÓN",
+   "canal": "Acadef Fútbol",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Momentos de presión",
+   "por_que": "Acadef Fútbol trata los momentos en que conviene presionar. Encaja con el salto a la presión por señales; por el título no se sabe cuántas señales detalla.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "salto-presion"
+    },
+    {
+     "k": "leccion",
+     "id": "3.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-gbHcrCjBGPg",
+   "yt": "gbHcrCjBGPg",
+   "titulo": "¿Qué es la Reducción de Espacios? (Achique)",
+   "canal": "TrainFootball",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Achique",
+   "por_que": "Explica la reducción de espacios o achique: la línea defensiva sale coordinada para acortar el campo y dejar al rival en fuera de juego o lejos del arco.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "achique"
+    },
+    {
+     "k": "leccion",
+     "id": "3.6"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-QNF91Aoe6eY",
+   "yt": "QNF91Aoe6eY",
+   "titulo": "The High Defensive Line",
+   "canal": "Tifo Football by The Athletic",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Línea defensiva alta",
+   "por_que": "Tifo analiza la línea defensiva alta y sus riesgos. Encaja con el achique coordinado de la línea, aunque se centra en el planteamiento general más que en el gesto de salir.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "achique"
+    },
+    {
+     "k": "leccion",
+     "id": "3.6"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-fZVCtGStbk4",
+   "yt": "fZVCtGStbk4",
+   "titulo": "► TEMPORIZACIÓN en fútbol | Qué es, cuándo aplicarla y cómo hacerla efectiva",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Temporización",
+   "por_que": "Qué es la temporización, cuándo aplicarla y cómo hacerla efectiva: frenar al poseedor sin entrarle para dar tiempo a que el equipo se reorganice.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "temporizacion"
+    },
+    {
+     "k": "leccion",
+     "id": "2.3"
+    },
+    {
+     "k": "leccion",
+     "id": "2.4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-06BC8ggGOPo",
+   "yt": "06BC8ggGOPo",
+   "titulo": "Conceptos tácticos: Temporización defensiva",
+   "canal": "Mister Scouting",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Temporización",
+   "por_que": "Mister Scouting explica la temporización defensiva como concepto táctico. Complemento en español para repasar la idea con los defensores.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "temporizacion"
+    },
+    {
+     "k": "leccion",
+     "id": "2.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-DLtGnIIrg2A",
+   "yt": "DLtGnIIrg2A",
+   "titulo": "Rest-Defence Explained: The 2+3 and 3+2 Build-Up Structures",
+   "canal": "Final Third Talks ",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Rest defence",
+   "por_que": "Explica la rest defence (vigilancia: jugadores que quedan atrás mientras el equipo ataca) con estructuras 2+3 y 3+2. Conecta la vigilancia con la salida de balón.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "vigilancia"
+    },
+    {
+     "k": "leccion",
+     "id": "2.1"
+    },
+    {
+     "k": "leccion",
+     "id": "1.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-1U7HaqpjpNM",
+   "yt": "1U7HaqpjpNM",
+   "titulo": "EJERCICIOS de FÚTBOL para trabajar las VIGILANCIAS. Entrena como un PRO 💥",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Vigilancias",
+   "por_que": "Ejercicios de Fútbol Secrets para trabajar las vigilancias. Más de tareas que de concepto; útil para llevar la vigilancia al entrenamiento.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "vigilancia"
+    },
+    {
+     "k": "leccion",
+     "id": "2.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-5QRWryN3okY",
+   "yt": "5QRWryN3okY",
+   "titulo": "What is Gegenpressing?",
+   "canal": "Tifo Football by The Athletic",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Gegenpressing",
+   "por_que": "Tifo explica qué es el gegenpressing (presión inmediata tras pérdida): por qué se recupera rápido y qué exige al equipo. Introducción clara al concepto.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "contrapresion"
+    },
+    {
+     "k": "leccion",
+     "id": "2.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-uuBxbPx7XDY",
+   "yt": "uuBxbPx7XDY",
+   "titulo": "Importancia de la PRESIÓN TRAS PÉRDIDA para ganar en Fútbol - MASTERCLASS",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Presión tras pérdida",
+   "por_que": "Clase magistral (masterclass) en español sobre la importancia de la presión tras pérdida. Complementa las tareas ya publicadas con la parte conceptual.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "contrapresion"
+    },
+    {
+     "k": "leccion",
+     "id": "2.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-nXYypt4KcC0",
+   "yt": "nXYypt4KcC0",
+   "titulo": "▶ ¿Cómo realizar REPLIEGUE Intensivo en FÚTBOL?",
+   "canal": "Victor Chamarro - Aprende Entrenando",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Repliegue intensivo",
+   "por_que": "Victor Chamarro explica cómo hacer un repliegue intensivo: regresar rápido tras la pérdida para reorganizar el bloque antes de que el rival progrese.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "repliegue-intensivo"
+    },
+    {
+     "k": "leccion",
+     "id": "2.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-5ihjZn6CHJI",
+   "yt": "5ihjZn6CHJI",
+   "titulo": "Recovering into Defensive Shape ⚽️",
+   "canal": "The Coaching Manual",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Recuperar la estructura",
+   "por_que": "The Coaching Manual trabaja cómo recuperar la forma defensiva tras perder el balón. Encaja con el repliegue; por el título no se sabe si insiste en volver por dentro.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "repliegue-intensivo"
+    },
+    {
+     "k": "leccion",
+     "id": "2.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-E6lpk0a3DIg",
+   "yt": "E6lpk0a3DIg",
+   "titulo": "David Powderly: Transition And Forward Passing | FA Learning Coaching Session",
+   "canal": "England Football Learning",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Transición y pase adelante",
+   "por_que": "Sesión de England Football Learning sobre la transición y el pase hacia adelante tras recuperar. Ayuda a enseñar la decisión del primer pase tras el robo.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "salida-tras-robo"
+    },
+    {
+     "k": "leccion",
+     "id": "4.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-8jsCwqJdLlU",
+   "yt": "8jsCwqJdLlU",
+   "titulo": "Conceptos tácticos: Contraataques en el fútbol",
+   "canal": "Mister Scouting",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Contraataque",
+   "por_que": "Mister Scouting explica el contraataque como concepto táctico. Cubre la opción vertical tras el robo; el pase de seguridad queda menos tratado.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "salida-tras-robo"
+    },
+    {
+     "k": "leccion",
+     "id": "4.1"
+    },
+    {
+     "k": "leccion",
+     "id": "4.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-4ZatqRrRO10",
+   "yt": "4ZatqRrRO10",
+   "titulo": "▶ ¿Qué es un DESMARQUE de APOYO en Fútbol?",
+   "canal": "Victor Chamarro - Aprende Entrenando",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Desmarque de apoyo",
+   "por_que": "Definición táctica del desmarque de apoyo: acercarse al poseedor para ofrecerle una línea de pase segura. Sirve como punto de partida conceptual antes de entrenarlo.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "desmarque-apoyo"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-6cjh777spwo",
+   "yt": "6cjh777spwo",
+   "titulo": "Cómo Entrena Pep Guardiola los Desmarques de Apoyo",
+   "canal": "Dr. Paco Belda Maruenda",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Desmarque de apoyo",
+   "por_que": "Muestra cómo entrena el equipo de Guardiola los desmarques de apoyo. Útil para llevar el concepto a la cancha con tareas.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "desmarque-apoyo"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-FyCUcoH5ye4",
+   "yt": "FyCUcoH5ye4",
+   "titulo": "¿Qué es Desmarque de Ruptura en el Fútbol? | DEFINICIÓN TÁCTICA",
+   "canal": "Victor Chamarro - Aprende Entrenando",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Desmarque de ruptura",
+   "por_que": "Explica qué es el desmarque de ruptura (carrera a la espalda de la defensa) y en qué se diferencia del de apoyo. Buena base de vocabulario para el grupo.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "desmarque-ruptura"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-NP5sfavuUA0",
+   "yt": "NP5sfavuUA0",
+   "titulo": "Cómo entrenar los DESMARQUES DE RUPTURA para atacar DEFENSAS ADELANTADAS",
+   "canal": "Sergio Aracil",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Desmarque de ruptura",
+   "por_que": "Propone cómo entrenar los desmarques de ruptura contra defensas adelantadas. Útil para trabajar el juego al espacio cuando el rival defiende con la línea alta.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "desmarque-ruptura"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-oIuQP_BAev8",
+   "yt": "oIuQP_BAev8",
+   "titulo": "⚽️el TERCER HOMBRE en FÚTBOL: ¿qué es? CÓMO EXPLICARLO? Conceptos tácticos OFENSIVOS de fútbol",
+   "canal": "La pizarra de Toque",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Tercer hombre",
+   "por_que": "Explica qué es el tercer hombre y cómo enseñárselo a los jugadores con un lenguaje sencillo; complementa las clases de Xavi y Bielsa ya publicadas.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "tercer-hombre"
+    },
+    {
+     "k": "leccion",
+     "id": "1.10"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-jDTu3U0PcwA",
+   "yt": "jDTu3U0PcwA",
+   "titulo": "Chelsea & Third-Man Runs | Possession at High Speed",
+   "canal": "Nouman",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Tercer hombre",
+   "por_que": "Análisis en inglés de las carreras de tercer hombre del Chelsea para progresar a alta velocidad; enseña el movimiento en contexto de partido profesional.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "tercer-hombre"
+    },
+    {
+     "k": "leccion",
+     "id": "1.10"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-gPV9f_rIcgI",
+   "yt": "gPV9f_rIcgI",
+   "titulo": "Estrella de Pases. Nivel 2. Ejercicio para Enseñar y mejorar la \"PARED\" en el Fútbol Base.",
+   "canal": "Toni Matas Barceló",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Pared (1-2)",
+   "por_que": "Ejercicio de estrella de pases pensado para enseñar y mejorar la pared en fútbol base: tiempos del pase, desmarque y devolución. Analítico, sin oposición.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "pared"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-RF2W_VosTew",
+   "yt": "RF2W_VosTew",
+   "titulo": "► DESDOBLAMIENTOS ofensivos en fútbol (Qué son, tipos y cómo trabajarlos)",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Desdoble",
+   "por_que": "Explica qué son los desdoblamientos ofensivos, sus tipos y cómo trabajarlos. Cubre el desdoble por fuera y, por el título, probablemente también otras variantes como la interior.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "desdoble"
+    },
+    {
+     "k": "movimiento",
+     "id": "solapamiento-interior"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-mvYX6Yoegho",
+   "yt": "mvYX6Yoegho",
+   "titulo": "Overlaps & Underlaps Explained: The Most Misunderstood Runs in Soccer",
+   "canal": "Rondo Coach",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Overlap y underlap",
+   "por_que": "Compara el overlap (desdoble por fuera) y el underlap (carrera por dentro del poseedor) y cuándo conviene cada uno. Útil para diferenciar los dos movimientos.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "desdoble"
+    },
+    {
+     "k": "movimiento",
+     "id": "solapamiento-interior"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-Ur4rW1JcBUY",
+   "yt": "Ur4rW1JcBUY",
+   "titulo": "What is an Underlap?",
+   "canal": "The Coaching Manual",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Solapamiento interior",
+   "por_que": "The Coaching Manual explica qué es el underlap (carrera por dentro del poseedor) con un entrenador profesional; concepto puntual y directo.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "solapamiento-interior"
+    },
+    {
+     "k": "leccion",
+     "id": "1.8"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-Y4CG1Jq2P70",
+   "yt": "Y4CG1Jq2P70",
+   "titulo": "La Mecánica del Desdoblamiento Interior (Underlap): Tácticas de Fútbol Explicadas",
+   "canal": "Charlas Del Area",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Solapamiento interior",
+   "por_que": "Explicación en español del underlap (desdoble por dentro del poseedor). Canal de análisis poco conocido: revíselo antes de mostrarlo al grupo.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "solapamiento-interior"
+    },
+    {
+     "k": "leccion",
+     "id": "1.8"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-qvM_wGCEEQ8",
+   "yt": "qvM_wGCEEQ8",
+   "titulo": "DINÁMICAS OFENSIVAS: La moda del fútbol actual",
+   "canal": "Zenith Fútbol",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Permutas y dinámicas",
+   "por_que": "Repasa las dinámicas ofensivas de moda (movimientos coordinados e intercambios de posición). Encaja con la permuta ofensiva, aunque el título no garantiza que hable solo de rotaciones.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "permuta-ofensiva"
+    },
+    {
+     "k": "leccion",
+     "id": "1.12"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-t1jC092v2eY",
+   "yt": "t1jC092v2eY",
+   "titulo": "Rotations in Modern Football Explained!",
+   "canal": "Modern Football Analyst",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Rotaciones",
+   "por_que": "Explica las rotaciones en el fútbol moderno: jugadores que intercambian posiciones para desordenar las marcas sin perder la estructura del equipo.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "permuta-ofensiva"
+    },
+    {
+     "k": "leccion",
+     "id": "1.12"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-8u0rPxjqOZM",
+   "yt": "8u0rPxjqOZM",
+   "titulo": "DESMARQUES en el fútbol. ¿Cuántos tipos hay? Principios Tácticos Ofensivos + TAREAS  📙",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Tipos de desmarque",
+   "por_que": "Clasifica los tipos de desmarque (apoyo, ruptura, arrastre y otros) con tareas para entrenarlos. Sirve de mapa general de varios movimientos del catálogo.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "arrastre"
+    },
+    {
+     "k": "movimiento",
+     "id": "desmarque-apoyo"
+    },
+    {
+     "k": "movimiento",
+     "id": "desmarque-ruptura"
+    },
+    {
+     "k": "leccion",
+     "id": "m1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-6K6rURpXN3U",
+   "yt": "6K6rURpXN3U",
+   "titulo": "Strikers Creating Spaces for Teammates | Clever Movement",
+   "canal": "Nouman",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Arrastre",
+   "por_que": "Analiza cómo los delanteros generan espacio para sus compañeros con movimientos inteligentes sin balón. Es la idea del arrastre, vista en partidos profesionales.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "arrastre"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-ZqHa4Zpl0oM",
+   "yt": "ZqHa4Zpl0oM",
+   "titulo": "Cómo debe moverse un Centrodelantero de fútbol por Luis Lescurieux",
+   "canal": "HoySeJuega Futbol",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Movimientos del 9",
+   "por_que": "Luis Lescurieux explica cómo debe moverse un centrodelantero; incluye desmarques que sirven para trabajar la diagonal del 9, aunque no se centra solo en ella.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "diagonal-9"
+    },
+    {
+     "k": "movimiento",
+     "id": "pivot-9"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-XQquwhceGHM",
+   "yt": "XQquwhceGHM",
+   "titulo": "Alan Irvine Coaching Point - Striker Movement Off The Ball",
+   "canal": "The Coaching Manual",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Movimientos del 9",
+   "por_que": "Alan Irvine, entrenador profesional, da un punto de enseñanza sobre el movimiento sin balón del delantero: cómo y cuándo atacar el espacio.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "diagonal-9"
+    },
+    {
+     "k": "movimiento",
+     "id": "desmarque-ruptura"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-K074WYBT8hI",
+   "yt": "K074WYBT8hI",
+   "titulo": "Como Jugar de Espaldas en fútbol siendo DELANTERO | Análisis técnico-táctico",
+   "canal": "AL9 Performance | Análisis táctico",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Juego de espaldas",
+   "por_que": "Análisis técnico-táctico de cómo jugar de espaldas siendo delantero: perfilarse, proteger y descargar. Encaja directamente con el pivot del 9.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "pivot-9"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-eVHFo0EYKOk",
+   "yt": "eVHFo0EYKOk",
+   "titulo": "Receiving & Protecting Back To Goal ⚽ Football Drill",
+   "canal": "Football DNA",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Juego de espaldas",
+   "por_que": "Ejercicio para recibir y proteger el balón de espaldas al arco; trabaja la técnica del hold-up play (aguantar y descargar) del delantero centro.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "pivot-9"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-KYWEWKm6tVk",
+   "yt": "KYWEWKm6tVk",
+   "titulo": "CAMBIOS DE ORIENTACIÓN en fútbol | PRINCIPIOS TÁCTICOS OFENSIVOS + Ejercicios 📙",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Cambio de orientación",
+   "por_que": "Explica los cambios de orientación como principio ofensivo y propone ejercicios para llevar el balón al lado débil tras atraer al rival.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "buscar-opuesto"
+    },
+    {
+     "k": "leccion",
+     "id": "1.9"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-dP2lP70SW_s",
+   "yt": "dP2lP70SW_s",
+   "titulo": "Switching the Play",
+   "canal": "The Coaching Manual",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Cambio de orientación",
+   "por_que": "The Coaching Manual sobre cambiar el juego (switch): cuándo y cómo pasar al lado débil para atacar con ventaja.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "buscar-opuesto"
+    },
+    {
+     "k": "leccion",
+     "id": "1.9"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-ELse3jCOImo",
+   "yt": "ELse3jCOImo",
+   "titulo": "Principio Táctico Individual Ataque: \" FIJAR O IMANTAR MARCA Y PASAR EL BALON\"",
+   "canal": "manuel leon",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Fijar y pasar",
+   "por_que": "Trata el principio individual de fijar (o imantar) la marca y soltar el balón al compañero libre: justo el conducir para atraer y fijar.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "conducir-fijar"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-O9C7Xlvm20I",
+   "yt": "O9C7Xlvm20I",
+   "titulo": "Dribble to attract an opponent to create space for the receiver",
+   "canal": "Soccer Performance Trainer",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Conducir para atraer",
+   "por_que": "Muestra cómo conducir para atraer a un rival y crear espacio para el receptor. Encaja con la idea de fijar y pasar al compañero libre.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "conducir-fijar"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-w_wHwfBRPH4",
+   "yt": "w_wHwfBRPH4",
+   "titulo": "¿Cómo se realiza la Salida Lavolpiana?",
+   "canal": "La Pizarra Del DT",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Salida lavolpiana",
+   "por_que": "Explica cómo se realiza la salida lavolpiana: el mediocentro baja entre los centrales para salir con tres. Base para la incrustación del 6.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "incrustacion-6"
+    },
+    {
+     "k": "leccion",
+     "id": "1.15"
+    },
+    {
+     "k": "leccion",
+     "id": "1.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-2cCFLLd7Kfg",
+   "yt": "2cCFLLd7Kfg",
+   "titulo": "Salida Lavolpiana | The Lavolpiana Build up",
+   "canal": "M-10 FOOTBALL",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Salida lavolpiana",
+   "por_que": "Explicación en inglés de la salida lavolpiana (el pivote se incrusta entre centrales y los laterales se abren). Complementa la versión en español.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "incrustacion-6"
+    },
+    {
+     "k": "leccion",
+     "id": "1.15"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-0IcgfSceyYg",
+   "yt": "0IcgfSceyYg",
+   "titulo": "CÓMO ENTRENAR LA LLEGADA DE LA SEGUNDA LÍNEA",
+   "canal": "Acadef Fútbol",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Llegada de segunda línea",
+   "por_que": "Acadef plantea cómo entrenar la llegada de la segunda línea: medios que pisan el área desde atrás en el momento justo.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "llegada-segunda-linea"
+    },
+    {
+     "k": "leccion",
+     "id": "1.13"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-bGQ7iiwYz5c",
+   "yt": "bGQ7iiwYz5c",
+   "titulo": "Arriving in the Box from Midfield | Midfield movement to Score more Goals 🔥",
+   "canal": "The Final Third",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Llegada de segunda línea",
+   "por_que": "Sobre cómo llegar al área desde el mediocampo para marcar más goles: timing y lectura de la carrera desde atrás.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "llegada-segunda-linea"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-bhqiBeJaEeY",
+   "yt": "bhqiBeJaEeY",
+   "titulo": "SISTEMA 1-4-3-3: Cómo ocupar el área en ataque y defensa.",
+   "canal": "Zenith Fútbol",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Ocupación del área",
+   "por_que": "Cómo ocupar el área en ataque y defenderla dentro del 1-4-3-3, el sistema de Jaguares de Córdoba (categoría 2011). Muy alineado con las zonas de remate de la lección.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "ocupacion-area"
+    },
+    {
+     "k": "leccion",
+     "id": "1.13"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-FLsByXjGOZA",
+   "yt": "FLsByXjGOZA",
+   "titulo": "Importancia pase atrás en fútbol.",
+   "canal": "José Pino Ortega",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Pase atrás",
+   "por_que": "Explica la importancia del pase atrás desde la línea de fondo frente al centro alto. Útil para decidir cuándo centrar y cuándo dar el cut-back (pase atrás raso).",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "centro-pase-atras"
+    },
+    {
+     "k": "leccion",
+     "id": "1.13"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-kcS6q_QhJ6s",
+   "yt": "kcS6q_QhJ6s",
+   "titulo": "Finishing Cutback Crosses",
+   "canal": "Ryan Hall",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Pase atrás",
+   "por_que": "Ejercicio de finalización tras pase atrás (cut-back) desde la línea de fondo. Sirve para automatizar el remate del que llega, más que para explicar cuándo elegir el pase atrás.",
+   "rel": [
+    {
+     "k": "movimiento",
+     "id": "centro-pase-atras"
+    }
+   ],
+   "verificado": "2026-12-12"
+  }
+ ]
+}
