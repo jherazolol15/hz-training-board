@@ -1,0 +1,1215 @@
+{
+ "tipo": "videos",
+ "lote": "v02",
+ "items": [
+  {
+   "id": "v-3ILRm9GQoF0",
+   "yt": "3ILRm9GQoF0",
+   "titulo": "Rest Defence in Football Explained",
+   "canal": "Coach Reese",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Qué es la defensa de vigilancia",
+   "por_que": "Explica la rest defence (defensa de vigilancia): los jugadores que quedan detrás del balón mientras el equipo ataca para frenar el contraataque. Buena entrada al concepto.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "2.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-fZLoeLiOesU",
+   "yt": "fZLoeLiOesU",
+   "titulo": "Rest Defence Explained: Stop Counterattacks Before They Start",
+   "canal": "Modern Football Analyst",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Vigilancia contra el contraataque",
+   "por_que": "Análisis táctico de la defensa de vigilancia (rest defence) pensado para cortar el contraataque antes de que arranque.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "2.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-jHUx-H3_0FY",
+   "yt": "jHUx-H3_0FY",
+   "titulo": "Descifrando el Juego: Qué es la Vigilancia en el Fútbol y Cómo Aplicarla Estratégicamente ⚽🔍",
+   "canal": "Victor Chamarro - Aprende Entrenando",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "La vigilancia en el fútbol",
+   "por_que": "Un entrenador explica en español qué es la vigilancia y cómo aplicarla: el mismo concepto que en inglés llaman rest defence.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "2.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-dSRATBD4PnM",
+   "yt": "dSRATBD4PnM",
+   "titulo": "3 Tareas de PRESIÓN TRAS PÉRDIDA: Domina el Gegenpressing (Regla de los 3-5 segundos)",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Tareas de presión tras pérdida",
+   "por_que": "Tres tareas de entrenamiento para la presión tras pérdida con la regla de los 3 a 5 segundos; va directo a cómo entrenar la contrapresión.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "2.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-oWpPh8zWxEk",
+   "yt": "oWpPh8zWxEk",
+   "titulo": "What's Counter-Pressing? \"Gegenpressing\" / Football Basics Explained",
+   "canal": "MitsoJR",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Qué es la contrapresión",
+   "por_que": "Explicación básica de la contrapresión (gegenpressing, presionar justo al perder): buen punto de partida para entender la idea antes de entrenarla.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "2.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-hlLdkXgC3E8",
+   "yt": "hlLdkXgC3E8",
+   "titulo": "Coaching Counter-Pressing Tips",
+   "canal": "Modern Soccer Coach",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Consejos para entrenar la contrapresión",
+   "por_que": "Consejos de un entrenador para enseñar la contrapresión: enfoque práctico de cómo transmitirla a los jugadores.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "2.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-jzuVJQQM6lk",
+   "yt": "jzuVJQQM6lk",
+   "titulo": "Las fases del juego: Transición Ataque - defensa (presión y repliegue)",
+   "canal": "Jesús Espinoza",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Transición ataque-defensa: presión y repliegue",
+   "por_que": "Explica la transición ataque-defensa y sus dos respuestas, presionar o replegar; sirve para decidir cuándo dejar de presionar y volver.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "2.3"
+    },
+    {
+     "k": "leccion",
+     "id": "2.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-eqU80VJ4Ckc",
+   "yt": "eqU80VJ4Ckc",
+   "titulo": "Clinic. Jota Cuspinera - Transición ataque-defensa. Recuperación defensiva",
+   "canal": "Pablo Quintas",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Clinic de recuperación defensiva",
+   "por_que": "Clinic (charla formativa) de Jota Cuspinera sobre la transición ataque-defensa y la recuperación defensiva; material de formación de entrenadores sobre el repliegue.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "2.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-ASxoeoXSSY0",
+   "yt": "ASxoeoXSSY0",
+   "titulo": "Tactical Fouls In Soccer",
+   "canal": "Understand Soccer",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "La falta táctica",
+   "por_que": "Trata la falta táctica: qué es y cuándo se usa para cortar un contraataque. Encaja solo en parte: cubre la falta, no el repliegue completo.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "2.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-zw8dwb-CLHk",
+   "yt": "zw8dwb-CLHk",
+   "titulo": "Ejercicio temporización en inferioridad 2x1 o 3x2",
+   "canal": "Coaching futbol - Ejercicios y tácticas de futbol",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Temporizar en inferioridad",
+   "por_que": "Ejercicio para temporizar (ganar tiempo) defendiendo en inferioridad 2x1 o 3x2; es la situación del contraataque rival en ventaja y también el trabajo del más cercano en el repliegue.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "2.4"
+    },
+    {
+     "k": "leccion",
+     "id": "2.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-mMgaRkAWU8g",
+   "yt": "mMgaRkAWU8g",
+   "titulo": "How to Defend When Outnumbered | 2v3 Defensive Football Training Drill",
+   "canal": "PavFunBall Academy",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Defender un 2v3",
+   "por_que": "Ejercicio de entrenamiento para defender en inferioridad, 2 contra 3; sirve para llevar la lección a una tarea de campo.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "2.4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-UGEtvCeuFYM",
+   "yt": "UGEtvCeuFYM",
+   "titulo": "How To Coach: Defending Counter-Attacks",
+   "canal": "Foot-Tech Academy",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Cómo entrenar la defensa del contraataque",
+   "por_que": "Guía para entrenadores sobre cómo enseñar a defender contraataques; sirve para la inferioridad y para el repliegue.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "2.4"
+    },
+    {
+     "k": "leccion",
+     "id": "2.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-uP7pQJ_HLhY",
+   "yt": "uP7pQJ_HLhY",
+   "titulo": "¿Cómo defiende el LIVERPOOL de KLOPP? - PRESIÓN ALTA en 4-3-3",
+   "canal": "Sergio Aracil",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Presión alta en 4-3-3 del Liverpool",
+   "por_que": "Análisis en español de cómo presionaba alto el Liverpool de Klopp en 4-3-3: modelo de referencia para la presión alta en este sistema.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-8Axcmfunf1o",
+   "yt": "8Axcmfunf1o",
+   "titulo": "► APRENDE a PRESIONAR  usando el 1-4-3-3 ( vs todos los sistemas ) 🤜🏻💥",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Presionar con el 1-4-3-3",
+   "por_que": "Explica cómo presionar usando el 1-4-3-3 frente a distintos sistemas rivales; útil para ajustar saltos y referencias según el rival.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-nTmP0H-6L3g",
+   "yt": "nTmP0H-6L3g",
+   "titulo": "Pressing in the 4-3-3 formation",
+   "canal": "Jack Norbury - Football Coach",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Presión en 4-3-3",
+   "por_que": "Un entrenador explica la presión desde el 4-3-3; útil para repasar saltos y referencias del sistema que trabaja la lección.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-Otca5Snmhpw",
+   "yt": "Otca5Snmhpw",
+   "titulo": "Defensa Bloque Medio en el Fútbol ⚽",
+   "canal": "Fútbol Gabriel Molina",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Defender en bloque medio",
+   "por_que": "Explicación en español de la defensa en bloque medio: altura, distancias y cuándo saltar. No confirma el dibujo 1-4-5-1, pero los principios aplican.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-wkyi7C4oguE",
+   "yt": "wkyi7C4oguE",
+   "titulo": "Mid-Block Tactics Explained: The Art of Central Football Defense ⚽️",
+   "canal": "Final Third Talks ",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Bloque medio explicado",
+   "por_que": "Explicación del bloque medio (mid-block): defender el tercio central cerrando el pase interior; base conceptual para el 1-4-5-1.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-cFMYfjJsuII",
+   "yt": "cFMYfjJsuII",
+   "titulo": "How to defend in a: Medium defensive block vs a 4-3-3 | Mid Block |",
+   "canal": "Coach Sergio Tarazona",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Bloque medio contra un 4-3-3",
+   "por_que": "Un entrenador muestra cómo defender en bloque medio contra un rival en 4-3-3; aterriza el concepto ante un sistema concreto.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-I_ZrPYXACBU",
+   "yt": "I_ZrPYXACBU",
+   "titulo": "Marcelo Bielsa's Man Marking Strategy in Football Explained",
+   "canal": "Coach Reese",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Marcaje al hombre de Bielsa",
+   "por_que": "Explica la estrategia de marcaje hombre a hombre de Marcelo Bielsa: el referente más claro de la presión individual en todo el campo.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-qn-SjM9xUjk",
+   "yt": "qn-SjM9xUjk",
+   "titulo": "Lo que Marcelo Bielsa nos enseña sobre la presión en la cancha.",
+   "canal": "Futbol,con Ignacio Benedetti",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Lo que enseña Bielsa sobre la presión",
+   "por_que": "Reflexión en español sobre la presión de Marcelo Bielsa; sirve como contexto de la idea hombre a hombre, aunque el título no detalla el método.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-dPC_V7knVw0",
+   "yt": "dPC_V7knVw0",
+   "titulo": "► ¿Cuántos tipos de marcaje hay en fútbol? El MARCAJE como principio táctico defensivo 🔝",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Tipos de marcaje",
+   "por_que": "Explica los tipos de marcaje (individual, zonal, mixto) como principio defensivo. Encaja en parte: da la base del marcaje individual, no la presión completa.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.3"
+    },
+    {
+     "k": "leccion",
+     "id": "3.5"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-sWDo_Ald7hg",
+   "yt": "sWDo_Ald7hg",
+   "titulo": "BLOQUE BAJO en fútbol | Cómo defender el área sin morir",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Bloque bajo y defensa del área",
+   "por_que": "Explica cómo defender en bloque bajo protegiendo el área; une la lección de bloque bajo con la defensa del área.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.4"
+    },
+    {
+     "k": "leccion",
+     "id": "3.6"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-5HkDuWCW54o",
+   "yt": "5HkDuWCW54o",
+   "titulo": "Defensa Bloque Bajo en el Fútbol ⚽️",
+   "canal": "Fútbol Gabriel Molina",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Defender en bloque bajo",
+   "por_que": "Explicación en español de la defensa en bloque bajo; al ser del mismo autor que el video de bloque medio de la lección 3.2, permite comparar ambas alturas.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-m-HUa5cRdlA",
+   "yt": "m-HUa5cRdlA",
+   "titulo": "Soccer: Low Block Basics",
+   "canal": "Casey’s On The Case",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Bases del bloque bajo",
+   "por_que": "Repaso de los fundamentos del bloque bajo (low block); útil como introducción antes de entrar al plan para salir.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-FTPKKOWokIA",
+   "yt": "FTPKKOWokIA",
+   "titulo": "► COBERTURA y PERMUTA en fútbol (qué son y diferencias) | Principio Táctico Defensivo",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Cobertura y permuta",
+   "por_que": "Explica qué son la cobertura y la permuta y en qué se diferencian; dos de los cuatro principios de la lección, con claridad.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.5"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-6kClFw6yYLs",
+   "yt": "6kClFw6yYLs",
+   "titulo": "Beginner's Coaching Guide: PRESSURE COVER BALANCE - Important Defensive Soccer Principles",
+   "canal": "The Soccer Specialist",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Presión, cobertura y equilibrio",
+   "por_que": "Guía para entrenadores sobre presión, cobertura y equilibrio (pressure, cover, balance), el modelo inglés de los principios defensivos.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.5"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-yvunuENWcCE",
+   "yt": "yvunuENWcCE",
+   "titulo": "Cómo mejorar la defensa del área antes del centro",
+   "canal": "Acadef Fútbol",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Defensa del área antes del centro",
+   "por_que": "Trata cómo mejorar la defensa del área antes de que llegue el centro, justo el momento previo que la lección pide preparar.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.6"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-Akw2ejGOB38",
+   "yt": "Akw2ejGOB38",
+   "titulo": "Defending crosses as a back 4 - COMP 1",
+   "canal": "TacticalPedia - Coaching Your Way",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Defender centros con línea de 4",
+   "por_que": "Trabajo de una línea de 4 defendiendo centros: posiciones en el área y coordinación de la línea.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.6"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-8We_sasVa6U",
+   "yt": "8We_sasVa6U",
+   "titulo": "Box crosses | Defending the area | Coaching session on goalkeeping",
+   "canal": "England Football Learning",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Centros al área con el portero",
+   "por_que": "Sesión de England Football Learning sobre centros al área centrada en el portero. Encaja en parte: aporta el rol del portero en la defensa del área.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.6"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-bglvUoK-Qgs",
+   "yt": "bglvUoK-Qgs",
+   "titulo": "Transition And Counter-Attacking | FA Learning Football Coaching Session From Gordon Staniforth",
+   "canal": "England Football Learning",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Transición y contraataque",
+   "por_que": "Sesión de England Football Learning sobre transición y contraataque: qué hacer al recuperar para atacar rápido.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "4.1"
+    },
+    {
+     "k": "leccion",
+     "id": "4.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-lhCpiy9D1AM",
+   "yt": "lhCpiy9D1AM",
+   "titulo": "Attacking Transition Explained | Football Coaching Tactics",
+   "canal": "JB Soccer",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Transición ofensiva explicada",
+   "por_que": "Explica la transición ofensiva para entrenadores: qué hacer en los primeros segundos tras recuperar el balón.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "4.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-JrcWBRsb6FA",
+   "yt": "JrcWBRsb6FA",
+   "titulo": "Entrenamiento fútbol -Transición ofensiva y Contraataque",
+   "canal": "Fútbol Dinámico",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Transición ofensiva y contraataque",
+   "por_que": "Ejercicio en español de transición ofensiva y contraataque tras recuperar el balón; útil para entrenar la decisión de ir vertical.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "4.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-NWH0DtDEbLo",
+   "yt": "NWH0DtDEbLo",
+   "titulo": "Entrenamiento fútbol: ¿COMO SOLUCIONAR SUPERIORIDAD 3VS2?",
+   "canal": "Carlos Fonseca",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Resolver un 3 contra 2",
+   "por_que": "Entrenamiento sobre cómo resolver la superioridad 3 contra 2; aterriza en el campo la idea central de la lección.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "4.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-EZ8-Pw0hdU4",
+   "yt": "EZ8-Pw0hdU4",
+   "titulo": "Entrenamiento contraataque fútbol. 2x1 a 2x3. Temp 2010/2011 Juvenil Málaga CF. Antonio Jesús Gálvez",
+   "canal": "Kraheofito",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Contraataque de 2x1 a 2x3",
+   "por_que": "Tarea de contraataque con situaciones de 2x1 a 2x3 de un equipo juvenil; sirve para atacar en superioridad y también para defender en inferioridad.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "4.2"
+    },
+    {
+     "k": "leccion",
+     "id": "2.4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-uzm2wfRry0A",
+   "yt": "uzm2wfRry0A",
+   "titulo": "The Ultimate 3v2 Counter Attack Drill | From Finishing to Transition 🔄",
+   "canal": "Pelota Academy - Pro Footballer Skills",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Ejercicio de 3v2 en contraataque",
+   "por_que": "Ejercicio de 3 contra 2 en contraataque que enlaza finalización y transición; práctico para la superioridad tras el robo.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "4.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-I_RvRGsaXCs",
+   "yt": "I_RvRGsaXCs",
+   "titulo": "Movimentos de transição ofensiva. Sair da zona de pressão",
+   "canal": "Bebeto Stival TV",
+   "idioma": "pt",
+   "inicio": 0,
+   "tema": "Salir de la zona de presión",
+   "por_que": "Movimientos de transición ofensiva para salir de la zona de presión tras recuperar; es la idea central de la lección, en portugués.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "4.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-fixC-Wabo_s",
+   "yt": "fixC-Wabo_s",
+   "titulo": "ENTRENA las TRANSICIONES OFENSIVAS | Ejercicios y claves para dominar el ataque tras recuperar",
+   "canal": "Futbol Studio",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Ataque tras recuperar",
+   "por_que": "Ejercicios y claves para atacar tras recuperar el balón; sirve para la decisión vertical o seguridad y para salir de la presión rival.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "4.1"
+    },
+    {
+     "k": "leccion",
+     "id": "4.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-walHHziHqwU",
+   "yt": "walHHziHqwU",
+   "titulo": "How to play out against a high pressing team ⚽️ Youth Development Soccer Tactics",
+   "canal": "Zaleto Soccer",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Salir ante un equipo que presiona alto",
+   "por_que": "Cómo jugar ante un rival que presiona alto, con enfoque formativo. Encaja en parte: trata la salida bajo presión, no el instante justo del robo.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "4.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-FtMZSAb6Xfs",
+   "yt": "FtMZSAb6Xfs",
+   "titulo": "ASÍ DESTROZA DEFENSAS EL ARSENAL CON SUS CÓRNERS",
+   "canal": "La Media Inglesa",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Córners del Arsenal",
+   "por_que": "Análisis en español de cómo el Arsenal ataca los córners; permite ver en partido el modelo de la lección.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-pD5JAb6RXmA",
+   "yt": "pD5JAb6RXmA",
+   "titulo": "The Genius of Set Pieces: A Deep Dive into Arsenal's Corner Kick Strategies",
+   "canal": "Metrica Sports",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Estrategias de córner del Arsenal",
+   "por_que": "Una empresa de software de análisis desmenuza las rutinas de córner del Arsenal. Útil para entender cómo se analiza y se diseña cada rol del córner ofensivo.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-yUvmssN2bt8",
+   "yt": "yUvmssN2bt8",
+   "titulo": "Arsenal's CORNER TACTICS Explained | Tactical Analysis",
+   "canal": "The Tactics Guy",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Táctica de córner del Arsenal",
+   "por_que": "Explicación táctica de los córners del Arsenal; otro punto de vista, en inglés, sobre el mismo modelo.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-GKdq2O2ZNmo",
+   "yt": "GKdq2O2ZNmo",
+   "titulo": "Cómo defender un Córner FÚTBOL 11 | Modelos de Defensa",
+   "canal": "Juego en Equipo",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Modelos para defender el córner",
+   "por_que": "Presenta en español los modelos para defender un córner en fútbol 11. Encaja con la decisión entre zonal, individual y mixto.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-N-2E_2unvpA",
+   "yt": "N-2E_2unvpA",
+   "titulo": "How to DEFEND Corner Kicks - Zonal, Man or Hybrid Marking? | Football Tactics Explained",
+   "canal": "The Tactics Guy",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Zonal, individual o mixto",
+   "por_que": "Compara marcaje zonal, individual e híbrido (mixto) en el córner defensivo: es justo la pregunta central de la lección.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-AdHg5ufD8q8",
+   "yt": "AdHg5ufD8q8",
+   "titulo": "Marking when Defending Corners",
+   "canal": "Deeper Football",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Marcaje en el córner defensivo",
+   "por_que": "Video centrado en cómo marcar cuando se defiende un córner. Ayuda a afinar responsabilidades individuales dentro del sistema elegido.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-7jnHN9TcF8Y",
+   "yt": "7jnHN9TcF8Y",
+   "titulo": "☄️ THE SECRETS OF LONG THROW-INS WITH THE PREMIER LEAGUE THROW-IN COACH THOMAS GRONNEMARK",
+   "canal": "Creative Set Plays",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Saque de banda largo con Gronnemark",
+   "por_que": "Thomas Gronnemark, entrenador especialista en saques de banda, explica las claves del saque largo. Sirve para entender técnica y uso táctico del saque como centro al área.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-16otiHqwwpU",
+   "yt": "16otiHqwwpU",
+   "titulo": "Are long throws ACTUALLY worth it!? - Thomas Gronnemark",
+   "canal": "Chris Gill",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "¿Vale la pena el saque largo?",
+   "por_que": "Gronnemark discute si el saque de banda largo realmente compensa. Útil para decidir cuándo usarlo como arma y cuándo no.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-d4UZ33A2pio",
+   "yt": "d4UZ33A2pio",
+   "titulo": "Cómo hacer un saque de banda largo | Fútbol",
+   "canal": "SIKANA Español",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Técnica del saque largo",
+   "por_que": "Tutorial en español de la técnica del lanzamiento largo. Encaja solo en parte: enseña el gesto, no la organización de rematadores y rechace.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-Ejo7pJP4kC8",
+   "yt": "Ejo7pJP4kC8",
+   "titulo": "Tiros libres - Curso Análisis Táctico Aldea Fútbol (11)",
+   "canal": "Aldea Fútbol",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Análisis de tiros libres",
+   "por_que": "Capítulo de un curso de análisis táctico dedicado a los tiros libres. Sirve para observar rutinas de ataque y la organización defensiva rival.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-1VVkCmiiIJ8",
+   "yt": "1VVkCmiiIJ8",
+   "titulo": "Ep.4 - Portero Táctico- ¿Cómo armar una barrera? - Goalkeepers One by Michel Cofrades Poppinghaus",
+   "canal": "Goalkeepers One",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Cómo armar la barrera",
+   "por_que": "Un entrenador de porteros explica cómo armar la barrera desde la visión del portero. Directo para la parte defensiva del tiro libre.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-WCgt4gou4RM",
+   "yt": "WCgt4gou4RM",
+   "titulo": "Goalkeeping Tips - Defending Free Kicks",
+   "canal": "GKExcellence",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Portero ante el tiro libre",
+   "por_que": "Consejos para el portero al defender tiros libres. Complementa la colocación de barrera con la posición y lectura del portero.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-uAMWH53stjA",
+   "yt": "uAMWH53stjA",
+   "titulo": "The psychology behind a penalty shootout | Prof. Geir Jordet discusses how England should prepare",
+   "canal": "Sky Sports News",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Psicología de la tanda de penaltis",
+   "por_que": "El investigador Geir Jordet habla de la psicología de la tanda de penaltis. Base para planificar la tanda como parte del plan de partido.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.5"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-Ej7TxmBv104",
+   "yt": "Ej7TxmBv104",
+   "titulo": "Why don't goalkeepers use this winning penalty saving technique?",
+   "canal": "Nudge Podcast",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Técnica del portero en penaltis",
+   "por_que": "Plantea una técnica del portero para atajar penaltis que, según el título, se usa poco. Útil para el trabajo específico del portero en tandas.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.5"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-4TS0SwRM1Us",
+   "yt": "4TS0SwRM1Us",
+   "titulo": "Tirar Primero o Segundo: ¿Qué es Mejor en los Penaltis?",
+   "canal": "Bernardo G. Pola",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Orden en la tanda",
+   "por_que": "Analiza en español si conviene lanzar primero o segundo en la tanda. Encaja en parte: trata una decisión de la tanda, no la rutina del lanzador.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.5"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-27nwR10DDng",
+   "yt": "27nwR10DDng",
+   "titulo": "PSG’s Kick-Off Tactic Explained | Football/Soccer",
+   "canal": "Onside - Training",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Saque de centro del PSG",
+   "por_que": "Explica la jugada de saque de centro del PSG; ejemplo de convertir el saque de centro en una jugada ensayada.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.6"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-fMmNJsfYhFA",
+   "yt": "fMmNJsfYhFA",
+   "titulo": "Fútbol Táctica - Presión en un saque de meta",
+   "canal": "Fútbol Dinámico",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Presionar el saque de meta",
+   "por_que": "Muestra en español cómo presionar el saque de meta rival; sirve para la lección de reanudaciones y como caso concreto de presión alta.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.6"
+    },
+    {
+     "k": "leccion",
+     "id": "3.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-yrKGBSuwpGU",
+   "yt": "yrKGBSuwpGU",
+   "titulo": "🔪JUEGO DEL ASESINO👉🏻el mejor juego para MIRAR ANTES DE RECIBIR👀Cómo enseñar a ESCANEAR en FÚTBOL⚽️",
+   "canal": "La pizarra de Toque",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Juego para enseñar a escanear",
+   "por_que": "Propone en español un juego para que los jugadores miren antes de recibir. Lleva el escaneo directamente a una tarea de campo.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-Bqim_-9KM90",
+   "yt": "Bqim_-9KM90",
+   "titulo": "#153 Geir Jordet - The Psychology Behind Visual Perception and Performing Under Pressure",
+   "canal": "The Sport Psych Show Podcast",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Percepción visual con Jordet",
+   "por_que": "Pódcast con Geir Jordet, referente en investigación sobre escaneo, sobre percepción visual y rendimiento bajo presión. Da el fondo científico de la lección.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-Fne0EU-4ScQ",
+   "yt": "Fne0EU-4ScQ",
+   "titulo": "DOES SCANNING IMPROVE FOOTBALL PERFORMANCE?",
+   "canal": "SPORT SCIENCE ps",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "¿El escaneo mejora el rendimiento?",
+   "por_que": "Repasa si escanear más se relaciona con mejor rendimiento. Útil para explicar por qué conviene entrenar el escaneo.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-bFtX1zGp-oQ",
+   "yt": "bFtX1zGp-oQ",
+   "titulo": "⚽ Diseño de Tareas de Fútbol 🧠 Reglas de Provocación  👉 ALEX FERNÁNDEZ AIZPURUA",
+   "canal": "Entrenamiento de Fútbol",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Reglas de provocación",
+   "por_que": "Un entrenador explica en español cómo usar reglas en la tarea para provocar la conducta buscada. Es el núcleo del diseño con restricciones.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-I4P2n2gCeQ4",
+   "yt": "I4P2n2gCeQ4",
+   "titulo": "What is the Constraints-Led Approach to Coaching?",
+   "canal": "Australian Sports Commission",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Qué es el enfoque de restricciones",
+   "por_que": "La Comisión Australiana del Deporte presenta el enfoque basado en restricciones (constraints-led approach). Buena introducción conceptual, no específica de fútbol.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-LwNaYhxUEmQ",
+   "yt": "LwNaYhxUEmQ",
+   "titulo": "Constraints-Led Coaching Without the Buzzwords",
+   "canal": "MySoccerPlaybook",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Restricciones sin tecnicismos",
+   "por_que": "Explica el entrenamiento con restricciones en lenguaje sencillo y desde el fútbol. Útil para pasar de la teoría a la tarea.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-LlV9IxUjFb4",
+   "yt": "LlV9IxUjFb4",
+   "titulo": "Growth and maturity | FA Learning webinar",
+   "canal": "England Football Learning",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Crecimiento y maduración",
+   "por_que": "Seminario web de la federación inglesa sobre crecimiento y maduración en jugadores jóvenes. Sirve para ajustar la carga según la edad biológica.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-6NDZJ-jCoB8",
+   "yt": "6NDZJ-jCoB8",
+   "titulo": "Understanding Growth and Maturation in Youth Sport: A Bio-Cultural Approach",
+   "canal": "ICOACHKIDS",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Maduración en el deporte juvenil",
+   "por_que": "Explica crecimiento y maduración en el deporte juvenil con un enfoque biocultural. Ayuda a entender por qué jugadores de la misma edad rinden distinto.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-RCMiTu5NFng",
+   "yt": "RCMiTu5NFng",
+   "titulo": "Crecimiento, desarrollo y maduración.",
+   "canal": "Facultad de Ciencias Médicas UNR",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Crecimiento y maduración (médico)",
+   "por_que": "Clase universitaria en español sobre crecimiento, desarrollo y maduración. Encaja en parte: da la base médica, no habla de carga en el fútbol.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-UqYjRsJdIKU",
+   "yt": "UqYjRsJdIKU",
+   "titulo": "U.S. Soccer Health & Safety Summit: Environmental Emergencies – Dr. Rob Huggins",
+   "canal": "U.S. Soccer",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Emergencias por calor en el fútbol",
+   "por_que": "Charla de la federación estadounidense sobre emergencias ambientales, como el golpe de calor. Útil para protocolos de prevención y actuación en sesiones con calor.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-lztHtCgjwBM",
+   "yt": "lztHtCgjwBM",
+   "titulo": "Korey Stringer Institute Heat and Hydration",
+   "canal": "Korey Stringer (Korey Stringer Institute)",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Calor e hidratación",
+   "por_que": "Instituto especializado en seguridad ante el calor explica calor e hidratación en el deporte. Base para planificar pausas y bebida.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-1_Yq16u8864",
+   "yt": "1_Yq16u8864",
+   "titulo": "Cómo entrenar con calor extremo: hidratación, precalentamiento y prevención",
+   "canal": "Norte TV",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Entrenar con calor extremo",
+   "por_que": "Nota en español sobre hidratación y prevención al entrenar con calor. Encaja en parte: es divulgación general, no específica para equipos de fútbol.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-9HEnp0zLl8M",
+   "yt": "9HEnp0zLl8M",
+   "titulo": "8 Second GK New Law Changes 2025",
+   "canal": "Colorado Soccer Association",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Regla de 8 s del portero",
+   "por_que": "Una asociación de fútbol explica la nueva regla de 8 segundos del portero (2025). Útil para preparar al portero y a la presión.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t5"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-HVKfeQMokQI",
+   "yt": "HVKfeQMokQI",
+   "titulo": "What happened to the six-second rule?",
+   "canal": "Tifo Football by The Athletic",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "De los 6 a los 8 segundos",
+   "por_que": "Explica qué pasó con la antigua regla de 6 segundos del portero; contexto para entender el cambio a 8 segundos.",
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t5"
+    }
+   ],
+   "verificado": "2026-12-12"
+  }
+ ]
+}
