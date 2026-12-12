@@ -1,0 +1,708 @@
+{
+ "tipo": "investigacion",
+ "lote": "i04",
+ "items": [
+  {
+   "id": "escaneo-premier-league-temporada",
+   "titulo": "Mirar antes de recibir: lo que mostró una temporada entera en la Premier League",
+   "idea": "Al seguir con cámara a 27 profesionales durante 21 partidos (más de 9.500 recepciones), los jugadores que más giraban la cabeza antes de recibir completaban pases con algo más de probabilidad, aunque el efecto fue pequeño; además, con un rival muy encima se escaneaba mucho menos.",
+   "area": "psicologia",
+   "tipo_estudio": "Estudio observacional de campo (se mide lo que hacen los jugadores en partidos oficiales, sin intervenir) con un modelo estadístico que tiene en cuenta las diferencias entre jugadores y la dificultad del pase.",
+   "pregunta": "¿Cuánto escanean los futbolistas de élite en partidos oficiales, qué situaciones lo aumentan o lo reducen y se relaciona el escaneo con completar el pase?",
+   "muestra": "27 jugadores profesionales de un club de la Premier League, filmados en 21 partidos de local de una temporada (liga, Europa League y Copa de la Liga): 9.574 posesiones individuales.",
+   "metodo": "Se grabó a cada jugador de cerca y se contaron los escaneos (giros activos de la cabeza que apartan la vista del balón para recoger información) en los 10 segundos previos a recibir. Se cruzó esa frecuencia con el puesto, la distancia del rival más cercano, la zona del campo, el marcador y la acción posterior, y se usó un modelo bayesiano jerárquico (un tipo de modelo que separa el efecto del escaneo del talento individual y de lo difícil que era cada pase).",
+   "hallazgos": [
+    "En promedio los jugadores hicieron unos 3 escaneos en los 10 segundos antes de recibir, es decir, alrededor de 0,44 por segundo.",
+    "Los volantes centrales fueron quienes más escanearon; los delanteros, los que menos.",
+    "Con un rival a 0–1 m se escaneó mucho menos; la frecuencia subía a medida que el rival estaba más lejos y se estabilizaba hacia los 4 m. También bajaba cerca de las bandas y en el último tercio.",
+    "Se escaneó más antes de dar un pase que antes de conducir, de recibir o de rematar; entre los pases, los largos que rompen líneas fueron los que más escaneo tuvieron, y la diferencia entre pases hacia adelante y hacia atrás fue mínima.",
+    "Al descontar la dificultad del pase y la calidad de cada jugador, escanear más se asoció con una probabilidad algo mayor de completar el pase; los autores lo califican como un efecto pequeño pero positivo."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es un estudio grande (9.574 posesiones en partidos reales) con un análisis que controla al jugador y la dificultad del pase; pero es un solo equipo, de estilo de posesión, solo partidos de local, y al ser observacional muestra asociación, no que escanear cause el pase bueno.",
+   "limites": [
+    "Un único club de élite con un estilo de posesión; otros estilos y niveles pueden comportarse distinto.",
+    "El conteo de escaneos se hizo a mano sobre video, con margen de error, y la ventana de 10 segundos no encaja igual en todas las fases del juego.",
+    "Varios autores estaban vinculados al club estudiado, que financió en parte el trabajo."
+   ],
+   "para_ti": [
+    "En Profesional y Sub-23, el estudio respalda pedir a sus volantes (el 6 y los interiores del 1-4-3-3) que miren antes de recibir: es el puesto donde el escaneo fue más frecuente en la élite. A los centrales también les sirve, aunque el estudio no los destaca.",
+    "No espere milagros: el escaneo ayuda, pero la calidad técnica y la dificultad del pase pesaron más. Entrénelo junto con el control orientado, no en lugar de él.",
+    "Cuando presione en el 1-4-3-3, tenga en cuenta que con un rival a 0–1 m el receptor escaneó mucho menos: llegar pegado al receptor se asocia con quitarle información (el estudio muestra la asociación, no la prueba).",
+    "Para Sub-15 a Sub-20 úselo como referencia de hacia dónde va el jugador formado, no como meta numérica: los datos son de adultos de élite."
+   ],
+   "al_campo": {
+    "titulo": "Rondo 4 contra 2 con 'mirada obligatoria' para volantes",
+    "descripcion": "Cuadrado de 12 x 12 m (10 x 10 m en Sub-13), 4 poseedores en los lados, 2 defensores dentro y un comodín central que hace de 6. Detrás de cada poseedor, a 5 m, un ayudante o jugador en descanso levanta un cono de color o una mano en momentos al azar. Regla: el comodín central solo puede recibir si antes dijo en voz alta el color o el número de dedos que mostró el ayudante a su espalda; si recibe sin decirlo, la posesión pasa a los defensores. Cada 10 pases seguidos es un punto. Rote el rol central entre los volantes y, de vez en cuando, los centrales.",
+    "dosis": "4 series de 3 minutos con 1 minuto de pausa, 2 veces por semana dentro de la parte técnico-táctica. En Montería, con hidratación entre series."
+   },
+   "claves": [
+    "escaneo",
+    "exploración visual",
+    "percepción",
+    "pase",
+    "Premier League",
+    "scanning",
+    "visual exploratory activity",
+    "elite football",
+    "pass completion",
+    "head movements"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t1"
+    },
+    {
+     "k": "leccion",
+     "id": "1.12"
+    },
+    {
+     "k": "leccion",
+     "id": "m2"
+    }
+   ],
+   "original": {
+    "titulo": "Scanning, Contextual Factors, and Association With Performance in English Premier League Footballers: An Investigation Across a Season",
+    "autores": "Jordet G, Aksum KM, Pedersen DN, Walvekar A, Trivedi A, McCall A, Ivarsson A, Priestley D",
+    "anio": 2020,
+    "revista": "Frontiers in Psychology (vol. 11, art. 553813)",
+    "url": "https://doi.org/10.3389/fpsyg.2020.553813",
+    "doi": "10.3389/fpsyg.2020.553813",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "heads-up-entrenar-escaneo-juveniles",
+   "titulo": "¿Se puede entrenar el escaneo? Cinco semanas con juveniles Sub-19",
+   "idea": "Un programa corto de juegos y ejercicios con señales visuales, metido justo después del calentamiento, aumentó la cantidad de escaneos de jugadoras Sub-19 y el aumento se mantuvo tres semanas después, sobre todo en las de nivel élite.",
+   "area": "psicologia",
+   "tipo_estudio": "Estudio cuasi-experimental (hay grupo que entrena y grupo de control, pero los equipos no se asignaron al azar sino por club y cercanía).",
+   "pregunta": "¿Un entrenamiento específico de escaneo de cinco semanas mejora la frecuencia de escaneo en partidos reducidos de jugadoras juveniles, y se mantiene esa mejora?",
+   "muestra": "36 jugadoras de campo suizas (de 61 voluntarias, solo 36 completaron los datos), de unos 17 años en promedio, de dos equipos Sub-19 de liga nacional élite y dos equipos Sub-19 de base: 15 en el grupo de intervención y 21 en el de control.",
+   "metodo": "Durante cinco semanas, el grupo de intervención hizo una o dos veces por semana un bloque de 30 minutos tras el calentamiento, con cuatro formatos de juego y cuatro ejercicios diseñados con restricciones parecidas al partido y señales visuales que obligaban a mirar. El control siguió su entrenamiento normal de control y primer toque. Se filmaron partidos 4 contra 4 antes, después y unas semanas más tarde, y se contaron los giros de cabeza antes de recibir.",
+   "hallazgos": [
+    "En el grupo de intervención los escaneos por situación de juego pasaron de 0,88 a 1,44, un aumento estadísticamente significativo (poco probable que sea casualidad); en el control el cambio (de 0,61 a 0,92) no fue significativo.",
+    "La mejora se mantuvo en la prueba de retención, hecha tres semanas después de terminar el programa (1,47 escaneos por situación).",
+    "Al separar por nivel, el aumento solo fue significativo en las jugadoras de los equipos élite, no en las de base.",
+    "Las acciones precedidas de un escaneo antes del primer contacto terminaron bien con más frecuencia que las que no lo tenían (70,6 % frente a 62,5 %).",
+    "Pese a escanear más, el porcentaje de acciones exitosas no mejoró de la prueba inicial a la final (incluso bajó un poco, de 74 % a 67 %, sin que la diferencia fuera significativa)."
+   ],
+   "solidez": "baja",
+   "solidez_motivo": "Muestra pequeña (36 jugadoras), sin asignación al azar, una sola población (mujeres Sub-19 en Suiza), intervención corta y medida en 4 contra 4, no en partido completo.",
+   "limites": [
+    "Grupos no aleatorios: los equipos que entrenaron pueden diferir de los de control en otras cosas.",
+    "Solo mujeres Sub-19; no sabemos si el efecto es igual en varones ni en edades menores.",
+    "Más escaneo no se tradujo en más acciones exitosas en el corto plazo del estudio.",
+    "La retención se midió solo tres semanas después; no se sabe si el efecto dura más."
+   ],
+   "para_ti": [
+    "En Sub-15, Sub-17 y Sub-20 de Los Calidosos o Jaguares, un bloque corto de 20–30 minutos justo después del calentamiento, una o dos veces por semana, es un formato realista para empezar a trabajar el escaneo.",
+    "Mida antes y después: grabe con el celular un 4 contra 4 y cuente los giros de cabeza antes de recibir de 3–4 jugadores. Así sabrá si su tarea cambia algo.",
+    "No prometa a sus jugadores que escanear más los hará mejores de inmediato: en este estudio aumentó el escaneo, pero el éxito de las acciones no subió en cinco semanas.",
+    "Con jugadores de base o menos experiencia la mejora fue menor; quizá necesiten más tiempo o tareas más sencillas."
+   ],
+   "al_campo": {
+    "titulo": "4 contra 4 con porterías de color que cambian",
+    "descripcion": "Campo de 25 x 20 m, 4 contra 4 con dos miniporterías en cada línea de fondo (una roja y una azul). Un entrenador detrás de cada fondo levanta un peto rojo o azul cada pocos segundos: solo vale el gol en la portería del color levantado en ese momento. Como las señales están detrás y a los lados del jugador, la tarea obliga a mirar antes de recibir. Antes de empezar y a las cinco semanas, grabe 4 minutos y cuente los escaneos de cada jugador antes de recibir.",
+    "dosis": "Bloque de 25–30 minutos (por ejemplo 5 series de 4 minutos con 1–2 minutos de pausa) justo después del calentamiento, 1–2 veces por semana durante 5 semanas. En Sub-13 reduzca a 3 contra 3 en 20 x 15 m."
+   },
+   "claves": [
+    "escaneo",
+    "entrenamiento perceptivo",
+    "juveniles",
+    "fútbol femenino",
+    "juegos reducidos",
+    "scanning training",
+    "visual exploration",
+    "youth female football",
+    "intervention",
+    "retention"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t1"
+    },
+    {
+     "k": "leccion",
+     "id": "t2"
+    }
+   ],
+   "original": {
+    "titulo": "“Heads Up Girls!” a training intervention to improve scanning behavior in youth female football",
+    "autores": "Hintermann M, Romann M, Born DP, Taube W, Fuchslocher J",
+    "anio": 2025,
+    "revista": "Frontiers in Sports and Active Living (vol. 7, art. 1602099)",
+    "url": "https://doi.org/10.3389/fspor.2025.1602099",
+    "doi": "10.3389/fspor.2025.1602099",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "entrenamiento-perceptivo-cognitivo-metaanalisis",
+   "titulo": "Entrenar la decisión con video o realidad virtual: mejora mucho en la prueba y menos en la cancha",
+   "idea": "Un metaanálisis de 22 estudios en deportes de equipo (siete de fútbol) encontró que el entrenamiento perceptivo-cognitivo mejora mucho la precisión y la rapidez de decisión en pruebas de laboratorio, y de forma moderada o pequeña cuando se mide en el campo.",
+   "area": "psicologia",
+   "tipo_estudio": "Revisión sistemática con metaanálisis (búsqueda ordenada de todos los estudios sobre la pregunta y combinación estadística de sus resultados en una sola estimación).",
+   "pregunta": "¿El entrenamiento perceptivo-cognitivo (video, proyecciones a tamaño real, realidad virtual) mejora la anticipación y la toma de decisiones de jugadores de deportes de equipo, y se nota en la cancha?",
+   "muestra": "22 estudios (14 ensayos aleatorizados y 8 no aleatorizados); el fútbol fue el deporte más representado, con 7 estudios, seguido del rugby.",
+   "metodo": "Se buscó en cinco bases de datos hasta noviembre de 2023. Se combinaron los resultados con el tamaño del efecto g de Hedges (una medida de cuán grande es la diferencia entre grupos: cerca de 0,2 es pequeña, 0,5 moderada y 0,8 o más grande), separando lo medido en la misma prueba entrenada y lo medido en la cancha (transferencia).",
+   "hallazgos": [
+    "En la misma prueba que se entrenó, la precisión de las respuestas mejoró con un efecto grande (g = 1,51) y el tiempo de respuesta también bajó con un efecto grande.",
+    "En pruebas en la cancha, la mejora fue más modesta: efecto moderado en precisión (g = 0,65) y de pequeño a moderado en rapidez de respuesta.",
+    "Los resultados variaron mucho entre estudios, sobre todo en precisión, lo que obliga a leer las cifras con cautela.",
+    "Por subgrupos, la realidad virtual, las respuestas con gesto deportivo y los programas de más de cuatro semanas mostraron efectos mayores, pero las diferencias entre subgrupos no fueron estadísticamente significativas.",
+    "No hubo diferencia clara entre adolescentes y adultos."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es un metaanálisis con mayoría de ensayos aleatorizados y resultados en la misma dirección; pero hay mucha variación entre estudios, problemas metodológicos frecuentes (aleatorización poco clara, pocos grupos placebo) y pocos estudios midieron la transferencia a la cancha o la retención.",
+   "limites": [
+    "Solo siete estudios midieron si la mejora se mantenía con el tiempo, con plazos distintos.",
+    "Pocos estudios incluyeron pruebas en la cancha; la transferencia real al partido sigue poco medida.",
+    "Mezcla varios deportes de equipo; el fútbol es solo una parte."
+   ],
+   "para_ti": [
+    "Si usa video para entrenar decisiones (por ejemplo, congelar una jugada de Jaguares y preguntar '¿qué hacías tú?'), espere que el jugador mejore en esa tarea, pero no asuma que eso pasa igual al partido: complemente siempre con decisiones en el campo.",
+    "Cuando le pida al jugador que responda, mejor con un gesto (señalar, moverse, pasar) que solo de palabra: los estudios con respuesta motora tendieron a mejores resultados.",
+    "En Sub-17, Sub-20 y Sub-23, sesiones cortas de video de 10–25 minutos, 2–4 veces por semana durante más de un mes, son el rango que los autores sugieren; tómelo como orientación, no como prescripción probada.",
+    "En Baby Fútbol y Sub-13 no hay base para recomendar pantallas: allí la decisión se trabaja jugando."
+   ],
+   "al_campo": {
+    "titulo": "Video congelado + reproducción inmediata en el campo",
+    "descripcion": "Antes del entrenamiento, muestre en una tableta 6 clips cortos de salida del 1-4-3-3 contra presión (propios o del rival). En cada clip congele la imagen cuando el 6 o un central va a recibir y pida al jugador que señale con el brazo a quién pasaría y por qué (2–3 segundos para responder). Luego, en el campo, reproduzca 2 de esas situaciones con 6 contra 4 en 40 x 30 m: los mismos jugadores deben ejecutar la decisión con el balón. Anote aciertos en video y en campo para comparar.",
+    "dosis": "10–15 minutos de video y 15 minutos de reproducción en campo, 2 veces por semana durante 5–6 semanas, para Sub-17 en adelante."
+   },
+   "claves": [
+    "toma de decisiones",
+    "anticipación",
+    "entrenamiento perceptivo-cognitivo",
+    "realidad virtual",
+    "video",
+    "perceptual-cognitive training",
+    "decision-making",
+    "anticipation",
+    "team sports",
+    "meta-analysis"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t1"
+    },
+    {
+     "k": "leccion",
+     "id": "1.5"
+    },
+    {
+     "k": "leccion",
+     "id": "e1"
+    }
+   ],
+   "original": {
+    "titulo": "Effects of Perceptual-Cognitive Training on Anticipation and Decision-Making Skills in Team Sports: A Systematic Review and Meta-Analysis",
+    "autores": "Zhu R, Zheng M, Liu S, Guo J, Cao C",
+    "anio": 2024,
+    "revista": "Behavioral Sciences (vol. 14, n.º 10, art. 919)",
+    "url": "https://doi.org/10.3390/bs14100919",
+    "doi": "10.3390/bs14100919",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "pedagogia-lineal-vs-no-lineal-revision",
+   "titulo": "Ejercicio analítico o juego con restricciones: qué dice la evidencia en deportes de invasión",
+   "idea": "Una revisión sistemática de nueve estudios (siete de fútbol) encontró que la pedagogía no lineal y la lineal mejoran la técnica de forma parecida, mientras que la no lineal tiende a ganar en lo táctico.",
+   "area": "tecnica",
+   "tipo_estudio": "Revisión sistemática (búsqueda ordenada y reproducible de todos los estudios publicados sobre una pregunta, con un resumen crítico de lo que encuentran), sin metaanálisis.",
+   "pregunta": "¿Qué enfoque desarrolla mejor las habilidades técnicas y tácticas en deportes de invasión: el lineal (repetición guiada por el entrenador) o el no lineal (manipular restricciones de la tarea para que el jugador explore soluciones)?",
+   "muestra": "9 estudios que comparaban ambos enfoques: 7 de fútbol, 1 de fútbol australiano y 1 de hockey; alrededor de 530 participantes desde menores de 9 años hasta adultos jóvenes. Programas de 6 a 24 sesiones, de 3 a 12 semanas.",
+   "metodo": "Búsqueda en seis bases de datos hasta mayo de 2024, partiendo de 7.450 registros. Se evaluó el riesgo de sesgo de cada estudio (la probabilidad de que su diseño haya inflado o distorsionado el resultado) y se resumieron los resultados contando qué porcentaje de las medidas favorecía a cada enfoque.",
+   "hallazgos": [
+    "En las habilidades técnicas, alrededor de un tercio de las medidas (34 %) favoreció a la pedagogía no lineal y el resto no mostró diferencias: ambos enfoques serían, como mínimo, igual de eficaces.",
+    "En lo táctico (cuatro estudios), la mayoría de las medidas favoreció a la pedagogía no lineal; al excluir un estudio con alto riesgo de sesgo, el resumen quedó a favor de lo no lineal.",
+    "Ningún estudio aleatorizado quedó libre de dudas metodológicas, y dos de los no aleatorizados tuvieron riesgo de sesgo serio.",
+    "Los autores advierten que muchas pruebas de técnica usadas no se parecen al juego real, lo que puede ocultar ventajas de lo no lineal."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es una revisión sistemática reciente, registrada y con evaluación del sesgo, mayoritariamente de fútbol; pero son solo nueve estudios, distintos entre sí, sin combinación estadística y con calidad metodológica limitada.",
+   "limites": [
+    "Pocos estudios y muy distintos en edades, duración y pruebas; no se pudo hacer metaanálisis.",
+    "Las cifras de porcentaje del resumen y del texto de resultados no coinciden del todo en lo táctico.",
+    "Complementa (no repite) la revisión de 35 estudios de métodos de enseñanza en fútbol ya incluida en la plataforma; ambas apuntan en la misma dirección."
+   ],
+   "para_ti": [
+    "No tiene que elegir bando: para la técnica, el ejercicio analítico y el juego con restricciones funcionan parecido. Lo que la evidencia sugiere es que, si quiere también decisiones tácticas, el juego modificado suma más.",
+    "En Baby Fútbol y Sub-13 de Los Calidosos, dar más tiempo a juegos con reglas que provoquen lo que quiere enseñar (por ejemplo, gol solo tras pase al pie de un compañero en banda) no le hace perder técnica.",
+    "En Jaguares, use las restricciones para que aparezcan los comportamientos del modelo 1-4-3-3 (tercer hombre, juego entre líneas) en lugar de explicarlos solo en pizarra.",
+    "Cuando evalúe técnica, hágalo también dentro del juego, no solo con pruebas de conos: así verá lo que realmente transfiere."
+   ],
+   "al_campo": {
+    "titulo": "Mismo objetivo, dos caminos: bloque analítico corto + juego condicionado",
+    "descripcion": "Objetivo: pase entre líneas al interior. Primero 8 minutos analíticos: en un pasillo de 20 m, parejas pasan entre dos conos a 1 m con control orientado. Luego 7 contra 7 + 2 comodines en 50 x 40 m dividido en tres franjas: el gol solo vale si antes hubo un pase desde la franja de defensa a un jugador que recibe en la franja media entre la línea de volantes y la defensa rival; si el pase entre líneas sale bien y se termina en gol, vale doble. El entrenador da pocas instrucciones y hace preguntas en las pausas ('¿qué espacio viste?').",
+    "dosis": "8 minutos analíticos + 3 series de 6 minutos de juego con 2 minutos de pausa; 1–2 veces por semana. En Baby Fútbol, 4 contra 4 en 30 x 20 m sin franjas y con gol doble tras pase a un compañero que está quieto entre dos defensores."
+   },
+   "claves": [
+    "pedagogía no lineal",
+    "enfoque basado en restricciones",
+    "método analítico",
+    "técnica",
+    "táctica",
+    "nonlinear pedagogy",
+    "linear pedagogy",
+    "constraints-led approach",
+    "invasion games",
+    "systematic review"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.8"
+    },
+    {
+     "k": "leccion",
+     "id": "1.10"
+    }
+   ],
+   "original": {
+    "titulo": "The Effectiveness of Linear and Nonlinear Pedagogical Approaches in Team-Invasion Ball Sports: A Systematic Review",
+    "autores": "Bromilow L, Milne N, Woods CT, Dowsett CK, Keogh JWL",
+    "anio": 2025,
+    "revista": "Sports Medicine - Open (vol. 11, art. 90)",
+    "url": "https://doi.org/10.1186/s40798-025-00893-y",
+    "doi": "10.1186/s40798-025-00893-y",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "restricciones-vs-prescriptivo-pase-sub13",
+   "titulo": "Pase en Sub-13: tareas con restricciones frente a ejercicios guiados",
+   "idea": "En un ensayo con 30 jugadores Sub-13, ocho semanas de tareas con restricciones (límite de toques, espacios reducidos, visión limitada) mejoraron la prueba de pase más que el entrenamiento analítico tradicional, aunque ambos grupos mejoraron.",
+   "area": "tecnica",
+   "tipo_estudio": "Ensayo aleatorizado pequeño (los jugadores se repartieron al azar entre dos formas de entrenar y se compararon antes, después y semanas más tarde).",
+   "pregunta": "¿Un enfoque ecológico-dinámico, basado en modificar restricciones de la tarea, mejora la habilidad de pase de jugadores Sub-13 más que un enfoque prescriptivo tradicional?",
+   "muestra": "30 jugadores aficionados Sub-13 (unos 12–13 años) de un mismo equipo de nivel regional en la provincia de Salerno, Italia; 15 por grupo.",
+   "metodo": "Ocho semanas, tres sesiones de 90 minutos por semana. En la parte central (40 minutos) un grupo jugó tareas con restricciones: límite de tres toques, juego a cuatro porterías con una tapada, campo reducido, restricción visual con parches y gafas, y señales no verbales del entrenador. El otro hizo ejercicios analíticos de simple a complejo con instrucciones claras y corrección inmediata. Se midió con la prueba de pase de Loughborough (16 pases contra reloj con penalizaciones) antes, después y cinco semanas más tarde.",
+   "hallazgos": [
+    "Ambos grupos mejoraron su rendimiento en la prueba de pase tras las ocho semanas.",
+    "El grupo de restricciones mejoró más: su tiempo total pasó de unos 60 a unos 50 segundos, frente a una bajada de unos 60 a 56 segundos en el grupo tradicional.",
+    "El grupo de restricciones redujo también más las penalizaciones (pases fallados o imprecisos) que el grupo tradicional.",
+    "En la prueba de retención, cinco semanas después, los tiempos de ambos grupos no cambiaron de forma significativa respecto al final del programa; sin embargo, el resumen de los autores dice que las mejoras no persistieron, así que no se puede asegurar cuánto se mantuvo la ventaja."
+   ],
+   "solidez": "baja",
+   "solidez_motivo": "Es aleatorizado, pero con solo 30 jugadores de un único equipo aficionado, ocho semanas y una sola prueba técnica cerrada que no se parece al partido.",
+   "limites": [
+    "Muestra pequeña de una sola academia regional italiana.",
+    "La prueba de pase es estática y simplificada; los propios autores reconocen que no refleja las exigencias cambiantes del juego.",
+    "No se midieron decisiones tácticas ni el rendimiento en partido.",
+    "Este ensayo es uno de los nueve estudios incluidos en la revisión de Bromilow y colaboradores (2025) sobre pedagogía lineal y no lineal."
+   ],
+   "para_ti": [
+    "En Sub-13 y Sub-15 de Los Calidosos, cambiar parte del trabajo de pase analítico por tareas con restricciones no parece costar técnica y podría sumar; es un resultado prometedor, no definitivo.",
+    "Las restricciones que usaron son baratas y aplicables: límite de toques, campo pequeño, porterías que se cierran. No necesita material especial (salvo si quiere probar la restricción visual).",
+    "Si lo prueba, mida como ellos: una prueba simple de pase antes y después de 8 semanas le dirá si en su grupo funciona.",
+    "Para Profesional y Sub-20 este estudio no aporta datos: era con niños aficionados."
+   ],
+   "al_campo": {
+    "titulo": "Juego a cuatro porterías con una que se cierra",
+    "descripcion": "Campo de 30 x 25 m, 5 contra 5 con cuatro miniporterías de 2 m (dos en cada fondo, cerca de las esquinas). Cada 90 segundos el entrenador tapa con un peto una de las cuatro porterías: el equipo que ataca debe darse cuenta y cambiar la orientación del juego. Máximo tres toques por jugador; el gol solo vale si el último pase entró al pie del compañero sin que el balón se detuviera más de un toque. Al final de las 8 semanas, repita una prueba de pase sencilla (por ejemplo, 16 pases a cuatro bancos o conos contra reloj) para comparar con el inicio.",
+    "dosis": "3 series de 6 minutos con 2 minutos de pausa, 2–3 veces por semana durante 8 semanas, en Sub-13 y Sub-15."
+   },
+   "claves": [
+    "enfoque basado en restricciones",
+    "dinámica ecológica",
+    "pase",
+    "Sub-13",
+    "práctica variable",
+    "constraints-led approach",
+    "ecological dynamics",
+    "passing skill",
+    "youth soccer",
+    "randomized trial"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.9"
+    },
+    {
+     "k": "movimiento",
+     "id": "buscar-opuesto"
+    }
+   ],
+   "original": {
+    "titulo": "Ecological-Dynamic Approach vs. Traditional Prescriptive Approach in Improving Technical Skills of Young Soccer Players",
+    "autores": "Esposito G, Ceruso R, Aliberti S, Raiola G",
+    "anio": 2024,
+    "revista": "Journal of Functional Morphology and Kinesiology (vol. 9, n.º 3, art. 162)",
+    "url": "https://doi.org/10.3390/jfmk9030162",
+    "doi": "10.3390/jfmk9030162",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "apoyo-autonomia-entrenador-metaanalisis",
+   "titulo": "Explicar y dar opciones suma: el apoyo a la autonomía del entrenador en 131 muestras",
+   "idea": "Un metaanálisis con casi 39.000 deportistas y practicantes de ejercicio encuentra que, cuando el entrenador apoya la autonomía (explica el porqué, da opciones y escucha), sus deportistas tienen más motivación propia y más bienestar, y algo mejor rendimiento; la relación se repite en culturas y deportes distintos.",
+   "area": "psicologia",
+   "tipo_estudio": "Revisión sistemática con metaanálisis (búsqueda ordenada de todos los estudios sobre una pregunta y combinación estadística de sus resultados para sacar una estimación global).",
+   "pregunta": "Según la teoría de la autodeterminación (que distingue la motivación que nace del propio jugador de la que depende de premios, castigos o presión), ¿qué relación hay entre el apoyo a la autonomía del entrenador y la motivación, el bienestar y el rendimiento de sus deportistas?",
+   "muestra": "131 muestras independientes procedentes de 119 trabajos, con 38.844 participantes de deporte y de ejercicio, de distintas edades, niveles, deportes y culturas.",
+   "metodo": "Los autores reunieron 1.320 correlaciones (una correlación es un número entre -1 y 1 que indica cuánto se mueven juntas dos cosas; no demuestra que una cause la otra) y las combinaron. Después probaron si la relación cambiaba según la cultura (individualista o colectivista), el tipo de deporte, la edad, el nivel competitivo o si era deporte o ejercicio.",
+   "hallazgos": [
+    "El apoyo a la autonomía se asoció con más motivación autónoma, la de quien entrena porque le gusta o le encuentra sentido (correlación corregida de 0,39), y prácticamente nada con la motivación por premios o castigos (0,02); con la desmotivación la relación fue negativa (-0,19).",
+    "Se relacionó con más bienestar (0,48 con bienestar general) y con menos malestar: menos emociones negativas, menos síntomas depresivos y menos agotamiento o burnout (entre -0,27 y -0,30).",
+    "Con el rendimiento la relación fue positiva pero pequeña (0,21).",
+    "La relación no cambió entre culturas individualistas y colectivistas, ni entre deportes de equipo e individuales, ni con la edad o el nivel competitivo.",
+    "El apoyo a la autonomía apareció muy ligado a otros comportamientos del entrenador: dar estructura clara, apoyar la sensación de competencia, cuidar la relación y crear un clima centrado en aprender y mejorar."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es un metaanálisis muy grande y sus resultados son consistentes entre culturas y deportes, pero cerca de tres de cada cuatro estudios (76 %) midieron todo en un solo momento y con cuestionarios, así que muestra asociación, no que el cambio de estilo del entrenador cause la mejora.",
+   "limites": [
+    "Los datos son correlacionales: también puede ocurrir que los deportistas más motivados hagan que el entrenador se comporte de forma más cercana.",
+    "No compara directamente juveniles con adultos (la edad se probó como número continuo) y mezcla deporte de competición con ejercicio.",
+    "Hubo más muestras de culturas individualistas que colectivistas, aunque en ambas la relación fue fuerte."
+   ],
+   "para_ti": [
+    "De Sub-15 a Sub-23, explique el porqué de cada tarea ligado al modelo 1-4-3-3 (por ejemplo, por qué salimos con tres por dentro) y deje elegir entre opciones válidas dentro de las reglas; eso es apoyar la autonomía sin soltar el control del entrenamiento.",
+    "Apoyar la autonomía no es dejar hacer: el estudio la encuentra unida a la estructura clara y a la exigencia; mantenga objetivos, normas y correcciones, pero con explicación y escucha.",
+    "En el profesional, espere sobre todo beneficios en motivación y bienestar del grupo; la relación con el rendimiento es pequeña, así que no lo venda como una fórmula para ganar partidos.",
+    "En Baby Fútbol y Sub-13, la autonomía puede ser tan simple como elegir entre dos juegos, elegir el puesto en un bloque o proponer una regla; el estudio no da recetas por edad, así que úselo como principio general."
+   ],
+   "al_campo": {
+    "titulo": "Salida con estructura elegida por el equipo",
+    "descripcion": "Juego de salida en medio campo: portero + 6 jugadores (dos centrales, dos laterales, pivote e interior) contra 4 presionadores, con dos miniporterías en la línea de mitad como objetivo para el equipo que sale; si los presionadores roban, atacan la portería grande. Antes de cada bloque, el equipo que sale elige entre dos estructuras de su modelo (4+1 o 3+2 con el pivote incrustado) y un capitán explica en 20 segundos por qué. El entrenador fija el objetivo y la regla (salir jugando por dentro al menos una vez cada tres posesiones), no la solución. Al final del bloque hace una sola pregunta abierta: ¿qué les funcionó y qué cambiarían? y el grupo decide si mantiene o cambia la estructura.",
+    "dosis": "3 bloques de 6 minutos con 2 minutos de pausa para la pregunta y la hidratación; una vez por semana en Sub-15 a profesional. En Sub-13, versión 4 + portero contra 2 en campo reducido y bloques de 4 minutos."
+   },
+   "claves": [
+    "apoyo a la autonomía",
+    "teoría de la autodeterminación",
+    "motivación autónoma",
+    "bienestar del deportista",
+    "estilo del entrenador",
+    "autonomy support",
+    "self-determination theory",
+    "coach behaviour",
+    "athlete well-being",
+    "meta-analysis"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    },
+    {
+     "k": "leccion",
+     "id": "1.2"
+    },
+    {
+     "k": "leccion",
+     "id": "t2"
+    }
+   ],
+   "original": {
+    "titulo": "Autonomy support in sport and exercise settings: a systematic review and meta-analysis",
+    "autores": "Mossman LH, Slemp GR, Lewis KJ, Colla RH, O'Halloran P",
+    "anio": 2022,
+    "revista": "International Review of Sport and Exercise Psychology",
+    "url": "https://doi.org/10.1080/1750984X.2022.2031252",
+    "doi": "10.1080/1750984X.2022.2031252",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "clima-tarea-rendimiento-metaanalisis",
+   "titulo": "Clima de mejora y rendimiento: ayuda un poco; el de 'ganar y compararse' no aporta",
+   "idea": "Al combinar 30 estudios con cerca de 8.700 deportistas, la mayoría juveniles de nivel no élite, el clima que el entrenador centra en mejorar y esforzarse se relacionó con un rendimiento algo mejor, mientras que el clima centrado en ganar y compararse con los demás no mostró relación con el rendimiento.",
+   "area": "psicologia",
+   "tipo_estudio": "Revisión sistemática con metaanálisis (búsqueda ordenada de todos los estudios sobre una pregunta y combinación estadística de sus resultados).",
+   "pregunta": "¿Cómo se relacionan el clima motivacional que crea el entrenador (de tarea o de ego) y las orientaciones personales de los deportistas con su rendimiento deportivo?",
+   "muestra": "30 estudios publicados entre 1994 y 2024, con 8.708 participantes de Europa, Asia, Norteamérica y Oceanía; edad media cercana a 17 años, 26 de las 30 muestras de nivel no élite y 8 estudios con futbolistas.",
+   "metodo": "Se llama clima de tarea (o de maestría) al ambiente donde el éxito es mejorar, esforzarse y aprender del error; clima de ego (o de rendimiento) es aquel donde el éxito es superar a los demás y el error se castiga. Los autores combinaron las correlaciones de cada estudio entre estos climas u orientaciones y medidas de rendimiento (marcas, resultados, valoraciones del entrenador o del propio deportista), y calcularon intervalos de predicción, que indican el rango en que probablemente caería la relación en un equipo nuevo.",
+   "hallazgos": [
+    "El clima de tarea tuvo una relación positiva y pequeña con el rendimiento (r = 0,20, en 13 estudios).",
+    "El clima de ego no mostró relación con el rendimiento (r cercano a 0).",
+    "Las orientaciones personales también tuvieron relaciones pequeñas: 0,17 la orientación a la tarea y 0,09 la orientación al ego.",
+    "Los intervalos de predicción fueron amplios: en algunos grupos nuevos la relación podría ser prácticamente nula, por lo que los autores piden prudencia con las expectativas.",
+    "La relación del clima de tarea fue mayor en las pocas muestras de élite (0,28) que en las no élite (0,17)."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es un metaanálisis registrado y con varios miles de participantes, pero reúne solo 30 estudios, en su mayoría de un único momento de medición, con medidas de rendimiento muy distintas y muy pocas muestras de élite.",
+   "limites": [
+    "Es correlacional: no prueba que cambiar el clima mejore el rendimiento, solo que van de la mano.",
+    "Solo 4 muestras de élite, así que la diferencia entre élite y no élite debe tomarse con cautela.",
+    "Algunas medidas de rendimiento son valoraciones subjetivas del propio deportista o del entrenador."
+   ],
+   "para_ti": [
+    "Enfocar al grupo en mejorar no le resta rendimiento; el clima de 'ganar a toda costa y compararse' no aparece ligado a rendir más, así que no lo justifique por resultados.",
+    "En Los Calidosos (Sub-13 a Sub-17), defina el éxito de cada sesión con comportamientos del modelo que se pueden mejorar (por ejemplo, número de apoyos de tercer hombre logrados), además del marcador.",
+    "En Jaguares, los autores aceptan que en élite convive la mentalidad ganadora; aun así, el clima de tarea se relacionó algo más con el rendimiento en élite que en no élite, aunque con pocos datos.",
+    "No espere un cambio grande ni inmediato: la relación es pequeña y variable entre equipos."
+   ],
+   "al_campo": {
+    "titulo": "Partido con doble marcador: goles y mejora",
+    "descripcion": "Partido 7 contra 7 en 55 x 40 m con porterías. Además del marcador de goles, cada equipo elige antes de empezar un comportamiento del modelo para mejorar (por ejemplo, llegar al receptor de cara con el tercer hombre, o recuperar en 5 segundos tras pérdida). Un ayudante cuenta las veces que cada equipo lo logra. El entrenador solo da retroalimentación sobre el esfuerzo y ese comportamiento, y no sanciona el error de quien lo intenta. Al final se reconoce al equipo que más mejoró su conteo respecto a la semana anterior, no solo al que ganó.",
+    "dosis": "2 partes de 8 minutos con 3 minutos de pausa a la sombra; una vez por semana de Sub-13 a Sub-17. En Baby Fútbol, 4 contra 4 con un solo comportamiento sencillo (por ejemplo, levantar la cabeza antes de pasar) y partes de 4 minutos."
+   },
+   "claves": [
+    "clima motivacional",
+    "clima de tarea",
+    "clima de ego",
+    "maestría",
+    "rendimiento",
+    "motivational climate",
+    "task climate",
+    "ego climate",
+    "achievement goal theory",
+    "meta-analysis"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    },
+    {
+     "k": "leccion",
+     "id": "1.10"
+    },
+    {
+     "k": "leccion",
+     "id": "2.2"
+    }
+   ],
+   "original": {
+    "titulo": "Situational and Dispositional Achievement Goals and Measures of Sport Performance: A Systematic Review with a Meta-Analysis",
+    "autores": "Lochbaum M, Sisneros C",
+    "anio": 2024,
+    "revista": "Sports 12(11):299",
+    "url": "https://doi.org/10.3390/sports12110299",
+    "doi": "10.3390/sports12110299",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "intervenciones-ansiedad-competitiva-metaanalisis",
+   "titulo": "Los nervios de competencia se pueden entrenar: efecto moderado de las intervenciones psicológicas",
+   "idea": "Un metaanálisis de 34 estudios experimentales concluye que las intervenciones psicológicas reducen la ansiedad competitiva de los deportistas con un efecto de tamaño pequeño a mediano, y aumentan la autoconfianza; el resultado se sostuvo en distintos deportes, países y formatos.",
+   "area": "psicologia",
+   "tipo_estudio": "Revisión sistemática con metaanálisis de estudios experimentales (se combinan estadísticamente los resultados de estudios que aplicaron una intervención y la compararon con una situación sin ella).",
+   "pregunta": "¿Las intervenciones psicológicas reducen la ansiedad competitiva de los deportistas, y cuánto?",
+   "muestra": "37 estudios experimentales cumplieron los criterios; el metaanálisis se hizo con 34, tras retirar los resultados atípicos. El resumen no da el número total de deportistas.",
+   "metodo": "Buscaron en seis bases de datos, evaluaron el riesgo de sesgo de cada estudio y combinaron los resultados con tamaños del efecto (Hedges g: cuánto cambia el grupo intervenido frente al control, en desviaciones estándar; como referencia, 0,2 es pequeño, 0,5 mediano y 0,8 grande). Luego revisaron si el efecto cambiaba según el diseño, el deporte, el país, el sexo, el tipo de intervención, cómo se aplicaba y cuánto duraba.",
+   "hallazgos": [
+    "En conjunto, las intervenciones redujeron la ansiedad competitiva con un efecto pequeño a mediano (g = -0,42).",
+    "La ansiedad cognitiva (preocupación, pensamientos negativos) bajó más (g = -0,54) que la somática (tensión, pulso acelerado; g = -0,36); los autores califican el efecto sobre la ansiedad cognitiva de mediano a grande.",
+    "La autoconfianza aumentó (g = 0,55, un efecto que los autores califican de mediano a grande).",
+    "El efecto se mantuvo sin importar el diseño del estudio, el deporte, el país, el sexo, el componente de la intervención, la forma de aplicarla o su duración.",
+    "Los datos sugieren que el beneficio podría ser mayor en deportistas de nivel competitivo más alto."
+   ],
+   "solidez": "alta",
+   "solidez_motivo": "Es un metaanálisis de estudios experimentales, con evaluación del riesgo de sesgo y un efecto que se mantuvo en todos los subgrupos; metaanálisis posteriores (2025 y 2026) también encuentran que estas intervenciones reducen la ansiedad.",
+   "limites": [
+    "El resumen informa efectos sobre la ansiedad y la confianza, no sobre el rendimiento en el partido; que bajen los nervios no garantiza que el equipo juegue mejor.",
+    "No dice cuál técnica concreta funciona mejor en fútbol ni en qué edades; además, los autores señalan que falta estudiar si estas intervenciones cambian la forma en que el deportista interpreta sus nervios (como ayuda o como amenaza).",
+    "Para esta ficha solo se leyó el resumen del artículo."
+   ],
+   "para_ti": [
+    "En Sub-17, Sub-20, Sub-23 y profesional, trate las habilidades psicológicas como algo que se entrena durante la semana (con un psicólogo deportivo si el club lo tiene), no solo como una charla antes del partido.",
+    "Para tandas de penales y finales, una rutina previa entrenada (respiración, palabra clave, decisión tomada antes) es una forma práctica de llevar estas herramientas al campo; el estudio no prueba que mejore la efectividad del cobro, solo que baja la ansiedad.",
+    "Como la ansiedad cognitiva respondió algo más, trabaje lo que el jugador se dice a sí mismo: frases cortas centradas en la tarea en lugar de en el resultado.",
+    "En Baby Fútbol y Sub-13 el estudio no da datos específicos; priorice que la competencia sea un juego y no una prueba, y deje las rutinas formales para categorías mayores."
+   ],
+   "al_campo": {
+    "titulo": "Tanda con presión creciente y rutina de tres pasos",
+    "descripcion": "Antes de la tanda, cada jugador aprende una rutina fija: 1) dos respiraciones lentas mirando el balón; 2) decir en voz baja su palabra clave (por ejemplo, 'firme' o 'mi palo'); 3) decidir el lado antes de colocar el balón y no cambiarlo. Se hacen tres rondas: en la primera se cobra sin público; en la segunda el resto del plantel hace ruido detrás del arco; en la tercera el resultado cuenta y el equipo que pierde recoge el material. Antes de cada cobro el jugador dice su nivel de nervios de 1 a 10 y un ayudante anota si cumplió la rutina. Así se practica la rutina con nervios crecientes y se registra si se mantiene.",
+    "dosis": "10 a 12 minutos al final de la sesión, una vez por semana; dos veces en la semana previa a eliminatorias o finales. La rutina sola (sin tanda) puede repetirse 2 minutos en cada calentamiento. Pensado para Sub-15 en adelante."
+   },
+   "claves": [
+    "ansiedad competitiva",
+    "entrenamiento psicológico",
+    "autoconfianza",
+    "penales",
+    "rutina previa",
+    "competitive anxiety",
+    "psychological interventions",
+    "self-confidence",
+    "cognitive anxiety",
+    "meta-analysis"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "5.5"
+    },
+    {
+     "k": "abp",
+     "id": "pen-def-1"
+    },
+    {
+     "k": "leccion",
+     "id": "1.14"
+    }
+   ],
+   "original": {
+    "titulo": "Effects of psychological interventions on competitive anxiety in sport: A meta-analysis",
+    "autores": "Ong NCH, Chua JHE",
+    "anio": 2021,
+    "revista": "Psychology of Sport and Exercise 52:101836",
+    "url": "https://doi.org/10.1016/j.psychsport.2020.101836",
+    "doi": "10.1016/j.psychsport.2020.101836",
+    "acceso": "resumen"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "foco-externo-aprendizaje-metaanalisis",
+   "titulo": "Instrucciones con foco externo: ventaja en un gran metaanálisis, pero con un aviso importante",
+   "idea": "Pedir al jugador que se fije en el efecto del movimiento (el balón, la trayectoria, el objetivo) y no en su cuerpo mejoró el rendimiento y el aprendizaje en un metaanálisis de más de cien estudios; un reanálisis de 2024 que corrige el sesgo de publicación reduce mucho esa ventaja.",
+   "area": "tecnica",
+   "tipo_estudio": "Revisiones sistemáticas con metaanálisis (búsqueda ordenada de todos los estudios sobre una pregunta y combinación estadística de sus resultados).",
+   "pregunta": "¿Es mejor dirigir la atención hacia el efecto del movimiento (foco externo) que hacia el propio cuerpo (foco interno) para rendir y para aprender habilidades motoras?",
+   "muestra": "73 estudios con 1.824 participantes para el rendimiento inmediato; para el aprendizaje, 40 estudios con 1.274 participantes en retención y 19 estudios con 683 en transferencia. Incluyen distintas edades, estados de salud y niveles de habilidad.",
+   "metodo": "Los autores separaron el rendimiento durante la práctica del aprendizaje, medido con pruebas de retención (repetir la habilidad tiempo después, sin instrucciones) y de transferencia (hacer una variante nueva). Compararon foco externo e interno con tamaños del efecto (Hedges g: diferencia en desviaciones estándar; 0,2 pequeño, 0,5 mediano, 0,8 grande) y analizaron si la edad, la salud o el nivel cambiaban el resultado.",
+   "hallazgos": [
+    "Durante la práctica, el foco externo dio una ventaja pequeña en rendimiento (g = 0,26).",
+    "En el aprendizaje la ventaja fue mediana, tanto en retención como en transferencia (g cercano a 0,58 en ambas).",
+    "La ventaja no cambió de forma significativa según la edad, el estado de salud o el nivel de habilidad.",
+    "En 9 estudios, un foco externo más lejano (el destino del balón más que el contacto con el pie) rindió algo mejor que uno cercano (g = 0,22).",
+    "En 12 estudios con registro de actividad muscular, el foco externo se asoció a un trabajo muscular más eficiente."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es un metaanálisis amplio publicado en una revista de primer nivel, pero en 2024 otro equipo reanalizó esta literatura corrigiendo el sesgo de publicación (la tendencia a publicar sobre todo resultados positivos) y estimó ventajas casi nulas, por lo que la evidencia está en discusión.",
+   "limites": [
+    "McKay y colaboradores (Psychological Bulletin, 2024, doi 10.1037/bul0000451) estimaron, tras corregir el sesgo de publicación, efectos muy pequeños o nulos (por ejemplo, g = 0,01 en rendimiento y 0,15 en retención) y mucha variación entre estudios, lo que sugiere que el efecto depende del contexto.",
+    "El resumen no detalla cuántos estudios son de fútbol ni de juego real; muchas tareas estudiadas son habilidades aisladas.",
+    "Mide habilidades motoras, no decisiones tácticas dentro del partido."
+   ],
+   "para_ti": [
+    "Cambiar las palabras cuesta poco: en lugar de 'tobillo firme y rodilla encima del balón', pruebe 'que el balón viaje raso hasta el pie de su compañero'; la orientación está respaldada por el metaanálisis, aunque la ventaja real puede ser menor de lo que se creía.",
+    "No lo convierta en dogma: si un jugador entiende mejor una consigna corporal en un momento puntual, úsela; el reanálisis de 2024 muestra que el efecto varía según el contexto.",
+    "En Baby Fútbol y Sub-13 las consignas externas pueden darse como imágenes y objetivos ('pasa por la puerta de conos', 'que el balón muera en el pie'), que además son fáciles de entender.",
+    "Combine el foco externo con el diseño de tareas: un objetivo bien puesto en la tarea (miniporterías, zonas) ya dirige la atención hacia afuera sin necesidad de hablar."
+   ],
+   "al_campo": {
+    "titulo": "Circuito de pase y control solo con consignas de efecto",
+    "descripcion": "Rombo de pases de 12 a 15 m con una puerta de conos de 1 m delante de cada receptor. Regla para el cuerpo técnico: solo se permiten consignas sobre el balón y el destino ('raso y por la puerta', 'controla hacia el cono libre', 'que el balón salga hacia donde vas a jugar'); no se nombran partes del cuerpo. Cada pase que cruza la puerta y queda controlado hacia el siguiente cono suma un punto para el grupo. En la segunda serie se añade un defensor pasivo que tapa una puerta y el receptor debe orientar el control hacia la libre. Un ayudante anota cuántas consignas corporales se escaparon para revisarlas al final.",
+    "dosis": "2 series de 5 minutos con 2 minutos de pausa, en la parte técnica de la sesión; 2 veces por semana. En Baby Fútbol, distancias de 6 a 8 m y puertas de 1,5 m."
+   },
+   "claves": [
+    "foco atencional",
+    "foco externo",
+    "instrucción verbal",
+    "aprendizaje motor",
+    "técnica",
+    "external focus of attention",
+    "internal focus",
+    "motor learning",
+    "retention and transfer",
+    "meta-analysis"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "t1"
+    }
+   ],
+   "original": {
+    "titulo": "Superiority of External Attentional Focus for Motor Performance and Learning: Systematic Reviews and Meta-Analyses",
+    "autores": "Chua LK, Jimenez-Diaz J, Lewthwaite R, Kim T, Wulf G",
+    "anio": 2021,
+    "revista": "Psychological Bulletin 147(6):618–645",
+    "url": "https://doi.org/10.1037/bul0000335",
+    "doi": "10.1037/bul0000335",
+    "acceso": "resumen"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "instrucciones-entrenadores-academia-foco",
+   "titulo": "Entrenadores de academia: hablan sobre todo durante la acción y con foco en el cuerpo",
+   "idea": "En una academia profesional inglesa, cinco entrenadores de jugadores de 8 a 13 años daban la mayoría de sus instrucciones mientras el jugador ejecutaba, y más centradas en el cuerpo que en el efecto; tras un taller de una hora con sus propios datos, aumentaron las instrucciones con foco externo.",
+   "area": "tecnica",
+   "tipo_estudio": "Estudio de caso con observación sistemática (registro codificado, a partir de video, de lo que dice el entrenador), antes y después de un taller; sin grupo control.",
+   "pregunta": "¿Cuándo y con qué foco dan sus instrucciones verbales los entrenadores de una academia profesional en ejercicios analíticos, y cambia eso tras un taller formativo construido con ellos?",
+   "muestra": "5 entrenadores varones de la academia de un club profesional inglés (31 a 47 años de edad, 4 a 24 años de experiencia, licencias UEFA A o B), con jugadores de Sub-9 a Sub-13; 34 sesiones filmadas (20 antes y 14 después del taller).",
+   "metodo": "Se grabaron sesiones de ejercicios aislados y se codificó cada instrucción con un sistema basado en un instrumento clásico de observación de entrenadores: si se daba antes, durante o después de la acción, y si apuntaba al cuerpo (foco interno) o al efecto del movimiento (foco externo). Luego los entrenadores recibieron sus propios datos en video e infografía y participaron en un taller de unos 60 minutos con especialistas en adquisición de habilidades, con espacio para comparar y discutir.",
+   "hallazgos": [
+    "Antes del taller, alrededor del 64 % de las instrucciones se daban mientras el jugador ejecutaba la acción, frente a cerca del 15 % antes y 21 % después.",
+    "De esas instrucciones durante la acción, aproximadamente 6 de cada 10 tenían foco interno (en el cuerpo) y 4 de cada 10 foco externo.",
+    "Después del taller, las instrucciones con foco externo subieron a cerca del 66 %, un cambio estadísticamente significativo.",
+    "La combinación de ver los propios datos y discutirlos con colegas y especialistas formó parte del taller que produjo el cambio de conducta.",
+    "El estudio no midió si los jugadores aprendieron más; solo registró lo que decían los entrenadores."
+   ],
+   "solidez": "baja",
+   "solidez_motivo": "Son solo cinco entrenadores de un club, sin grupo de comparación, con menos sesiones después que antes del taller y sin medir el aprendizaje de los jugadores.",
+   "limites": [
+    "No hay grupo control: parte del cambio podría deberse a saberse observados.",
+    "No se midió si los jugadores mejoraron, retuvieron o transfirieron las habilidades.",
+    "Solo se observaron ejercicios analíticos, no juegos reducidos ni partidos."
+   ],
+   "para_ti": [
+    "Es probable que usted y su cuerpo técnico también hablen mucho durante la acción; grabarse o pedir a un ayudante que cuente sus instrucciones es la forma más barata de saberlo.",
+    "Hablar menos durante la ejecución y guardar la corrección para la pausa deja al jugador atender al juego; cuando hable, apunte al efecto (balón, espacio, compañero) más que al cuerpo.",
+    "Para Los Calidosos, el formato del estudio (datos propios + discusión entre entrenadores) sirve como taller interno de la escuela para unificar el lenguaje del modelo.",
+    "Recuerde que el estudio muestra que los entrenadores cambiaron su forma de hablar, no que los niños aprendieran más."
+   ],
+   "al_campo": {
+    "titulo": "Auditoría de voz del entrenador en 20 minutos",
+    "descripcion": "Durante una tarea analítica de pase y control (20 minutos), un ayudante con una planilla de dos columnas anota cada instrucción del entrenador: cuándo se dio (antes, durante o después de la acción) y hacia dónde apuntó (cuerpo o efecto: balón, destino, espacio). Al final de la sesión, el entrenador ve los totales y elige una meta concreta para la semana siguiente, por ejemplo: menos de la mitad de las instrucciones durante la acción y al menos 6 de cada 10 con foco externo. La semana siguiente se repite la misma tarea y la misma planilla para comparar. En la reunión de entrenadores de la escuela, cada uno comparte sus números y dos consignas externas que le funcionaron.",
+    "dosis": "Una sesión de registro cada dos semanas durante un mes y medio (3 registros); el ayudante puede rotar entre categorías. Aplicable a todos los entrenadores, de Baby Fútbol a profesional."
+   },
+   "claves": [
+    "instrucción verbal",
+    "comportamiento del entrenador",
+    "foco externo",
+    "observación sistemática",
+    "formación de entrenadores",
+    "coach verbal instructions",
+    "external focus",
+    "systematic observation",
+    "coach education",
+    "youth soccer academy"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "m3"
+    },
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "t1"
+    }
+   ],
+   "original": {
+    "titulo": "Using a coproduced educational workshop to change the focus of verbal instructions delivered by professional youth soccer coaches: a case study",
+    "autores": "Andrew M, Ford PR, McRobert AP, Whitehead O, Foster NC, Miller MT, Hayes SJ",
+    "anio": 2024,
+    "revista": "Physical Education and Sport Pedagogy",
+    "url": "https://doi.org/10.1080/17408989.2024.2319056",
+    "doi": "10.1080/17408989.2024.2319056",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  }
+ ]
+}
