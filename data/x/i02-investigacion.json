@@ -1,0 +1,672 @@
+{
+ "tipo": "investigacion",
+ "lote": "i02",
+ "items": [
+  {
+   "id": "edad-relativa-metaanalisis-futbol",
+   "titulo": "Edad relativa: 90 artículos confirman que el nacido a comienzo de año lleva ventaja",
+   "idea": "En el fútbol, los nacidos en los primeros meses del año están sobrerrepresentados; el sesgo es más fuerte en la adolescencia y crece a medida que sube el nivel competitivo.",
+   "area": "formacion",
+   "tipo_estudio": "Metaanálisis (un análisis estadístico que combina los resultados de muchos estudios para obtener una estimación conjunta más precisa).",
+   "pregunta": "¿Cómo cambia el tamaño del efecto de edad relativa en el fútbol según la etapa de la vida (infancia, adolescencia, adultez) y el nivel de rendimiento de los jugadores?",
+   "muestra": "563 muestras independientes de jugadores tomadas de 90 artículos científicos sobre fútbol.",
+   "metodo": "Los autores reunieron los estudios publicados que contaban en qué trimestre del año nacieron los jugadores y combinaron sus datos para comparar la fuerza del sesgo entre periodos de edad y entre niveles de rendimiento.",
+   "hallazgos": [
+    "El efecto de edad relativa (RAE: la ventaja que tienen, dentro de una misma categoría, los nacidos más cerca de la fecha de corte, normalmente enero) aparece de forma generalizada en el fútbol.",
+    "La adolescencia fue el periodo con los efectos más grandes, lo que coincide con la etapa en que las diferencias de desarrollo físico entre compañeros de la misma categoría son mayores.",
+    "Cuanto más alto el nivel de rendimiento, más pesa el sesgo: la proporción de nacidos al comienzo del año frente a los nacidos al final aumentó con el nivel, sobre todo en adolescentes."
+   ],
+   "solidez": "alta",
+   "solidez_motivo": "Es un metaanálisis con 563 muestras de 90 artículos y su conclusión central coincide con décadas de estudios en muchos países; las cifras exactas del tamaño del efecto no aparecen en el resumen consultado, por eso la ficha no las da.",
+   "limites": [
+    "Solo cuenta fechas de nacimiento: no mide la maduración real de cada jugador ni explica por sí solo por qué ocurre el sesgo.",
+    "El resumen no da los tamaños del efecto por país o región, así que no sabemos con precisión cuánto se parece a la realidad colombiana.",
+    "Las cifras de efecto por edad y nivel están en el texto completo, no en el resumen consultado."
+   ],
+   "para_ti": [
+    "Revise las fechas de nacimiento de sus planteles de Sub-13, Sub-15 y Sub-17: si casi todos nacieron entre enero y junio, el sesgo probablemente está actuando en sus convocatorias.",
+    "En las pruebas de Jaguares y en las selecciones de Los Calidosos, anote el trimestre de nacimiento junto a cada evaluación; al comparar a dos jugadores de la misma categoría, recuerde que pueden tener casi un año de diferencia real.",
+    "Para Baby Fútbol el estudio no da cifras concretas, pero conviene no cerrar puertas temprano: el sesgo aparece pronto y se refuerza cuando la selección se vuelve más exigente.",
+    "En Profesional el sesgo ya viene dado por la formación; su margen de acción está en las categorías juveniles."
+   ],
+   "al_campo": {
+    "titulo": "Evaluación a ciegas: juzgar el juego, no el tamaño",
+    "descripcion": "Partido 7 contra 7 en campo de 50 x 35 m con porterías y porteros. Antes de empezar, el cuerpo técnico arma equipos parejos mezclando jugadores nacidos al comienzo y al final del año (sin decirlo a los jugadores). Cada evaluador observa a 3–4 jugadores con una planilla de tres columnas: decisiones con balón (pase, conducción o remate adecuados), acciones sin balón (apoyos, coberturas) y comunicación. Solo al terminar se revela el trimestre de nacimiento de cada jugador y se comparan las notas con la impresión inicial que se tenía de él.",
+    "dosis": "3 partes de 8 minutos con 3 minutos de pausa a la sombra con hidratación; en Montería, a primera hora de la mañana o al final de la tarde. Repetir una vez por mes durante la temporada de selección."
+   },
+   "claves": [
+    "efecto de edad relativa",
+    "trimestre de nacimiento",
+    "selección de talentos",
+    "adolescencia",
+    "metaanálisis",
+    "relative age effect",
+    "birth quartile",
+    "talent identification",
+    "youth soccer",
+    "meta-analysis"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ],
+   "original": {
+    "titulo": "The Relative Age Effect at Different Age Periods in Soccer: A Meta-Analysis",
+    "autores": "Bozděch M, Agricola A, Zháněl J",
+    "anio": 2023,
+    "revista": "Perceptual and Motor Skills 130(6):2632–2662",
+    "url": "https://doi.org/10.1177/00315125231210585",
+    "doi": "10.1177/00315125231210585",
+    "acceso": "resumen"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "edad-relativa-underdog-italia",
+   "titulo": "Los nacidos a final de año que sobreviven a la selección llegan más a la absoluta",
+   "idea": "En las selecciones juveniles italianas hubo casi cuatro veces más nacidos en el primer trimestre que en el último, pero los del último trimestre que lograron entrar pasaron a la selección absoluta en mayor proporción.",
+   "area": "formacion",
+   "tipo_estudio": "Estudio retrospectivo (que analiza datos ya existentes) de distribución de fechas de nacimiento y trayectorias de carrera.",
+   "pregunta": "¿El efecto de edad relativa de las selecciones juveniles italianas se mantiene en la absoluta, o los jugadores nacidos a final de año que llegan tienen más probabilidad de dar el salto ('hipótesis del desvalido' o underdog)?",
+   "muestra": "2.030 jugadores italianos nacidos entre 1975 y 2001 que jugaron en alguna selección juvenil (Sub-15 a Sub-21), y los 182 que luego llegaron a la selección absoluta.",
+   "metodo": "Se agrupó a los jugadores por trimestre de nacimiento (T1: enero–marzo; T4: octubre–diciembre), se comparó esa distribución con la esperada si los nacimientos fueran parejos, y se calculó qué porcentaje de cada trimestre pasó de juveniles a la absoluta.",
+   "hallazgos": [
+    "En el conjunto de selecciones juveniles, el 41,4 % de los jugadores nació en el primer trimestre y solo el 10,8 % en el último.",
+    "El sesgo fue más fuerte en las categorías menores: la razón de probabilidades (cuántas veces más probable es encontrar un T1 que un T4) fue de 6,5 en Sub-15 y de 2,4 en Sub-20.",
+    "En el grupo que llegó a la absoluta todavía había más T1 (33 %) que T4 (14,2 %), por el sesgo heredado de las juveniles.",
+    "Pero mirando la tasa de paso, el 11,1 % de los T4 de selecciones juveniles llegó a la absoluta frente al 7,2 % de los T1; la razón de probabilidades de dar el salto fue de 2,8 a favor de los T4.",
+    "Los autores proponen evitar la selección y el descarte tempranos, y usar categorías flexibles: que los nacidos al comienzo del año puedan subir de categoría y los nacidos al final puedan jugar una categoría por debajo."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Muestra grande y seguimiento de 27 generaciones, pero es un solo país y solo jugadores de selección; muestra asociación, no explica por qué los T4 que llegan progresan más.",
+   "limites": [
+    "Solo incluye jugadores que ya habían llegado a selecciones juveniles; no dice nada de los miles que quedaron fuera antes.",
+    "Llegar a la selección absoluta es una medida muy estrecha del éxito profesional.",
+    "No midió maduración, técnica ni rasgos psicológicos, así que la explicación del fenómeno queda abierta."
+   ],
+   "para_ti": [
+    "El nacido en octubre, noviembre o diciembre que hoy compite de igual a igual en su Sub-15 o Sub-17 merece paciencia: en este estudio esos jugadores dieron el salto a la élite con más frecuencia.",
+    "En Los Calidosos puede probar lo que proponen los autores: permitir que algunos nacidos a final de año entrenen y jueguen ocasionalmente en la categoría de abajo, y que los nacidos a comienzo de año suban de vez en cuando.",
+    "En Jaguares, al decidir descartes en Sub-13 y Sub-15, separe 'hoy rinde menos' de 'tiene menos potencial': el estudio sugiere que el descarte temprano pierde talento.",
+    "No es una regla para favorecer a los nacidos tarde: el estudio no demuestra que todo T4 vaya a rendir más, solo que los que superan el filtro progresan mejor."
+   ],
+   "al_campo": {
+    "titulo": "Semana de doble categoría: subir y bajar",
+    "descripcion": "Una vez por mes, 2–3 jugadores nacidos al comienzo del año de cada categoría entrenan con la categoría superior, y 2–3 nacidos a final de año con la inferior. En ambos grupos se juega un rondo de posición 5 contra 2 en 12 x 12 m y luego un partido 6 contra 6 más 2 comodines en 40 x 30 m. El entrenador registra, para los que cambiaron de grupo, cuántas veces toman la iniciativa (piden el balón, conducen, rematan) y cuántas decisiones acertadas tienen. Al final se conversa con cada jugador sobre cómo se sintió.",
+    "dosis": "Rondo 3 x 3 minutos y partido 3 x 6 minutos con 2 minutos de pausa e hidratación; en calor fuerte, partidos de 5 minutos. Una sesión por mes y por categoría, de Sub-13 a Sub-17."
+   },
+   "claves": [
+    "edad relativa",
+    "hipótesis del desvalido",
+    "transición juvenil a profesional",
+    "selecciones juveniles",
+    "categorías flexibles",
+    "underdog hypothesis",
+    "relative age effects",
+    "youth-to-senior transition",
+    "birth quarter",
+    "Italian soccer"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ],
+   "original": {
+    "titulo": "Relative age effects and the youth-to-senior transition in Italian soccer: the underdog hypothesis versus knock-on effects of relative age",
+    "autores": "Morganti G, Kelly AL, Apollaro G, Pantanella L, Esposito M, Grossi A, Ruscello B",
+    "anio": 2022,
+    "revista": "Science and Medicine in Football",
+    "url": "https://doi.org/10.1080/24733938.2022.2125170",
+    "doi": "10.1080/24733938.2022.2125170",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "maduracion-seleccion-sub15-suecia",
+   "titulo": "Maduración y selección: cuanto más alto el nivel, más pesan los que maduran antes",
+   "idea": "En casi mil jugadores Sub-15 suecos, el sesgo a favor de los que maduran temprano fue moderado a grande y creció del nivel regional al internacional; la edad relativa y la maduración resultaron ser cosas distintas.",
+   "area": "formacion",
+   "tipo_estudio": "Estudio transversal (una sola medición en un momento dado) en la vía de talentos de una federación nacional.",
+   "pregunta": "¿Existen sesgos de selección por edad relativa y por maduración biológica en jugadores Sub-15, y cambian según el nivel de competencia (regional, nacional, internacional)?",
+   "muestra": "951 futbolistas Sub-15 masculinos de la vía de talentos de la Federación Sueca de Fútbol.",
+   "metodo": "Se midieron estatura y peso, se estimó la estatura adulta prevista de cada jugador y se calculó el porcentaje de esa estatura que ya había alcanzado (PAH %: si un chico ya tiene el 95 % de su estatura final, está más maduro que uno que tiene el 88 %). También se calcularon otros indicadores de maduración (una puntuación de maduración y la diferencia entre edad biológica y edad cronológica) y se compararon los niveles regional, nacional e internacional.",
+   "hallazgos": [
+    "El sesgo por edad relativa existió pero fue entre trivial y pequeño; el mayor salto se vio entre el nivel regional y el nacional.",
+    "El sesgo a favor de los que maduran temprano fue de moderado a grande y aumentó con cada nivel de competencia.",
+    "El porcentaje de estatura adulta fue la variable que más separó los niveles: frente al nivel regional, los seleccionados nacionales estaban 0,23 desviaciones estándar por encima y los internacionales 0,41.",
+    "El peso corporal se relacionó sobre todo con la selección internacional (0,36 desviaciones estándar).",
+    "La edad relativa se relacionó de forma moderada con el porcentaje de estatura adulta (r = 0,38) y casi nada con las otras medidas, por lo que los autores concluyen que nacer temprano y madurar temprano son fenómenos distintos."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Muestra grande y bien estructurada por niveles, pero es una sola federación, una sola edad (Sub-15) y una sola medición; la maduración se estimó con ecuaciones, no con radiografías.",
+   "limites": [
+    "Solo Sub-15 y solo Suecia; en otras edades y países el sesgo puede ser distinto.",
+    "La estatura adulta prevista y la edad biológica son estimaciones con margen de error, no mediciones directas.",
+    "Describe quién es seleccionado, no si esos jugadores llegan luego a profesionales."
+   ],
+   "para_ti": [
+    "En Sub-13 y Sub-15, mirar solo la fecha de nacimiento no basta: un jugador nacido en enero puede madurar tarde y uno de diciembre puede madurar temprano. Mida estatura y peso cada 3 meses y, si tiene la estatura de los padres, estime el porcentaje de estatura adulta.",
+    "Cuando arme una selección de Los Calidosos para un torneo, revise si todos sus convocados son los más grandes; si es así, puede estar dejando fuera talento que madura tarde.",
+    "Para la preparación física de Jaguares (lección t3), el porcentaje de estatura adulta ayuda a ubicar a quién está cerca del pico de crecimiento y necesita cuidar la carga.",
+    "El estudio solo mira la selección: no dice que los grandes sean peores jugadores, sino que se les elige más."
+   ],
+   "al_campo": {
+    "titulo": "Control de crecimiento trimestral con lectura en cancha",
+    "descripcion": "Cada 3 meses, antes del entrenamiento, se mide estatura (descalzo, contra pared) y peso de cada jugador de Sub-11 a Sub-17 y se anota en una hoja con la estatura de los padres. Con esos datos se estima el porcentaje de estatura adulta y se marca a quienes crecieron mucho desde la última medición. Luego se juega un 4 contra 4 con porterías pequeñas en 30 x 20 m en el que los equipos se arman por tamaño parecido, y el entrenador anota qué jugadores 'pequeños' destacan en decisiones y técnica cuando ya no compiten contra rivales más grandes.",
+    "dosis": "Mediciones: 15 minutos por grupo cada 3 meses. Juego: 4 bloques de 3 minutos con 2 minutos de pausa e hidratación a la sombra."
+   },
+   "claves": [
+    "maduración biológica",
+    "porcentaje de estatura adulta",
+    "edad biológica",
+    "sesgo de selección",
+    "Sub-15",
+    "biological maturation",
+    "percentage of predicted adult height",
+    "peak height velocity",
+    "selection bias",
+    "Swedish Football Association"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    },
+    {
+     "k": "leccion",
+     "id": "t2"
+    }
+   ],
+   "original": {
+    "titulo": "Relative age and biological maturity-related selection biases in male youth soccer across different competitive levels within a national association",
+    "autores": "Sweeney L, Lundberg T",
+    "anio": 2024,
+    "revista": "Science and Medicine in Football",
+    "url": "https://doi.org/10.1080/24733938.2024.2369543",
+    "doi": "10.1080/24733938.2024.2369543",
+    "acceso": "resumen"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "bio-banding-revision-sistematica",
+   "titulo": "Bio-banding: jugar con rivales de la misma maduración cambia el partido, pero aún no prueba que mejore la selección",
+   "idea": "Agrupar por maduración en vez de por edad cambia las exigencias y comportamientos de los jugadores, pero la evidencia es de corto plazo y no demuestra todavía que mejore la detección de talentos.",
+   "area": "formacion",
+   "tipo_estudio": "Revisión sistemática (reúne y evalúa con un método fijo todos los estudios sobre un tema) siguiendo la guía PRISMA 2020, con protocolo registrado en PROSPERO.",
+   "pregunta": "¿Qué formatos de competencia con bio-banding (agrupar a los jugadores por maduración biológica en vez de por edad) se han usado en fútbol juvenil y qué efectos tienen sobre la detección y el desarrollo de talentos?",
+   "muestra": "13 estudios con 861 jugadores juveniles de entre 11 y 16 años aproximadamente (859 varones y 2 mujeres), de academias de clubes, clubes juveniles de élite o de la Junior Premier League inglesa.",
+   "metodo": "Búsqueda en cinco bases de datos; se incluyeron estudios que compararon partidos con bio-banding frente a partidos por edad o con equipos mezclados, y se evaluó la calidad de cada uno con la lista QualSyst.",
+   "hallazgos": [
+    "Diez de los 13 estudios usaron juegos reducidos (de 4 contra 4 a 9 contra 9) y solo tres usaron partidos de 11 contra 11; en 9 estudios la maduración se estimó con la estatura adulta prevista (método Khamis-Roche).",
+    "Los efectos físicos fueron variables: en algunos juegos reducidos el bio-banding bajó las cargas máximas, mientras que en formatos más grandes los jugadores más maduros a menudo tuvieron más exigencia de alta intensidad.",
+    "En lo técnico-táctico los cambios fueron a menudo favorables, pero variaron en dirección y tamaño; un estudio vio que los que maduran tarde participaban más en acciones defensivas y de recuperación del balón.",
+    "La calidad media de los estudios fue buena (0,85 sobre 1), pero casi ninguno sorteó grupos ni controló otras variables, y cada uno usó cortes y reglas distintas.",
+    "Los autores concluyen que el bio-banding sirve como herramienta complementaria para observar a los jugadores en otro contexto, no como solución probada al sesgo de maduración."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es una revisión sistemática reciente y registrada, pero los 13 estudios son pequeños, de corto plazo, sin sorteo y con métodos muy distintos entre sí, por lo que no permiten conclusiones firmes.",
+   "limites": [
+    "Casi todo mide respuestas en partidos aislados, no el desarrollo a largo plazo ni si los jugadores llegan más lejos.",
+    "Cada estudio definió las bandas de maduración y las reglas a su manera.",
+    "Prácticamente solo varones de academias y clubes de élite."
+   ],
+   "para_ti": [
+    "Para Sub-13 y Sub-15 de Los Calidosos, un torneo interno con bio-banding una o dos veces por temporada es una forma barata de ver a los que maduran tarde sin la desventaja física de siempre.",
+    "Úselo como complemento de la competencia por edad, no como reemplazo: la revisión no muestra que mejore por sí solo la selección.",
+    "Para el jugador que madura temprano en Jaguares, jugar contra rivales igual de maduros le exige resolver con técnica y táctica, no solo con físico; aproveche esos partidos para observarlo.",
+    "En Baby Fútbol y Sub-20 en adelante no tiene mucho sentido: los estudios se concentraron entre 11 y 16 años, la etapa del pico de crecimiento."
+   ],
+   "al_campo": {
+    "titulo": "Mini torneo bio-banding 5 contra 5",
+    "descripcion": "Con las mediciones de estatura y peso (y la estatura de los padres), se ordena a jugadores de Sub-12 a Sub-15 por porcentaje de estatura adulta estimado y se arman tres grupos: lejos del pico de crecimiento, cerca del pico y después del pico. Cada grupo juega un mini torneo 5 contra 5 con porteros en 40 x 25 m, mezclando edades dentro del grupo. Dos observadores registran, por jugador, recuperaciones, pases que superan una línea, regates intentados y comunicación. Compare luego con lo que hacen esos mismos jugadores en su categoría por edad.",
+    "dosis": "Partidos de 6 minutos con 3 minutos de pausa; cada equipo juega 3–4 partidos. Una o dos veces por temporada, preferiblemente en la mañana; con calor fuerte, partidos de 5 minutos y pausas de hidratación más largas."
+   },
+   "claves": [
+    "bio-banding",
+    "agrupar por maduración",
+    "porcentaje de estatura adulta",
+    "detección de talentos",
+    "maduración temprana y tardía",
+    "maturity-matched competition",
+    "talent identification",
+    "early and late maturers",
+    "youth soccer",
+    "systematic review"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    },
+    {
+     "k": "leccion",
+     "id": "t2"
+    }
+   ],
+   "original": {
+    "titulo": "The Effect of Bio-Banding On Talent Identification in Youth Soccer: A Systematic Review",
+    "autores": "Han C, Luo N, Zhao Z, Mou D",
+    "anio": 2026,
+    "revista": "Journal of Sports Science and Medicine 25(2):446–458",
+    "url": "https://doi.org/10.52082/jssm.2026.446",
+    "doi": "10.52082/jssm.2026.446",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "juegos-reducidos-tamano-campo-metaanalisis",
+   "titulo": "Juegos reducidos: agrandar el campo sube la carga y separa al equipo, pero no cambia los pases",
+   "idea": "En juegos reducidos, un campo más grande aumenta la frecuencia cardiaca, el esfuerzo percibido, la distancia y la carrera a alta velocidad, y abre al equipo, sin cambiar el número de pases ni de regates.",
+   "area": "formacion",
+   "tipo_estudio": "Revisión sistemática con metaanálisis (combina los resultados de muchos estudios para obtener una estimación conjunta).",
+   "pregunta": "¿Qué cambia en lo fisiológico, físico, técnico y táctico cuando el mismo juego reducido se juega en un campo más pequeño o más grande?",
+   "muestra": "41 artículos incluidos en el metaanálisis, con jugadores juveniles y adultos (edades medias de unos 10 a 27 años), casi todos varones, en formatos de 1 contra 1 a 11 contra 11.",
+   "metodo": "Se compararon, dentro de cada estudio, al menos dos tamaños de campo con el mismo formato, y se calculó el tamaño del efecto (un número que indica cuánto cambia una variable: cuanto más alto, mayor el cambio; por encima de 1 ya es un cambio muy notorio).",
+   "hallazgos": [
+    "En campos más grandes subieron la frecuencia cardiaca (tamaño del efecto 0,50) y el esfuerzo percibido por el jugador (0,70).",
+    "Los mayores cambios fueron físicos: la distancia total (1,95) y la carrera a alta velocidad (1,20) aumentaron mucho.",
+    "En lo táctico, el equipo se abrió más: aumentaron la dispersión de los jugadores (1,02) y el área que cubre el equipo (1,54).",
+    "El tamaño del campo no cambió de forma significativa el número de pases, de regates, de aceleraciones ni de frenadas.",
+    "En la frecuencia cardiaca el efecto de agrandar el campo fue mayor en juveniles que en adultos (0,60 frente a 0,28)."
+   ],
+   "solidez": "alta",
+   "solidez_motivo": "Es un metaanálisis amplio con 41 estudios y resultados consistentes en distancia, alta velocidad y dispersión; la variabilidad entre estudios fue alta, así que las cifras exactas son aproximadas.",
+   "limites": [
+    "Los estudios compararon tamaños distintos en cada caso; no se define un tamaño ideal en metros.",
+    "Mezcla juveniles y adultos, y la categoría 'juvenil' del estudio llega hasta Sub-23.",
+    "Mide respuestas en el momento, no si los jugadores mejoran después de semanas de entrenamiento."
+   ],
+   "para_ti": [
+    "Si quiere más carrera y más intensidad en Sub-17, Sub-20 o Profesional, agrande el campo antes que cambiar el número de jugadores; si quiere menos carga (por ejemplo, el día después del partido o con calor fuerte en Montería), achíquelo.",
+    "Para enseñar a ensanchar y abrir el equipo en ataque (amplitud y profundidad, lección m1), un campo más grande lo provoca de forma natural.",
+    "No espere más pases o más regates por agrandar el campo: el estudio no encontró ese efecto. Si busca más contactos con balón en Baby Fútbol y Sub-13, tendrá que ajustar otras variables, como el número de jugadores o las reglas.",
+    "En los que están cerca del pico de crecimiento, recuerde que agrandar el campo sube bastante la carga de carrera."
+   ],
+   "al_campo": {
+    "titulo": "Mismo 5 contra 5, dos campos",
+    "descripcion": "5 contra 5 con porteros. Primer bloque en campo pequeño (30 x 20 m) con la consigna de conservar y progresar con pases cortos; segundo bloque en campo grande (45 x 30 m) con la consigna de atacar rápido la espalda y abrir el equipo a lo ancho. Gol normal vale 1; gol tras un cambio de orientación vale 2. El entrenador pregunta al final en qué campo se cansaron más y en cuál tuvieron más tiempo con el balón, y si hay GPS o pulsómetros compara distancia y frecuencia cardiaca.",
+    "dosis": "4 bloques de 4 minutos (2 en cada campo) con 2 minutos de pausa e hidratación. En Montería, usar el campo grande solo a primera hora o al final de la tarde; en Baby Fútbol, 3 contra 3 en 20 x 15 m en lugar del 5 contra 5."
+   },
+   "claves": [
+    "juegos reducidos",
+    "tamaño del campo",
+    "área por jugador",
+    "carga de entrenamiento",
+    "comportamiento táctico",
+    "small-sided games",
+    "pitch size",
+    "relative area per player",
+    "external load",
+    "meta-analysis"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "t3"
+    },
+    {
+     "k": "leccion",
+     "id": "m1"
+    },
+    {
+     "k": "leccion",
+     "id": "t4"
+    }
+   ],
+   "original": {
+    "titulo": "Effects of pitch size on soccer players' physiological, physical, technical, and tactical responses during small-sided games: a meta-analytical comparison",
+    "autores": "Clemente FM, Praça GM, Aquino R, Castillo D, Raya-González J, Rico-González M, Afonso J, Sarmento H, Silva AF, Silva R, Ramirez-Campillo R",
+    "anio": 2022,
+    "revista": "Biology of Sport 40(1):111–147",
+    "url": "https://doi.org/10.5114/biolsport.2023.110748",
+    "doi": "10.5114/biolsport.2023.110748",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "predictores-talento-13869-alemania",
+   "titulo": "Qué predice que un niño de 12–15 años llegue a una academia profesional: 13.869 jugadores en Alemania",
+   "idea": "Ningún test aislado predice el talento; juntar pruebas objetivas (sprint, regate) con la valoración del entrenador (táctica, golpeo) predice mejor, pero aun así explica solo una parte pequeña del futuro.",
+   "area": "formacion",
+   "tipo_estudio": "Estudio prospectivo (se mide a los jugadores hoy y se espera a ver qué les pasa años después) a escala nacional, dentro del programa de desarrollo de talentos de la Federación Alemana de Fútbol.",
+   "pregunta": "¿Sirven las pruebas motoras objetivas y la valoración subjetiva del entrenador para anticipar qué jugadores de 11 a 14 años llegarán, tres temporadas después, a una academia de club profesional?",
+   "muestra": "13.869 jugadores varones de las categorías Sub-12 a Sub-15 (edad media cercana a 12,6 años) del programa nacional de talentos de Alemania.",
+   "metodo": "Cada jugador hizo cinco pruebas motoras (sprint, agilidad, regate, control y dominio del balón) y su entrenador lo calificó en golpeo, resistencia, táctica individual y habilidades psicosociales. Tres temporadas después se comparó a quienes llegaron a una academia profesional con quienes no, y se probaron modelos estadísticos con solo pruebas, solo valoración del entrenador o ambas.",
+   "hallazgos": [
+    "Solo alrededor del 9 % de los jugadores evaluados llegó a una academia profesional tres temporadas después.",
+    "Los que llegaron superaban a los demás en las nueve variables medidas, pero las diferencias más grandes estuvieron en táctica individual, golpeo y sprint.",
+    "La valoración del entrenador y las pruebas objetivas predijeron cada una por su lado, con una capacidad parecida y modesta.",
+    "El modelo que combinó ambas fuentes fue el que mejor predijo en todas las edades, aunque explicó solo entre el 15 % y el 20 % de las diferencias; en ese modelo destacaron sprint, táctica y regate."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es una muestra enorme, seguida en el tiempo y con instrumentos probados, lo que le da peso; pero es un solo país, solo varones, el éxito se mide a corto plazo (entrar a una academia, no ser profesional) y no se controló la maduración biológica.",
+   "limites": [
+    "El criterio de éxito es llegar a una academia tres años después, no debutar como profesional.",
+    "No tuvo en cuenta la maduración: un niño adelantado puede salir mejor en sprint sin ser más talentoso a largo plazo.",
+    "Solo jugadores varones del sistema alemán; en otros contextos los pesos pueden cambiar."
+   ],
+   "para_ti": [
+    "En las pruebas de Los Calidosos y en las visorías de Sub-13 y Sub-15 de Jaguares, combine datos objetivos (sprint, regate cronometrado) con una planilla de observación del entrenador sobre táctica y golpeo; ninguno de los dos por separado alcanza.",
+    "Aun el mejor modelo deja la mayor parte del futuro sin explicar: evite cortes definitivos a los 12–13 años basados en una sola evaluación y prefiera revisiones periódicas.",
+    "La táctica individual pesó tanto como el sprint: vale la pena enseñar a sus entrenadores a observarla con criterios escritos y comunes del club.",
+    "En Baby Fútbol no tiene sentido usar estas pruebas para seleccionar; el estudio empieza en Sub-12."
+   ],
+   "al_campo": {
+    "titulo": "Jornada de evaluación doble: pruebas y juego observado",
+    "descripcion": "Dos estaciones por grupo. Estación 1: sprint de 20 m y un circuito corto de regate entre conos, cada uno cronometrado dos veces. Estación 2: juego 4 contra 4 más porteros en campo de 30 x 25 m donde dos entrenadores, con una planilla común de 1 a 5, califican táctica individual (perfil, desmarque, decisión de pase) y calidad de golpeo de cada jugador sin ver los tiempos de la estación 1. Al final se cruzan las dos fuentes y se registran, sin descartar a nadie por un solo dato.",
+    "dosis": "Una jornada por trimestre; en la estación de juego, 4 tiempos de 4 minutos con 2 minutos de pausa e hidratación a la sombra; en Montería, hacerlo a primera hora de la mañana."
+   },
+   "claves": [
+    "identificación de talento",
+    "predictores",
+    "valoración del entrenador",
+    "pruebas motoras",
+    "selección",
+    "talent identification",
+    "prognostic validity",
+    "coach rating",
+    "youth academy",
+    "multidimensional"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    },
+    {
+     "k": "leccion",
+     "id": "t1"
+    }
+   ],
+   "original": {
+    "titulo": "Nationwide Subjective and Objective Assessments of Potential Talent Predictors in Elite Youth Soccer: An Investigation of Prognostic Validity in a Prospective Study",
+    "autores": "Höner O, Murr D, Larkin P, Schreiner R, Leyhr D",
+    "anio": 2021,
+    "revista": "Frontiers in Sports and Active Living 3:638227",
+    "url": "https://doi.org/10.3389/fspor.2021.638227",
+    "doi": "10.3389/fspor.2021.638227",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "infancia-futbol-brasil-vs-espana",
+   "titulo": "Cómo se formaron de niños los Sub-18 de élite de Brasil y España",
+   "idea": "Dos caminos distintos llevan a la élite juvenil: España empieza antes y se centra en el fútbol; Brasil mezcla fútbol, futsal y otros deportes con mucho volumen de práctica.",
+   "area": "formacion",
+   "tipo_estudio": "Estudio comparativo retrospectivo (los jugadores reconstruyen con un cuestionario lo que hicieron en su infancia) con el Participant History Questionnaire.",
+   "pregunta": "¿En qué se diferencian las actividades de fútbol que hicieron en la niñez (6–12 años) y en la adolescencia temprana (13–15) los Sub-18 de élite de Brasil y de España, y qué modelo de formación describe a cada país?",
+   "muestra": "131 jugadores varones Sub-18 de liga nacional: 68 de Brasil y 63 de España.",
+   "metodo": "Cada jugador contó en qué edades empezó a entrenar y competir, cuántas horas dedicó a práctica dirigida, juego libre, competición, futsal y otros deportes en cada etapa, y cómo se repartía su entrenamiento (individual, por parejas, ejercicios analíticos, táctica grupal y colectiva).",
+   "hallazgos": [
+    "Los españoles empezaron a entrenar y a competir formalmente en fútbol a edades más tempranas que los brasileños.",
+    "Los brasileños acumularon más práctica estructurada de fútbol y de futsal, y practicaron más deportes distintos en la niñez y en la adolescencia temprana.",
+    "La forma de repartir el entrenamiento (individual, analítico, táctica grupal y colectiva) fue muy parecida en ambos países; la diferencia estuvo en el volumen, mayor en Brasil.",
+    "Los autores describen el camino español como de compromiso temprano con el fútbol (early engagement: mucho fútbol, jugado y entrenado, desde pequeños) y el brasileño como un muestreo especializado (centrado en el fútbol pero con variedad, como el futsal y otros deportes)."
+   ],
+   "solidez": "baja",
+   "solidez_motivo": "Muestra moderada de solo dos países y basada en recuerdos de los propios jugadores, que pueden fallar; además solo describe a jugadores que ya son de élite, así que no demuestra qué camino es mejor, solo que ambos llegan.",
+   "limites": [
+    "Los datos de horas dependen de la memoria de los jugadores años después.",
+    "No compara con jugadores que no llegaron, así que no dice qué camino produce más profesionales.",
+    "Solo varones de Brasil y España."
+   ],
+   "para_ti": [
+    "No hay una sola ruta: en Los Calidosos, combinar fútbol con futsal y otros deportes en Baby Fútbol y Sub-13 es compatible con llegar a la élite, como muestra el caso brasileño.",
+    "Lo que comparten ambos países es mucho contacto con el balón y con el fútbol en la infancia; garantice volumen de juego real en cada sesión de las categorías menores.",
+    "Como en Brasil, en Colombia el futsal es muy popular: el caso brasileño apoya incluirlo en la planificación de Sub-13 y Sub-15 de Jaguares como complemento, no como sustituto.",
+    "El estudio no permite decir que empezar antes o después sea mejor; úselo para abrir opciones, no para imponer una."
+   ],
+   "al_campo": {
+    "titulo": "Sesión mixta campo–futsal para Sub-13",
+    "descripcion": "Primera parte en cancha de futsal o espacio de 30 x 18 m con balón de bote bajo: juego 4 contra 4 más porteros con la regla de que el gol solo vale si antes hubo una pared o un regate superado. Segunda parte en campo de fútbol: 7 contra 7 en medio campo donde se mantiene la misma regla durante el primer tiempo y se libera en el segundo. Al terminar, preguntar a los jugadores qué situaciones del futsal reconocieron en el campo grande.",
+    "dosis": "Una vez por semana durante un mes; 3 tiempos de 5 minutos en futsal y 2 de 8 minutos en campo, con 2 minutos de pausa e hidratación entre tiempos; en Montería, preferir la tarde cuando baje el sol o una cancha techada."
+   },
+   "claves": [
+    "práctica deliberada",
+    "juego deliberado",
+    "especialización temprana",
+    "diversificación",
+    "futsal",
+    "deliberate practice",
+    "deliberate play",
+    "early engagement",
+    "specialized sampling",
+    "developmental activities"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ],
+   "original": {
+    "titulo": "Mapping talent pathways: A comparative study of developmental activities and practice structure in Brazilian and Spanish U-18 elite youth male soccer players",
+    "autores": "Machado G, González-Víllora S, Pastor-Vicedo JC, Teoldo I",
+    "anio": 2024,
+    "revista": "International Journal of Sports Science & Coaching 19(5):2006–2015",
+    "url": "https://doi.org/10.1177/17479541241241487",
+    "doi": "10.1177/17479541241241487",
+    "acceso": "resumen"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "metodos-ensenanza-revision-futbol",
+   "titulo": "Jugar para aprender o repetir para aprender: lo que dicen 35 estudios en fútbol",
+   "idea": "Las tareas parecidas al juego, donde el jugador explora soluciones, mejoran sobre todo la toma de decisiones; la repetición analítica también mejora la técnica, pero casi nadie ha medido si eso pasa al partido.",
+   "area": "formacion",
+   "tipo_estudio": "Revisión sistemática (un trabajo que reúne y evalúa con un método fijo todos los estudios publicados sobre un tema), siguiendo la guía PRISMA, sin metaanálisis por la gran diferencia entre estudios.",
+   "pregunta": "¿Qué efecto tienen el diseño de la práctica y la forma de instruir del entrenador sobre el aprendizaje técnico y de la toma de decisiones en futbolistas?",
+   "muestra": "34 artículos (35 estudios de intervención en fútbol) con 992 participantes en total; la mayoría de los estudios trabajó con juveniles, sobre todo de 11 a 15 años. Búsqueda en cuatro bases de datos hasta noviembre de 2020.",
+   "metodo": "Los autores agruparon los estudios en dos bloques: 18 que aplicaban enfoques con base teórica (9 de aprendizaje diferencial, 5 de enseñanza comprensiva o TGfU y 4 de pedagogía no lineal) y 17 sobre detalles del diseño de tareas o de las instrucciones. Evaluaron la calidad y el riesgo de sesgo de cada estudio con listas de chequeo estándar.",
+   "hallazgos": [
+    "En conjunto, los métodos que dejan al jugador explorar soluciones en situaciones parecidas al partido mostraron respaldo para mejorar habilidades técnicas y tácticas.",
+    "En los estudios comparados con enseñanza tradicional, la enseñanza comprensiva (TGfU: se parte del juego modificado y se hacen preguntas para que el jugador entienda la táctica) y la pedagogía no lineal (el entrenador modifica reglas, espacio o número para provocar soluciones en vez de dictar el gesto) favorecieron sobre todo las decisiones y el pase; en regate y ejecución técnica las diferencias fueron pocas.",
+    "La práctica tradicional basada en repetición también logró mejoras técnicas, pero su efecto en el rendimiento en partido casi no se ha estudiado.",
+    "La mayoría de los estudios midió con pruebas de habilidad y no en partido, así que la transferencia al juego real está poco demostrada.",
+    "La calidad media de los estudios fue moderada, con mucha diferencia entre ellos y muestras pequeñas (unos 28 jugadores por estudio)."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es una revisión sistemática rigurosa y específica de fútbol, pero reúne estudios pequeños, de calidad moderada y muy distintos entre sí, por lo que no se pudo calcular un efecto global.",
+   "limites": [
+    "Muestras pequeñas y pocos estudios controlaron otros factores que podían influir.",
+    "Casi no se midió el rendimiento en partido, solo pruebas de habilidad.",
+    "Los grupos de comparación hacían cosas muy diferentes según el estudio."
+   ],
+   "para_ti": [
+    "Para Sub-13 a Sub-17, base la mayor parte de la sesión en juegos modificados con reglas que provoquen la decisión que quiere enseñar; el estudio respalda sobre todo la mejora en decisiones y pase.",
+    "No hace falta eliminar los ejercicios analíticos: sirven para técnica, pero úselos cortos y conectados con el juego que viene después.",
+    "En Baby Fútbol de Los Calidosos, el juego reducido con preguntas sencillas (¿dónde estaba el compañero libre?) es la forma más coherente con esta evidencia.",
+    "Evalúe sus métodos en partido, no solo con pruebas aisladas: es justo lo que la ciencia todavía no ha medido bien."
+   ],
+   "al_campo": {
+    "titulo": "Del juego a la pregunta y de vuelta al juego (TGfU)",
+    "descripcion": "Juego 5 contra 5 más 2 comodines ofensivos en 35 x 25 m con cuatro miniporterías (dos por lado). Regla que provoca la decisión: gol en la miniportería del lado contrario a donde se recuperó el balón vale doble, para obligar a levantar la cabeza y cambiar de orientación. Tras el primer bloque, el entrenador para 1 minuto y pregunta qué vieron antes de pasar. Bloque corto de técnica analítica (pase y control orientado en triángulo) solo si el error se repite. Se vuelve a jugar con la misma regla.",
+    "dosis": "3 bloques de 6 minutos de juego, 1 minuto de preguntas y 3 minutos de técnica analítica entre el primero y el segundo; pausas de 2 minutos con hidratación a la sombra; en Montería, programarlo a primera hora o al final de la tarde."
+   },
+   "claves": [
+    "enseñanza comprensiva",
+    "pedagogía no lineal",
+    "aprendizaje diferencial",
+    "juego modificado",
+    "toma de decisiones",
+    "Teaching Games for Understanding",
+    "TGfU",
+    "non-linear pedagogy",
+    "differential learning",
+    "skill acquisition"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "t1"
+    },
+    {
+     "k": "leccion",
+     "id": "m1"
+    }
+   ],
+   "original": {
+    "titulo": "Perceptual-Motor and Perceptual-Cognitive Skill Acquisition in Soccer: A Systematic Review on the Influence of Practice Design and Coaching Behavior",
+    "autores": "Bergmann F, Gray R, Wachsmuth S, Höner O",
+    "anio": 2021,
+    "revista": "Frontiers in Psychology 12:772201",
+    "url": "https://doi.org/10.3389/fpsyg.2021.772201",
+    "doi": "10.3389/fpsyg.2021.772201",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "abandono-deporte-equipo-metaanalisis",
+   "titulo": "Por qué los adolescentes dejan el fútbol y otros deportes de equipo: metaanálisis de 16 estudios",
+   "idea": "Lo que más se relaciona con abandonar no es el tamaño ni la maduración, sino la motivación y cómo vive el jugador su deporte.",
+   "area": "psicologia",
+   "tipo_estudio": "Revisión sistemática con metaanálisis (técnica estadística que combina los resultados de varios estudios para obtener un efecto global) de estudios prospectivos, es decir, que midieron a los jugadores antes de saber quién abandonaría.",
+   "pregunta": "¿Qué factores, medidos antes, se asocian con que un adolescente abandone más tarde su deporte de equipo, y con qué fuerza?",
+   "muestra": "16 estudios prospectivos (9 de ellos en fútbol, el resto en balonmano, baloncesto y hockey sobre hielo) con 6.304 jugadores adolescentes; 12 estudios entraron al metaanálisis. Búsqueda en cinco bases de datos hasta octubre de 2021.",
+   "metodo": "Los autores resumieron todos los estudios y, cuando había datos suficientes, calcularon el tamaño del efecto de cada factor sobre el abandono. Evaluaron el riesgo de sesgo de cada estudio con una herramienta para estudios no aleatorizados.",
+   "hallazgos": [
+    "La mayoría de los estudios se centró en factores del propio jugador (motivación, percepciones), y pocos en el entorno.",
+    "Los factores ligados a la motivación y a la experiencia del jugador en el deporte fueron los que mostraron la relación más fuerte con el abandono.",
+    "Sentir satisfechas las necesidades de competencia, autonomía y pertenencia, y tener una motivación propia (jugar porque gusta, no por presión), se asoció con seguir jugando.",
+    "La estatura, el peso, la maduración y la mayoría de medidas físicas no mostraron una relación clara con el abandono; solo la velocidad y el regate se asociaron un poco con seguir jugando.",
+    "Los autores recomiendan que clubes y entrenadores construyan un clima que favorezca la motivación y el disfrute."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es un metaanálisis de estudios prospectivos, un buen diseño para este tema, pero varios efectos se basan en pocos estudios, se agruparon conceptos distintos bajo un mismo nombre y casi todo se midió con cuestionarios sin ajustar por otros factores.",
+   "limites": [
+    "Algunos efectos dependen de muy pocos estudios.",
+    "Incluye otros deportes de equipo además del fútbol.",
+    "Casi todo fue autoinforme (cuestionarios respondidos por los propios jugadores), pocos estudios controlaron otros factores y la revisión no se registró de antemano."
+   ],
+   "para_ti": [
+    "En Los Calidosos, la retención depende más de cómo vive el niño el entrenamiento que de si es grande o pequeño: cuide que todos jueguen, sientan que mejoran y tengan amigos en el grupo.",
+    "En Sub-13 y Sub-15, el paso a la adolescencia es cuando más se pierde: dé voz a los jugadores en algunas decisiones (por ejemplo, elegir un juego o una regla) para sostener su autonomía.",
+    "Que un jugador sea físicamente pequeño no lo pone en riesgo de abandono por sí solo; el riesgo aparece si eso lo deja sin minutos o sin sentirse competente.",
+    "Haga una encuesta corta de disfrute al inicio y a mitad de temporada para detectar a tiempo a quien está perdiendo las ganas."
+   ],
+   "al_campo": {
+    "titulo": "Juego con roles elegidos y reto personal",
+    "descripcion": "Antes del juego, cada jugador elige un reto personal entre tres opciones que el entrenador propone (por ejemplo, intentar dos regates, dar tres pases filtrados o recuperar dos balones). Juego 6 contra 6 en 40 x 30 m con porterías normales; cada jugador lleva la cuenta de su reto. En la pausa, los jugadores votan una regla nueva entre dos opciones. Al cierre, cada uno dice si cumplió su reto y qué le gustó de la sesión.",
+    "dosis": "2 tiempos de 8 minutos con 3 minutos de pausa para hidratación y votación a la sombra; una vez por semana en Sub-13 y Sub-15; en Montería, al final de la tarde."
+   },
+   "claves": [
+    "abandono deportivo",
+    "deserción",
+    "motivación",
+    "necesidades psicológicas básicas",
+    "clima motivacional",
+    "dropout",
+    "team sport",
+    "adolescents",
+    "self-determination",
+    "meta-analysis"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    },
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ],
+   "original": {
+    "titulo": "Drop-out from team sport among adolescents: A systematic review and meta-analysis of prospective studies",
+    "autores": "Back J, Johnson U, Svedberg P, McCall A, Ivarsson A",
+    "anio": 2022,
+    "revista": "Psychology of Sport and Exercise 61:102205",
+    "url": "https://doi.org/10.1016/j.psychsport.2022.102205",
+    "doi": "10.1016/j.psychsport.2022.102205",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "estilo-entrenador-intencion-abandono",
+   "titulo": "El estilo del entrenador y las ganas de dejar el fútbol a lo largo de una temporada",
+   "idea": "Cuando el entrenador apoya la autonomía, los niños juegan por gusto y piensan menos en dejarlo; cuando controla con gritos y amenazas, aumenta la intención de abandonar.",
+   "area": "psicologia",
+   "tipo_estudio": "Estudio longitudinal (mide a los mismos jugadores en dos momentos) basado en la teoría de la autodeterminación, que explica cómo el entorno afecta la motivación según se apoye o no la autonomía, la competencia y la pertenencia.",
+   "pregunta": "¿Los cambios en el estilo del entrenador percibido por los jugadores durante una temporada predicen cambios en su motivación y, a través de ella, en su intención de abandonar el fútbol?",
+   "muestra": "552 jugadores de 9 a 13 años (508 niños y 44 niñas; edad media cercana a 11,2 años) de 15 clubes o escuelas de fútbol de España.",
+   "metodo": "Al inicio y al final de una temporada los jugadores respondieron cuestionarios sobre cuánto apoyaba su autonomía el entrenador, cuánto los controlaba, qué tipo de motivación tenían y si pensaban dejar el fútbol. Con un modelo estadístico de rutas se analizó cómo se encadenaban esos cambios.",
+   "hallazgos": [
+    "A lo largo de la temporada, los jugadores percibieron un poco menos de apoyo a la autonomía y un poco más de control por parte del entrenador.",
+    "La intención de abandonar subió entre el inicio y el final de la temporada.",
+    "Más apoyo a la autonomía se asoció con más motivación propia (jugar porque gusta o porque lo valoran), y esa motivación con menos intención de abandonar.",
+    "Un estilo más controlador se asoció con más motivación por presión y con más desmotivación, y estas con más intención de dejarlo.",
+    "El modelo explicó cerca del 28 % de los cambios en la intención de abandono."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Muestra amplia de futbolistas seguida durante una temporada y con un modelo teórico sólido, pero mide intención de abandonar (no abandono real), es de un solo país y dos de las escalas tuvieron fiabilidad modesta.",
+   "limites": [
+    "Mide la intención de dejar el fútbol, no si de verdad lo dejaron.",
+    "Casi todos eran niños varones de 9 a 13 años en España.",
+    "Las escalas de apoyo y control del entrenador tuvieron fiabilidad modesta al inicio."
+   ],
+   "para_ti": [
+    "En Baby Fútbol y Sub-13 de Los Calidosos: explique el porqué de cada tarea, deje elegir entre opciones y pida ideas a los jugadores; son conductas concretas de apoyo a la autonomía.",
+    "El desgaste de la temporada empuja al entrenador hacia más control, y el estudio muestra que la intención de abandonar crece del inicio al final de la temporada: revise su propio estilo a mitad de año para frenar esa tendencia.",
+    "Evite premios usados para controlar, amenazas con la titularidad y gritos de corrección; el estudio los relaciona con desmotivación.",
+    "Los resultados son de niños; en Sub-17 a Profesional de Jaguares la idea puede orientar, pero el estudio no lo demuestra en esas edades."
+   ],
+   "al_campo": {
+    "titulo": "Sesión con apoyo a la autonomía: el capitán de la regla",
+    "descripcion": "Juego 5 contra 5 en 30 x 20 m con porterías pequeñas. El entrenador explica en una frase para qué sirve la tarea (por ejemplo, mejorar la salida tras robo). En cada tiempo, un jugador distinto elige entre dos reglas propuestas (máximo tres toques o gol solo tras pase hacia atrás). Durante el juego el entrenador solo da refuerzos y preguntas, sin gritar correcciones. Al final, los jugadores proponen una regla para la próxima sesión.",
+    "dosis": "4 tiempos de 5 minutos con 2 minutos de pausa e hidratación a la sombra; dos veces al mes; en Montería, a primera hora o al final de la tarde."
+   },
+   "claves": [
+    "estilo interpersonal del entrenador",
+    "apoyo a la autonomía",
+    "estilo controlador",
+    "intención de abandono",
+    "motivación autónoma",
+    "autonomy support",
+    "controlling coaching",
+    "dropout intention",
+    "self-determination theory",
+    "youth football"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t2"
+    }
+   ],
+   "original": {
+    "titulo": "Motivational Antecedents of Young Players' Intentions to Drop Out of Football during a Season",
+    "autores": "Fabra P, González-García L, Castillo I, Duda JL, Balaguer I",
+    "anio": 2023,
+    "revista": "Sustainability 15(3):1750",
+    "url": "https://doi.org/10.3390/su15031750",
+    "doi": "10.3390/su15031750",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  }
+ ]
+}
