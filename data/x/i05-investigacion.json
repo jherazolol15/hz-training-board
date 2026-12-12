@@ -26,7 +26,7 @@
     "Los análisis por subgrupos son por edad y sexo; la revisión no da resultados separados para equipos profesionales. Los propios autores advierten que el intervalo de predicción es menos fiable cuando, como aquí, la mayoría de los estudios tiene alto riesgo de sesgo."
    ],
    "para_ti": [
-    "En Sub-15 a Sub-23 de Los Calidosos y Jaguares, un calentamiento estructurado tipo FIFA 11+ al menos dos veces por semana es una apuesta razonable: en los ensayos se aplicó en general con esa frecuencia mínima y el efecto promedio fue favorable. En el único ensayo donde se hacía una vez por semana (veteranos) el efecto fue casi nulo.",
+    "En las categorías de Sub-15 a Sub-23, un calentamiento estructurado tipo FIFA 11+ al menos dos veces por semana es una apuesta razonable: en los ensayos se aplicó en general con esa frecuencia mínima y el efecto promedio fue favorable. En el único ensayo donde se hacía una vez por semana (veteranos) el efecto fue casi nulo.",
     "No lo venda como garantía: el estudio muestra que en algunos equipos el beneficio puede ser pequeño o nulo. Registre usted mismo las lesiones por temporada para saber si en su grupo funciona.",
     "Para los isquiotibiales, estos programas generales no mostraron una reducción clara; considere complementar con trabajo específico (ver la ficha del ejercicio nórdico).",
     "En el profesional, donde hay poca evidencia directa, integre los componentes (fuerza, saltos con buena caída, equilibrio) dentro del calentamiento habitual para facilitar que el plantel lo cumpla; los autores señalan el cumplimiento como algo que parece decisivo, aunque no pudieron medirlo."
@@ -52,10 +52,6 @@
     {
      "k": "leccion",
      "id": "t3"
-    },
-    {
-     "k": "leccion",
-     "id": "t4"
     }
    ],
    "original": {
@@ -71,13 +67,13 @@
   },
   {
    "id": "fifa-11-kids-metaanalisis-ninos",
-   "titulo": "FIFA 11+ Kids: el calentamiento que reduce a la mitad las lesiones en niños futbolistas",
+   "titulo": "FIFA 11+ Kids: en los ensayos, cerca de la mitad de lesiones en niños futbolistas",
    "idea": "Un metaanálisis de seis estudios encontró que cambiar el calentamiento habitual por el FIFA 11+ Kids redujo cerca de la mitad las lesiones en niños futbolistas y alrededor de dos tercios las lesiones graves.",
    "area": "lesiones",
    "tipo_estudio": "Revisión sistemática con metaanálisis (búsqueda ordenada de los estudios sobre la pregunta y combinación estadística de sus resultados).",
    "pregunta": "¿El programa de calentamiento FIFA 11+ Kids reduce las lesiones de los niños futbolistas frente al calentamiento normal?",
    "muestra": "6 estudios (cinco ensayos aleatorizados por equipos y uno aleatorizado individual) con niños de 7 a 14 años de Europa, Arabia Saudita, China e Irán; el texto suma 10.565 participantes, pero dos de los estudios analizan el mismo ensayo multinacional, así que el número real de niños distintos es menor. La proporción de niñas fue muy baja.",
-   "metodo": "Se buscó en cinco bases de datos (incluida una china) entre enero de 2016 y agosto de 2022. La calidad de cada estudio se valoró con la escala PEDro (una lista de chequeo de 10 puntos para ensayos de intervención) y la de la evidencia con el sistema GRADE. Se calculó el riesgo relativo (RR: lesiones del grupo con 11+ Kids comparadas con las del grupo control; un RR de 0,52 equivale a unas 48 lesiones menos por cada 100) para lesiones totales, graves (más de 28 días de baja), de miembro inferior, de rodilla y de tobillo. En los estudios el programa se hizo 2 a 3 veces por semana.",
+   "metodo": "Se buscó en cinco bases de datos (incluida una china) entre enero de 2016 y agosto de 2022. La calidad de cada estudio se valoró con la escala PEDro (una lista de chequeo de 10 puntos para ensayos de intervención) y la de la evidencia con el sistema GRADE (que califica la confianza en el resultado como alta, moderada, baja o muy baja). Se calculó el riesgo relativo (RR: lesiones del grupo con 11+ Kids comparadas con las del grupo control; un RR de 0,52 equivale a unas 48 lesiones menos por cada 100) para lesiones totales, graves (más de 28 días de baja), de miembro inferior, de rodilla y de tobillo. En los estudios el programa se hizo 2 a 3 veces por semana.",
    "hallazgos": [
     "El riesgo de lesión en general bajó a casi la mitad con el 11+ Kids (RR = 0,52).",
     "Las lesiones graves fueron las que más bajaron: el riesgo quedó en un tercio del grupo control (RR = 0,33).",
@@ -134,7 +130,7 @@
   },
   {
    "id": "ejercicio-nordico-isquiotibiales-metaanalisis",
-   "titulo": "Ejercicio nórdico: reduce a la mitad las lesiones de isquiotibiales, aunque un reanálisis pide cautela",
+   "titulo": "Ejercicio nórdico: se asoció con la mitad de lesiones de isquiotibiales, aunque un reanálisis pide cautela",
    "idea": "Un metaanálisis con 8.459 deportistas encontró que los programas que incluyen el ejercicio nórdico se asociaron con cerca de la mitad de lesiones de isquiotibiales; un reanálisis de 2021 que solo usó ensayos realmente aleatorizados encontró una tendencia parecida pero no concluyente.",
    "area": "lesiones",
    "tipo_estudio": "Revisión sistemática con metaanálisis (búsqueda ordenada de los estudios sobre la pregunta y combinación estadística de sus resultados), que incluyó ensayos aleatorizados y otros diseños.",
@@ -157,7 +153,7 @@
    "para_ti": [
     "En Sub-17, Sub-20, Sub-23 y Profesional, el nórdico es una herramienta barata y respaldada (aunque no definitivamente probada) para el isquiotibial, una de las lesiones más frecuentes del fútbol profesional (ver la ficha del estudio UEFA).",
     "El gran obstáculo es el cumplimiento: los jugadores se quejan de dolor muscular. Empiece con poco volumen y súbalo poco a poco; la evidencia sugiere que dosis bajas ya mejoran la fuerza y la arquitectura del músculo, aunque eso no se ha comprobado directamente en lesiones.",
-    "Como precaución práctica (no lo probó el estudio), no lo introduzca por primera vez el día antes de un partido: el dolor muscular de los primeros días puede molestar al esprintar. Ubíquelo en días alejados del partido dentro del microciclo.",
+    "Como precaución práctica (no lo probó el estudio), no lo introduzca por primera vez el día antes de un partido: el dolor muscular de los primeros días puede molestar al esprintar (correr a máxima velocidad). Ubíquelo en días alejados del partido dentro del microciclo.",
     "En Sub-13 y Sub-15, priorice el FIFA 11+ Kids o el 11+ (que ya incluye una versión progresiva del nórdico) antes que un programa específico de alto volumen."
    ],
    "al_campo": {
@@ -197,7 +193,7 @@
   {
    "id": "isquiotibiales-uefa-elite-21-temporadas",
    "titulo": "Isquiotibiales en la élite: 21 temporadas de datos UEFA muestran que la lesión sigue creciendo",
-   "idea": "En equipos de Champions League seguidos durante 21 temporadas, la lesión de isquiotibiales pasó de ser el 12 % al 24 % de todas las lesiones; se produjo sobre todo corriendo o esprintando, se concentró al final de cada tiempo y casi una de cada cinco fue una recaída.",
+   "idea": "En equipos de Champions League seguidos durante 21 temporadas, la lesión de isquiotibiales pasó de ser el 12 % al 24 % de todas las lesiones; se produjo sobre todo corriendo o esprintando (a máxima velocidad), se concentró al final de cada tiempo y casi una de cada cinco fue una recaída.",
    "area": "lesiones",
    "tipo_estudio": "Estudio de cohorte prospectivo (se sigue a los mismos equipos hacia adelante en el tiempo, registrando cada entrenamiento, partido y lesión, sin intervenir).",
    "pregunta": "¿Cómo han evolucionado la frecuencia y el peso de las lesiones de isquiotibiales en el fútbol profesional masculino europeo entre 2001 y 2022, y cómo, dónde y cuándo se producen?",
@@ -225,7 +221,7 @@
    ],
    "al_campo": {
     "titulo": "Dosis semanal de sprint y regreso controlado tras lesión",
-    "descripcion": "Una vez por semana, en el día de mayor carga y lejos del partido, tras un buen calentamiento: 4 a 6 sprints lanzados de 20–30 m (10–15 m de aceleración progresiva y luego velocidad máxima), con 2 minutos de recuperación caminando entre repeticiones. Si tiene GPS, use la velocidad máxima del jugador como referencia; si no, cronometre con celular. Para el jugador que vuelve de una lesión de isquiotibial: durante los primeros dos meses mantenga su nórdico semanal, reintroduzca el sprint de forma progresiva (por ejemplo, empezando al 70–80 % y subiendo hasta el máximo) según lo autorice el cuerpo médico, antes de que juegue un partido completo, y acuerde con el cuerpo médico un límite de minutos en los primeros partidos.",
+    "descripcion": "Una vez por semana, en el día de mayor carga y lejos del partido, tras un buen calentamiento: 4 a 6 sprints lanzados de 20–30 m (10–15 m de aceleración progresiva y luego velocidad máxima), con 2 minutos de recuperación caminando entre repeticiones. Si tiene GPS (chalecos con localizador satelital), use la velocidad máxima del jugador como referencia; si no, cronometre con celular. Para el jugador que vuelve de una lesión de isquiotibial: durante los primeros dos meses mantenga su nórdico semanal, reintroduzca el sprint de forma progresiva (por ejemplo, empezando al 70–80 % y subiendo hasta el máximo) según lo autorice el cuerpo médico, antes de que juegue un partido completo, y acuerde con el cuerpo médico un límite de minutos en los primeros partidos.",
     "dosis": "Propuesta práctica, no probada en este estudio: 1 sesión semanal de 4–6 sprints, 3–4 días antes del partido. En regreso tras lesión, revisión semanal con el cuerpo médico durante 8 semanas, que es el periodo de más recaídas según el estudio. Con calor, hágalo temprano y con hidratación entre series."
    },
    "claves": [
@@ -248,10 +244,6 @@
     {
      "k": "leccion",
      "id": "t3"
-    },
-    {
-     "k": "leccion",
-     "id": "t4"
     }
    ],
    "original": {
@@ -322,7 +314,7 @@
     },
     {
      "k": "leccion",
-     "id": "t2"
+     "id": "t3"
     }
    ],
    "original": {
@@ -367,7 +359,7 @@
    ],
    "al_campo": {
     "titulo": "Semáforo de sueño en el calentamiento",
-    "descripcion": "Al llegar, cada jugador marca en una planilla o en un grupo de mensajería dos números de 1 a 5: cuánto durmió (1 = menos de 6 horas, 5 = más de 9) y cómo durmió (1 = muy mal, 5 = muy bien). Si la suma es 4 o menos, o si el jugador lleva tres días seguidos por debajo de 6, el preparador físico lo marca en amarillo: hace la sesión con menos volumen de sprints y saltos y se revisa con él qué pasó (horarios, viaje, calor en la habitación). Los lunes tras partido nocturno, el bloque principal se mueve a la tarde o se reemplaza por recuperación activa suave (rondos y movilidad).",
+    "descripcion": "Al llegar, cada jugador marca en una planilla o en un grupo de mensajería dos números de 1 a 5: cuánto durmió (1 = menos de 6 horas, 5 = más de 9) y cómo durmió (1 = muy mal, 5 = muy bien). Si la suma es 4 o menos, o si el jugador lleva tres días seguidos por debajo de 6, el preparador físico lo marca en amarillo: hace la sesión con menos volumen de sprints (carreras a máxima velocidad) y saltos y se revisa con él qué pasó (horarios, viaje, calor en la habitación). Los lunes tras partido nocturno, el bloque principal se mueve a la tarde o se reemplaza por recuperación activa suave (rondos y movilidad).",
     "dosis": "Propuesta práctica (las escalas y umbrales no salen del estudio): 2 minutos al inicio de cada sesión, todos los días de la semana, desde Sub-15 hasta profesional; revise los totales semanales en la reunión del cuerpo técnico."
    },
    "claves": [
@@ -386,10 +378,6 @@
     {
      "k": "leccion",
      "id": "t3"
-    },
-    {
-     "k": "leccion",
-     "id": "t4"
     }
    ],
    "original": {
@@ -427,7 +415,7 @@
     "Un metaanálisis posterior más amplio, hecho para el consenso FAIR (Bullock y colaboradores, British Journal of Sports Medicine 2025, doi 10.1136/bjsports-2025-109910), incluyó 82 estudios de deportistas mujeres de varios deportes y encontró una reducción de lesiones de LCA aún mayor con entrenamiento neuromuscular (61 %, evidencia de certeza alta); para lesiones de miembro inferior describe programas con una dosis mínima de unos 10 minutos dos veces por semana."
    ],
    "para_ti": [
-    "Si Los Calidosos tiene niñas o equipos femeninos, un calentamiento estructurado con fuerza, saltos con buen aterrizaje y equilibrio es la medida de prevención con mejor respaldo; conviene aplicarlo desde las categorías de adolescentes, que es la población de la mayoría de los ensayos (nueve de doce con menores de 18 años).",
+    "Si Los Calidosos tiene niñas o equipos femeninos, un calentamiento estructurado con fuerza, saltos con buen aterrizaje y equilibrio es una de las medidas de prevención con mejor respaldo; conviene aplicarlo desde las categorías de adolescentes, que es la población de la mayoría de los ensayos (nueve de doce con menores de 18 años).",
     "Lo que cuenta es combinar componentes: no basta con estirar o trotar; el programa debe incluir trabajo de fuerza, pliometría (saltos y aterrizajes) y equilibrio.",
     "Aunque este estudio es de mujeres, los programas multicomponentes como el FIFA 11+ también se usan en varones; aplíquelos a todas sus categorías, pero sepa que las cifras de esta ficha son de jugadoras.",
     "La reducción se mide en grupos: no garantiza que ninguna jugadora se lesione, y la calidad de la evidencia es baja; lo que sí indica es que el beneficio probable supera el costo de 15–20 minutos."
@@ -469,7 +457,7 @@
   {
    "id": "crecimiento-maduracion-lesiones-academias",
    "titulo": "Estirón y lesiones en academias: quién se lesiona, cuándo y por qué crecer rápido importa",
-   "idea": "Una revisión de 26 estudios con jugadores de academia concluye que las lesiones propias del crecimiento se concentran alrededor del pico de crecimiento, que los que maduran temprano sufren más lesiones musculares y de tejidos blandos, y que crecer 7,2 cm o más en un año aumenta el riesgo de lesión.",
+   "idea": "Una revisión de 26 estudios con jugadores de academia concluye que las lesiones propias del crecimiento se concentran alrededor del pico de crecimiento, que los que maduran temprano sufren más lesiones musculares y de tejidos blandos, y que crecer 7,2 cm o más en un año se asocia con más riesgo de lesión.",
    "area": "lesiones",
    "tipo_estudio": "Revisión narrativa con búsqueda sistemática en bases de datos y evaluación de la calidad de cada estudio (resume críticamente la literatura, sin combinar estadísticamente los resultados).",
    "pregunta": "¿Cómo se relacionan el momento de la maduración (temprano, a tiempo o tardío), el estado de maduración y la velocidad de crecimiento con las lesiones de futbolistas de academia?",
@@ -490,14 +478,14 @@
     "Sobre cómo actuar, un estudio de 77 jugadores de la academia de un club inglés (Johnson y colaboradores, Annals of Human Biology 2023, doi 10.1080/03014460.2023.2261854) probó un plan de ajuste de carga para jugadores en riesgo durante el estirón, con resultados alentadores solo en el subgrupo de mayor riesgo y comparando temporadas, sin grupo control aleatorizado."
    ],
    "para_ti": [
-    "En Sub-13 y Sub-15 de Los Calidosos, mida la estatura de cada jugador cada 3 meses (propuesta práctica): es una forma barata de detectar quién está creciendo rápido.",
+    "En Sub-13 y Sub-15, mida la estatura de cada jugador cada 3 meses (propuesta práctica): es una forma barata de detectar quién está creciendo rápido.",
     "Si un jugador está en pleno estirón y se queja de la rodilla bajo la rótula o del talón, puede tratarse de una molestia relacionada con el crecimiento: no lo obligue a 'jugar con dolor' y remítalo al médico o fisioterapeuta para que lo valore.",
     "Los que maduran temprano suelen destacar y jugar más minutos; justamente ellos tuvieron más lesiones musculares. Vigile su carga en Sub-15 y Sub-17 aunque parezcan los más fuertes.",
     "En Sub-17 y Sub-20, que en su mayoría ya pasaron el pico, el riesgo general de lesión fue mayor: allí cobra más peso la prevención muscular (isquiotibiales, aductores) y la gestión de la carga."
    ],
    "al_campo": {
     "titulo": "Control trimestral de estatura y semáforo de estirón",
-    "descripcion": "Cada 3 meses, a la misma hora del día y sin zapatos, mida la estatura de los jugadores de Sub-13 a Sub-17 (y de los mayores de Baby Fútbol, si quiere) contra una pared con cinta métrica y escuadra. Calcule cuánto crecieron en el trimestre y multiplíquelo por 4 para estimar el ritmo anual; como una medida aislada puede tener error, confírmelo con la siguiente. Si el ritmo es de 7,2 cm o más por año, márquelo en rojo durante ese periodo: reduzca en un tercio el volumen de saltos, sprints y cambios de dirección; sustituya parte por técnica, coordinación y equilibrio; mantenga fuerza con su propio peso; y priorice minutos de juego en espacios reducidos sobre carreras largas. Si además tiene dolor en rodilla o talón, remítalo al médico o fisioterapeuta. Comparta el listado con el preparador físico y el fisioterapeuta.",
+    "descripcion": "Cada 3 meses, a la misma hora del día y sin zapatos, mida la estatura de los jugadores de Sub-13 a Sub-17 (y de los mayores de Baby Fútbol, si quiere) contra una pared con cinta métrica y escuadra. Calcule cuánto crecieron en el trimestre y multiplíquelo por 4 para estimar el ritmo anual; como una medida aislada puede tener error, confírmelo con la siguiente. Si el ritmo es de 7,2 cm o más por año, márquelo en rojo durante ese periodo: reduzca en un tercio el volumen de saltos, sprints (carreras a máxima velocidad) y cambios de dirección; sustituya parte por técnica, coordinación y equilibrio; mantenga fuerza con su propio peso; y priorice minutos de juego en espacios reducidos sobre carreras largas. Si además tiene dolor en rodilla o talón, remítalo al médico o fisioterapeuta. Comparta el listado con el preparador físico y el fisioterapeuta.",
     "dosis": "Medición 4 veces al año (10 minutos por equipo); revisión del semáforo al inicio de cada microciclo. Los ajustes son orientaciones prácticas, no una dosis probada en este estudio."
    },
    "claves": [
@@ -516,10 +504,6 @@
     {
      "k": "leccion",
      "id": "t3"
-    },
-    {
-     "k": "leccion",
-     "id": "t2"
     }
    ],
    "original": {

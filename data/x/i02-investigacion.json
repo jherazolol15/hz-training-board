@@ -4,7 +4,7 @@
  "items": [
   {
    "id": "edad-relativa-metaanalisis-futbol",
-   "titulo": "Edad relativa: 90 artículos confirman que el nacido a comienzo de año lleva ventaja",
+   "titulo": "Edad relativa: 90 artículos confirman que los nacidos a comienzo de año son más seleccionados",
    "idea": "En el fútbol, los nacidos en los primeros meses del año están sobrerrepresentados; el sesgo es más fuerte en la adolescencia y crece a medida que sube el nivel competitivo.",
    "area": "formacion",
    "tipo_estudio": "Metaanálisis (un análisis estadístico que combina los resultados de muchos estudios para obtener una estimación conjunta más precisa).",
@@ -12,7 +12,7 @@
    "muestra": "563 muestras independientes de jugadores tomadas de 90 artículos científicos sobre fútbol.",
    "metodo": "Los autores reunieron los estudios publicados que contaban en qué trimestre del año nacieron los jugadores y combinaron sus datos para comparar la fuerza del sesgo entre periodos de edad y entre niveles de rendimiento.",
    "hallazgos": [
-    "El efecto de edad relativa (RAE: la ventaja que tienen, dentro de una misma categoría, los nacidos más cerca de la fecha de corte, normalmente enero) aparece de forma generalizada en el fútbol.",
+    "El efecto de edad relativa (RAE: la ventaja que tienen, dentro de una misma categoría, los nacidos poco después de la fecha de corte, normalmente el 1 de enero) aparece de forma generalizada en el fútbol.",
     "La adolescencia fue el periodo con los efectos más grandes, lo que coincide con la etapa en que las diferencias de desarrollo físico entre compañeros de la misma categoría son mayores.",
     "Cuanto más alto el nivel de rendimiento, más pesa el sesgo: la proporción de nacidos al comienzo del año frente a los nacidos al final aumentó con el nivel, sobre todo en adolescentes."
    ],
@@ -31,7 +31,7 @@
    ],
    "al_campo": {
     "titulo": "Evaluación a ciegas: juzgar el juego, no el tamaño",
-    "descripcion": "Partido 7 contra 7 en campo de 50 x 35 m con porterías y porteros. Antes de empezar, el cuerpo técnico arma equipos parejos mezclando jugadores nacidos al comienzo y al final del año (sin decirlo a los jugadores). Cada evaluador observa a 3–4 jugadores con una planilla de tres columnas: decisiones con balón (pase, conducción o remate adecuados), acciones sin balón (apoyos, coberturas) y comunicación. Solo al terminar se revela el trimestre de nacimiento de cada jugador y se comparan las notas con la impresión inicial que se tenía de él.",
+    "descripcion": "Partido 7 contra 7 en campo de 50 x 35 m con arcos y porteros. Antes de empezar, el cuerpo técnico arma equipos parejos mezclando jugadores nacidos al comienzo y al final del año (sin decirlo a los jugadores). Cada evaluador observa a 3–4 jugadores con una planilla de tres columnas: decisiones con balón (pase, conducción o remate adecuados), acciones sin balón (apoyos, coberturas) y comunicación. Solo al terminar se revela el trimestre de nacimiento de cada jugador y se comparan las notas con la impresión inicial que se tenía de él.",
     "dosis": "3 partes de 8 minutos con 3 minutos de pausa a la sombra con hidratación; en Montería, a primera hora de la mañana o al final de la tarde. Repetir una vez por mes durante la temporada de selección."
    },
    "claves": [
@@ -118,8 +118,8 @@
    "original": {
     "titulo": "Relative age effects and the youth-to-senior transition in Italian soccer: the underdog hypothesis versus knock-on effects of relative age",
     "autores": "Morganti G, Kelly AL, Apollaro G, Pantanella L, Esposito M, Grossi A, Ruscello B",
-    "anio": 2022,
-    "revista": "Science and Medicine in Football",
+    "anio": 2023,
+    "revista": "Science and Medicine in Football 7(4):406–412",
     "url": "https://doi.org/10.1080/24733938.2022.2125170",
     "doi": "10.1080/24733938.2022.2125170",
     "acceso": "abierto"
@@ -138,7 +138,7 @@
    "hallazgos": [
     "El sesgo por edad relativa existió pero fue entre trivial y pequeño; el mayor salto se vio entre el nivel regional y el nacional.",
     "El sesgo a favor de los que maduran temprano fue de moderado a grande y aumentó con cada nivel de competencia.",
-    "El porcentaje de estatura adulta fue la variable que más separó los niveles: frente al nivel regional, los seleccionados nacionales estaban 0,23 desviaciones estándar por encima y los internacionales 0,41.",
+    "El porcentaje de estatura adulta fue la variable que más separó los niveles: frente al nivel regional, los seleccionados nacionales estaban 0,23 desviaciones estándar (unidad que indica cuánto se aleja un valor del promedio del grupo) por encima y los internacionales 0,41.",
     "El peso corporal se relacionó sobre todo con la selección internacional (0,36 desviaciones estándar).",
     "La edad relativa se relacionó de forma moderada con el porcentaje de estatura adulta (r = 0,38) y casi nada con las otras medidas, por lo que los autores concluyen que nacer temprano y madurar temprano son fenómenos distintos."
    ],
@@ -157,7 +157,7 @@
    ],
    "al_campo": {
     "titulo": "Control de crecimiento trimestral con lectura en cancha",
-    "descripcion": "Cada 3 meses, antes del entrenamiento, se mide estatura (descalzo, contra pared) y peso de cada jugador de Sub-11 a Sub-17 y se anota en una hoja con la estatura de los padres. Con esos datos se estima el porcentaje de estatura adulta y se marca a quienes crecieron mucho desde la última medición. Luego se juega un 4 contra 4 con porterías pequeñas en 30 x 20 m en el que los equipos se arman por tamaño parecido, y el entrenador anota qué jugadores 'pequeños' destacan en decisiones y técnica cuando ya no compiten contra rivales más grandes.",
+    "descripcion": "Cada 3 meses, antes del entrenamiento, se mide estatura (descalzo, contra pared) y peso de cada jugador de Sub-11 a Sub-17 y se anota en una hoja con la estatura de los padres. Con esos datos se estima el porcentaje de estatura adulta y se marca a quienes crecieron mucho desde la última medición. Luego se juega un 4 contra 4 con arcos pequeños en 30 x 20 m en el que los equipos se arman por tamaño parecido, y el entrenador anota qué jugadores 'pequeños' destacan en decisiones y técnica cuando ya no compiten contra rivales más grandes.",
     "dosis": "Mediciones: 15 minutos por grupo cada 3 meses. Juego: 4 bloques de 3 minutos con 2 minutos de pausa e hidratación a la sombra."
    },
    "claves": [
@@ -176,17 +176,13 @@
     {
      "k": "leccion",
      "id": "t3"
-    },
-    {
-     "k": "leccion",
-     "id": "t2"
     }
    ],
    "original": {
     "titulo": "Relative age and biological maturity-related selection biases in male youth soccer across different competitive levels within a national association",
     "autores": "Sweeney L, Lundberg T",
-    "anio": 2024,
-    "revista": "Science and Medicine in Football",
+    "anio": 2025,
+    "revista": "Science and Medicine in Football 9(3):328–336",
     "url": "https://doi.org/10.1080/24733938.2024.2369543",
     "doi": "10.1080/24733938.2024.2369543",
     "acceso": "resumen"
@@ -198,7 +194,7 @@
    "titulo": "Bio-banding: jugar con rivales de la misma maduración cambia el partido, pero aún no prueba que mejore la selección",
    "idea": "Agrupar por maduración en vez de por edad cambia las exigencias y comportamientos de los jugadores, pero la evidencia es de corto plazo y no demuestra todavía que mejore la detección de talentos.",
    "area": "formacion",
-   "tipo_estudio": "Revisión sistemática (reúne y evalúa con un método fijo todos los estudios sobre un tema) siguiendo la guía PRISMA 2020, con protocolo registrado en PROSPERO.",
+   "tipo_estudio": "Revisión sistemática (reúne y evalúa con un método fijo todos los estudios sobre un tema) siguiendo la guía PRISMA 2020 (normas internacionales para reportar revisiones), con el protocolo registrado de antemano en PROSPERO (registro internacional de revisiones).",
    "pregunta": "¿Qué formatos de competencia con bio-banding (agrupar a los jugadores por maduración biológica en vez de por edad) se han usado en fútbol juvenil y qué efectos tienen sobre la detección y el desarrollo de talentos?",
    "muestra": "13 estudios con 861 jugadores juveniles de entre 11 y 16 años aproximadamente (859 varones y 2 mujeres), de academias de clubes, clubes juveniles de élite o de la Junior Premier League inglesa.",
    "metodo": "Búsqueda en cinco bases de datos; se incluyeron estudios que compararon partidos con bio-banding frente a partidos por edad o con equipos mezclados, y se evaluó la calidad de cada uno con la lista QualSyst.",
@@ -217,10 +213,10 @@
     "Prácticamente solo varones de academias y clubes de élite."
    ],
    "para_ti": [
-    "Para Sub-13 y Sub-15 de Los Calidosos, un torneo interno con bio-banding una o dos veces por temporada es una forma barata de ver a los que maduran tarde sin la desventaja física de siempre.",
+    "En Sub-13 y Sub-15, un torneo interno con bio-banding una o dos veces por temporada es una forma barata de ver a los que maduran tarde sin la desventaja física de siempre.",
     "Úselo como complemento de la competencia por edad, no como reemplazo: la revisión no muestra que mejore por sí solo la selección.",
     "Para el jugador que madura temprano en Jaguares, jugar contra rivales igual de maduros le exige resolver con técnica y táctica, no solo con físico; aproveche esos partidos para observarlo.",
-    "En Baby Fútbol y Sub-20 en adelante no tiene mucho sentido: los estudios se concentraron entre 11 y 16 años, la etapa del pico de crecimiento."
+    "En Baby Fútbol y de Sub-20 en adelante no hay evidencia sobre su uso: los estudios se concentraron entre 11 y 16 años, la etapa del pico de crecimiento."
    ],
    "al_campo": {
     "titulo": "Mini torneo bio-banding 5 contra 5",
@@ -284,7 +280,7 @@
     "Mide respuestas en el momento, no si los jugadores mejoran después de semanas de entrenamiento."
    ],
    "para_ti": [
-    "Si quiere más carrera y más intensidad en Sub-17, Sub-20 o Profesional, agrande el campo antes que cambiar el número de jugadores; si quiere menos carga (por ejemplo, el día después del partido o con calor fuerte en Montería), achíquelo.",
+    "Si quiere más carrera y más intensidad en Sub-17, Sub-20 o Profesional, agrandar el campo es una herramienta fiable; si quiere menos carga (por ejemplo, el día después del partido o con calor fuerte en Montería), achíquelo.",
     "Para enseñar a ensanchar y abrir el equipo en ataque (amplitud y profundidad, lección m1), un campo más grande lo provoca de forma natural.",
     "No espere más pases o más regates por agrandar el campo: el estudio no encontró ese efecto. Si busca más contactos con balón en Baby Fútbol y Sub-13, tendrá que ajustar otras variables, como el número de jugadores o las reglas.",
     "En los que están cerca del pico de crecimiento, recuerde que agrandar el campo sube bastante la carga de carrera."
@@ -318,16 +314,12 @@
     {
      "k": "leccion",
      "id": "m1"
-    },
-    {
-     "k": "leccion",
-     "id": "t4"
     }
    ],
    "original": {
     "titulo": "Effects of pitch size on soccer players' physiological, physical, technical, and tactical responses during small-sided games: a meta-analytical comparison",
     "autores": "Clemente FM, Praça GM, Aquino R, Castillo D, Raya-González J, Rico-González M, Afonso J, Sarmento H, Silva AF, Silva R, Ramirez-Campillo R",
-    "anio": 2022,
+    "anio": 2023,
     "revista": "Biology of Sport 40(1):111–147",
     "url": "https://doi.org/10.5114/biolsport.2023.110748",
     "doi": "10.5114/biolsport.2023.110748",
@@ -337,8 +329,8 @@
   },
   {
    "id": "predictores-talento-13869-alemania",
-   "titulo": "Qué predice que un niño de 12–15 años llegue a una academia profesional: 13.869 jugadores en Alemania",
-   "idea": "Ningún test aislado predice el talento; juntar pruebas objetivas (sprint, regate) con la valoración del entrenador (táctica, golpeo) predice mejor, pero aun así explica solo una parte pequeña del futuro.",
+   "titulo": "Qué predice que un jugador de Sub-12 a Sub-15 llegue a una academia profesional: 13.869 jugadores en Alemania",
+   "idea": "Ningún test aislado predice el talento; juntar pruebas objetivas (sprint o carrera corta a máxima velocidad, regate) con la valoración del entrenador (táctica, golpeo) predice mejor, pero aun así explica solo una parte pequeña del futuro.",
    "area": "formacion",
    "tipo_estudio": "Estudio prospectivo (se mide a los jugadores hoy y se espera a ver qué les pasa años después) a escala nacional, dentro del programa de desarrollo de talentos de la Federación Alemana de Fútbol.",
    "pregunta": "¿Sirven las pruebas motoras objetivas y la valoración subjetiva del entrenador para anticipar qué jugadores de 11 a 14 años llegarán, tres temporadas después, a una academia de club profesional?",
@@ -450,10 +442,6 @@
     {
      "k": "leccion",
      "id": "t2"
-    },
-    {
-     "k": "leccion",
-     "id": "t3"
     }
    ],
    "original": {
@@ -470,9 +458,9 @@
   {
    "id": "metodos-ensenanza-revision-futbol",
    "titulo": "Jugar para aprender o repetir para aprender: lo que dicen 35 estudios en fútbol",
-   "idea": "Las tareas parecidas al juego, donde el jugador explora soluciones, mejoran sobre todo la toma de decisiones; la repetición analítica también mejora la técnica, pero casi nadie ha medido si eso pasa al partido.",
+   "idea": "Las tareas parecidas al juego, donde el jugador explora soluciones, mostraron respaldo para mejorar la técnica y la táctica, con ventajas más claras en decisiones y pase; la repetición analítica también mejora la técnica, pero casi nadie ha medido si eso pasa al partido.",
    "area": "formacion",
-   "tipo_estudio": "Revisión sistemática (un trabajo que reúne y evalúa con un método fijo todos los estudios publicados sobre un tema), siguiendo la guía PRISMA, sin metaanálisis por la gran diferencia entre estudios.",
+   "tipo_estudio": "Revisión sistemática (un trabajo que reúne y evalúa con un método fijo todos los estudios publicados sobre un tema), siguiendo la guía PRISMA (normas internacionales para hacer y reportar revisiones sistemáticas), sin metaanálisis por la gran diferencia entre estudios.",
    "pregunta": "¿Qué efecto tienen el diseño de la práctica y la forma de instruir del entrenador sobre el aprendizaje técnico y de la toma de decisiones en futbolistas?",
    "muestra": "34 artículos (35 estudios de intervención en fútbol) con 992 participantes en total; la mayoría de los estudios trabajó con juveniles, sobre todo de 11 a 15 años. Búsqueda en cuatro bases de datos hasta noviembre de 2020.",
    "metodo": "Los autores agruparon los estudios en dos bloques: 18 que aplicaban enfoques con base teórica (9 de aprendizaje diferencial, 5 de enseñanza comprensiva o TGfU y 4 de pedagogía no lineal) y 17 sobre detalles del diseño de tareas o de las instrucciones. Evaluaron la calidad y el riesgo de sesgo de cada estudio con listas de chequeo estándar.",
@@ -498,7 +486,7 @@
    ],
    "al_campo": {
     "titulo": "Del juego a la pregunta y de vuelta al juego (TGfU)",
-    "descripcion": "Juego 5 contra 5 más 2 comodines ofensivos en 35 x 25 m con cuatro miniporterías (dos por lado). Regla que provoca la decisión: gol en la miniportería del lado contrario a donde se recuperó el balón vale doble, para obligar a levantar la cabeza y cambiar de orientación. Tras el primer bloque, el entrenador para 1 minuto y pregunta qué vieron antes de pasar. Bloque corto de técnica analítica (pase y control orientado en triángulo) solo si el error se repite. Se vuelve a jugar con la misma regla.",
+    "descripcion": "Juego 5 contra 5 más 2 comodines ofensivos en 35 x 25 m con cuatro arcos pequeños (dos por lado). Regla que provoca la decisión: gol en el arco pequeño del lado contrario a donde se recuperó el balón vale doble, para obligar a levantar la cabeza y cambiar de orientación. Tras el primer bloque, el entrenador para 1 minuto y pregunta qué vieron antes de pasar. Bloque corto de técnica analítica (pase y control orientado en triángulo) solo si el error se repite. Se vuelve a jugar con la misma regla.",
     "dosis": "3 bloques de 6 minutos de juego, 1 minuto de preguntas y 3 minutos de técnica analítica entre el primero y el segundo; pausas de 2 minutos con hidratación a la sombra; en Montería, programarlo a primera hora o al final de la tarde."
    },
    "claves": [
@@ -569,7 +557,7 @@
    ],
    "al_campo": {
     "titulo": "Juego con roles elegidos y reto personal",
-    "descripcion": "Antes del juego, cada jugador elige un reto personal entre tres opciones que el entrenador propone (por ejemplo, intentar dos regates, dar tres pases filtrados o recuperar dos balones). Juego 6 contra 6 en 40 x 30 m con porterías normales; cada jugador lleva la cuenta de su reto. En la pausa, los jugadores votan una regla nueva entre dos opciones. Al cierre, cada uno dice si cumplió su reto y qué le gustó de la sesión.",
+    "descripcion": "Antes del juego, cada jugador elige un reto personal entre tres opciones que el entrenador propone (por ejemplo, intentar dos regates, dar tres pases filtrados o recuperar dos balones). Juego 6 contra 6 en 40 x 30 m con arcos normales; cada jugador lleva la cuenta de su reto. En la pausa, los jugadores votan una regla nueva entre dos opciones. Al cierre, cada uno dice si cumplió su reto y qué le gustó de la sesión.",
     "dosis": "2 tiempos de 8 minutos con 3 minutos de pausa para hidratación y votación a la sombra; una vez por semana en Sub-13 y Sub-15; en Montería, al final de la tarde."
    },
    "claves": [
@@ -608,7 +596,7 @@
   {
    "id": "estilo-entrenador-intencion-abandono",
    "titulo": "El estilo del entrenador y las ganas de dejar el fútbol a lo largo de una temporada",
-   "idea": "Cuando el entrenador apoya la autonomía, los niños juegan por gusto y piensan menos en dejarlo; cuando controla con gritos y amenazas, aumenta la intención de abandonar.",
+   "idea": "Cuando el entrenador apoya la autonomía, los niños juegan más por gusto y piensan menos en dejarlo; cuando lo perciben más controlador, aumenta la intención de abandonar.",
    "area": "psicologia",
    "tipo_estudio": "Estudio longitudinal (mide a los mismos jugadores en dos momentos) basado en la teoría de la autodeterminación, que explica cómo el entorno afecta la motivación según se apoye o no la autonomía, la competencia y la pertenencia.",
    "pregunta": "¿Los cambios en el estilo del entrenador percibido por los jugadores durante una temporada predicen cambios en su motivación y, a través de ella, en su intención de abandonar el fútbol?",
@@ -630,13 +618,13 @@
    ],
    "para_ti": [
     "En Baby Fútbol y Sub-13 de Los Calidosos: explique el porqué de cada tarea, deje elegir entre opciones y pida ideas a los jugadores; son conductas concretas de apoyo a la autonomía.",
-    "El desgaste de la temporada empuja al entrenador hacia más control, y el estudio muestra que la intención de abandonar crece del inicio al final de la temporada: revise su propio estilo a mitad de año para frenar esa tendencia.",
-    "Evite premios usados para controlar, amenazas con la titularidad y gritos de corrección; el estudio los relaciona con desmotivación.",
+    "En el estudio, a lo largo de la temporada los jugadores percibieron más control del entrenador y la intención de abandonar creció del inicio al final: revise su propio estilo a mitad de año para frenar esa tendencia.",
+    "Evite premios usados para controlar, amenazas con la titularidad y gritos de corrección: son conductas típicas de un estilo controlador, que el estudio relaciona con más desmotivación e intención de abandono.",
     "Los resultados son de niños; en Sub-17 a Profesional de Jaguares la idea puede orientar, pero el estudio no lo demuestra en esas edades."
    ],
    "al_campo": {
     "titulo": "Sesión con apoyo a la autonomía: el capitán de la regla",
-    "descripcion": "Juego 5 contra 5 en 30 x 20 m con porterías pequeñas. El entrenador explica en una frase para qué sirve la tarea (por ejemplo, mejorar la salida tras robo). En cada tiempo, un jugador distinto elige entre dos reglas propuestas (máximo tres toques o gol solo tras pase hacia atrás). Durante el juego el entrenador solo da refuerzos y preguntas, sin gritar correcciones. Al final, los jugadores proponen una regla para la próxima sesión.",
+    "descripcion": "Juego 5 contra 5 en 30 x 20 m con arcos pequeños. El entrenador explica en una frase para qué sirve la tarea (por ejemplo, mejorar la salida tras robo). En cada tiempo, un jugador distinto elige entre dos reglas propuestas (máximo tres toques o gol solo tras pase hacia atrás). Durante el juego el entrenador solo da refuerzos y preguntas, sin gritar correcciones. Al final, los jugadores proponen una regla para la próxima sesión.",
     "dosis": "4 tiempos de 5 minutos con 2 minutos de pausa e hidratación a la sombra; dos veces al mes; en Montería, a primera hora o al final de la tarde."
    },
    "claves": [

@@ -4,12 +4,12 @@
  "items": [
   {
    "id": "demandas-carrera-juveniles-revision",
-   "titulo": "Cuánto corren los juveniles en el partido: el puesto y la edad cambian todo",
+   "titulo": "Cuánto corren los juveniles en el partido: el puesto y la edad marcan diferencias",
    "idea": "Una revisión de 50 estudios con más de 2.600 juveniles confirma que la distancia y la intensidad de carrera en el partido dependen del puesto y de la categoría, y que los datos de una población no sirven sin más para otra.",
    "area": "fisico",
    "tipo_estudio": "Revisión sistemática (búsqueda ordenada y reproducible de todos los estudios publicados sobre una pregunta, con un resumen crítico de lo que encuentran).",
    "pregunta": "¿Qué se sabe sobre el rendimiento de carrera en partido (distancias, velocidades, esfuerzos de alta intensidad) de futbolistas varones de 20 años o menos, y qué lo modifica?",
-   "muestra": "50 artículos originales con 2.615 jugadores varones niños y adolescentes; la mayoría de estudios hechos en Europa (62 %) y con GPS (64 %).",
+   "muestra": "50 artículos originales con 2.615 jugadores varones niños y adolescentes; la mayoría de estudios hechos en Europa (62 %) y con GPS, chalecos con localizador satelital (64 %).",
    "metodo": "Los autores buscaron en cuatro bases de datos los estudios publicados hasta el 31 de diciembre de 2017 que midieran la carrera de juveniles en partido (con GPS u otros sistemas de seguimiento, que registran la posición del jugador muchas veces por segundo) y resumieron sus resultados por puesto, edad, mitades del partido y calendario.",
    "hallazgos": [
     "Hay acuerdo en que el puesto y la edad modifican cuánto y a qué velocidad corre el jugador en partido, al menos cuando se usan umbrales de velocidad fijos para todos.",
@@ -33,7 +33,7 @@
    ],
    "al_campo": {
     "titulo": "Partido por puestos con tareas de carrera específicas",
-    "descripcion": "Partido 9 contra 9 en campo de 70 x 50 m con porterías. Cada puesto tiene una regla de carrera ligada a su papel real: los laterales y extremos deben pisar la zona del último tercio por fuera en cada ataque que se lanza por su banda; los centrales deben subir la línea hasta la mitad del campo cuando el balón va hacia adelante; los volantes deben aparecer como apoyo en menos de 3 segundos tras cada pase atrás. Un ayudante anota, por puesto, cuántas veces se cumple la regla en cada parte. Así se entrena la demanda propia de cada posición sin cronómetro ni GPS.",
+    "descripcion": "Partido 9 contra 9 en campo de 70 x 50 m con arcos. Cada puesto tiene una regla de carrera ligada a su papel real: los laterales y extremos deben pisar la zona del último tercio por fuera en cada ataque que se lanza por su banda; los centrales deben subir la línea hasta la mitad del campo cuando el balón va hacia adelante; los volantes deben aparecer como apoyo en menos de 3 segundos tras cada pase atrás. Un ayudante anota, por puesto, cuántas veces se cumple la regla en cada parte. Así se entrena la demanda propia de cada posición sin cronómetro ni GPS.",
     "dosis": "3 partes de 7 minutos con 3 minutos de pausa a la sombra e hidratación; en Montería, a primera hora de la mañana o al final de la tarde. Para Sub-15 en adelante, una vez por semana en el día de mayor carga; en Sub-13, reducir a 7 contra 7 y partes de 5 minutos."
    },
    "claves": [
@@ -56,17 +56,13 @@
     {
      "k": "leccion",
      "id": "m2"
-    },
-    {
-     "k": "leccion",
-     "id": "t4"
     }
    ],
    "original": {
     "titulo": "Match Running Performance in Young Soccer Players: A Systematic Review",
     "autores": "Palucci Vieira LH, Carling C, Barbieri FA, Aquino R, Santiago PRP",
     "anio": 2019,
-    "revista": "Sports Medicine (2019, número 2)",
+    "revista": "Sports Medicine 49(2):289–318",
     "url": "https://doi.org/10.1007/s40279-018-01048-8",
     "doi": "10.1007/s40279-018-01048-8",
     "acceso": "resumen"
@@ -96,8 +92,8 @@
     "Una correlación alta no significa que una medida reemplace a la otra: dice que se mueven juntas, no que midan lo mismo."
    ],
    "para_ti": [
-    "Si no tiene GPS en Los Calidosos, el sRPE es una herramienta barata y válida: pregunte a cada jugador, unos 30 minutos después de la sesión, '¿qué tan dura fue de 0 a 10?' y multiplíquelo por los minutos.",
-    "En Sub-17, Sub-20 y Profesional no confíe solo en el sRPE para controlar sprints y carrera a alta velocidad: en días de velocidad, cuente esfuerzos o use el GPS si Jaguares lo tiene.",
+    "Si no tiene GPS (chalecos con localizador satelital) en Los Calidosos, el sRPE es una herramienta barata y válida: pregunte a cada jugador, unos 30 minutos después de la sesión, '¿qué tan dura fue de 0 a 10?' y multiplíquelo por los minutos.",
+    "En Sub-17, Sub-20 y Profesional no confíe solo en el sRPE para controlar sprints (carreras a máxima velocidad) y carrera a alta velocidad: en días de velocidad, cuente esfuerzos o use el GPS si Jaguares lo tiene.",
     "Con el calor de Montería el esfuerzo percibido puede subir aunque se corra lo mismo; anote la hora y la temperatura de la sesión para interpretar mejor el número.",
     "En Baby Fútbol y Sub-13 use una escala sencilla con caras o colores; el estudio no evaluó niños, así que tómelo como orientación."
    ],
@@ -122,10 +118,6 @@
     {
      "k": "leccion",
      "id": "t3"
-    },
-    {
-     "k": "leccion",
-     "id": "t4"
     }
    ],
    "original": {
@@ -141,8 +133,8 @@
   },
   {
    "id": "juegos-reducidos-vs-hiit-velocidad-juveniles",
-   "titulo": "Juegos reducidos o intervalos de carrera: para la velocidad, ganan los intervalos",
-   "idea": "En juveniles, los intervalos de carrera de alta intensidad mejoraron más el sprint que los juegos reducidos; en salto y cambio de dirección no hubo diferencias claras entre ambos.",
+   "titulo": "Juegos reducidos o intervalos de carrera: para el sprint, los intervalos rinden algo más",
+   "idea": "En juveniles, los intervalos de carrera de alta intensidad mejoraron más el sprint (carrera a máxima velocidad) que los juegos reducidos; en salto y cambio de dirección no hubo diferencias claras entre ambos.",
    "area": "fisico",
    "tipo_estudio": "Revisión sistemática con metaanálisis (búsqueda ordenada de estudios y análisis estadístico que combina sus resultados).",
    "pregunta": "¿Producen los juegos reducidos y el entrenamiento interválico de carrera de alta intensidad efectos distintos en sprint, salto y cambio de dirección de futbolistas?",
@@ -169,7 +161,7 @@
    ],
    "al_campo": {
     "titulo": "Juego reducido con salida a sprint",
-    "descripcion": "4 contra 4 en un cuadro de 30 x 25 m con dos miniporterías por lado. Cada 60 segundos el entrenador grita 'ya' y los dos jugadores más cercanos a una línea marcada a 20 m fuera del cuadro corren a máxima velocidad a buscar un balón y lo traen conduciendo; el primero que llega da un gol extra a su equipo. Así el juego reducido aporta intensidad y decisiones, y el sprint añade la carrera lineal que el juego reducido casi no ofrece.",
+    "descripcion": "4 contra 4 en un cuadro de 30 x 25 m con dos arcos pequeños por lado. Cada 60 segundos el entrenador grita 'ya' y los dos jugadores más cercanos a una línea marcada a 20 m fuera del cuadro corren a máxima velocidad a buscar un balón y lo traen conduciendo; el primero que llega da un gol extra a su equipo. Así el juego reducido aporta intensidad y decisiones, y el sprint añade la carrera lineal que el juego reducido casi no ofrece.",
     "dosis": "4 series de 4 minutos con 2 minutos de pausa activa e hidratación; 2 veces por semana durante 4 a 8 semanas, en Sub-15 a Profesional. En Montería, mañana temprano o final de la tarde; si el calor es alto, bajar a 3 series."
    },
    "claves": [
@@ -192,10 +184,6 @@
     {
      "k": "leccion",
      "id": "t3"
-    },
-    {
-     "k": "leccion",
-     "id": "t4"
     }
    ],
    "original": {
@@ -217,7 +205,7 @@
    "tipo_estudio": "Revisión sistemática (búsqueda ordenada y reproducible de todos los estudios publicados sobre una pregunta, con un resumen crítico de sus resultados).",
    "pregunta": "¿Qué rendimiento físico muestran los futbolistas profesionales en los escenarios más exigentes del partido (los periodos de 1 a varios minutos de mayor intensidad) y qué lo modifica?",
    "muestra": "12 estudios con futbolistas profesionales de ambos sexos (seleccionados entre 85 registros); el resumen no da el número total de jugadores.",
-   "metodo": "Los autores buscaron en tres bases de datos los estudios que midieran los 'peores escenarios' o periodos de máxima exigencia (el tramo de 1, 3, 5 o más minutos en el que un jugador corre más en un partido, calculado con ventanas móviles sobre los datos de GPS o seguimiento) y resumieron sus resultados.",
+   "metodo": "Los autores buscaron en tres bases de datos los estudios que midieran los 'peores escenarios' o periodos de máxima exigencia (el tramo de 1, 3, 5 o más minutos en el que un jugador corre más en un partido, calculado con ventanas móviles sobre los datos de GPS —chalecos con localizador satelital— u otros sistemas de seguimiento) y resumieron sus resultados.",
    "hallazgos": [
     "Hubo una relación inversa entre la duración de la ventana y la carrera: cuanto más corta la ventana analizada, mayor la intensidad por minuto.",
     "Los periodos más exigentes dependieron del puesto, al menos en la distancia total recorrida.",
@@ -239,7 +227,7 @@
    ],
    "al_campo": {
     "titulo": "Bloque de 2 minutos de ida y vuelta",
-    "descripcion": "6 contra 6 más 2 comodines en un campo de 50 x 40 m con porterías y porteros. Regla: cada robo obliga a atacar en menos de 8 segundos, y tras cada pérdida el equipo debe contrapresionar 5 segundos antes de replegar. El entrenador repone balón de inmediato desde la banda para que no haya pausas. Cada bloque dura 2 minutos, una ventana corta como las que la revisión asocia con la mayor intensidad por minuto, y entre bloques se descansa por completo.",
+    "descripcion": "6 contra 6 más 2 comodines en un campo de 50 x 40 m con arcos y porteros. Regla: cada robo obliga a atacar en menos de 8 segundos, y tras cada pérdida el equipo debe contrapresionar 5 segundos antes de replegar. El entrenador repone balón de inmediato desde la banda para que no haya pausas. Cada bloque dura 2 minutos, una ventana corta como las que la revisión asocia con la mayor intensidad por minuto, y entre bloques se descansa por completo.",
     "dosis": "5 bloques de 2 minutos con 2 minutos de pausa a la sombra e hidratación; 1 vez por semana, lejos del partido (por ejemplo, 3 o 4 días antes). Para Sub-15, bloques de 90 segundos. En Montería, solo en horario fresco."
    },
    "claves": [
@@ -330,17 +318,13 @@
     {
      "k": "leccion",
      "id": "t3"
-    },
-    {
-     "k": "leccion",
-     "id": "t4"
     }
    ],
    "original": {
     "titulo": "Is the Acute: Chronic Workload Ratio (ACWR) Associated with Risk of Time-Loss Injury in Professional Team Sports? A Systematic Review of Methodology, Variables and Injury Risk in Practical Situations",
     "autores": "Andrade R, Wik EH, Rebelo-Marques A, Blanch P, Whiteley R, Espregueira-Mendes J, Gabbett TJ",
     "anio": 2020,
-    "revista": "Sports Medicine (2020, número 9)",
+    "revista": "Sports Medicine 50(9):1613–1635",
     "url": "https://doi.org/10.1007/s40279-020-01308-6",
     "doi": "10.1007/s40279-020-01308-6",
     "acceso": "resumen"
@@ -350,12 +334,12 @@
   {
    "id": "saq-velocidad-agilidad-futbolistas-metaanalisis",
    "titulo": "Velocidad, agilidad y rapidez (SAQ): mejora el sprint corto de los futbolistas jóvenes",
-   "idea": "Los programas de velocidad, agilidad y rapidez de reacción mejoraron el sprint de 5 a 20 m, el salto y el cambio de dirección frente al entrenamiento habitual, sobre todo en jugadores adolescentes; no aportaron nada a la flexibilidad.",
+   "idea": "Los programas de velocidad, agilidad y rapidez de reacción mejoraron el sprint (carrera a máxima velocidad) de 5 a 20 m, el salto y el cambio de dirección frente al entrenamiento habitual en futbolistas adolescentes, con el efecto más claro en el sprint; no aportaron nada a la flexibilidad.",
    "area": "fisico",
    "tipo_estudio": "Revisión sistemática con metaanálisis (búsqueda ordenada de todos los estudios publicados sobre una pregunta y combinación estadística de sus resultados para obtener un efecto conjunto).",
    "pregunta": "¿El entrenamiento SAQ (speed, agility and quickness: velocidad, agilidad y rapidez) mejora el rendimiento físico y la conducción con cambios de dirección de los futbolistas en comparación con el entrenamiento convencional?",
    "muestra": "9 ensayos controlados aleatorizados incluidos en el metaanálisis, con 498 futbolistas sanos en total (11 estudios revisados; 2 descartados por baja calidad o riesgo de sesgo).",
-   "metodo": "Los autores buscaron en cuatro bases de datos (hasta marzo de 2024) estudios en los que un grupo hacía SAQ y otro su entrenamiento habitual, puntuaron la calidad de cada estudio con la escala PEDro y combinaron los resultados con un modelo de efectos aleatorios (que acepta que los programas no eran idénticos entre sí).",
+   "metodo": "Los autores buscaron en cuatro bases de datos (hasta marzo de 2024) estudios en los que un grupo hacía SAQ y otro su entrenamiento habitual, puntuaron la calidad de cada estudio con la escala PEDro (una lista de chequeo de la calidad de los ensayos) y combinaron los resultados con un modelo de efectos aleatorios (que acepta que los programas no eran idénticos entre sí).",
    "hallazgos": [
     "El efecto más claro fue sobre el sprint corto (5, 10 y 20 m): tamaño del efecto de 0,75, que los autores califican como moderado. El tamaño del efecto es una medida de cuánto cambia el grupo entrenado frente al grupo control; por encima de 0,5 ya es una diferencia que se nota.",
     "La potencia de piernas (saltos vertical y horizontal) también mejoró de forma moderada (0,67).",
@@ -420,12 +404,12 @@
    "idea": "El entrenamiento con sprints repetidos (esfuerzos máximos de hasta 10 s con pausas cortas) mejoró la velocidad, la capacidad de repetir sprints, la resistencia intermitente y el consumo máximo de oxígeno en deportistas entrenados; un programa sencillo de seis semanas fue suficiente.",
    "area": "fisico",
    "tipo_estudio": "Revisión sistemática con metaanálisis multinivel (combina los resultados de muchos estudios teniendo en cuenta que algunos aportan varios grupos o varias mediciones).",
-   "pregunta": "¿Qué efectos tiene el entrenamiento de sprints repetidos corriendo sobre la velocidad, la RSA, la resistencia intermitente, el salto y el cambio de dirección, y cuánto importan variables como frecuencia, volumen, distancia o número de series?",
+   "pregunta": "¿Qué efectos tiene el entrenamiento de sprints repetidos corriendo sobre la velocidad, la capacidad de repetir sprints (RSA), la resistencia intermitente, el salto y el cambio de dirección, y cuánto importan variables como frecuencia, volumen, distancia o número de series?",
    "muestra": "40 publicaciones con 48 grupos que hicieron sprints repetidos (541 deportistas) y 19 grupos de control activo (213 deportistas), de 14 a 35 años y nivel entrenado o superior.",
    "metodo": "Se incluyeron programas de 2 a 12 semanas con sprints máximos de 10 s o menos y recuperaciones de 60 s o menos. Los autores calcularon el efecto promedio y luego compararon variaciones de programación frente a un programa de referencia: 3 series de 6 sprints de 30 m en línea recta, 2 veces por semana durante 6 semanas.",
    "hallazgos": [
     "La RSA (repeated sprint ability: capacidad de repetir sprints manteniendo la velocidad con poca recuperación) mejoró tanto en el tiempo promedio de los sprints como en la caída de rendimiento entre el primero y el último.",
-    "También mejoraron el sprint de 10 y 20 m, la distancia en el Yo-Yo de recuperación intermitente nivel 1 y el VO2máx (la máxima cantidad de oxígeno que el cuerpo puede usar), con efectos pequeños a moderados.",
+    "También mejoraron el sprint de 10 y 20 m, la distancia en el Yo-Yo de recuperación intermitente nivel 1 (prueba de carreras de ida y vuelta de 20 m con pausas cortas, cada vez más rápidas) y el VO2máx (la máxima cantidad de oxígeno que el cuerpo puede usar), con efectos pequeños a moderados.",
     "El salto con contramovimiento y el cambio de dirección también mejoraron, aunque con efectos pequeños.",
     "Añadir más sesiones, más semanas, más metros, más repeticiones o más series sobre el programa de referencia no mostró ventajas claras; en algunos casos se asoció con peor resultado en alguna prueba."
    ],
@@ -444,7 +428,7 @@
    ],
    "al_campo": {
     "titulo": "Bloque de sprints repetidos de referencia (6 × 30 m)",
-    "descripcion": "Pasillo de 30 m marcado con conos y una línea de salida. Grupos de 3–4 jugadores salen por turnos a máxima velocidad; vuelven caminando o trotando suave al punto de partida. Para conectarlo con el juego, en la última serie el sprint termina con un remate o un pase a portería pequeña (ataque tras robo) o con un repliegue hacia la propia portería.",
+    "descripcion": "Pasillo de 30 m marcado con conos y una línea de salida. Grupos de 3–4 jugadores salen por turnos a máxima velocidad; vuelven caminando o trotando suave al punto de partida. Para conectarlo con el juego, en la última serie el sprint termina con un remate o un pase a un arco pequeño (ataque tras robo) o con un repliegue hacia el propio arco.",
     "dosis": "3 series de 6 sprints de 30 m, 2 veces por semana durante 6 semanas (programa de referencia del estudio). Pausa de unos 20–30 s entre sprints (el estudio solo exige 60 s o menos) y 3–4 minutos entre series. Para Sub-15, empezar con 2 series. No hacerlo la víspera del partido. En calor, horario fresco y agua en cada pausa entre series."
    },
    "claves": [
@@ -468,17 +452,13 @@
     {
      "k": "leccion",
      "id": "t3"
-    },
-    {
-     "k": "leccion",
-     "id": "t4"
     }
    ],
    "original": {
     "titulo": "The Effects of Repeated-Sprint Training on Physical Fitness and Physiological Adaptation in Athletes: A Systematic Review and Meta-Analysis",
     "autores": "Thurlow F, Huynh M, Townshend A et al.",
-    "anio": 2023,
-    "revista": "Sports Medicine 54(4):953–974 (2024)",
+    "anio": 2024,
+    "revista": "Sports Medicine 54(4):953–974",
     "url": "https://doi.org/10.1007/s40279-023-01959-1",
     "doi": "10.1007/s40279-023-01959-1",
     "acceso": "resumen"
@@ -540,8 +520,8 @@
    "original": {
     "titulo": "The Effects of Strength, Plyometric and Combined Training on Strength, Power and Speed Characteristics in High-Level, Highly Trained Male Youth Soccer Players: A Systematic Review and Meta-Analysis",
     "autores": "Oliver JL, Ramachandran AK, Singh U, Ramirez-Campillo R, Lloyd RS",
-    "anio": 2023,
-    "revista": "Sports Medicine 54(3):623–643 (2024)",
+    "anio": 2024,
+    "revista": "Sports Medicine 54(3):623–643",
     "url": "https://doi.org/10.1007/s40279-023-01944-8",
     "doi": "10.1007/s40279-023-01944-8",
     "acceso": "abierto"
@@ -551,7 +531,7 @@
   {
    "id": "calor-mundial-2014-rendimiento-partido",
    "titulo": "Mundial 2014: con calor y humedad, los jugadores hacen menos sprints pero no corren menos en total",
-   "idea": "En los partidos del Mundial de Brasil jugados con alto estrés térmico, los jugadores hicieron cerca de un 10 % menos de sprints y menos carrera de alta intensidad, pero mantuvieron la distancia total, la velocidad máxima y hasta acertaron más pases: se dosifican.",
+   "idea": "En los partidos del Mundial de Brasil jugados con alto estrés térmico, los jugadores hicieron cerca de un 10 % menos de sprints (carreras a máxima velocidad) y menos carrera de alta intensidad, pero mantuvieron la distancia total, la velocidad máxima y hasta acertaron más pases: se dosifican.",
    "area": "fisico",
    "tipo_estudio": "Estudio observacional de todos los partidos de un torneo (se miden datos reales de partido y se relacionan con las condiciones ambientales, sin intervenir).",
    "pregunta": "¿Se relaciona el estrés térmico ambiental con el rendimiento físico y técnico en los partidos del Mundial 2014 de Brasil?",
@@ -580,7 +560,7 @@
    ],
    "al_campo": {
     "titulo": "Partido con ventanas de presión pactadas",
-    "descripcion": "Juego 8 contra 8 con porterías en campo de 60 x 45 m. El entrenador anuncia ventanas de 2 minutos en las que el equipo debe presionar alto tras pérdida (gol en ventana vale doble); fuera de ellas, el equipo defiende en bloque medio y prioriza conservar el balón con pases seguros. Objetivo: aprender a dosificar los esfuerzos intensos en lugar de intentar sostenerlos todo el partido.",
+    "descripcion": "Juego 8 contra 8 con arcos en campo de 60 x 45 m. El entrenador anuncia ventanas de 2 minutos en las que el equipo debe presionar alto tras pérdida (gol en ventana vale doble); fuera de ellas, el equipo defiende en bloque medio y prioriza conservar el balón con pases seguros. Objetivo: aprender a dosificar los esfuerzos intensos en lugar de intentar sostenerlos todo el partido.",
     "dosis": "3 tiempos de 7 minutos con 3 minutos de pausa a la sombra con hidratación. 1 vez por semana en el microciclo de partidos con calor. En Montería, si la sesión no puede ser en horario fresco, reducir a 2 tiempos."
    },
    "claves": [
@@ -608,6 +588,10 @@
     {
      "k": "leccion",
      "id": "2.2"
+    },
+    {
+     "k": "leccion",
+     "id": "3.1"
     }
    ],
    "original": {
@@ -634,7 +618,7 @@
     "En fútbol, la tasa de sudoración promedio fue de unos 0,3 a 2,5 litros por hora, según el estudio y las condiciones.",
     "El fútbol fue el deporte donde se reportó con más constancia una deshidratación significativa (pérdida media de peso por encima del 2 %); en otros deportes con mucho sudor, como fútbol americano, rugby, baloncesto o tenis, la pérdida media solía ser leve (menos del 2 %).",
     "Los efectos sobre el rendimiento fueron mixtos y se vieron sobre todo con pérdidas de peso de alrededor del 3–4 %, especialmente cuando la deshidratación se combinaba con calor.",
-    "La deshidratación casi siempre aumentó la sensación de fatiga y de esfuerzo, lo que puede explicar parte de la caída del rendimiento; en algunos estudios afectó la atención y el tiempo de decisión. En fútbol, con pérdidas del 2–3 %, las habilidades técnicas y el sprint de 15 m casi no cambiaron."
+    "La deshidratación casi siempre aumentó la sensación de fatiga y de esfuerzo, lo que puede explicar parte de la caída del rendimiento; en algunos estudios afectó la atención y el tiempo de decisión. En fútbol, con pérdidas del 2–3 %, las habilidades técnicas y el sprint (carrera a máxima velocidad) de 15 m casi no cambiaron."
    ],
    "solidez": "media",
    "solidez_motivo": "Revisión amplia y bien citada que reúne muchos estudios de campo y de laboratorio, pero no es un metaanálisis y los resultados sobre rendimiento son inconsistentes; además es de 2017, aunque la fisiología de base no ha cambiado.",
