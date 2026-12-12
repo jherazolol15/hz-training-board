@@ -1,0 +1,815 @@
+{
+ "tipo": "videos",
+ "lote": "v04",
+ "items": [
+  {
+   "id": "v-Gj6cYv05liE",
+   "yt": "Gj6cYv05liE",
+   "titulo": "FÚTBOL ESTRATEGIA- Córner: Pared en el primer palo",
+   "canal": "Fútbol Dinámico",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Córner ofensivo",
+   "por_que": "Jugada de pizarra con el balón al primer palo y una combinación ahí mismo. No es peinada aérea, pero sirve para enseñar el ataque al primer palo y la llegada del segundo jugador.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-of-1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-8Y9Mm4uldUQ",
+   "yt": "8Y9Mm4uldUQ",
+   "titulo": "Córner 5. Envío cerrado al primer palo",
+   "canal": "fiebreFútbol TV",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Córner ofensivo",
+   "por_que": "Rutina de córner con centro cerrado (con efecto hacia el arco) al primer palo. Encaja con la peinada en esa zona y, en parte, con el modelo Arsenal; por el título no se ven bloqueos.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-of-1"
+    },
+    {
+     "k": "abp",
+     "id": "cor-of-2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-irwAQ8A-YEg",
+   "yt": "irwAQ8A-YEg",
+   "titulo": "NICOLAS JOVER: LA PIEZA QUE HA REVOLUCIONADO LAS JUGADAS A BALÓN PARADO DEL ARSENAL",
+   "canal": "Miguel Ruiz FC",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Córner ofensivo",
+   "por_que": "Análisis en español del trabajo de Nicolas Jover con el balón parado del Arsenal. Por el título es un repaso general, pero da el contexto directo de la jugada modelo Arsenal; revise qué rutinas muestra.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-of-2"
+    },
+    {
+     "k": "leccion",
+     "id": "5.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-Eir_Ayug4gc",
+   "yt": "Eir_Ayug4gc",
+   "titulo": "How Arsenal mastered set-pieces",
+   "canal": "The Athletic FC Podcast",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Córner ofensivo",
+   "por_que": "Podcast en inglés de The Athletic sobre cómo el Arsenal convirtió el balón parado en un arma. Sirve para entender el porqué del modelo; es charla, no una pizarra paso a paso.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-of-2"
+    },
+    {
+     "k": "leccion",
+     "id": "5.1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-VWhXtnzsEQM",
+   "yt": "VWhXtnzsEQM",
+   "titulo": "HOW TO TAKE SHORT CORNERS! Soccer Tutorial",
+   "canal": "Catalan Soccer",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Córner ofensivo",
+   "por_que": "Tutorial en inglés sobre el córner en corto: cuándo salir así y cómo mejorar el ángulo del centro. Por el título no se asegura que trabaje el 2v1; úselo como base de la idea.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-of-3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-tBMcW1zbE20",
+   "yt": "tBMcW1zbE20",
+   "titulo": "5 jugadas estrategia INFALIBLES | Saques de esquina",
+   "canal": "Mister Scouting",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Córner ofensivo",
+   "por_que": "Cinco rutinas de córner explicadas en español. Sirve como menú de variantes; conviene revisar cuál incluye salida en corto antes de usarlo para esta jugada.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-of-3"
+    },
+    {
+     "k": "abp",
+     "id": "cor-of-4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-NoelV1gJJbo",
+   "yt": "NoelV1gJJbo",
+   "titulo": "FÚTBOL ESTRATEGIA - Córner: bloqueo en el segundo palo",
+   "canal": "Fútbol Dinámico",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Córner ofensivo",
+   "por_que": "Jugada de pizarra con bloqueo para liberar al rematador del segundo palo: el mismo mecanismo de arrastres y bloqueos de esta jugada.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-of-4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-04SnsrbQL2o",
+   "yt": "04SnsrbQL2o",
+   "titulo": "Córner 4. Envío al segundo palo",
+   "canal": "fiebreFútbol TV",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Córner ofensivo",
+   "por_que": "Rutina de córner con centro al segundo palo y movimientos de los atacantes para llegar libres. Por el título no se asegura que haya arrastres hacia el primer palo; encaja en buena parte.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-of-4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-1EWg8v6PUp8",
+   "yt": "1EWg8v6PUp8",
+   "titulo": "Coach more effective corners!",
+   "canal": "Coach Rory Soccer",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Córner ofensivo",
+   "por_que": "Entrenador de formativas explica cómo enseñar córners más efectivos: ocupación de zonas, momento de las carreras y roles. Complemento general, no una rutina concreta.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-of-1"
+    },
+    {
+     "k": "abp",
+     "id": "cor-of-4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-12nOEzaAv1I",
+   "yt": "12nOEzaAv1I",
+   "titulo": "Falta lateral #1",
+   "canal": "fiebreFútbol TV",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Tiro libre lateral",
+   "por_que": "Rutina de tiro libre lateral en fútbol 11 con centro al área. Encaja con el centro al punto penal; por el título no se sabe si las llegadas son escalonadas como en la jugada.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "tl-lat-of-1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-nuW7nOv2aJY",
+   "yt": "nuW7nOv2aJY",
+   "titulo": "ABP| Falta lateral Girona 2017/2018",
+   "canal": "Playeb",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Tiro libre lateral",
+   "por_que": "Análisis de los tiros libres laterales del Girona: posiciones iniciales y carreras para liberar al rematador. Útil para el centro con llegadas y, si aparecen bloqueos, para la variante en línea.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "tl-lat-of-1"
+    },
+    {
+     "k": "abp",
+     "id": "tl-lat-of-3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-ijhJRsthfQo",
+   "yt": "ijhJRsthfQo",
+   "titulo": "ABP - Falta escorada 03",
+   "canal": "fiebreFútbol TV",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Tiro libre lateral",
+   "por_que": "Rutina de falta escorada (cerca de la banda, al lado del área). Por el título no se asegura el pase atrás; úselo como variante de engaño en el tiro libre lateral.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "tl-lat-of-2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-MruckGpTLHg",
+   "yt": "MruckGpTLHg",
+   "titulo": "3 Overlap Free-Kick Routines | Football/Soccer",
+   "canal": "Onside - Training",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Tiro libre lateral",
+   "por_que": "Tres rutinas de tiro libre con desdoblamiento (overlap: un jugador pasa por detrás del lanzador). Sirven para el falso centro con pase atrás y para combinaciones cerca de la barrera.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "tl-lat-of-2"
+    },
+    {
+     "k": "abp",
+     "id": "tlf-of-2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-Rdn9no_53Ag",
+   "yt": "Rdn9no_53Ag",
+   "titulo": "🇮🇹 ANALYSIS of GIANNI VIO's SET-PIECE ROUTINES, 🇮🇹 SPURS' new famous CORNER and FREE KICKS EXPERT 🧠⚽",
+   "canal": "FUTBOL THERAPIST",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Tiro libre frontal",
+   "por_que": "Análisis en inglés de rutinas de Gianni Vio, especialista italiano en balón parado, con córners y tiros libres. Sirve como banco de engaños y bloqueos; encaja solo en parte con estas jugadas.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "tl-lat-of-3"
+    },
+    {
+     "k": "abp",
+     "id": "tlf-of-2"
+    },
+    {
+     "k": "leccion",
+     "id": "5.4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-qSPR24NMsvo",
+   "yt": "qSPR24NMsvo",
+   "titulo": "ABP Falta. Amenaza tiro a la corta y a la larga.",
+   "canal": "Jorge Palos",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Tiro libre frontal",
+   "por_que": "Falta frontal con dos amenazas de tiro, al palo corto y al largo, para que el portero y la barrera no puedan anticipar. Es la idea de los dos lanzadores.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "tlf-of-1"
+    },
+    {
+     "k": "leccion",
+     "id": "5.4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-8vnZ7N4rT9E",
+   "yt": "8vnZ7N4rT9E",
+   "titulo": "Teach Youth Soccer Players Smarter Free Kicks!!",
+   "canal": "Coach Rory Soccer",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Tiro libre frontal",
+   "por_que": "Entrenador de formativas muestra tiros libres más inteligentes que el disparo directo: engaños y combinaciones cortas cerca de la barrera. Útil para enseñar ambas jugadas frontales.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "tlf-of-1"
+    },
+    {
+     "k": "abp",
+     "id": "tlf-of-2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-HWyeoSBeoU4",
+   "yt": "HWyeoSBeoU4",
+   "titulo": "How Brentford Continue to Dominate Set Pieces",
+   "canal": "Footy Insights",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Saque de banda",
+   "por_que": "Análisis en inglés de cómo Brentford saca ventaja del balón parado. Sirve como referencia de ocupación y bloqueos; por el título no se asegura cuánto tiempo dedica al saque de banda largo.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "ban-of-1"
+    },
+    {
+     "k": "leccion",
+     "id": "5.3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-OIsG8gxJj3k",
+   "yt": "OIsG8gxJj3k",
+   "titulo": "⚫️ SAQUE DE BANDA #1 | Jugadas Ensayadas | ABP FÚTBOL",
+   "canal": "Fútbol Secrets | Táctica y Entrenamiento",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Saque de banda",
+   "por_que": "Jugada ensayada de saque de banda explicada con pizarra por un canal de táctica y entrenamiento. Útil como modelo de movimientos coordinados para el saque al área; por el título no se sabe si es largo o corto.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "ban-of-1"
+    },
+    {
+     "k": "abp",
+     "id": "ban-of-3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-nF4cA6oGXWE",
+   "yt": "nF4cA6oGXWE",
+   "titulo": "How to use the Throw-in Mini-switch",
+   "canal": "Thomas Grønnemark",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Saque de banda",
+   "por_que": "Thomas Grønnemark, especialista en saques de banda, explica el \"mini-switch\" (pequeño cambio de orientación): saque corto de seguridad para devolver y girar el juego al otro lado.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "ban-of-2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-jiIFmHWxKIs",
+   "yt": "jiIFmHWxKIs",
+   "titulo": "Estrategia saques de banda fútbol | Más útiles de lo que pensamos",
+   "canal": "Mister Scouting",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Saque de banda",
+   "por_que": "Repaso de estrategias de saque de banda y por qué valen más de lo que parece: conservar la posesión, cambiar de orientación y sacar rápido. Encaja con el saque corto de seguridad.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "ban-of-2"
+    },
+    {
+     "k": "abp",
+     "id": "ban-of-3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-IM20lTiZZTA",
+   "yt": "IM20lTiZZTA",
+   "titulo": "The Best Fast and Clever Throw in Sequence",
+   "canal": "Thomas Grønnemark",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Saque de banda",
+   "por_que": "Grønnemark muestra una secuencia de saque rápido e ingenioso para sorprender a la defensa antes de que se reorganice. Sirve para el saque rápido a la espalda.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "ban-of-3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-h3x05MD58hA",
+   "yt": "h3x05MD58hA",
+   "titulo": "FÚTBOL ESTRATEGIA - Saque de banda - Ruptura por la banda",
+   "canal": "Fútbol Dinámico",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Saque de banda",
+   "por_que": "Jugada de estrategia de saque de banda para romper por la banda y ganar la espalda del lateral rival. Coincide con la idea del saque rápido a la espalda.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "ban-of-3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-8qk9ImVvRec",
+   "yt": "8qk9ImVvRec",
+   "titulo": "Football Tactics 101: Unpopular set piece Part II - Defensive Throw Ins!",
+   "canal": "dr.ashwinphatak",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Saque de banda",
+   "por_que": "Clase en inglés sobre cómo defender los saques de banda del rival. Cubre en parte el saque de banda largo en contra; por el título no se centra solo en él.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "ban-def-1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-NIFTPLnEoR8",
+   "yt": "NIFTPLnEoR8",
+   "titulo": "Balón Parado Defensivo: Tips y Consejos",
+   "canal": "F de Fútbol",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Balón parado defensivo",
+   "por_que": "Consejos generales para defender el balón parado: atacar el balón, orden en el área y salida tras el despeje. Aplica al saque de banda largo en contra, aunque es general.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "ban-def-1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-zAReeVn9r4g",
+   "yt": "zAReeVn9r4g",
+   "titulo": "SALIDA DE BALÓN vs PRESIÓN ALTA",
+   "canal": "Pablo Álvarez",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Saque de meta",
+   "por_que": "Explicación de la salida de balón ante presión alta: apoyos del portero y los centrales para encontrar al libre. No es específica del saque de meta, pero aplica al corto a tres.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "meta-of-1"
+    },
+    {
+     "k": "leccion",
+     "id": "1.4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-5e9E7mmvqE8",
+   "yt": "5e9E7mmvqE8",
+   "titulo": "Como Fc Goal Kick Build-Up Analysis | Football Video Analysis",
+   "canal": "Football Video Analysis",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Saque de meta",
+   "por_que": "Análisis en video de cómo el Como construye desde el saque de meta: posiciones iniciales y pases para superar la presión. Buen ejemplo profesional del saque de meta corto.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "meta-of-1"
+    },
+    {
+     "k": "leccion",
+     "id": "1.4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-WuGmvllJIV8",
+   "yt": "WuGmvllJIV8",
+   "titulo": "ATACAR PORTERÍA A PARTIR DE LAS CAIDAS EN 2ª JUGADA + VARIANTE",
+   "canal": "CoachXarro",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Saque de meta",
+   "por_que": "Tarea para atacar el arco a partir de las caídas en segunda jugada (el balón suelto tras la disputa aérea). No es específica del saque de meta, pero sirve para preparar la zona de rechace.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "meta-of-2"
+    },
+    {
+     "k": "leccion",
+     "id": "1.11"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-y6yzqqP2BVk",
+   "yt": "y6yzqqP2BVk",
+   "titulo": "Mastering the Art of Defending Goal Kicks: Long Punts, Aerial Challenges & Second Ball! ⚽️🛡️",
+   "canal": "The Scouting Corner Pro Scouting and Player Videos",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Saque de meta",
+   "por_que": "Trata cómo defender los saques de meta largos: duelo aéreo y segunda jugada. Visto desde el otro lado, ayuda a ocupar bien la zona de rechace en el saque largo propio.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "meta-of-2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-w390SZw9qWE",
+   "yt": "w390SZw9qWE",
+   "titulo": "Effective kick off routine in football!",
+   "canal": "GDG Set pieces",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Saque inicial",
+   "por_que": "Canal especializado en balón parado muestra una rutina de saque inicial. Por el título no se asegura que sea balón atrás y envío largo; revise si coincide con la ocupación de la jugada.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "ini-of-1"
+    },
+    {
+     "k": "leccion",
+     "id": "5.6"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-c2_GsMR6Has",
+   "yt": "c2_GsMR6Has",
+   "titulo": "Corner Kick Analysis (Arsenal v Leicester City) Zonal Defending",
+   "canal": "Football Scrutiny",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Córner defensivo",
+   "por_que": "Análisis de un córner Arsenal–Leicester defendido en zona: dónde se ubica cada defensor y cómo se ataca el balón. Ejemplo concreto del sistema zonal.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-def-1"
+    },
+    {
+     "k": "leccion",
+     "id": "5.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-ekPtOG9w_ZA",
+   "yt": "ekPtOG9w_ZA",
+   "titulo": "Defending Corner Kicks Using a Zonal Defensive System",
+   "canal": "New Mexico Soccer Academy",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Córner defensivo",
+   "por_que": "Una academia explica cómo defender córners con un sistema zonal: zonas del área chica y responsabilidades de cada defensor. Va directo a la jugada.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-def-1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-X3j8cJRBOpw",
+   "yt": "X3j8cJRBOpw",
+   "titulo": "ESTRATEGIA CORNER DEFENSIVO",
+   "canal": "CoachXarro",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Córner defensivo",
+   "por_que": "Estrategia de córner defensivo presentada por un entrenador: organización del área y responsabilidades. Por el título no se sabe el sistema exacto; sirve como base para zonal o mixto.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-def-1"
+    },
+    {
+     "k": "abp",
+     "id": "cor-def-2"
+    },
+    {
+     "k": "leccion",
+     "id": "5.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-QwhaKaGgnKQ",
+   "yt": "QwhaKaGgnKQ",
+   "titulo": "How to Defend Corner Kicks - Zonal vs Man Marking",
+   "canal": "Soccerspective",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Córner defensivo",
+   "por_que": "Compara el marcaje zonal y el individual en córners, con ventajas y riesgos de cada uno. Ayuda a elegir y a combinar ambos en un sistema mixto.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-def-2"
+    },
+    {
+     "k": "abp",
+     "id": "cor-def-3"
+    },
+    {
+     "k": "leccion",
+     "id": "5.2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-IWVUsDOM2As",
+   "yt": "IWVUsDOM2As",
+   "titulo": "Defending Corner Kicks: Tactical Lecture",
+   "canal": "The Boot Room",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Córner defensivo",
+   "por_que": "Charla táctica en inglés sobre la defensa de córners. Por el título es general; sirve para pensar la elección de sistema y los roles del córner mixto con zonales más marcas.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-def-2"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-HBMB2FXK4tQ",
+   "yt": "HBMB2FXK4tQ",
+   "titulo": "Estrategia defensiva para los Saques de esquina",
+   "canal": "José Pino Ortega",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Córner defensivo",
+   "por_que": "Estrategia defensiva para los saques de esquina explicada en español: distribución de jugadores y marcas. Útil para mixto o individual; el sistema concreto no se ve en el título.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-def-2"
+    },
+    {
+     "k": "abp",
+     "id": "cor-def-3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-STfmW4eYJrQ",
+   "yt": "STfmW4eYJrQ",
+   "titulo": "Defending Corner Kicks Man-to-Man System",
+   "canal": "New Mexico Soccer Academy",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Córner defensivo",
+   "por_que": "Una academia explica cómo defender córners con marcaje individual: emparejamientos y contacto con el rival. Va directo a la jugada.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "cor-def-3"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-orEE5OnP6wE",
+   "yt": "orEE5OnP6wE",
+   "titulo": "Carlos coaching Corner On How To Defend free kicks From Wide Areas",
+   "canal": "Carlos Trainer",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Tiro libre lateral",
+   "por_que": "Un entrenador explica en inglés cómo defender tiros libres desde zonas laterales. Va directo a la jugada; revise qué dice de la altura de la línea y de la barrera.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "tl-lat-def-1"
+    },
+    {
+     "k": "leccion",
+     "id": "5.4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-vXVZvzbU7ig",
+   "yt": "vXVZvzbU7ig",
+   "titulo": "DEFENDER FALTAS FRONTAL/LATERALES",
+   "canal": "Cenafe Escuelas",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Tiro libre",
+   "por_que": "Cómo defender faltas frontales y laterales: barrera, línea defensiva y marcas. Sirve para las dos jugadas de tiro libre en contra.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "tl-lat-def-1"
+    },
+    {
+     "k": "abp",
+     "id": "tlf-def-1"
+    },
+    {
+     "k": "leccion",
+     "id": "5.4"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-KLfUCBvD14I",
+   "yt": "KLfUCBvD14I",
+   "titulo": "Save More Free Kicks - Goalkeeper Tips And Tutorials - How To Position Your Wall",
+   "canal": "OP1GK",
+   "idioma": "en",
+   "inicio": 0,
+   "tema": "Tiro libre frontal",
+   "por_que": "Consejos para el portero sobre cómo colocar la barrera y ubicarse para cubrir el arco en un tiro libre frontal.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "tlf-def-1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v-1xesPETpaV0",
+   "yt": "1xesPETpaV0",
+   "titulo": "¿Cuándo debes defender un tiro libre sin barrera?",
+   "canal": "TUDN USA",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Tiro libre frontal",
+   "por_que": "Explica cuándo conviene defender un tiro libre sin barrera. Complementa la jugada frontal al mostrar una alternativa; no es una guía completa de barrera y saltador.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "tlf-def-1"
+    }
+   ],
+   "verificado": "2026-12-12"
+  },
+  {
+   "id": "v--WfRtqtp5Xg",
+   "yt": "-WfRtqtp5Xg",
+   "titulo": "Tips Cancerbero - Atajar Penales Parte 2",
+   "canal": "rinatoficialTV",
+   "idioma": "es",
+   "inicio": 0,
+   "tema": "Penales",
+   "por_que": "Consejos para atajar penales: posición, lectura del lanzador y momento de la estirada. Sirve para el trabajo del portero; no cubre el orden de lanzadores de la tanda.",
+   "rel": [
+    {
+     "k": "abp",
+     "id": "pen-def-1"
+    },
+    {
+     "k": "leccion",
+     "id": "5.5"
+    }
+   ],
+   "verificado": "2026-12-12"
+  }
+ ]
+}
