@@ -1,0 +1,537 @@
+{
+ "tipo": "investigacion",
+ "lote": "i05",
+ "items": [
+  {
+   "id": "calentamientos-preventivos-fifa-metaanalisis",
+   "titulo": "Calentamientos preventivos tipo FIFA 11+: menos lesiones en promedio, pero con más incertidumbre de la que se dice",
+   "idea": "Al reunir 15 ensayos con más de 22.000 futbolistas, los programas de ejercicios preventivos (nueve de ellos de la familia FIFA 11, 11+ y 11+ Kids) se asociaron con cerca de un 29 % menos de lesiones; sin embargo, la calidad de la evidencia fue muy baja y en un equipo concreto el efecto podría ir de muy protector a ninguno, o incluso a algo más de riesgo.",
+   "area": "lesiones",
+   "tipo_estudio": "Revisión sistemática con metaanálisis (búsqueda ordenada de todos los estudios sobre una pregunta y combinación estadística de sus resultados) de ensayos aleatorizados, es decir, estudios donde los equipos se repartieron al azar entre hacer el programa o calentar como siempre.",
+   "pregunta": "¿Los programas de prevención basados en varios ejercicios (fuerza, equilibrio, saltos, carrera), como el FIFA 11+, reducen las lesiones en futbolistas de todas las edades frente al calentamiento habitual?",
+   "muestra": "15 ensayos aleatorizados o aleatorizados por equipos, con 22.177 jugadores de ambos sexos (desde niños de 7 años hasta veteranos mayores de 32), 5.080 lesiones y cerca de 1,6 millones de horas de exposición. Nueve ensayos usaron programas FIFA (11, 11+ u 11+ Kids); los demás, otros programas neuromusculares.",
+   "metodo": "Se buscó en cinco bases de datos hasta junio de 2022. Se calculó el riesgo relativo (RR: cuántas lesiones tiene el grupo que hizo el programa comparado con el que no; un RR de 0,71 significa unas 29 lesiones menos por cada 100 que habría sin programa). Además del intervalo de confianza, se calculó el intervalo de predicción, que indica el rango de efecto que podría esperarse en un equipo o estudio nuevo. La calidad de la evidencia se calificó con el sistema GRADE (alta, moderada, baja o muy baja).",
+   "hallazgos": [
+    "En conjunto, los equipos que hicieron el programa tuvieron menos lesiones (RR = 0,71), pero el intervalo de predicción fue de 0,38 a 1,32: en un equipo nuevo el efecto podría ir de muy protector a no proteger, o incluso a un riesgo algo mayor. La calidad de esta evidencia se calificó como muy baja.",
+    "Las lesiones de miembro inferior bajaron de forma más modesta (RR = 0,82), con evidencia de calidad moderada; también bajaron las de tobillo (0,73) y rodilla (0,69).",
+    "Para los isquiotibiales no hubo una reducción clara (RR = 0,83, con un intervalo que incluye la ausencia de efecto); los autores recuerdan que no incluyeron ensayos del ejercicio nórdico aislado.",
+    "Por edades, el beneficio fue mayor en niños (RR = 0,52, con resultados muy parecidos entre estudios), algo menor en juveniles (0,74) y adultos (0,73, sin llegar a ser concluyente) y casi nulo en el único ensayo con veteranos (0,91), donde el programa se hacía una vez por semana.",
+    "Las lesiones por contacto también bajaron (RR = 0,70), algo que los autores no esperaban porque estos programas se diseñaron sobre todo para lesiones sin contacto."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Reúne solo ensayos aleatorizados y una muestra muy grande, y la dirección del efecto es favorable; pero casi la mitad de los ensayos tuvo alto riesgo de sesgo en dos o más aspectos, la variación entre estudios fue alta y la calidad global de la evidencia para el total de lesiones fue muy baja.",
+   "limites": [
+    "Mezcla el FIFA 11+ con otros programas (incluido el FIFA 11 original y programas neuromusculares distintos), así que la cifra no es exclusiva del FIFA 11+.",
+    "No se pudo analizar el cumplimiento (cuántas veces por semana se hizo realmente el programa) ni se conocía bien qué hacían en el calentamiento los grupos de control.",
+    "Los análisis por subgrupos son por edad y sexo; la revisión no da resultados separados para equipos profesionales. Los propios autores advierten que el intervalo de predicción es menos fiable cuando, como aquí, la mayoría de los estudios tiene alto riesgo de sesgo."
+   ],
+   "para_ti": [
+    "En Sub-15 a Sub-23 de Los Calidosos y Jaguares, un calentamiento estructurado tipo FIFA 11+ al menos dos veces por semana es una apuesta razonable: en los ensayos se aplicó en general con esa frecuencia mínima y el efecto promedio fue favorable. En el único ensayo donde se hacía una vez por semana (veteranos) el efecto fue casi nulo.",
+    "No lo venda como garantía: el estudio muestra que en algunos equipos el beneficio puede ser pequeño o nulo. Registre usted mismo las lesiones por temporada para saber si en su grupo funciona.",
+    "Para los isquiotibiales, estos programas generales no mostraron una reducción clara; considere complementar con trabajo específico (ver la ficha del ejercicio nórdico).",
+    "En el profesional, donde hay poca evidencia directa, integre los componentes (fuerza, saltos con buena caída, equilibrio) dentro del calentamiento habitual para facilitar que el plantel lo cumpla; los autores señalan el cumplimiento como algo que parece decisivo, aunque no pudieron medirlo."
+   ],
+   "al_campo": {
+    "titulo": "Calentamiento preventivo de 20 minutos en tres bloques",
+    "descripcion": "Siga la estructura del FIFA 11+: 1) unos 8 minutos de carrera suave entre conos a 15–20 m con variantes (apertura y cierre de cadera, desplazamientos laterales, contacto de hombro con un compañero, saltos cortos); 2) unos 10 minutos de fuerza, equilibrio y saltos por parejas: plancha frontal y lateral, nórdico asistido, equilibrio a una pierna pasándose el balón, sentadilla y saltos con caída suave cuidando que la rodilla no se vaya hacia adentro; 3) unos 2 minutos de carreras progresivas con cambios de dirección. El preparador corrige sobre todo la técnica de caída y la alineación de la rodilla. Lleve una planilla de asistencia para saber cuántas veces por semana lo hizo cada jugador.",
+    "dosis": "20 minutos al inicio de la sesión, mínimo 2 veces por semana durante toda la temporada (3 si es posible). Es una referencia práctica basada en la estructura del FIFA 11+ y en la frecuencia de los ensayos; el metaanálisis no comparó dosis. En Montería, hágalo a primera hora o al final de la tarde, con pausa de hidratación al terminar el bloque 2."
+   },
+   "claves": [
+    "prevención de lesiones",
+    "FIFA 11+",
+    "calentamiento neuromuscular",
+    "riesgo relativo",
+    "intervalo de predicción",
+    "injury prevention programme",
+    "FIFA 11+",
+    "neuromuscular warm-up",
+    "football injuries",
+    "meta-analysis"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    },
+    {
+     "k": "leccion",
+     "id": "t4"
+    }
+   ],
+   "original": {
+    "titulo": "Efficacy of Multi-Component Exercise-Based Injury Prevention Programs on Injury Risk Among Footballers of All Age Groups: A Systematic Review and Meta-analysis",
+    "autores": "Obërtinca R, Hoxha I, Meha R, Lama A, Bimbashi A, Kuqi D, Shabani B, Meyer T, Aus der Fünten K",
+    "anio": 2023,
+    "revista": "Sports Medicine 53(4):837–848",
+    "url": "https://doi.org/10.1007/s40279-022-01797-7",
+    "doi": "10.1007/s40279-022-01797-7",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "fifa-11-kids-metaanalisis-ninos",
+   "titulo": "FIFA 11+ Kids: el calentamiento que reduce a la mitad las lesiones en niños futbolistas",
+   "idea": "Un metaanálisis de seis estudios encontró que cambiar el calentamiento habitual por el FIFA 11+ Kids redujo cerca de la mitad las lesiones en niños futbolistas y alrededor de dos tercios las lesiones graves.",
+   "area": "lesiones",
+   "tipo_estudio": "Revisión sistemática con metaanálisis (búsqueda ordenada de los estudios sobre la pregunta y combinación estadística de sus resultados).",
+   "pregunta": "¿El programa de calentamiento FIFA 11+ Kids reduce las lesiones de los niños futbolistas frente al calentamiento normal?",
+   "muestra": "6 estudios (cinco ensayos aleatorizados por equipos y uno aleatorizado individual) con niños de 7 a 14 años de Europa, Arabia Saudita, China e Irán; el texto suma 10.565 participantes, pero dos de los estudios analizan el mismo ensayo multinacional, así que el número real de niños distintos es menor. La proporción de niñas fue muy baja.",
+   "metodo": "Se buscó en cinco bases de datos (incluida una china) entre enero de 2016 y agosto de 2022. La calidad de cada estudio se valoró con la escala PEDro (una lista de chequeo de 10 puntos para ensayos de intervención) y la de la evidencia con el sistema GRADE. Se calculó el riesgo relativo (RR: lesiones del grupo con 11+ Kids comparadas con las del grupo control; un RR de 0,52 equivale a unas 48 lesiones menos por cada 100) para lesiones totales, graves (más de 28 días de baja), de miembro inferior, de rodilla y de tobillo. En los estudios el programa se hizo 2 a 3 veces por semana.",
+   "hallazgos": [
+    "El riesgo de lesión en general bajó a casi la mitad con el 11+ Kids (RR = 0,52).",
+    "Las lesiones graves fueron las que más bajaron: el riesgo quedó en un tercio del grupo control (RR = 0,33).",
+    "Las lesiones de miembro inferior también bajaron a la mitad (RR = 0,51).",
+    "Bajaron las lesiones de rodilla (RR = 0,45) y de tobillo (RR = 0,56).",
+    "Todas estas diferencias fueron estadísticamente significativas, es decir, poco probables por azar, y casi sin variación entre estudios. La calidad de la evidencia se calificó como moderada para lesiones totales, de miembro inferior, rodilla y tobillo, y baja para lesiones graves."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es un metaanálisis de ensayos aleatorizados con resultados muy consistentes, y otra revisión independiente (Obërtinca y colaboradores, 2023) encontró una reducción parecida con programas preventivos en niños (RR = 0,52). Pero son solo seis estudios, dos de ellos sobre el mismo ensayo, la mitad vienen del grupo que creó el programa y la calidad de la evidencia es moderada a baja según GRADE.",
+   "limites": [
+    "Solo seis estudios; tres provienen del grupo de investigadores que creó el programa y dos analizan el mismo ensayo, lo que puede sobrestimar la cantidad de evidencia.",
+    "Muy pocas niñas (entre 4 % y 7 % en los estudios mixtos europeos): no se sabe si el efecto es igual en ellas.",
+    "No se blindó a participantes ni entrenadores (sabían quién hacía el programa), motivo principal por el que la calidad de la evidencia no es alta."
+   ],
+   "para_ti": [
+    "En Baby Fútbol y Sub-13 de Los Calidosos, el 11+ Kids es probablemente una de las medidas de prevención con mejor relación costo-beneficio que tiene: no necesita material especial y reemplaza el calentamiento que ya hace.",
+    "El ensayo multinacional que dio origen al programa (Rößler y colaboradores, Sports Medicine 2018) observó que las lesiones bajaban a medida que aumentaba el cumplimiento: sus autores aconsejan hacerlo al menos una vez por semana y, mejor, dos.",
+    "Explique a los padres que no es un 'ejercicio extra', sino el calentamiento del día; ayuda a que los niños no lo vivan como castigo.",
+    "Desde los 14 años (Sub-15), pase de forma progresiva al FIFA 11+ de adultos, que se diseñó para mayores de 14 años."
+   ],
+   "al_campo": {
+    "titulo": "Calentamiento 11+ Kids en circuito de juego",
+    "descripcion": "Reemplace el calentamiento habitual por el 11+ Kids organizado en estaciones cortas y con balón cuando se pueda: carrera con cambios de dirección y frenadas; saltos laterales tipo 'patinador' con caída suave; equilibrio a una pierna pasándose el balón con un compañero; zancadas en línea; plancha frontal y apoyos de 'araña'; y la técnica de caída (rodar de lado al perder el equilibrio). Use retos simples (¿quién aguanta 20 segundos a una pierna sin tocar el suelo?) y suba el nivel cuando el grupo domine el ejercicio. El entrenador corrige que las rodillas no se vayan hacia adentro al caer de los saltos.",
+    "dosis": "Unos 15 minutos (la duración del programa) al inicio de la sesión, 2 veces por semana durante toda la temporada (mínimo 1), como en los estudios. En Montería, con agua a mano entre estaciones y a la sombra cuando sea posible."
+   },
+   "claves": [
+    "FIFA 11+ Kids",
+    "prevención de lesiones en niños",
+    "calentamiento",
+    "fútbol infantil",
+    "lesiones graves",
+    "11+ Kids",
+    "children's football",
+    "injury prevention",
+    "warm-up programme",
+    "meta-analysis"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ],
+   "original": {
+    "titulo": "Effects of the \"FIFA11+ Kids\" Program on Injury Prevention in Children: A Systematic Review and Meta-Analysis",
+    "autores": "Yang J, Wang Y, Chen J, Yang J, Li N, Wang C, Liao Y",
+    "anio": 2022,
+    "revista": "International Journal of Environmental Research and Public Health 19(19):12044",
+    "url": "https://doi.org/10.3390/ijerph191912044",
+    "doi": "10.3390/ijerph191912044",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "ejercicio-nordico-isquiotibiales-metaanalisis",
+   "titulo": "Ejercicio nórdico: reduce a la mitad las lesiones de isquiotibiales, aunque un reanálisis pide cautela",
+   "idea": "Un metaanálisis con 8.459 deportistas encontró que los programas que incluyen el ejercicio nórdico se asociaron con cerca de la mitad de lesiones de isquiotibiales; un reanálisis de 2021 que solo usó ensayos realmente aleatorizados encontró una tendencia parecida pero no concluyente.",
+   "area": "lesiones",
+   "tipo_estudio": "Revisión sistemática con metaanálisis (búsqueda ordenada de los estudios sobre la pregunta y combinación estadística de sus resultados), que incluyó ensayos aleatorizados y otros diseños.",
+   "pregunta": "¿Incluir el ejercicio nórdico de isquiotibiales en los programas de prevención reduce las lesiones de isquiotibiales?",
+   "muestra": "15 estudios con 8.459 deportistas de distintos deportes y edades, hombres y mujeres; 8 de ellos se consideraron ensayos aleatorizados.",
+   "metodo": "Se compararon deportistas que hacían programas con el ejercicio nórdico (de rodillas, un compañero sujeta los tobillos y el jugador se deja caer hacia adelante frenando con los isquiotibiales) frente a entrenamiento habitual u otros programas sin él. Se calculó el riesgo relativo (RR: lesiones de isquiotibiales del grupo con nórdico comparadas con las del grupo control) y se repitió el análisis solo con ensayos aleatorizados y quitando los estudios con alto riesgo de sesgo (más probabilidad de que el diseño haya inflado el resultado).",
+   "hallazgos": [
+    "Con todos los estudios, los programas con nórdico tuvieron alrededor de la mitad de lesiones de isquiotibiales (RR = 0,49).",
+    "Usando solo los ocho ensayos aleatorizados el resultado fue parecido (RR = 0,52).",
+    "Al retirar los estudios con alto riesgo de sesgo, el efecto se redujo un poco pero siguió siendo favorable (RR = 0,55).",
+    "Los autores concluyen que el nórdico reduce las lesiones de isquiotibiales hasta en un 51 % en distintos deportes y deportistas."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es un metaanálisis grande y registrado con resultados en la misma dirección, pero un reanálisis metodológico de 2021 mostró que solo cinco de sus estudios eran ensayos aleatorizados del nórdico y que, con ellos, el efecto ya no era concluyente.",
+   "limites": [
+    "Impellizzeri y colaboradores (Journal of Clinical Epidemiology, 2021, doi 10.1016/j.jclinepi.2021.09.007) reanalizaron los datos con métodos más estrictos y solo con los ensayos que de verdad sortearon el nórdico: el efecto apuntó en la misma dirección (RR de 0,56 a 0,59), pero con un margen de error que incluye la ausencia de efecto; concluyen que, como mucho, cabe una recomendación condicional para el fútbol.",
+    "Sobre la dosis, otro metaanálisis (Cuthbert y colaboradores, Sports Medicine 2020, doi 10.1007/s40279-019-01178-7) encontró que volúmenes bajos de nórdico dan ganancias de fuerza excéntrica y de longitud de los fascículos del bíceps femoral (la arquitectura del músculo) parecidas a las de volúmenes altos; ese trabajo no midió lesiones.",
+    "Para esta ficha solo se leyó el resumen del artículo; mezcla deportes y edades distintos."
+   ],
+   "para_ti": [
+    "En Sub-17, Sub-20, Sub-23 y Profesional, el nórdico es una herramienta barata y respaldada (aunque no definitivamente probada) para el isquiotibial, una de las lesiones más frecuentes del fútbol profesional (ver la ficha del estudio UEFA).",
+    "El gran obstáculo es el cumplimiento: los jugadores se quejan de dolor muscular. Empiece con poco volumen y súbalo poco a poco; la evidencia sugiere que dosis bajas ya mejoran la fuerza y la arquitectura del músculo, aunque eso no se ha comprobado directamente en lesiones.",
+    "Como precaución práctica (no lo probó el estudio), no lo introduzca por primera vez el día antes de un partido: el dolor muscular de los primeros días puede molestar al esprintar. Ubíquelo en días alejados del partido dentro del microciclo.",
+    "En Sub-13 y Sub-15, priorice el FIFA 11+ Kids o el 11+ (que ya incluye una versión progresiva del nórdico) antes que un programa específico de alto volumen."
+   ],
+   "al_campo": {
+    "titulo": "Nórdico por parejas con progresión de bajo volumen",
+    "descripcion": "Al final del calentamiento o después de la parte técnica, por parejas sobre la grama: un jugador de rodillas con el tronco recto, el compañero le sujeta los tobillos con firmeza. Se deja caer hacia adelante lo más lento posible frenando con la parte de atrás del muslo, y al no poder más pone las manos y se impulsa para volver. Semanas 1–2: 2 series de 4 repeticiones; semanas 3–4: 2 series de 6; luego mantener. Si alguien no controla la caída, que use una banda elástica atada a un poste como ayuda. Registre en una planilla quién lo cumple cada semana.",
+    "dosis": "Propuesta práctica, no salida de este estudio: 1 a 2 veces por semana todo el año, en días alejados del partido (por ejemplo, 3–4 días antes), con bajo volumen: 2 series de 4 a 6 repeticiones y 1 minuto de pausa entre series. Pensado para Sub-17 en adelante."
+   },
+   "claves": [
+    "ejercicio nórdico",
+    "isquiotibiales",
+    "fuerza excéntrica",
+    "prevención de lesiones",
+    "lesión muscular",
+    "Nordic hamstring exercise",
+    "hamstring strain injury",
+    "eccentric strength",
+    "injury prevention",
+    "meta-analysis"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ],
+   "original": {
+    "titulo": "Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries: a systematic review and meta-analysis of 8459 athletes",
+    "autores": "van Dyk N, Behan FP, Whiteley R",
+    "anio": 2019,
+    "revista": "British Journal of Sports Medicine 53(21):1362–1370",
+    "url": "https://doi.org/10.1136/bjsports-2018-100045",
+    "doi": "10.1136/bjsports-2018-100045",
+    "acceso": "resumen"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "isquiotibiales-uefa-elite-21-temporadas",
+   "titulo": "Isquiotibiales en la élite: 21 temporadas de datos UEFA muestran que la lesión sigue creciendo",
+   "idea": "En equipos de Champions League seguidos durante 21 temporadas, la lesión de isquiotibiales pasó de ser el 12 % al 24 % de todas las lesiones; se produjo sobre todo corriendo o esprintando, se concentró al final de cada tiempo y casi una de cada cinco fue una recaída.",
+   "area": "lesiones",
+   "tipo_estudio": "Estudio de cohorte prospectivo (se sigue a los mismos equipos hacia adelante en el tiempo, registrando cada entrenamiento, partido y lesión, sin intervenir).",
+   "pregunta": "¿Cómo han evolucionado la frecuencia y el peso de las lesiones de isquiotibiales en el fútbol profesional masculino europeo entre 2001 y 2022, y cómo, dónde y cuándo se producen?",
+   "muestra": "3.909 jugadores de primer equipo de 54 clubes de 20 países europeos, solo en las temporadas en que jugaron la fase de grupos de la Champions League (2001/02 a 2021/22): 2.636 lesiones de isquiotibiales en más de 2,1 millones de horas de exposición.",
+   "metodo": "El cuerpo médico de cada club registró cada mes los minutos de entrenamiento y partido de cada jugador y toda lesión que le impidiera entrenar o jugar con normalidad. Se calculó la incidencia (lesiones por cada 1.000 horas de exposición) y la carga (días de baja por cada 1.000 horas), y se analizó la tendencia año a año con un modelo estadístico de conteo (regresión de Poisson).",
+   "hallazgos": [
+    "Los isquiotibiales pasaron del 12 % al 24 % de todas las lesiones, y del 10 % al 20 % de todos los días de baja, entre la primera y la última temporada.",
+    "En las últimas ocho temporadas la incidencia siguió subiendo: alrededor de 6,7 % por año en entrenamientos y 3,9 % por año en partidos.",
+    "En partido la lesión fue unas 10 veces más frecuente que en entrenamiento; la baja típica fue de unos 13 días y un plantel de 25 jugadores puede esperar unas ocho lesiones de isquiotibiales por temporada.",
+    "Cerca del 61 % de las lesiones con mecanismo registrado ocurrió corriendo o esprintando, casi la mitad de las de partido se dio en los últimos 15 minutos de cada tiempo y la mayoría afectó al bíceps femoral (la parte externa del isquiotibial).",
+    "El 18 % fueron recaídas, y más de dos tercios de ellas ocurrieron en los dos meses siguientes a volver a jugar."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es una vigilancia de lesiones muy grande, larga y con definiciones estables que siguen los consensos internacionales; pero es descriptiva: muestra cuánto y cuándo, no por qué. Las explicaciones (más intensidad de juego, calendario cargado) son hipótesis de los autores.",
+   "limites": [
+    "Solo hombres de clubes de élite europeos; la liga colombiana tiene otro calendario, clima y nivel de intensidad.",
+    "Los equipos participantes cambiaron de una temporada a otra, lo que puede influir en las tendencias; además, parte del aumento en la proporción se debe a que bajaron otras lesiones, como las de ligamentos.",
+    "No evalúa ningún programa de prevención; los autores señalan que el ejercicio nórdico se ha adoptado poco en la élite europea."
+   ],
+   "para_ti": [
+    "Para Jaguares, la cifra de unas ocho lesiones de isquiotibiales por temporada en un plantel de 25 sirve como referencia aproximada para medirse: lleve su propio registro de lesiones y horas de exposición.",
+    "Las recaídas se concentran en los dos meses tras el regreso: en ese periodo mantenga el trabajo preventivo y dosifique minutos y sprints del jugador que vuelve, coordinado con el cuerpo médico.",
+    "Como casi la mitad de las lesiones de partido aparecen al final de cada tiempo, tenga en cuenta la fatiga al planear los cambios, sobre todo en calor y humedad como en Montería; el estudio muestra la asociación, no prueba que cambiar antes la evite.",
+    "La mayoría ocurre esprintando: el sprint se entrena, no se esquiva. Exponer al plantel a carreras de alta velocidad de forma regular y progresiva es una práctica razonable, aunque este estudio no la prueba."
+   ],
+   "al_campo": {
+    "titulo": "Dosis semanal de sprint y regreso controlado tras lesión",
+    "descripcion": "Una vez por semana, en el día de mayor carga y lejos del partido, tras un buen calentamiento: 4 a 6 sprints lanzados de 20–30 m (10–15 m de aceleración progresiva y luego velocidad máxima), con 2 minutos de recuperación caminando entre repeticiones. Si tiene GPS, use la velocidad máxima del jugador como referencia; si no, cronometre con celular. Para el jugador que vuelve de una lesión de isquiotibial: durante los primeros dos meses mantenga su nórdico semanal, reintroduzca el sprint de forma progresiva (por ejemplo, empezando al 70–80 % y subiendo hasta el máximo) según lo autorice el cuerpo médico, antes de que juegue un partido completo, y acuerde con el cuerpo médico un límite de minutos en los primeros partidos.",
+    "dosis": "Propuesta práctica, no probada en este estudio: 1 sesión semanal de 4–6 sprints, 3–4 días antes del partido. En regreso tras lesión, revisión semanal con el cuerpo médico durante 8 semanas, que es el periodo de más recaídas según el estudio. Con calor, hágalo temprano y con hidratación entre series."
+   },
+   "claves": [
+    "isquiotibiales",
+    "epidemiología de lesiones",
+    "recaída",
+    "sprint",
+    "Champions League",
+    "hamstring injury",
+    "UEFA Elite Club Injury Study",
+    "injury incidence",
+    "injury burden",
+    "recurrence"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "e2"
+    },
+    {
+     "k": "leccion",
+     "id": "t3"
+    },
+    {
+     "k": "leccion",
+     "id": "t4"
+    }
+   ],
+   "original": {
+    "titulo": "Hamstring injury rates have increased during recent seasons and now constitute 24% of all injuries in men's professional football: the UEFA Elite Club Injury Study from 2001/02 to 2021/22",
+    "autores": "Ekstrand J, Bengtsson H, Waldén M, Davison M, Khan KM, Hägglund M",
+    "anio": 2023,
+    "revista": "British Journal of Sports Medicine 57(5):292–298",
+    "url": "https://doi.org/10.1136/bjsports-2021-105407",
+    "doi": "10.1136/bjsports-2021-105407",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "cabeceo-juveniles-estudio-uefa",
+   "titulo": "¿Cuánto cabecean de verdad los niños y juveniles? El estudio de la UEFA en 480 equipos",
+   "idea": "Al filmar partidos y entrenamientos de 480 equipos de ocho países europeos, los Sub-10 fueron los que menos cabecearon y los varones Sub-16 los que más; la gran mayoría fueron cabezazos simples e intencionales, no duelos aéreos, y se vieron muy pocas lesiones en la cabeza.",
+   "area": "lesiones",
+   "tipo_estudio": "Estudio observacional transversal (se observa y se cuenta lo que pasa en un momento dado, sin intervenir ni seguir a los jugadores en el tiempo), con análisis de video en varios países.",
+   "pregunta": "¿Cuántos cabezazos y de qué tipo hacen los equipos de niños y juveniles en partidos y entrenamientos reales, y cambia eso según la edad, el sexo y el país?",
+   "muestra": "480 equipos de clubes de ocho países europeos con culturas futbolísticas distintas (temporadas 2017/18 y 2018/19): equipos Sub-10, Sub-12 (femeninos, masculinos o mixtos) y Sub-16 femeninos y masculinos. Se grabó un partido por equipo y, en 312 de ellos, también un entrenamiento.",
+   "metodo": "Se filmó un partido de cada equipo y un entrenamiento en una parte de ellos. En el video se contó cada cabezazo y se clasificó por tipo (simple e intencional, duelo, golpe involuntario del balón en la cabeza u otro). Los resultados se dan como cabezazos por partido o por entrenamiento y por equipo, y como tasa de incidencia (cuántos eventos ocurren por cada 1.000 horas de juego o de entrenamiento).",
+   "hallazgos": [
+    "Por partido, los equipos Sub-10 hicieron en promedio unos 9 cabezazos en total (8,8), los Sub-12 unos 18 (18,4), las Sub-16 femeninas unos 18 (17,7) y los Sub-16 masculinos unos 36 (35,5). Son cifras de todo el equipo, no de cada jugador.",
+    "En los entrenamientos grabados el orden fue el mismo: el promedio por sesión y equipo fue de 21,3 en Sub-10, 35,8 en Sub-12, 34,1 en Sub-16 femenino y 45,0 en Sub-16 masculino.",
+    "Cerca del 80 % de los cabezazos fueron simples e intencionales; los duelos de cabeza fueron alrededor del 12 % y los golpes involuntarios del balón en la cabeza, un 3 %.",
+    "En todos los partidos observados hubo solo tres lesiones en la cabeza, lo que equivale a una tasa baja (0,70 por cada 1.000 horas de partido).",
+    "El número de cabezazos por partido varió entre países; el estudio eligió a propósito países con culturas futbolísticas distintas, aunque no analiza qué explica esas diferencias."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es un estudio grande, en ocho países y con video, que describe bien la exposición real; pero grabó un solo partido por equipo, no siguió a cada jugador y no midió ningún efecto del cabeceo sobre el cerebro o la salud.",
+   "limites": [
+    "Solo cuenta cabezazos: no mide ningún efecto sobre el cerebro ni dice si esa cantidad es segura o dañina.",
+    "Al grabar un solo partido y un solo entrenamiento por equipo, puede no reflejar toda la temporada; además, las cifras son por equipo, y dentro de un equipo unos pocos jugadores pueden concentrar muchos cabezazos.",
+    "Datos europeos de 2017–2019; en un fútbol con más juego directo y centros, como puede pasar en partidos de calor en el Caribe, la exposición podría ser distinta."
+   ],
+   "para_ti": [
+    "En Baby Fútbol y Sub-13 de Los Calidosos, el estudio muestra que en partido el cabezazo es poco frecuente; no hace falta dedicar bloques a repetir cabezazos. Como medida de precaución, la federación de Estados Unidos recomendó en 2015 no cabecear en menores de 11 años y limitarlo en los entrenamientos de 11 a 13; tómelo como prudencia, no como prueba de daño.",
+    "En los entrenamientos del estudio se registraron más cabezazos por sesión que por partido en todas las edades: si quiere reducir la exposición, el lugar más fácil para hacerlo es su propia sesión.",
+    "En Sub-15 a Sub-20, cuando trabaje defensa de centros o segundas jugadas tras juego directo, cuente cuántos cabezazos hace cada jugador: así sabrá quién acumula más (centrales y delanteros de área suelen concentrarlos).",
+    "Sea prudente al hablar con padres y jugadores: este estudio no permite decir ni que el cabeceo sea peligroso ni que sea inofensivo. Ante cualquier golpe en la cabeza con síntomas (dolor de cabeza, mareo, confusión, náuseas), el jugador sale, no vuelve ese día y debe valorarlo un profesional de salud antes de volver a entrenar."
+   ],
+   "al_campo": {
+    "titulo": "Bloque de juego aéreo con tope de cabezazos y contador",
+    "descripcion": "Para Sub-15 en adelante: tarea de defensa de centros (3.6) o de segunda jugada tras balón largo (1.11) en medio campo, 4 atacantes + 2 centradores contra 4 defensores y portero. Un ayudante con planilla anota cada cabezazo por jugador. Fije un tope por jugador y sesión (por ejemplo, 10 en Sub-15 y Sub-17) y, al llegar a él, el jugador pasa a un rol sin balón aéreo (centrador o cierre de segunda jugada). Use balones bien inflados de la talla correcta y centros a media altura antes de los centros largos. En Baby Fútbol no practique el cabezazo; en Sub-13, reemplace la tarea por centros rasos y remates con el pie y, si se practica el gesto, que sea con pocas repeticiones, a distancia corta y con balón lanzado suave con la mano.",
+    "dosis": "Propuesta práctica, no salida del estudio: 1 bloque de 12–15 minutos, máximo 1 vez por semana para el trabajo aéreo específico, con el tope por jugador indicado; registre los totales semanales por jugador durante un mes para conocer la exposición real de su grupo."
+   },
+   "claves": [
+    "cabeceo",
+    "cabezazos",
+    "juego aéreo",
+    "conmoción cerebral",
+    "fútbol infantil",
+    "heading",
+    "heading incidence",
+    "youth football",
+    "head impacts",
+    "UEFA"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "3.6"
+    },
+    {
+     "k": "leccion",
+     "id": "1.11"
+    },
+    {
+     "k": "leccion",
+     "id": "t2"
+    }
+   ],
+   "original": {
+    "titulo": "The UEFA Heading Study: Heading incidence in children's and youth' football (soccer) in eight European countries",
+    "autores": "Beaudouin F, Gioftsidou A, Larsen MN, Lemmink K, Drust B et al.",
+    "anio": 2020,
+    "revista": "Scandinavian Journal of Medicine & Science in Sports 30(8):1506–1517",
+    "url": "https://doi.org/10.1111/sms.13694",
+    "doi": "10.1111/sms.13694",
+    "acceso": "resumen"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "sueno-rendimiento-lesiones-revision",
+   "titulo": "Dormir poco: frecuente en futbolistas y posible factor de lesión, aunque la evidencia es mixta",
+   "idea": "Una revisión sistemática de 32 estudios encontró que muchos futbolistas duermen menos o peor de lo recomendable y que algunos estudios relacionan dormir poco con peor rendimiento y con más lesiones, y más graves; pero los resultados no son consistentes entre estudios.",
+   "area": "lesiones",
+   "tipo_estudio": "Revisión sistemática (búsqueda ordenada y reproducible de todos los estudios publicados sobre una pregunta, con un resumen crítico de lo que encuentran), sin metaanálisis.",
+   "pregunta": "¿Qué relación hay entre el sueño de los futbolistas y su rendimiento físico y en partido, su carga de entrenamiento y sus lesiones?",
+   "muestra": "32 estudios con futbolistas, elegidos entre 297 títulos encontrados en varias bases de datos.",
+   "metodo": "Los autores buscaron en bases como SPORTDiscus, PubMed, Cochrane y Web of Science siguiendo la guía PRISMA (un protocolo estándar para hacer revisiones de forma transparente) y agruparon los estudios según si relacionaban el sueño con el rendimiento, con la carga de entrenamiento o con las lesiones.",
+   "hallazgos": [
+    "Los futbolistas no se salvan del mal dormir: en los estudios revisados es común que duerman menos o con peor calidad de lo deseable.",
+    "Algunos estudios sugieren que restringir el sueño empeora el rendimiento físico y en partido.",
+    "Algunos estudios asocian el sueño insuficiente con más lesiones musculoesqueléticas (de músculos, tendones, huesos y articulaciones) y con lesiones más graves.",
+    "La relación entre sueño, rendimiento y carga de entrenamiento fue inconsistente: unos estudios la encuentran y otros no.",
+    "En juegos y ejercicios de entrenamiento, las respuestas fisiológicas (como la frecuencia cardiaca) no cambiaron por modificaciones en el sueño."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es una revisión sistemática con 32 estudios, pero los resultados son inconsistentes, no se pudieron combinar estadísticamente y la mayoría de los estudios son observacionales, así que muestran asociación y no que dormir poco cause la lesión.",
+   "limites": [
+    "Los propios autores califican la evidencia como inconsistente y casi toda es observacional, por lo que piden no sacar conclusiones de causa; la relación sueño-lesión es una tendencia, no una certeza.",
+    "Los estudios miden el sueño de formas distintas (relojes de actividad en 12 estudios; diarios o cuestionarios en 25), lo que dificulta compararlos.",
+    "Solo seis de los 32 estudios fueron con menores de 18 años; la mayoría son de adultos y varios tienen muestras pequeñas."
+   ],
+   "para_ti": [
+    "En Jaguares, después de partidos nocturnos el sueño suele acortarse. Un estudio incluido no encontró peor salto al día siguiente tras dormir unas 6 horas, así que no es una regla probada, pero usar ese día para recuperación suave sigue siendo una opción prudente.",
+    "Pregunte por el sueño todos los días con una escala sencilla: un jugador que lleva varias noches durmiendo mal es una alerta para ajustar la carga, aunque el estudio no permite decir cuánto sube el riesgo.",
+    "En Sub-15 a Sub-20, el colegio, los exámenes, el celular de noche y los madrugones para entrenar en la mañana fresca de Montería compiten con el sueño; los autores recuerdan tener en cuenta los horarios escolares en los más jóvenes, que necesitan más horas de sueño que los adultos (8 a 10). Hable con jugadores y familias sobre horarios regulares.",
+    "No prometa que dormir más evitará lesiones: la evidencia apunta en esa dirección, pero es mixta."
+   ],
+   "al_campo": {
+    "titulo": "Semáforo de sueño en el calentamiento",
+    "descripcion": "Al llegar, cada jugador marca en una planilla o en un grupo de mensajería dos números de 1 a 5: cuánto durmió (1 = menos de 6 horas, 5 = más de 9) y cómo durmió (1 = muy mal, 5 = muy bien). Si la suma es 4 o menos, o si el jugador lleva tres días seguidos por debajo de 6, el preparador físico lo marca en amarillo: hace la sesión con menos volumen de sprints y saltos y se revisa con él qué pasó (horarios, viaje, calor en la habitación). Los lunes tras partido nocturno, el bloque principal se mueve a la tarde o se reemplaza por recuperación activa suave (rondos y movilidad).",
+    "dosis": "Propuesta práctica (las escalas y umbrales no salen del estudio): 2 minutos al inicio de cada sesión, todos los días de la semana, desde Sub-15 hasta profesional; revise los totales semanales en la reunión del cuerpo técnico."
+   },
+   "claves": [
+    "sueño",
+    "recuperación",
+    "lesiones",
+    "privación de sueño",
+    "bienestar",
+    "sleep",
+    "sleep restriction",
+    "injury risk",
+    "match performance",
+    "systematic review"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    },
+    {
+     "k": "leccion",
+     "id": "t4"
+    }
+   ],
+   "original": {
+    "titulo": "Relationships between Sleep, Athletic and Match Performance, Training Load, and Injuries: A Systematic Review of Soccer Players",
+    "autores": "Clemente FM, Afonso J, Costa J, Oliveira R, Pino-Ortega J, Rico-González M",
+    "anio": 2021,
+    "revista": "Healthcare 9(7):808",
+    "url": "https://doi.org/10.3390/healthcare9070808",
+    "doi": "10.3390/healthcare9070808",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "lca-mujeres-programas-prevencion-metaanalisis",
+   "titulo": "Fútbol femenino: los programas de ejercicios con varios componentes reducen las lesiones de ligamento cruzado",
+   "idea": "Un metaanálisis de 12 ensayos con 11.773 futbolistas mujeres, la mayoría adolescentes, encontró que los programas de prevención que combinan fuerza, pliometría y equilibrio redujeron las lesiones en general en un 27 % y las del ligamento cruzado anterior en un 45 %, aunque con evidencia de calidad baja.",
+   "area": "lesiones",
+   "tipo_estudio": "Revisión sistemática con metaanálisis de ensayos controlados aleatorizados (estudios en los que se sortea qué equipos hacen el programa y cuáles no, y luego se combinan estadísticamente sus resultados).",
+   "pregunta": "¿Los programas de prevención de lesiones (ejercicio, educación, rodilleras) reducen las lesiones en mujeres futbolistas, y qué componentes del entrenamiento se asocian con menos lesiones?",
+   "muestra": "12 ensayos, todos de fútbol, con 11.773 jugadoras en total; 9 de ellos con equipos adolescentes (menores de 18 años). Cada grupo del estudio debía tener al menos 20 jugadoras.",
+   "metodo": "Se buscó en nueve bases de datos hasta agosto de 2019. Se combinó la razón de tasas de incidencia (en inglés IRR: compara cuántas lesiones hay por horas de exposición en el grupo con programa frente al grupo sin programa; 0,73 significa un 27 % menos de lesiones) y se exploró si incluir varios tipos de ejercicio se relacionaba con mayor reducción. También se calculó cuántas lesiones hay en el fútbol femenino por cada 1.000 horas.",
+   "hallazgos": [
+    "Once de los doce estudios probaron programas de ejercicio y la mayoría combinaba dos o más componentes (fuerza, pliometría, equilibrio, entre otros).",
+    "Los programas con varios componentes redujeron las lesiones en general en un 27 % (IRR 0,73) y las del ligamento cruzado anterior (LCA) en un 45 % (IRR 0,55).",
+    "Con las estrategias de ejercicio (de uno o varios componentes) también bajaron las lesiones de isquiotibiales (IRR 0,40, es decir, unas 6 de cada 10 menos).",
+    "Hubo menos lesiones de rodilla, tobillo y cadera/ingle con los programas de ejercicio, y más componentes se asociaron con mayor reducción, pero esas estimaciones fueron poco precisas.",
+    "En el fútbol femenino se registraron unas 3,4 lesiones por cada 1.000 horas de exposición; las de tobillo fueron las más comunes."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Es un metaanálisis de ensayos aleatorizados, todos de fútbol y con una muestra muy grande, pero todos los estudios menos uno tenían alto riesgo de sesgo y los propios autores califican la evidencia como de nivel bajo.",
+   "limites": [
+    "Casi todos los ensayos tenían alto riesgo de sesgo (problemas de diseño que pueden exagerar el efecto).",
+    "La mayoría de las jugadoras eran adolescentes; hay menos datos de mujeres adultas profesionales.",
+    "Un metaanálisis posterior más amplio, hecho para el consenso FAIR (Bullock y colaboradores, British Journal of Sports Medicine 2025, doi 10.1136/bjsports-2025-109910), incluyó 82 estudios de deportistas mujeres de varios deportes y encontró una reducción de lesiones de LCA aún mayor con entrenamiento neuromuscular (61 %, evidencia de certeza alta); para lesiones de miembro inferior describe programas con una dosis mínima de unos 10 minutos dos veces por semana."
+   ],
+   "para_ti": [
+    "Si Los Calidosos tiene niñas o equipos femeninos, un calentamiento estructurado con fuerza, saltos con buen aterrizaje y equilibrio es la medida de prevención con mejor respaldo; conviene aplicarlo desde las categorías de adolescentes, que es la población de la mayoría de los ensayos (nueve de doce con menores de 18 años).",
+    "Lo que cuenta es combinar componentes: no basta con estirar o trotar; el programa debe incluir trabajo de fuerza, pliometría (saltos y aterrizajes) y equilibrio.",
+    "Aunque este estudio es de mujeres, los programas multicomponentes como el FIFA 11+ también se usan en varones; aplíquelos a todas sus categorías, pero sepa que las cifras de esta ficha son de jugadoras.",
+    "La reducción se mide en grupos: no garantiza que ninguna jugadora se lesione, y la calidad de la evidencia es baja; lo que sí indica es que el beneficio probable supera el costo de 15–20 minutos."
+   ],
+   "al_campo": {
+    "titulo": "Calentamiento de prevención con tres estaciones",
+    "descripcion": "Antes de la parte con balón, en 3 estaciones de 5 minutos: 1) Fuerza: sentadilla a una pierna con la rodilla alineada sobre el pie (sin que se vaya hacia adentro), puente de glúteo y nórdico de isquiotibiales en parejas (bajar despacio con un compañero sujetando los tobillos). 2) Pliometría: saltos al frente y laterales aterrizando suave, con rodillas flexionadas y alineadas, mantener 2 segundos el aterrizaje. 3) Equilibrio: apoyo en una pierna pasándose el balón con la mano o el pie con una compañera, luego con empujones suaves. El entrenador corrige sobre todo la rodilla que se cierra hacia adentro al aterrizar o cambiar de dirección.",
+    "dosis": "15–20 minutos, al menos 2–3 veces por semana durante toda la temporada (el resumen no fija una dosis; esta es una referencia práctica coherente con los programas probados). En Sub-13, menos repeticiones y nórdico con poco recorrido."
+   },
+   "claves": [
+    "ligamento cruzado anterior",
+    "LCA",
+    "fútbol femenino",
+    "prevención de lesiones",
+    "entrenamiento neuromuscular",
+    "anterior cruciate ligament",
+    "ACL",
+    "female football",
+    "injury prevention programme",
+    "meta-analysis"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    }
+   ],
+   "original": {
+    "titulo": "Making football safer for women: a systematic review and meta-analysis of injury prevention programmes in 11 773 female football (soccer) players",
+    "autores": "Crossley KM, Patterson BE, Culvenor AG, Bruder AM, Mosler AB, Mentiplay BF",
+    "anio": 2020,
+    "revista": "British Journal of Sports Medicine 54(18):1089–1098",
+    "url": "https://doi.org/10.1136/bjsports-2019-101587",
+    "doi": "10.1136/bjsports-2019-101587",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  },
+  {
+   "id": "crecimiento-maduracion-lesiones-academias",
+   "titulo": "Estirón y lesiones en academias: quién se lesiona, cuándo y por qué crecer rápido importa",
+   "idea": "Una revisión de 26 estudios con jugadores de academia concluye que las lesiones propias del crecimiento se concentran alrededor del pico de crecimiento, que los que maduran temprano sufren más lesiones musculares y de tejidos blandos, y que crecer 7,2 cm o más en un año aumenta el riesgo de lesión.",
+   "area": "lesiones",
+   "tipo_estudio": "Revisión narrativa con búsqueda sistemática en bases de datos y evaluación de la calidad de cada estudio (resume críticamente la literatura, sin combinar estadísticamente los resultados).",
+   "pregunta": "¿Cómo se relacionan el momento de la maduración (temprano, a tiempo o tardío), el estado de maduración y la velocidad de crecimiento con las lesiones de futbolistas de academia?",
+   "muestra": "26 estudios publicados entre 2007 y 2025, elegidos entre 472 artículos revisados; todos con jugadores varones de academias de fútbol.",
+   "metodo": "Se buscó en Scopus, PubMed, SPORTDiscus y CINAHL hasta abril de 2025. Se evaluó el diseño, el tamaño de la muestra, la forma de estimar la maduración (por ejemplo, el porcentaje de la estatura adulta prevista ya alcanzado o la distancia al pico de velocidad de crecimiento, conocido como PHV, el momento del estirón en que más rápido se crece) y cómo se registraron las lesiones.",
+   "hallazgos": [
+    "Los jugadores que maduran temprano sufrieron más lesiones de tejidos blandos (músculos, tendones, ligamentos) que los que maduran a tiempo o tarde.",
+    "Las lesiones relacionadas con el crecimiento fueron más frecuentes alrededor del pico de crecimiento que antes o después. Entre ellas están las apofisitis, irritaciones del punto donde el tendón se inserta en el hueso que aún crece; dos ejemplos conocidos son la enfermedad de Osgood-Schlatter en la rodilla y la de Sever en el talón.",
+    "Sin embargo, considerando todas las lesiones, los jugadores ya pasados el pico de crecimiento tuvieron en general más riesgo que los que estaban antes o en pleno estirón.",
+    "Crecer rápido, 7,2 cm o más de estatura por año, se asoció con mayor riesgo de lesión.",
+    "Todos los estudios tenían limitaciones metodológicas y ninguno estudió a jugadoras de academia."
+   ],
+   "solidez": "media",
+   "solidez_motivo": "Reúne 26 estudios y los hallazgos principales se repiten, pero es una revisión narrativa (sin metaanálisis), todos los estudios tienen limitaciones y solo incluye varones.",
+   "limites": [
+    "No hay datos de mujeres: no se puede trasladar directamente a niñas de la escuela.",
+    "Las formas de estimar la maduración y de definir lesión varían entre estudios, lo que dificulta comparar cifras.",
+    "Sobre cómo actuar, un estudio de 77 jugadores de la academia de un club inglés (Johnson y colaboradores, Annals of Human Biology 2023, doi 10.1080/03014460.2023.2261854) probó un plan de ajuste de carga para jugadores en riesgo durante el estirón, con resultados alentadores solo en el subgrupo de mayor riesgo y comparando temporadas, sin grupo control aleatorizado."
+   ],
+   "para_ti": [
+    "En Sub-13 y Sub-15 de Los Calidosos, mida la estatura de cada jugador cada 3 meses (propuesta práctica): es una forma barata de detectar quién está creciendo rápido.",
+    "Si un jugador está en pleno estirón y se queja de la rodilla bajo la rótula o del talón, puede tratarse de una molestia relacionada con el crecimiento: no lo obligue a 'jugar con dolor' y remítalo al médico o fisioterapeuta para que lo valore.",
+    "Los que maduran temprano suelen destacar y jugar más minutos; justamente ellos tuvieron más lesiones musculares. Vigile su carga en Sub-15 y Sub-17 aunque parezcan los más fuertes.",
+    "En Sub-17 y Sub-20, que en su mayoría ya pasaron el pico, el riesgo general de lesión fue mayor: allí cobra más peso la prevención muscular (isquiotibiales, aductores) y la gestión de la carga."
+   ],
+   "al_campo": {
+    "titulo": "Control trimestral de estatura y semáforo de estirón",
+    "descripcion": "Cada 3 meses, a la misma hora del día y sin zapatos, mida la estatura de los jugadores de Sub-13 a Sub-17 (y de los mayores de Baby Fútbol, si quiere) contra una pared con cinta métrica y escuadra. Calcule cuánto crecieron en el trimestre y multiplíquelo por 4 para estimar el ritmo anual; como una medida aislada puede tener error, confírmelo con la siguiente. Si el ritmo es de 7,2 cm o más por año, márquelo en rojo durante ese periodo: reduzca en un tercio el volumen de saltos, sprints y cambios de dirección; sustituya parte por técnica, coordinación y equilibrio; mantenga fuerza con su propio peso; y priorice minutos de juego en espacios reducidos sobre carreras largas. Si además tiene dolor en rodilla o talón, remítalo al médico o fisioterapeuta. Comparta el listado con el preparador físico y el fisioterapeuta.",
+    "dosis": "Medición 4 veces al año (10 minutos por equipo); revisión del semáforo al inicio de cada microciclo. Los ajustes son orientaciones prácticas, no una dosis probada en este estudio."
+   },
+   "claves": [
+    "pico de crecimiento",
+    "maduración",
+    "estirón",
+    "Osgood-Schlatter",
+    "Sever",
+    "peak height velocity",
+    "growth rate",
+    "maturation",
+    "academy soccer",
+    "injury risk"
+   ],
+   "rel": [
+    {
+     "k": "leccion",
+     "id": "t3"
+    },
+    {
+     "k": "leccion",
+     "id": "t2"
+    }
+   ],
+   "original": {
+    "titulo": "The Association of Growth and Maturation with Injury in Academy Soccer Players: A Narrative Review",
+    "autores": "Hall ECR, Erskine RM",
+    "anio": 2026,
+    "revista": "Sports Medicine 56(1):35–79",
+    "url": "https://doi.org/10.1007/s40279-025-02340-0",
+    "doi": "10.1007/s40279-025-02340-0",
+    "acceso": "abierto"
+   },
+   "revisado": "2026-12-12"
+  }
+ ]
+}
