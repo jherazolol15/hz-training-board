@@ -3,9 +3,9 @@
   "id": "bf",
   "nombre": "Baby Fútbol",
   "n": 12,
-  "organizador": "Torneo que se juega el año anterior al Nacional Sub-13 (equivale a Sub-12). Organizador local (Liga de Córdoba o Difútbol) por confirmar; no confundir con el festival Babyfútbol de Medellín (Corporación Los Paisitas).",
-  "formato": "Fútbol reducido. Referencia regional (Liga Antioqueña, Sub-11/12): 9v9 en 80–88 × 40–48 m, 2 × 30 min, hasta 8 cambios [A CONFIRMAR el formato del torneo que juega el club].",
-  "aConfirmar": true,
+  "organizador": "Festival de Fútbol Babyfútbol 2026-2027 de la Corporación Deportiva Los Paisitas (Medellín). Es invitacional: fases en Medellín y el Área Metropolitana, zonales departamentales y nacionales (estos, para los departamentos distintos de Antioquia) y gran final en Medellín en enero, con hasta 48 equipos masculinos y 24 femeninos.",
+  "formato": "Reglamento 2026-2027: fútbol 11 con las Reglas de la IFAB (art. 21), mínimo 7 jugadores para empezar o seguir; 2 × 30 min con 10 min de descanso; hasta 7 cambios sin reingreso; cancha de 75–90 × 50–60 m (en lo posible), arcos de 6,5 × 2,2 m y balón n.º 4 (350–400 g). Se inscriben de 16 a 18 jugadores. En partidos de eliminación no hay tiempo extra: tras 5 min de descanso, penales.",
+  "aConfirmar": false,
   "prioridades": {
    "tactico": [
     "Atacar y defender una portería; ocupar espacios y ayudarse",
@@ -36,7 +36,7 @@
   "formaciones": [],
   "metodologia": "Coerver (bloques 1–4) + juegos reducidos + enfoque basado en restricciones básico; sesiones Jugar–Practicar–Jugar (FIFA / US Soccer).",
   "carga": "Propuesta orientativa (no es norma): 2–3 sesiones/semana de 60–75 min; RPE objetivo 3–5; al menos 70 % del tiempo con balón; pausas de hidratación cada 15–20 min con calor; juegos reducidos de área pequeña (muchos toques).",
-  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Temporada 2026: nacidos desde el 1-1-2014 (Sub-12). Cabeceo: no se enseña o se limita mucho según la guía UEFA por edades. Formación sugerida: libre o 1-2-1 en fútbol 5–7; en 9v9, 1-3-2-3 o 1-3-3-2 [formato a confirmar]."
+  "nota": "Edades 2026-2027 (art. 12): masculino, nacidos entre el 1-1-2014 y el 31-12-2015; femenino, entre el 1-1-2013 y el 31-12-2015. En las fases eliminatorias cada inscrito debe jugar al menos 60 minutos (en uno o varios partidos); si no, el equipo suma 50 puntos de juego limpio por jugador y no es invitado al festival siguiente (art. 11). En la tabla, si el partido entre los empatados no los separa, el primer criterio es el juego limpio (art. 20). Cabeceo: no se enseña o se limita mucho según la guía UEFA por edades. Formación sugerida para competir: 1-4-3-3 sencillo, sin rigidez; los juegos reducidos (3v3 a 7v7) quedan para el entrenamiento."
  },
  {
   "id": "s13",
