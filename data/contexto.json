@@ -16,7 +16,7 @@
     },
     {
      "titulo": "Selecciones departamentales e Interclubes",
-     "texto": "En los nacionales Difútbol Sub-13, Sub-15 y Sub-17 de selecciones juega el departamento: el club controla que sus jugadores destaquen en la Liga de Córdoba y lleguen a la Selección Córdoba. Aparte, en el Campeonato Nacional Interclubes compiten los propios clubes afiliados a una liga o a la Dimayor.",
+     "texto": "En los nacionales Interligas de Difútbol juegan las selecciones departamentales: el club controla que sus jugadores destaquen en la Liga de Córdoba y lleguen a la Selección Córdoba. Las ligas pueden declarar intransferibles a sus convocados desde 90 días antes del campeonato y los jugadores deben llevar al menos 90 días registrados con su club en la liga. Aparte, en el Campeonato Nacional Interclubes compiten los propios clubes afiliados a una liga o a la Dimayor.",
      "fuente": {
       "titulo": "El Heraldo – Córdoba debutó con victoria en el Sub-13",
       "url": "https://www.elheraldo.co/deportes/2025/02/06/cordoba-debuto-con-victoria-en-el-campeonato-de-futbol-masculino-sub-13"
@@ -32,6 +32,14 @@
      "verificado": true
     },
     {
+     "titulo": "Nacionales Interligas 2026 (selecciones departamentales)",
+     "texto": "Reglamento 'Copa Win Sports 2026', Resolución 0055-25. Masculino y femenino: Sub-13 (nacidos desde 2012), Sub-15 (desde 2010), Sub-17 (desde 2008), Sub-19 (desde 2007), Sub-21 (desde 2005), Sub-23 (desde 2003) y Senior Master. Reglas IFAB (art. 38); 2 × 40 min en Sub-13 y Sub-15 y 2 × 45 desde Sub-17 (art. 43); balón n.º 4 en Sub-13 y n.º 5 en las demás (art. 44); hasta 5 cambios (art. 45); planilla de 18 y hasta 30 inscritos. En Sub-13, Sub-15 y Sub-17, al terminar cada partido cada selección lanza 5 penales contra el rival para una tabla aparte, 'El Tiro Penal' (art. 89).",
+     "fuente": {
+      "titulo": "Difútbol – Reglamento Campeonatos Nacionales Interligas 2026, Resolución 0055-25 (documento aportado por Juan)"
+     },
+     "verificado": true
+    },
+    {
      "titulo": "Festival Babyfútbol 2026-2027 (Los Paisitas)",
      "texto": "La referencia de la categoría Baby Fútbol. Torneo invitacional de la Corporación Deportiva Los Paisitas: masculino para nacidos en 2014 y 2015, femenino para nacidas de 2013 a 2015. Fútbol 11 con Reglas IFAB en cancha de 75–90 × 50–60 m, arcos de 6,5 × 2,2 m y balón n.º 4; 2 × 30 min y hasta 7 cambios sin reingreso. Los equipos de fuera de Antioquia llegan por zonales nacionales y la gran final se juega en Medellín en enero. Cada inscrito debe jugar al menos 60 minutos en la fase eliminatoria.",
      "fuente": {
@@ -42,9 +50,9 @@
     },
     {
      "titulo": "Regla de edad (confirmada por Juan)",
-     "texto": "En una categoría Sub-N juegan los nacidos desde el 1 de enero del año (temporada − N). El reglamento Interclubes 2026 de Difútbol lo confirma: Sub-13 desde 2013, Sub-15 desde 2011 y Sub-17 desde 2009. La excepción es el Sub-19/20: 25 inscritos nacidos desde 2007 y 5 desde 2006. Para la Supercopa Juvenil (Sub-20), desde 2006 [a confirmar para 2026]. En la plataforma es un parámetro editable por temporada.",
+     "texto": "En el Interclubes de Difútbol, en una categoría Sub-N juegan los nacidos desde el 1 de enero del año (temporada − N): en 2026, Sub-13 desde 2013, Sub-15 desde 2011 y Sub-17 desde 2009; en Sub-19/20, 25 inscritos nacidos desde 2007 y 5 desde 2006. En el Interligas de selecciones, Sub-13, Sub-15 y Sub-17 admiten un año más (desde 2012, 2010 y 2008); Sub-19, Sub-21 y Sub-23 siguen la regla general (2007, 2005 y 2003). Para la Supercopa Juvenil (Sub-20), desde 2006 [a confirmar para 2026]. En la plataforma es un parámetro editable por temporada.",
      "fuente": {
-      "titulo": "Difútbol – Reglamento General Interclubes 2026, art. 12 (documento aportado por Juan)"
+      "titulo": "Difútbol – Reglamentos Interclubes 2026 (art. 12) e Interligas 2026 (art. 16), documentos aportados por Juan"
      },
      "verificado": true
     },

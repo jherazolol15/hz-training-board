@@ -42,8 +42,8 @@
   "id": "s13",
   "nombre": "Sub-13",
   "n": 13,
-  "organizador": "Difútbol: Campeonato Nacional Interclubes Sub-13 (compiten los clubes; reglamento 2026, Resolución 06125 del 30-11-2025) y Nacional Sub-13 por selecciones departamentales. Antes, torneo de la Liga de Fútbol de Córdoba.",
-  "formato": "Interclubes 2026: fútbol 11 (art. 43) con Reglas IFAB (art. 30), 2 × 40 min con 15 min de descanso, hasta 5 cambios sin reingreso, planilla de 18 (11 titulares y 7 suplentes) y hasta 30 inscritos nacidos desde el 1-1-2013. El nacional de selecciones tiene su propio reglamento.",
+  "organizador": "Difútbol: Campeonato Nacional Interclubes Sub-13 (compiten los clubes; reglamento 2026, Resolución 06125 del 30-11-2025) y Nacional Interligas Sub-13 por selecciones departamentales (Interligas 2026 'Copa Win Sports', Resolución 0055-25). Antes, torneo de la Liga de Fútbol de Córdoba.",
+  "formato": "Interclubes 2026: fútbol 11 (art. 43) con Reglas IFAB (art. 30), 2 × 40 min con 15 min de descanso, hasta 5 cambios sin reingreso, planilla de 18 (11 titulares y 7 suplentes) y hasta 30 inscritos nacidos desde el 1-1-2013. Interligas 2026 (selecciones): nacidos desde el 1-1-2012, sede fija, 2 × 40 min con 15 de descanso, balón n.º 4, hasta 5 cambios y planilla de 18; tras cada partido, 5 penales por equipo para la tabla aparte de 'El Tiro Penal'.",
   "aConfirmar": false,
   "prioridades": {
    "tactico": [
@@ -79,14 +79,14 @@
   ],
   "metodologia": "Coerver completo + TGfU + Pedagogía No Lineal + rondos (4v1, 5v2) y juegos reducidos 7v7–9v9.",
   "carga": "Propuesta orientativa: 3 sesiones/semana de 75–90 min + partido; RPE 4–6; 70–80 % integrado con bloques analíticos cortos (≤ 15 min); evitar picos de saltos y sprints en quienes estén en el estirón.",
-  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Temporada 2026: nacidos desde el 1-1-2013. El Interclubes Sub-13 se juega en fútbol 11; el 1-3-2-3 o el 1-3-3-2 de fútbol 9 quedan para el entrenamiento o para torneos locales que usen ese formato."
+  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Temporada 2026: nacidos desde el 1-1-2013 en el Interclubes; en el Interligas de selecciones la categoría admite un año más (desde el 1-1-2012). El Interclubes Sub-13 se juega en fútbol 11; el 1-3-2-3 o el 1-3-3-2 de fútbol 9 quedan para el entrenamiento o para torneos locales que usen ese formato."
  },
  {
   "id": "s15",
   "nombre": "Sub-15",
   "n": 15,
-  "organizador": "Difútbol: Campeonato Nacional Interclubes Sub-15 (compiten los clubes; reglamento 2026, Resolución 06125) y Nacional Sub-15 por selecciones departamentales (Córdoba participó en 2025). Antes, torneo de la Liga de Fútbol de Córdoba.",
-  "formato": "Interclubes 2026: fútbol 11 (art. 43) con Reglas IFAB (art. 30), 2 × 40 min con 15 min de descanso, hasta 5 cambios sin reingreso, planilla de 18 (11 + 7) y hasta 30 inscritos nacidos desde el 1-1-2011 (en 2026, la categoría 2011 de Jaguares). El nacional de selecciones tiene su propio reglamento.",
+  "organizador": "Difútbol: Campeonato Nacional Interclubes Sub-15 (compiten los clubes; reglamento 2026, Resolución 06125) y Nacional Interligas Sub-15 por selecciones departamentales (Interligas 2026 'Copa Win Sports', Resolución 0055-25; Córdoba participó en 2025). Antes, torneo de la Liga de Fútbol de Córdoba.",
+  "formato": "Interclubes 2026: fútbol 11 (art. 43) con Reglas IFAB (art. 30), 2 × 40 min con 15 min de descanso, hasta 5 cambios sin reingreso, planilla de 18 (11 + 7) y hasta 30 inscritos nacidos desde el 1-1-2011 (en 2026, la categoría 2011 de Jaguares). Interligas 2026 (selecciones): nacidos desde el 1-1-2010, masculino por partidos de local y visitante, 2 × 40 min con 15 de descanso, balón n.º 5, hasta 5 cambios y planilla de 18; tras cada partido, 5 penales por equipo para 'El Tiro Penal'.",
   "aConfirmar": false,
   "prioridades": {
    "tactico": [
@@ -122,14 +122,14 @@
   ],
   "metodologia": "Periodización Táctica simplificada + enfoque basado en restricciones + juegos de posición; evaluación de campo con GPAI/TSAP y FUT-SAT.",
   "carga": "Propuesta orientativa: 3–4 sesiones/semana de 80–90 min; RPE 5–7 en días fuertes; registrar sRPE (RPE × min) y evitar subidas semanales bruscas; un día de 'tensión' (4v4–5v5) y otro de 'duración' (8v8–11v11). Con calor, bloques intensos más cortos.",
-  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Temporada 2026: nacidos desde el 1-1-2011. Núcleo del MVP. Cabeceo: situaciones más reales con repeticiones limitadas y supervisión (guía UEFA; cifras orientativas)."
+  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Temporada 2026: nacidos desde el 1-1-2011 en el Interclubes; en el Interligas de selecciones, desde el 1-1-2010 (los nacidos en 2011 de Jaguares entran en las dos). Núcleo del MVP. Cabeceo: situaciones más reales con repeticiones limitadas y supervisión (guía UEFA; cifras orientativas)."
  },
  {
   "id": "s17",
   "nombre": "Sub-17",
   "n": 17,
-  "organizador": "Difútbol: Campeonato Nacional Interclubes Sub-17, con divisiones A (hasta 50 clubes) y B y ascenso y descenso de 16 clubes por año (reglamento 2026, Resolución 06125), y Nacional Sub-17 por selecciones departamentales (termina en cuadrangular final). Veedurías FCF (la más cercana, Barranquilla).",
-  "formato": "Interclubes 2026: fútbol 11 (art. 43) con Reglas IFAB (art. 30), 2 × 45 min con 15 min de descanso, hasta 5 cambios sin reingreso, planilla de 18 (11 + 7) y hasta 30 inscritos nacidos desde el 1-1-2009. El nacional de selecciones tiene su propio reglamento.",
+  "organizador": "Difútbol: Campeonato Nacional Interclubes Sub-17, con divisiones A (hasta 50 clubes) y B y ascenso y descenso de 16 clubes por año (reglamento 2026, Resolución 06125), y Nacional Interligas Sub-17 por selecciones departamentales (Interligas 2026 'Copa Win Sports', Resolución 0055-25). Veedurías FCF (la más cercana, Barranquilla).",
+  "formato": "Interclubes 2026: fútbol 11 (art. 43) con Reglas IFAB (art. 30), 2 × 45 min con 15 min de descanso, hasta 5 cambios sin reingreso, planilla de 18 (11 + 7) y hasta 30 inscritos nacidos desde el 1-1-2009. Interligas 2026 (selecciones): nacidos desde el 1-1-2008, sede fija o local y visitante según el grupo, 2 × 45 min, balón n.º 5, hasta 5 cambios y planilla de 18; tras cada partido, 5 penales por equipo para 'El Tiro Penal'.",
   "aConfirmar": false,
   "prioridades": {
    "tactico": [
@@ -168,14 +168,14 @@
   ],
   "metodologia": "Periodización Táctica (morfociclo reducido) / Microciclo Estructurado + enfoque basado en restricciones + situaciones simuladas; test de video de toma de decisiones.",
   "carga": "Propuesta orientativa: 4 sesiones/semana de 90 min + partido; morfociclo reducido (tensión, duración, velocidad, activación); sRPE y bienestar diarios; RPE ≤ 4 el día antes del partido. Ajustable a los 3 días reales del club.",
-  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Temporada 2026: nacidos desde el 1-1-2009. En el Interclubes Sub-17 no hay cupos por año: A y B son divisiones por nivel y todos deben ser nacidos desde 2009. Núcleo del MVP."
+  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Temporada 2026: nacidos desde el 1-1-2009 en el Interclubes; en el Interligas de selecciones, desde el 1-1-2008. En el Interclubes Sub-17 no hay cupos por año: A y B son divisiones por nivel y todos deben ser nacidos desde 2009. Núcleo del MVP."
  },
  {
   "id": "s20",
   "nombre": "Supercopa Juvenil (Sub-20)",
   "n": 20,
   "organizador": "Supercopa Juvenil de la FCF con clubes profesionales (en 2026 aparece como 'Supercopa Juvenil Dimayor'); la participación de clubes aficionados se basa en el formato de 2019 [A CONFIRMAR para 2026]. Difútbol organiza además el Interclubes Sub-19/20, con divisiones A (hasta 60 clubes) y B (Resolución 06125).",
-  "formato": "Supercopa: fútbol 11 con Reglas IFAB; cupos y cambios [A CONFIRMAR]. Interclubes Sub-19/20 2026: fútbol 11, 2 × 45 min, hasta 5 cambios sin reingreso, planilla de 18 y hasta 30 inscritos: 25 nacidos desde el 1-1-2007 y 5 desde el 1-1-2006.",
+  "formato": "Supercopa: fútbol 11 con Reglas IFAB; cupos y cambios [A CONFIRMAR]. Interclubes Sub-19/20 2026: fútbol 11, 2 × 45 min, hasta 5 cambios sin reingreso, planilla de 18 y hasta 30 inscritos: 25 nacidos desde el 1-1-2007 y 5 desde el 1-1-2006. Interligas Sub-19 2026 (selecciones): nacidos desde el 1-1-2007, sede fija, 2 × 45 min, hasta 5 cambios.",
   "aConfirmar": true,
   "prioridades": {
    "tactico": [
@@ -253,7 +253,7 @@
   ],
   "metodologia": "Periodización Táctica / Entrenamiento Estructurado con planificación por rival.",
   "carga": "Propuesta orientativa: 5 sesiones/semana; morfociclo completo; carga compensatoria para quien no juega.",
-  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Si arranca en 2027: nacidos desde el 1-1-2004. Categoría de referencia de alto rendimiento; relevante para el trabajo de Juan con Jaguares de Córdoba. Para un club aficionado la vía equivalente es la Primera C (Difútbol)."
+  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Si arranca en 2027: nacidos desde el 1-1-2004. Categoría de referencia de alto rendimiento; relevante para el trabajo de Juan con Jaguares de Córdoba. Para un club aficionado la vía equivalente es la Primera C (Difútbol). Difútbol juega además el Interligas Sub-21 (nacidos desde 2005) y Sub-23 (desde 2003) por selecciones departamentales, a 2 × 45 min."
  },
  {
   "id": "pro",
