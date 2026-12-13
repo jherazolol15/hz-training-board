@@ -1123,7 +1123,7 @@
   "idioma": "en",
   "tipo": "articulo",
   "duracion": "Lectura media",
-  "ideas": "Variante del 4-4-2 con rombo en el centro del campo.",
+  "ideas": "Variante del 4-4-2 con rombo en el medio: superioridad por dentro, dos puntas que fijan a los centrales y laterales que dan toda la amplitud (Allegri en la Juventus, Potter en el Brighton, Klopp en el Liverpool).",
   "pregunta": "¿Qué zona queda débil en el rombo y cómo la atacarías?",
   "categorias": [
    "s17",
@@ -1133,10 +1133,11 @@
   ],
   "tema": "ataque",
   "formaciones": [
-   "442"
+   "442",
+   "41212"
   ],
-  "estado": "busqueda",
-  "verificado": false
+  "estado": "verificado",
+  "verificado": true
  },
  {
   "id": "r52",
@@ -1323,7 +1324,8 @@
   ],
   "tema": "defensa",
   "formaciones": [
-   "3412"
+   "3412",
+   "532"
   ],
   "estado": "verificado",
   "verificado": true

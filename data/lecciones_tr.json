@@ -4721,7 +4721,7 @@
   "concepto": [
    "Desde 2019/20 el balón del saque de meta está en juego en cuanto se golpea y se mueve con claridad, y puede recibirse dentro del área; los rivales deben estar fuera hasta entonces. Esa regla hizo posible la salida en corto con los centrales abiertos dentro del área. Si el balón se recibe directamente de un saque de meta, de banda o de esquina, no hay fuera de juego.",
    "Desde 2025/26, si el portero controla el balón con las manos más de 8 segundos se concede córner al rival; el árbitro muestra los últimos 5 segundos con la mano. Las Reglas 2026/27, aprobadas en la 140.ª Asamblea General de la IFAB (28-2-2026) y vigentes desde el 1-7-2026, añaden una cuenta atrás visual de 5 s cuando el árbitro considera que se retrasa un saque de banda (si no se saca, el saque pasa al rival) o un saque de meta (córner para el rival).",
-   "También cambian la gestión del partido: el jugador sustituido debe salir en 10 s o el sustituto no puede entrar hasta la primera interrupción pasado un minuto, y el jugador atendido en el campo sale un minuto tras la reanudación (inferioridad temporal). Cada competición decide cuándo aplica los cambios: confirma con la Liga de Córdoba y con Difútbol qué rige en tus torneos."
+   "También cambian la gestión del partido: el sustituido debe salir en 10 s (si no, el sustituto espera hasta la primera interrupción pasado un minuto) y el jugador atendido en el campo, o que obliga a parar el juego por una lesión, sale y espera un minuto tras la reanudación. No sale si es el portero, si chocan el portero y un jugador de campo, o dos jugadores del mismo equipo, si la lesión es grave (por ejemplo, un golpe en la cabeza), si la causó una falta castigada con amarilla o roja, o si va a lanzar el penal, entre otras excepciones. El reglamento Interclubes 2026 de Difútbol remite a las Reglas de la IFAB acogidas por la FCF y Difútbol (art. 30) sin fijar versión: desde cuándo rigen las de 2026/27 depende de lo que adopte la FCF, y en los torneos de la Liga de Córdoba conviene confirmarlo con los árbitros."
   ],
   "claves": [
    "Estructura de salida colocada antes de que el portero tenga el balón listo.",
@@ -5411,7 +5411,7 @@
    "s15": "Núcleo: leer cuántos presionan al saque de meta y reanudar en menos de 8 s; rutina de saque de banda.",
    "s17": "Rutinas de saque de meta (corto y largo) y de banda contra la cuenta atrás; plan de 10 contra 11.",
    "s20": "Saque de meta como jugada ensayada; gestión de cambios con la regla de 10 s.",
-   "s23": "Gestión del partido: cambios, inferioridad temporal y capitán como único interlocutor (fecha de obligatoriedad a confirmar).",
+   "s23": "Gestión del partido: cambios, inferioridad temporal y capitán como único interlocutor (obligatorio en las competiciones que empiecen desde el 1-7-2027; en el fútbol juvenil la IFAB permite una zona de 4 m alrededor del árbitro a la que solo entra el capitán).",
    "pro": "Todas las reglas 2026/27 integradas en el plan de partido y en las rutinas de reanudación."
   },
   "formaciones": [
@@ -5430,7 +5430,7 @@
    "cognitivo": "Alta: leer la presión con el reloj corriendo",
    "consigna": "Ábrete antes de que el portero tenga el balón listo."
   },
-  "colombia": "La Dimayor habría aplicado en el segundo semestre de 2026 las medidas estrenadas en el Mundial 2026 (a confirmar); para Jaguares de Córdoba ya son parte del partido. En los torneos de la Liga de Córdoba conviene confirmar desde cuándo se aplican.",
+  "colombia": "La Dimayor habría aplicado en el segundo semestre de 2026 las medidas estrenadas en el Mundial 2026 (a confirmar); para Jaguares de Córdoba ya son parte del partido. En el Interclubes de Difútbol rigen las Reglas de la IFAB acogidas por la FCF (art. 30 del reglamento 2026, que no fija versión; las de 2026/27 rigen desde que la FCF las adopte), con hasta 5 cambios sin reingreso (art. 42); en los torneos de la Liga de Córdoba conviene confirmar desde cuándo se aplican.",
   "consejos": [
    {
     "autor": "Arsène Wenger (FIFA)",

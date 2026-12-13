@@ -7,7 +7,7 @@
    "puntos": [
     {
      "titulo": "FCF, Dimayor y Difútbol",
-     "texto": "La FCF gobierna el sistema. La Dimayor organiza el fútbol profesional (Primera A con 20 clubes y Primera B con 16). Difútbol organiza el fútbol aficionado, los nacionales de selecciones departamentales en categorías menores y, desde 2021, la Primera C. La Liga de Fútbol de Córdoba está afiliada a Difútbol.",
+     "texto": "La FCF gobierna el sistema. La Dimayor organiza el fútbol profesional (Primera A con 20 clubes y Primera B con 16). Difútbol organiza el fútbol aficionado, los nacionales de selecciones departamentales en categorías menores, el Campeonato Nacional Interclubes (masculino de Sub-13 a Sub-19/20, además de femenino, fútbol de salón y fútbol playa) y, desde 2021, la Primera C. La Liga de Fútbol de Córdoba está afiliada a Difútbol.",
      "fuente": {
       "titulo": "Colombian football league system (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Colombian_football_league_system"
@@ -15,8 +15,8 @@
      "verificado": true
     },
     {
-     "titulo": "Compite el departamento, no el club",
-     "texto": "En los nacionales Difútbol Sub-13, Sub-15 y Sub-17 juegan selecciones departamentales. Lo que el club controla es que sus jugadores destaquen en la Liga de Córdoba y lleguen a la Selección Córdoba.",
+     "titulo": "Selecciones departamentales e Interclubes",
+     "texto": "En los nacionales Difútbol Sub-13, Sub-15 y Sub-17 de selecciones juega el departamento: el club controla que sus jugadores destaquen en la Liga de Córdoba y lleguen a la Selección Córdoba. Aparte, en el Campeonato Nacional Interclubes compiten los propios clubes afiliados a una liga o a la Dimayor.",
      "fuente": {
       "titulo": "El Heraldo – Córdoba debutó con victoria en el Sub-13",
       "url": "https://www.elheraldo.co/deportes/2025/02/06/cordoba-debuto-con-victoria-en-el-campeonato-de-futbol-masculino-sub-13"
@@ -24,13 +24,20 @@
      "verificado": true
     },
     {
-     "titulo": "Regla de edad (confirmada por Juan)",
-     "texto": "En una categoría Sub-N juegan los nacidos desde el 1 de enero del año (temporada − N). En 2026: Sub-13 desde 2013, Sub-15 desde 2011, Sub-17 desde 2009, Supercopa Juvenil (Sub-20) desde 2006. Algunas categorías 'B' (Sub-17B, Sub-20B) exigen cupos de jugadores de ciertos años; en la plataforma es un parámetro editable por temporada.",
+     "titulo": "Campeonato Nacional Interclubes 2026 (Difútbol)",
+     "texto": "Reglamento General, Resolución 06125 del 30-11-2025. Categorías masculinas: Sub-13 (nacidos desde 2013), Sub-15 (desde 2011), Sub-17 (desde 2009; divisiones A y B), Sub-19/20 (25 nacidos desde 2007 y 5 desde 2006; divisiones A y B) y Primera C (edad libre); el art. 1 nombra también Sub-21 y Sub-23, sin régimen de edad en el art. 12. Reglas de la IFAB acogidas por la FCF y Difútbol (art. 30, sin fijar versión); 2 × 45 min y 2 × 40 en Sub-13 y Sub-15; hasta 5 cambios sin reingreso; planilla de 18 y hasta 30 inscritos por club. Fases (art. 24): preliminar por zona (eliminatoria, semifinal y final regional), semifinal o interzonal nacional y gran final nacional.",
      "fuente": {
-      "titulo": "Dato confirmado por el usuario; contrastar con la resolución anual de Difútbol / Liga de Córdoba",
-      "url": "https://www.elheraldo.co/region/2025/02/10/tres-equipos-del-caribe-estan-en-las-semifinales-del-campeonato-nacional-sub-13/"
+      "titulo": "Difútbol – Reglamento General Interclubes 2026, Resolución 06125 (documento aportado por Juan)"
      },
-     "verificado": false
+     "verificado": true
+    },
+    {
+     "titulo": "Regla de edad (confirmada por Juan)",
+     "texto": "En una categoría Sub-N juegan los nacidos desde el 1 de enero del año (temporada − N). El reglamento Interclubes 2026 de Difútbol lo confirma: Sub-13 desde 2013, Sub-15 desde 2011 y Sub-17 desde 2009. La excepción es el Sub-19/20: 25 inscritos nacidos desde 2007 y 5 desde 2006. Para la Supercopa Juvenil (Sub-20), desde 2006 [a confirmar para 2026]. En la plataforma es un parámetro editable por temporada.",
+     "fuente": {
+      "titulo": "Difútbol – Reglamento General Interclubes 2026, art. 12 (documento aportado por Juan)"
+     },
+     "verificado": true
     },
     {
      "titulo": "Veedurías de la FCF",
