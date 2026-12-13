@@ -172,11 +172,11 @@
  },
  {
   "id": "s20",
-  "nombre": "Supercopa Juvenil (Sub-20)",
-  "n": 20,
-  "organizador": "Supercopa Juvenil de la FCF con clubes profesionales (en 2026 aparece como 'Supercopa Juvenil Dimayor'); la participación de clubes aficionados se basa en el formato de 2019 [A CONFIRMAR para 2026]. Difútbol organiza además el Interclubes Sub-19/20, con divisiones A (hasta 60 clubes) y B (Resolución 06125).",
-  "formato": "Supercopa: fútbol 11 con Reglas IFAB; cupos y cambios [A CONFIRMAR]. Interclubes Sub-19/20 2026: fútbol 11, 2 × 45 min, hasta 5 cambios sin reingreso, planilla de 18 y hasta 30 inscritos: 25 nacidos desde el 1-1-2007 y 5 desde el 1-1-2006. Interligas Sub-19 2026 (selecciones): nacidos desde el 1-1-2007, sede fija, 2 × 45 min, hasta 5 cambios.",
-  "aConfirmar": true,
+  "nombre": "Supercopa Juvenil (Sub-19/20)",
+  "n": 19,
+  "organizador": "Supercopa Juvenil FCF 2026 (Resolución 5127 del 9-1-2026): la organiza la FCF con un comité de FCF, Dimayor y Difútbol. Es invitacional y es el Torneo Nacional Sub-19 Categoría A: 60 clubes profesionales y aficionados, un equipo Sub-19 masculino cada uno. Los 10 últimos pierden la invitación y entran los 10 primeros del Sub-19 B de Difútbol. El campeón representa a Colombia en la CONMEBOL Libertadores Sub-20 2027 (si la CONMEBOL lo acepta). Los clubes aficionados deben jugar al menos una categoría de su liga departamental.",
+  "formato": "Supercopa 2026: Reglas IFAB 2025/26 (art. 7), 2 × 45 min con descanso de hasta 15 (art. 100), hasta 5 cambios y planilla de 18 (11 + 7) (art. 36 y 108). Seis grupos de 10 a ida y vuelta (18 partidos); pasan 1.º, 2.º y los 4 mejores terceros; desde octavos, todo a ida y vuelta (si empatan en puntos: diferencia de goles y luego penales). Solo jugadores colombianos; hasta 30 inscritos: 23 nacidos desde el 1-1-2007 y 7 desde el 1-1-2009, con 2 nacidos en 2009 siempre en la cancha (art. 31 y 36). Director técnico con Licencia A (CONMEBOL o FCF) y asistente con al menos la C (art. 34). Interclubes Sub-19/20 de Difútbol (Res. 06125): 25 nacidos desde 2007 y 5 desde 2006. Interligas Sub-19 (selecciones): nacidos desde 2007, sede fija, 2 × 45 min, hasta 5 cambios.",
+  "aConfirmar": false,
   "prioridades": {
    "tactico": [
     "Box midfield y asimetrías",
@@ -213,7 +213,7 @@
   ],
   "metodologia": "Periodización Táctica / Entrenamiento Estructurado (morfociclo completo).",
   "carga": "Propuesta orientativa: 4–5 sesiones/semana de 90 min; morfociclo completo; sRPE semanal; carga reducida el día previo al partido.",
-  "nota": "Regla de edad confirmada por Juan: en Sub-N juegan los nacidos desde el 1 de enero de (temporada − N). Temporada 2026: nacidos desde el 1-1-2006. En el Interclubes Sub-19/20 la regla general no basta: 25 de los 30 inscritos deben ser nacidos desde 2007 y solo 5 desde 2006. Desde 2025-II la Dimayor permite 9 cambios en vez de 7 si hay dos Sub-20 en el banco."
+  "nota": "En 2026 la categoría es Sub-19 en las tres competencias (Supercopa, Interclubes e Interligas): la base son los nacidos desde 2007, y cada reglamento fija sus cupos (en la Supercopa, 7 cupos y 2 en cancha para los nacidos desde 2009; en el Interclubes, 5 cupos para los de 2006). Un jugador de las divisiones menores de un club profesional puede jugar también con una categoría superior de su club si entre partidos pasan al menos 18 horas (art. 32). Desde 2025-II la Dimayor permite 9 cambios en vez de 7 en el fútbol profesional si hay dos Sub-20 en el banco."
  },
  {
   "id": "s23",
