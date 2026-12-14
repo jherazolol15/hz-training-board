@@ -5816,9 +5816,9 @@
     }
    ]
   },
-  "ataqueTexto": "Con balón pasa a 3-2-4-1 asimétrico: el LI se queda como tercer central, el 8 baja junto al 6 (3+2), el LD da amplitud por la derecha, el MI por la izquierda y el 10 y el MD ocupan los carriles interiores (half-spaces). Alternativa: el 6 se incrusta entre centrales (como el 1-4-3-3).",
+  "ataqueTexto": "Con balón pasa a 3-2-4-1 asimétrico: el 2 se cierra como tercer central (línea de 3 con el 5, el 4 y el 2), el 8 baja junto al 6 (3+2), el 3 da amplitud por la izquierda, el 7 por la derecha y el 10 y el 11 ocupan los carriles interiores. Alternativa: el 6 se incrusta entre centrales (como el 1-4-3-3).",
   "defensaTexto": "Sin balón, línea de cuatro medios por delante del 6, que protege el espacio delante de los centrales y casi nunca se suma a esa línea. El 9 presiona a los centrales o tapa al pivote (unos 31 m de la defensa al 9). Los volantes cierran por dentro y empujan hacia la banda; para presión alta, los dos interiores suben (4-1-2-3).",
-  "transicionDefensiva": "Vigilancia 3+2 con la estructura asimétrica (LI, DCI, DCD + 6 y 8). Tras pérdida, el 6 es el primer freno por dentro y no debe saltar lejos; contrapresión de los cuatro de arriba. El punto débil es la espalda del LD que subió: el DCD temporiza y el 8 cierra.",
+  "transicionDefensiva": "Vigilancia 3+2 con la estructura asimétrica (el 5, el 4 y el 2 + el 6 y el 8). Tras pérdida, el 6 es el primer freno por dentro y no debe saltar lejos; contrapresión de los cuatro de arriba. El punto débil es la espalda del 3 que subió: el 5 temporiza y el 8 cierra.",
   "fortalezas": [
    "Compacidad y protección central: el 6 hace de escoba.",
    "Transición rápida a presión alta (los interiores suben).",
