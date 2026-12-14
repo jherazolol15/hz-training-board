@@ -3284,7 +3284,7 @@
  {
   "id": "343",
   "nombre": "1-3-4-3",
-  "resumen": "Tres centrales, dos carrileros, doble pivote y tres arriba (incluye la variante 1-3-4-2-1 con dos mediapuntas). Sale en 3+2 de serie y crea superioridades por dentro y por fuera, pero exige carrileros con gran capacidad física.",
+  "resumen": "Tres centrales, dos carrileros, doble pivote y tres arriba (incluye la variante 1-3-4-2-1 con dos mediapuntas). Sale en 3+2 de serie y crea superioridades por dentro y por fuera, pero exige carrileros con gran capacidad física. En el club, la línea de 3 sale de la línea de 4: el lateral derecho (2) se cierra como central derecho, con el 5 a la izquierda y el 4 en el medio; el 3 y el 8 son los carrileros, el 10 y el 6 el doble pivote y arriba van 11, 9 y 7. Contra dos puntas 9 y 10, el 6 baja entre el 5 y el 4.",
   "posiciones": {
    "nominal": [
     {
@@ -4526,7 +4526,7 @@
  {
   "id": "3412",
   "nombre": "1-3-4-1-2",
-  "resumen": "Sistema de AJUSTE, no formativo: tres centrales, carrileros, doble pivote, un 10 y dos puntas. Tiene sentido si cuentas con un 10 diferencial o contra rivales con dos puntas; columna central muy sólida pero poca amplitud. Casi no hay evidencia de su uso en Colombia ni en la élite actual.",
+  "resumen": "Sistema de AJUSTE, no formativo: tres centrales, carrileros, doble pivote, un 10 y dos puntas. Tiene sentido si cuentas con un 10 diferencial o contra rivales con dos puntas; columna central muy sólida pero poca amplitud. Casi no hay evidencia de su uso en Colombia ni en la élite actual. En el club, la línea de 3 sale de la línea de 4: el lateral derecho (2) se cierra como central derecho, con el 5 a la izquierda y el 4 en el medio; el 3 y el 7 son los carrileros, el 8 y el 6 el doble pivote, el 10 de enganche y arriba el 11 y el 9. Contra dos puntas 9 y 10, el 6 baja entre el 5 y el 4.",
   "posiciones": {
    "nominal": [
     {
@@ -8120,7 +8120,7 @@
  {
   "id": "532",
   "nombre": "1-5-3-2",
-  "resumen": "Tres centrales, dos carrileros, tres medios (6, 8 y 10) y dos puntas. Es uno de los dos sistemas de línea de 3 del ADN Jaguares: muy sólido por dentro y con dos delanteros para la transición. Con balón NO es un bloque bajo: los carrileros se adelantan y queda un 3-5-2 / 3-1-4-2 amplio.",
+  "resumen": "Tres centrales, dos carrileros, tres medios (6, 8 y 10) y dos puntas. Es uno de los dos sistemas de línea de 3 del ADN Jaguares: muy sólido por dentro y con dos delanteros para la transición. Con balón NO es un bloque bajo: los carrileros se adelantan y queda un 3-5-2 / 3-1-4-2 amplio. En el club, la línea de 3 sale de la línea de 4: el lateral derecho (2) se cierra como central derecho, con el 5 a la izquierda y el 4 en el medio; el 3 y el 7 son los carrileros, el 6 de eje con el 10 y el 8 por delante, y arriba el 11 y el 9. Contra dos puntas 9 y 10, el 6 baja entre el 5 y el 4.",
   "posiciones": {
    "nominal": [
     {

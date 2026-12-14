@@ -8,6 +8,27 @@
     return D.enfrentar;
   }
   window.HZ.loadEnfrentar = load;
+  // equivalencia entre las fichas de formación del sitio y los esquemas de los apuntes (solo las que coinciden)
+  const EQUIV = { '433': '4-3-3', '4231': '4-2-1-3', '343': '3-4-3', '3412': '3-4-1-2', '532': '3-3-2-2', '41212': '4-3-1-2' };
+  const base = s => String(s).replace(/ \(.*\)$/, '');
+  window.HZ.enfFormacion = async (el, fid, vs, fName) => {
+    const yo = EQUIV[fid]; if (!el || !yo) return;
+    const E = await load(); if (!E || !el.isConnected) return;
+    const comoRival = E.cruces.filter(c => base(c.rival) === yo);
+    const comoPropio = E.cruces.filter(c => base(c.propio) === yo);
+    const ri = EQUIV[vs];
+    const par = ri ? comoPropio.find(c => base(c.rival) === ri) : null;
+    const lnk = c => `<a href="#enf/${h(c.id)}">${h(c.titulo)}</a>`;
+    const uniq = a => a.filter((c, i) => a.findIndex(x => x.rival === c.rival && x.propio === c.propio) === i);
+    el.innerHTML = `<h2>Cruces del club (Bielsa)</h2><p class="muted">En los apuntes del club este sistema es el ${h(yo)}. Uno más atrás que sus delanteros, al hombre en el medio y uno menos arriba.</p>
+      ${par ? `<h3>${h(par.titulo)}</h3><div class="two"><div id="xeb"></div><div><p>${h(par.texto)}</p><ul class="clean">${par.marcas.map(x => `<li>Nuestro <strong>${h(x.propio)}</strong> marca a su <strong>${h(x.rival)}</strong></li>`).join('')}</ul></div></div>`
+        : vs ? `<p class="muted">Contra ${h(fName(vs))} no hay un cruce dibujado en los apuntes con este sistema.</p>` : ''}
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">
+        <div><h3>Lo usamos contra</h3>${comoPropio.length ? `<ul class="clean">${uniq(comoPropio).map(c => `<li>Rival en ${h(c.rival)}: ${lnk(c)}</li>`).join('')}</ul>` : '<p class="muted">Los apuntes no lo recomiendan como respuesta a ningún sistema.</p>'}</div>
+        <div><h3>Si el rival lo juega</h3>${comoRival.length ? `<ul class="clean">${uniq(comoRival).map(c => `<li>Nosotros en ${h(c.propio)}: ${lnk(c)}</li>`).join('')}</ul>` : '<p class="muted">Sin respuesta en los apuntes.</p>'}</div>
+      </div>`;
+    if (par) { const b = boardIn($('#xeb', el), par.frames); setTimeout(() => { try { b.play(); } catch { } }, 400); }
+  };
   V.enfrentar = async (m) => {
     m.innerHTML = '<p class="muted">Cargando…</p>';
     const E = await load();

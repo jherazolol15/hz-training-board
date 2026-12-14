@@ -28,11 +28,14 @@
   const FALL = [2, 3, 4, 5, 7, 8, 10, 11, 1, 6, 9];
   function numMap(labels) {
     const used = new Set(), m = {};
+    // línea de 3 del club: sale de la línea de 4 con el lateral derecho cerrado (5 izquierda, 4 en el medio, 2 a la derecha); carrileros 3 y 7 (8 si ya hay extremo derecho)
+    const tres = labels.includes('DC') && labels.includes('DCI') && labels.includes('DCD');
+    const PR = tres ? Object.assign({}, PREF, { DCI: [5], DC: [4], DCD: [2], CAI: [3], CAD: labels.includes('ED') || labels.includes('MD') ? [8, 7] : [7, 8] }) : PREF;
     // en 1-4-4-2 y 1-4-2-3-1 el sitio llama 5 al segundo pivote: el central izquierdo se queda con el 5 y ese volante pasa a ser el 8 (volante mixto)
     const defer5 = ['DCI', 'DC'].some(x => labels.includes(x)) && labels.includes('5') && !labels.includes('8');
     labels.forEach(l => { if (/^\d+$/.test(l) && +l >= 1 && +l <= 11 && !(defer5 && l === '5')) { m[l] = +l; used.add(+l); } });
     const todo = ORDER.filter(l => labels.includes(l));
-    todo.forEach(l => { const n = (PREF[l] || []).find(x => !used.has(x)); if (n) { m[l] = n; used.add(n); } });
+    todo.forEach(l => { const n = (PR[l] || []).find(x => !used.has(x)); if (n) { m[l] = n; used.add(n); } });
     if (defer5) { const n = used.has(8) ? FALL.find(x => !used.has(x)) : 8; if (n) { m['5'] = n; used.add(n); } }
     todo.forEach(l => { if (m[l]) return; const n = FALL.find(x => !used.has(x)); if (n) { m[l] = n; used.add(n); } });
     return m;
