@@ -4,7 +4,7 @@
   "momento": "tad",
   "vuelta": 1,
   "ampliacion": false,
-  "titulo": "Rest defence (defensa de vigilancia)",
+  "titulo": "Vigilancia (rest defence)",
   "resumen": "Organizar, mientras atacamos, a los jugadores que quedan detrás del balón para frenar el contraataque antes de que nazca.",
   "problema": {
    "enunciado": "Tu equipo ataca bien pero cada pérdida termina en una contra peligrosa. Sin mirar la teoría: ¿cuántos jugadores dejarías detrás del balón y dónde, si el rival deja a tres arriba?",
@@ -108,30 +108,30 @@
    }
   },
   "concepto": [
-   "La rest defence son los jugadores que el equipo deja detrás del balón mientras ataca. Su trabajo es controlar el espacio central y a los delanteros que el rival deja arriba, para que la contra muera en el primer pase. Spielverlagerung la organiza en dos capas: una primera línea (centrales) y una segunda (medios o laterales por dentro) lista para saltar.",
+   "La vigilancia son los jugadores que el equipo deja detrás del balón mientras ataca. Su trabajo es controlar el espacio central y a los delanteros que el rival deja arriba, para que la contra muera en el primer pase. Spielverlagerung la organiza en dos capas: una primera línea (centrales) y una segunda (medios o laterales por dentro) lista para saltar.",
    "No es un número fijo: depende de cuántos atacantes deja el rival. La regla práctica es +1: si deja a dos, tres; si deja a tres, cuatro. En la Euro 2024 UEFA observó estructuras 2+3 y 3+2 para contener a rivales con cinco atacantes.",
-   "Un estudio de 153 partidos de la Bundesliga (Forcher et al., 2023) encontró que lo que más protege es que el contraataque dure poco. Por eso la rest defence y la contrapresión (lección 2.2) son la misma idea: dejar al equipo colocado para recuperar en segundos."
+   "Un estudio de 153 partidos de la Bundesliga (Forcher et al., 2023) encontró que lo que más protege es que el contraataque dure poco. Por eso la vigilancia y la contrapresión (lección 2.2) son la misma idea: dejar al equipo colocado para recuperar en segundos."
   ],
   "claves": [
-   "Contar antes de atacar: rivales arriba + 1 = mi rest defence.",
+   "Contar antes de atacar: rivales arriba + 1 = mi vigilancia.",
    "Primera línea (centrales) y segunda línea (6 y lateral por dentro) a 10–12 m: nunca planos.",
-   "Proteger primero el carril central y los half-spaces; la banda puede esperar.",
+   "Proteger primero el carril central y los carriles interiores (half-spaces); la banda puede esperar.",
    "Distancia de marca: ni pegado (se desmarca a la espalda) ni suelto (recibe y gira).",
    "Asimetría: si sube un lateral, el otro se queda o se mete por dentro.",
    "El POR adelantado como líbero completa la estructura."
   ],
   "errores": [
-   "Rest defence plana o demasiado baja → separar las dos líneas 10–12 m y adelantar a los centrales.",
+   "Vigilancia plana o demasiado baja → separar las dos líneas 10–12 m y adelantar a los centrales.",
    "Laterales y 6 suben a la vez y dejan a los centrales 2v2 → regla de asimetría: siempre uno se queda.",
    "No ver al tercer hombre rival que llega desde atrás → el 6 escanea antes de cada pase propio.",
    "Segunda línea lejos del balón: no puede contrapresionar → atacar con distancias cortas.",
    "Marcar demasiado pegado o demasiado suelto → a un brazo y medio, goal-side, viendo balón y hombre."
   ],
   "pizarra": {
-   "titulo": "Rest defence 2+3 → 3+2 y recuperación en 5 s",
+   "titulo": "Vigilancia 2+3 → 3+2 y recuperación en 5 s",
    "frames": [
     {
-     "texto": "Atacamos por la izquierda. Detrás del balón quedan DCI y DCD (primera línea) y 6, LI y LD por dentro (segunda línea): un 2+3 que protege el centro y los half-spaces.",
+     "texto": "Atacamos por la izquierda. Detrás del balón quedan DCI y DCD (primera línea) y 6, LI y LD por dentro (segunda línea): un 2+3 que protege el centro y los carriles interiores.",
      "eq": [
       {
        "r": "POR",
@@ -245,7 +245,7 @@
        "w": 18,
        "h": 32,
        "c": "c",
-       "txt": "rest defence 2+3"
+       "txt": "vigilancia 2+3"
       },
       {
        "x": 28,
@@ -656,7 +656,7 @@
    ]
   },
   "ejercicio": {
-   "nombre": "Ataque 7v5 con rest defence",
+   "nombre": "Ataque 7v5 con vigilancia",
    "espacio": [
     72,
     68
@@ -668,12 +668,12 @@
     "Los azules atacan la portería grande; DCI, DCD y 6 no pueden pasar la línea de 70 m.",
     "Los dos delanteros rojos esperan en la mitad del campo y no defienden.",
     "Si los rojos roban, contraatacan 4v3 (los 2 delanteros + 2 defensores que se suman) hacia la portería de la línea de 33 m.",
-    "El entrenador congela la jugada al azar y revisa la rest defence."
+    "El entrenador congela la jugada al azar y revisa la vigilancia."
    ],
-   "puntuacion": "Gol azul = 1; gol azul con rest defence correcta en el momento del tiro = 2; contraataque rojo cortado antes de 6 s = 1 punto azul; gol rojo = 2.",
+   "puntuacion": "Gol azul = 1; gol azul con vigilancia correcta en el momento del tiro = 2; contraataque rojo cortado antes de 6 s = 1 punto azul; gol rojo = 2.",
    "progresiones": [
     "El rival deja a tres arriba: los azules deben dejar a cuatro.",
-    "Rest defence asimétrica: el LD se queda y el LI ataca, y luego al revés.",
+    "Vigilancia asimétrica: el LD se queda y el LI ataca, y luego al revés.",
     "Contraataque rojo 5v4 con un medio rojo que se suma."
    ],
    "regresiones": [
@@ -688,7 +688,7 @@
    ],
    "carga": "media",
    "frame": {
-    "texto": "Ataque 7v5 con rest defence 2+1 contra dos delanteros rojos que esperan. Si roban, contragolpean hacia la portería de la línea de 33 m.",
+    "texto": "Ataque 7v5 con vigilancia 2+1 contra dos delanteros rojos que esperan. Si roban, contragolpean hacia la portería de la línea de 33 m.",
     "eq": [
      {
       "r": "DCI",
@@ -832,7 +832,7 @@
    "s13": "Regla de 3 atrás (dos centrales + 1) en juegos de 7v7–9v9.",
    "s15": "2+1 y 3+1 según los delanteros rivales; aprender a contar.",
    "s17": "2+3 y 3+2 (+1) con lateral asimétrico; conexión con la contrapresión.",
-   "s20": "Rest defence asimétrica y por rival (análisis previo).",
+   "s20": "Vigilancia asimétrica y por rival (análisis previo).",
    "s23": "Referencia: plan por rival y ajuste en partido.",
    "pro": "Especializada: roles fijos y ajustes con el marcador."
   },
@@ -853,7 +853,7 @@
    "cognitivo": "Contar rivales arriba antes de cada ataque; escaneo continuo del 6.",
    "consigna": "Cuenta los delanteros rivales y quédate con uno más."
   },
-  "colombia": "Arturo Reyes (Junior campeón 2023-II) contó que su equipo ofensivo era frágil en la transición ataque-defensa y que corregirlo fue clave. En la Selección de Lorenzo, con laterales profundos como Daniel Muñoz, la rest defence del 6 y el lateral contrario sostiene ese estilo.",
+  "colombia": "Arturo Reyes (Junior campeón 2023-II) contó que su equipo ofensivo era frágil en la transición ataque-defensa y que corregirlo fue clave. En la Selección de Lorenzo, con laterales profundos como Daniel Muñoz, la vigilancia del 6 y el lateral contrario sostiene ese estilo.",
   "consejos": [
    {
     "autor": "Forcher et al. (investigación)",
@@ -996,9 +996,9 @@
    },
    {
     "tipo": "situacion",
-    "enunciado": "Diagnóstico: el equipo pierde el balón y el R10 recibe solo entre las dos líneas de tu rest defence y conduce. ¿Qué falló?",
+    "enunciado": "Diagnóstico: el equipo pierde el balón y el R10 recibe solo entre las dos líneas de tu vigilancia y conduce. ¿Qué falló?",
     "frame": {
-     "texto": "La rest defence quedó plana: DCI, DCD y 6 a la misma altura.",
+     "texto": "La vigilancia quedó plana: DCI, DCD y 6 a la misma altura.",
      "eq": [
       {
        "r": "DCI",
@@ -1106,12 +1106,12 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "Es el error de la rest defence 'plana o demasiado baja': el 6 debía estar unos 10–12 m por delante de los centrales, controlando al R10. Que salgan los dos centrales deja solo al R9.",
+    "explicacion": "Es el error de la vigilancia 'plana o demasiado baja': el 6 debía estar unos 10–12 m por delante de los centrales, controlando al R10. Que salgan los dos centrales deja solo al R9.",
     "nivel": 4
    },
    {
     "tipo": "opcion",
-    "enunciado": "Según el estudio de Forcher et al. (2023) en la Bundesliga, ¿qué factor pesó más en el éxito de la rest defence?",
+    "enunciado": "Según el estudio de Forcher et al. (2023) en la Bundesliga, ¿qué factor pesó más en el éxito de la vigilancia?",
     "opciones": [
      "Que el contraataque rival durara poco (recuperar rápido)",
      "Tener a los laterales muy abiertos",
@@ -1123,7 +1123,7 @@
    },
    {
     "tipo": "opcion",
-    "enunciado": "¿Cuál de estas consignas resume mejor la regla práctica de la rest defence?",
+    "enunciado": "¿Cuál de estas consignas resume mejor la regla práctica de la vigilancia?",
     "opciones": [
      "Uno más que los atacantes que el rival deja arriba (+1)",
      "Siempre cinco jugadores atrás, ataque como ataque el rival",
@@ -1240,7 +1240,7 @@
   },
   "concepto": [
    "La contrapresión (gegenpressing) es presionar de inmediato tras perder el balón, con varios jugadores cerca, para recuperarlo antes de que el rival se organice. Exige atacar con distancias cortas: solo se puede presionar al perder si se está cerca del balón. Por eso condiciona la forma de atacar.",
-   "Funciona por roles: uno presiona al poseedor, otros cierran las líneas de pase cercanas (banda, dentro, vertical) y la rest defence adelanta la línea. El objetivo es encerrar al poseedor y provocar un control malo o un pase forzado.",
+   "Funciona por roles: uno presiona al poseedor, otros cierran las líneas de pase cercanas (banda, dentro, vertical) y la vigilancia (rest defence) adelanta la línea. El objetivo es encerrar al poseedor y provocar un control malo o un pase forzado.",
    "La \"regla de los 5 segundos\" se atribuye popularmente a Guardiola, pero Gündoğan dijo en 2017 que en el City no existía tal regla y que todo depende de la situación. Aquí la usamos como herramienta pedagógica: un tiempo límite que obliga a reaccionar rápido y a saber cuándo dejar de presionar y replegar."
   ],
   "claves": [
@@ -1254,7 +1254,7 @@
   "errores": [
    "Lamentarse tras la pérdida (1–2 s perdidos) → consigna \"pierdo y salto\".",
    "Solo presiona el que perdió el balón → roles fijos de los dos o tres más cercanos.",
-   "Presionar con todos sin rest defence → la contrapresión empieza en la rest defence (2.1).",
+   "Presionar con todos sin vigilancia → la contrapresión empieza en la vigilancia (2.1).",
    "Contrapresión \"eterna\" cuando el rival ya salió → al superar la primera línea, repliegue.",
    "Presionar recto y abrir la banda → carreras que cierran la línea de pase más peligrosa."
   ],
@@ -2114,7 +2114,7 @@
     "tipo": "opcion",
     "enunciado": "¿Qué condición del ataque hace posible la contrapresión?",
     "opciones": [
-     "Atacar con distancias cortas cerca del balón y con rest defence detrás",
+     "Atacar con distancias cortas cerca del balón y con vigilancia detrás",
      "Atacar muy abiertos para estirar al rival al máximo",
      "Que solo el jugador que pierde el balón presione"
     ],
@@ -3017,7 +3017,7 @@
    },
    {
     "tipo": "situacion",
-    "enunciado": "Diagnóstico: en el repliegue, el LI vuelve pegado a la banda y el RED recibe solo en el half-space izquierdo. ¿Dónde estuvo el fallo?",
+    "enunciado": "Diagnóstico: en el repliegue, el LI vuelve pegado a la banda y el RED recibe solo en el carril interior (half-space) izquierdo. ¿Dónde estuvo el fallo?",
     "frame": {
      "texto": "Repliegue por fuera.",
      "eq": [
@@ -3088,14 +3088,14 @@
        "w": 30,
        "h": 11,
        "c": "b",
-       "txt": "half-space libre"
+       "txt": "carril interior libre"
       }
      ],
      "material": []
     },
     "opciones": [
      {
-      "texto": "Percepción y ruta: debía replegar por dentro (embudo), hacia el half-space",
+      "texto": "Percepción y ruta: debía replegar por dentro (embudo), hacia el carril interior",
       "marca": [
        44,
        16
@@ -3245,7 +3245,7 @@
    }
   },
   "concepto": [
-   "Cuando la rest defence y el repliegue no bastan, uno o dos defensores quedan en inferioridad. El objetivo ya no es robar, sino ganar tiempo: cada segundo que dura el contraataque acerca a los compañeros que vuelven. El estudio de Forcher et al. (2023) en la Bundesliga respalda la idea de que los contraataques largos favorecen a la defensa.",
+   "Cuando la vigilancia (rest defence) y el repliegue no bastan, uno o dos defensores quedan en inferioridad. El objetivo ya no es robar, sino ganar tiempo: cada segundo que dura el contraataque acerca a los compañeros que vuelven. El estudio de Forcher et al. (2023) en la Bundesliga respalda la idea de que los contraataques largos favorecen a la defensa.",
    "En 1v2 el defensor tapa el pase, no al portador: retrocede entre el balón y el segundo atacante, deja que el portero se encargue del tiro lejano y no se compromete. En 2v3 los dos defensores retroceden estrechos y escalonados: el del lado del balón temporiza orientando hacia fuera y el otro cierra el centro y vigila al tercer atacante.",
    "La comunicación del portero ordena la defensa (\"¡temporiza!\", \"¡cierra dentro!\"). El momento de entrar llega cuando aparece la ayuda o cuando el atacante queda en la banda sin pase interior (elaboración propia)."
   ],
@@ -9945,7 +9945,7 @@
   "ampliacion": false,
   "titulo": "Defensa del área, de los centros y gestión de la línea",
   "resumen": "Ocupar las zonas de remate, ver balón y hombre, atacar el balón y salir juntos tras el despeje.",
-  "avisoCabeceo": "Sub-15 (pico de crecimiento): limitar las repeticiones de cabeceo por sesión, usar balón de tamaño y presión adecuados y pasar a situaciones reales de forma progresiva y supervisada, como pide la guía UEFA por edades. Sub-17: cabeceo integrado con control del volumen. No se publican cifras hasta verificarlas en la guía.",
+  "avisoCabeceo": "Sub-15 (pico de crecimiento): limitar las repeticiones de cabeceo por sesión, usar balón de tamaño y presión adecuados y pasar a situaciones reales con presión pasiva, como pide el Marco UEFA de cabeceo juvenil (nov. 2026), que en Sub-14 y Sub-15 no fija un tope numérico. Sub-16 en adelante: cabeceo integrado con control del volumen.",
   "problema": {
    "enunciado": "Tu equipo encaja goles de centros laterales aunque tiene más defensores que atacantes en el área. ¿A quién está viendo cada defensor?",
    "frame": {
@@ -11180,7 +11180,7 @@
   "concepto": [
    "Tras el robo hay una decisión en un segundo. Si el rival está desordenado (laterales arriba, centrales abiertos), se busca verticalidad: primer pase hacia delante, a la espalda o al 9. Si está organizado y presiona, se busca seguridad: sacar el balón de la zona de presión para pasar a ataque organizado.",
    "Regla sencilla para el jugador: primero mirar al 9 y a la espalda. Si hay espacio, vertical; si no, seguridad. Los demás ayudan con dos movimientos simultáneos: uno o dos atacan la espalda y otro ofrece el apoyo cercano.",
-   "En la Premier League 2025-26 los contraataques rápidos bajaron a 1,56 por partido (desde 2,04), señal de mejores rest defences. Por eso el primer pase debe ser rápido y bien elegido: la ventana dura muy poco."
+   "En la Premier League 2025-26 los contraataques rápidos bajaron a 1,56 por partido (desde 2,04), señal de mejores vigilancias (rest defences). Por eso el primer pase debe ser rápido y bien elegido: la ventana dura muy poco."
   ],
   "claves": [
    "Primero mirar al 9 y a la espalda: si hay espacio, vertical.",
@@ -12300,7 +12300,7 @@
    }
   },
   "concepto": [
-   "El contraataque es una fase propia en el marco de análisis de la FIFA (EFI). Con superioridad, la clave es que los defensores tengan que decidir: tres carriles ocupados (central y dos half-spaces o exteriores), con 12–15 m entre atacantes. El poseedor conduce directo hacia los defensores para fijarlos; los demás corren en curva para mantenerse en línea con el último defensor.",
+   "El contraataque es una fase propia en el marco de análisis de la FIFA (EFI). Con superioridad, la clave es que los defensores tengan que decidir: tres carriles ocupados (central y dos carriles interiores (half-spaces) o exteriores), con 12–15 m entre atacantes. El poseedor conduce directo hacia los defensores para fijarlos; los demás corren en curva para mantenerse en línea con el último defensor.",
    "El ritmo lo marca el defensor: mientras nadie sale, se conduce; cuando uno se compromete, se pasa a su par libre. En 4v3 aparece el jugador que llega desde atrás: su llegada de cara a la frontal es la mejor opción cuando los centrales se hunden, porque el pase atrás raso fue la entrega más eficaz en juego abierto según UEFA.",
    "Las cifras concretas de distancia y tiempo (12–15 m, menos de 10 s) son referencias de entrenamiento propias, no datos de un estudio. Colombia remató 69 veces en el Mundial 2026 y marcó 5 goles: la eficacia en estas situaciones es una prioridad nacional."
   ],
@@ -12323,7 +12323,7 @@
    "titulo": "3v2 que se convierte en 4v3: fijar, pasar y llegar",
    "frames": [
     {
-     "texto": "Robo y 3v2: el 10 conduce por el carril central; el 9 y el ED se abren a los half-spaces, a 12–15 m del poseedor. El 8 llega como cuarto hombre; el R6 persigue. El 6 se queda (rest defence).",
+     "texto": "Robo y 3v2: el 10 conduce por el carril central; el 9 y el ED se abren a los carriles interiores, a 12–15 m del poseedor. El 8 llega como cuarto hombre; el R6 persigue. El 6 se queda (rest defence).",
      "eq": [
       {
        "r": "10",
@@ -12385,7 +12385,7 @@
        "w": 35,
        "h": 11,
        "c": "c",
-       "txt": "half-space izq."
+       "txt": "carril interior izq."
       },
       {
        "x": 55,
@@ -12393,7 +12393,7 @@
        "w": 35,
        "h": 11,
        "c": "c",
-       "txt": "half-space der."
+       "txt": "carril interior der."
       },
       {
        "x": 55,
@@ -14225,8 +14225,8 @@
   "vuelta": 1,
   "ampliacion": false,
   "titulo": "Córner ofensivo: el modelo Arsenal (Nicolas Jover)",
-  "resumen": "Córner con roles: lanzador, rematador, bloqueadores, pantalla sobre el portero, primer palo, rechace y rest defence.",
-  "avisoCabeceo": "Sub-15 (pico de crecimiento): limitar las repeticiones de cabeceo por sesión, usar balón de tamaño y presión adecuados y pasar a situaciones reales de forma progresiva y supervisada, como pide la guía UEFA por edades. Sub-17: cabeceo integrado con control del volumen. No se publican cifras hasta verificarlas en la guía.",
+  "resumen": "Córner con roles: lanzador, rematador, bloqueadores, pantalla sobre el portero, primer palo, rechace y vigilancia (rest defence).",
+  "avisoCabeceo": "Sub-15 (pico de crecimiento): limitar las repeticiones de cabeceo por sesión, usar balón de tamaño y presión adecuados y pasar a situaciones reales con presión pasiva, como pide el Marco UEFA de cabeceo juvenil (nov. 2026), que en Sub-14 y Sub-15 no fija un tope numérico. Sub-16 en adelante: cabeceo integrado con control del volumen.",
   "problema": {
    "enunciado": "Tus córners casi nunca acaban en remate: todos van al mismo punto y sus marcadores los siguen sin problema. ¿Qué tareas distintas darías a cada jugador?",
    "frame": {
@@ -14336,11 +14336,11 @@
   "concepto": [
    "El balón parado vive un momento récord: al inicio de la Premier 2025-26, el 25 % de los goles sin contar los penales llegaba a balón parado, el porcentaje más alto en 10 temporadas. El Arsenal de Nicolas Jover batió en 2025-26 el récord de goles de córner en una temporada de Premier League.",
    "Según Opta, el modelo tiene rasgos claros: el 96 % de sus córners centrados son cerrados, saturan el área chica más que nadie (el portero no puede salir), varios jugadores arrancan en el segundo palo y se desplazan, y otros bloquean legalmente a los marcadores para liberar al rematador principal.",
-   "Para un juvenil la clave no es copiar al Arsenal sino la idea de roles: cada jugador sabe qué hace, la jugada se ensaya con señal y siempre quedan rechace y rest defence. Dos o tres jugadas bien ensayadas valen más que diez improvisadas."
+   "Para un juvenil la clave no es copiar al Arsenal sino la idea de roles: cada jugador sabe qué hace, la jugada se ensaya con señal y siempre quedan rechace y vigilancia. Dos o tres jugadas bien ensayadas valen más que diez improvisadas."
   ],
   "claves": [
    "Córner cerrado al área chica: el portero queda atrapado.",
-   "Roles: rematador, bloqueadores, pantalla, primer palo, rechace, rest defence.",
+   "Roles: rematador, bloqueadores, pantalla, primer palo, rechace, vigilancia.",
    "Bloqueo legal: ocupar el espacio antes, sin brazos ni empujones.",
    "Arrancar desde el segundo palo para ganar carrera.",
    "Señal del lanzador y 2–3 variantes ensayadas.",
@@ -14349,7 +14349,7 @@
   "errores": [
    "Bloquear con los brazos o empujando → falta; ocupar el espacio antes.",
    "Todos atacan el mismo punto → zonas y tiempos distintos.",
-   "Nadie en el rechace ni en la rest defence → 6 en la frontal y dos atrás.",
+   "Nadie en el rechace ni en la vigilancia → 6 en la frontal y dos atrás.",
    "Lanzamiento irregular → entrenar al lanzador (altura y curva constantes).",
    "Sin señal ni variantes → el rival lee la jugada."
   ],
@@ -15038,7 +15038,7 @@
    "duracion": "2 variantes × 10 repeticiones; 30\" entre córners",
    "objetivo": "Automatizar roles, señal y tiempos de carrera de 2 jugadas.",
    "reglas": [
-    "Cada atacante lleva un peto con su rol (rematador, bloqueador, pantalla, primer palo, rechace, rest defence).",
+    "Cada atacante lleva un peto con su rol (rematador, bloqueador, pantalla, primer palo, rechace, vigilancia).",
     "El lanzador indica la variante con la mano.",
     "Si los defensores despejan y conectan con una minipuerta en la línea de 65 m, puntúan ellos."
    ],
@@ -15351,7 +15351,7 @@
       ]
      },
      {
-      "texto": "En el medio campo, con la rest defence",
+      "texto": "En el medio campo, con la vigilancia",
       "marca": [
        66,
        34
@@ -15618,7 +15618,7 @@
   "ampliacion": false,
   "titulo": "Córner defensivo: zonal, individual o mixto",
   "resumen": "Elegir el sistema, ocupar el área chica, atacar el balón, salir tras el despeje y preparar la contra.",
-  "avisoCabeceo": "Sub-15 (pico de crecimiento): limitar las repeticiones de cabeceo por sesión, usar balón de tamaño y presión adecuados y pasar a situaciones reales de forma progresiva y supervisada, como pide la guía UEFA por edades. Sub-17: cabeceo integrado con control del volumen. No se publican cifras hasta verificarlas en la guía.",
+  "avisoCabeceo": "Sub-15 (pico de crecimiento): limitar las repeticiones de cabeceo por sesión, usar balón de tamaño y presión adecuados y pasar a situaciones reales con presión pasiva, como pide el Marco UEFA de cabeceo juvenil (nov. 2026), que en Sub-14 y Sub-15 no fija un tope numérico. Sub-16 en adelante: cabeceo integrado con control del volumen.",
   "problema": {
    "enunciado": "Encajas goles de córner aunque tienes a todos dentro del área: miran a su marca y nadie ataca el balón. ¿Cómo repartirías zonas y marcas?",
    "frame": {
@@ -16975,7 +16975,7 @@
   "ampliacion": false,
   "titulo": "Saque de banda largo",
   "resumen": "El saque de banda como centro al área: prolongación en el primer palo, ataque del segundo palo, rechace y vigilancia.",
-  "avisoCabeceo": "Sub-15 (pico de crecimiento): limitar las repeticiones de cabeceo por sesión, usar balón de tamaño y presión adecuados y pasar a situaciones reales de forma progresiva y supervisada, como pide la guía UEFA por edades. Sub-17: cabeceo integrado con control del volumen. No se publican cifras hasta verificarlas en la guía.",
+  "avisoCabeceo": "Sub-15 (pico de crecimiento): limitar las repeticiones de cabeceo por sesión, usar balón de tamaño y presión adecuados y pasar a situaciones reales con presión pasiva, como pide el Marco UEFA de cabeceo juvenil (nov. 2026), que en Sub-14 y Sub-15 no fija un tope numérico. Sub-16 en adelante: cabeceo integrado con control del volumen.",
   "problema": {
    "enunciado": "Tienes un lateral que lanza a 25–30 m, pero cada saque en campo rival acaba en un pase corto hacia atrás. ¿Cómo aprovecharías ese recurso?",
    "frame": {
@@ -17078,7 +17078,7 @@
   "errores": [
    "Técnica ilegal (pie levantado, no por encima de la cabeza) → entrenar el gesto.",
    "Lanzamientos planos y bajos → trayectoria tensa y alta al primer palo.",
-   "Llenar el área sin cubrir la contra → rest defence de dos.",
+   "Llenar el área sin cubrir la contra → vigilancia (rest defence) de dos.",
    "El 9 remata de espaldas → prolongar.",
    "Rutina lenta → con la regla 2026/27 el saque pasa al rival."
   ],
@@ -18012,7 +18012,7 @@
     "tipo": "situacion",
     "enunciado": "Diagnóstico: tras el saque largo, el rival despeja y marca a la contra con su RED. Tu equipo tenía a nueve jugadores dentro del área. ¿Qué falló?",
     "frame": {
-     "texto": "Sin rest defence.",
+     "texto": "Sin vigilancia.",
      "eq": [
       {
        "r": "LD",

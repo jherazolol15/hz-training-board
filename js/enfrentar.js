@@ -9,7 +9,9 @@
   }
   window.HZ.loadEnfrentar = load;
   // equivalencia entre las fichas de formación del sitio y los esquemas de los apuntes (solo las que coinciden)
-  const EQUIV = { '433': '4-3-3', '4231': '4-2-1-3', '343': '3-4-3', '3412': '3-4-1-2', '532': '3-3-2-2', '41212': '4-3-1-2' };
+  const EQUIV = { '433': '4-3-3', '4231': '4-2-1-3', '343': '3-4-3', '3412': '3-4-1-2', '532': '3-3-2-2', '41212': '4-3-1-2', '442': '4-2-2-2', '451': '4-3-3', '4141': '4-3-3' };
+  // sistemas que los apuntes no dibujan y el club asimila a otro (confirmado por Juan, 14/12/2026)
+  const ASIM = { '442': 'se trata como un 4-2-2-2 (doble pivote y dos volantes de banda)', '451': 'se trata como un 4-3-3 con los extremos bajando', '4141': 'se trata como un 4-3-3 con el pivote fijo' };
   const base = s => String(s).replace(/ \(.*\)$/, '');
   window.HZ.enfFormacion = async (el, fid, vs, fName) => {
     const yo = EQUIV[fid]; if (!el || !yo) return;
@@ -20,7 +22,7 @@
     const par = ri ? comoPropio.find(c => base(c.rival) === ri) : null;
     const lnk = c => `<a href="#enf/${h(c.id)}">${h(c.titulo)}</a>`;
     const uniq = a => a.filter((c, i) => a.findIndex(x => x.rival === c.rival && x.propio === c.propio) === i);
-    el.innerHTML = `<h2>Cruces del club (Bielsa)</h2><p class="muted">En los apuntes del club este sistema es el ${h(yo)}. Uno más atrás que sus delanteros, al hombre en el medio y uno menos arriba.</p>
+    el.innerHTML = `<h2>Cruces del club (Bielsa)</h2><p class="muted">En los apuntes del club este sistema ${ASIM[fid] ? h(ASIM[fid]) : 'es el ' + h(yo)}. Uno más atrás que sus delanteros, al hombre en el medio y uno menos arriba.</p>
       ${par ? `<h3>${h(par.titulo)}</h3><div class="two"><div id="xeb"></div><div><p>${h(par.texto)}</p><ul class="clean">${par.marcas.map(x => `<li>Nuestro <strong>${h(x.propio)}</strong> marca a su <strong>${h(x.rival)}</strong></li>`).join('')}</ul></div></div>`
         : vs ? `<p class="muted">Contra ${h(fName(vs))} no hay un cruce dibujado en los apuntes con este sistema.</p>` : ''}
       <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">

@@ -902,7 +902,7 @@
    "titulo": "El mismo once en los cuatro momentos",
    "frames": [
     {
-     "texto": "Con balón: DC abren y conducen, LAT dan amplitud, el 6 orienta, 8 y 10 viven en los half-spaces entre líneas, los EXT fijan a los laterales y el 9 fija a los centrales.",
+     "texto": "Con balón: DC abren y conducen, LAT dan amplitud, el 6 orienta, 8 y 10 viven en los carriles interiores (half-spaces) entre líneas, los EXT fijan a los laterales y el 9 fija a los centrales.",
      "eq": [
       {
        "r": "POR",
@@ -1026,7 +1026,7 @@
        "w": 11,
        "h": 11,
        "c": "a",
-       "txt": "half-space"
+       "txt": "carril interior"
       },
       {
        "x": 53,
@@ -1034,7 +1034,7 @@
        "w": 11,
        "h": 11,
        "c": "a",
-       "txt": "half-space"
+       "txt": "carril interior"
       }
      ]
     },
@@ -1550,7 +1550,7 @@
    {
     "puesto": "8/10",
     "ataque": [
-     "Viven en los half-spaces, entre líneas, escalonados (nunca en línea con el 6).",
+     "Viven en los carriles interiores, entre líneas, escalonados (nunca en línea con el 6).",
      "Uno baja a ayudar y el otro amenaza la espalda.",
      "Llegan al área: punto penal o frontal."
     ],
@@ -2465,7 +2465,7 @@
      ]
     },
     {
-     "texto": "Pase al 6, que juega de primera al 8, libre en el half-space. El 6 le grita '¡solo!': tiene tiempo para girar.",
+     "texto": "Pase al 6, que juega de primera al 8, libre en el carril interior (half-space). El 6 le grita '¡solo!': tiene tiempo para girar.",
      "eq": [
       {
        "r": "POR",
@@ -3383,13 +3383,13 @@
   "titulo": "Último tercio: entradas, centro vs pase atrás y ocupación del área",
   "resumen": "Cómo entrar al último tercio por los cinco carriles, cuándo centrar y cuándo dar el pase atrás, y cómo ocupar las cinco zonas de remate.",
   "concepto": [
-   "La FIFA (EFI) cuenta las entradas al último tercio por cinco carriles: dos exteriores, dos interiores (half-spaces) y el central. Un equipo que solo entra por fuera es previsible; los interiores del 1-4-3-3 son la llave para llegar al área por el half-space.",
+   "La FIFA (EFI) cuenta las entradas al último tercio por cinco carriles: dos exteriores, dos interiores (half-spaces) y el central. Un equipo que solo entra por fuera es previsible; los interiores del 1-4-3-3 son la llave para llegar al área por el carril interior.",
    "En la fase de liga de la Champions 2024/25, el 88 % de los goles llegó desde dentro del área y el 27 % tras centro; más de la mitad de esos centros salió desde dentro del área, con unos cuatro atacantes en el área de media. La enseñanza: llegar cerca del fondo y con gente.",
    "Regla práctica: si los defensores corren hacia su portería y tapan el área chica, el pase atrás raso a la frontal o al punto penal da un remate de cara. Si están colocados y hay espacio entre la línea y el portero, el centro tenso al primer palo o al área chica es mejor.",
    "Cinco zonas de remate: 1 primer palo, 2 segundo palo, 3 punto penal, 4 frontal (pase atrás) y 5 rechace. En el 1-4-3-3: 9 al primer palo, extremo contrario al segundo, interior al punto penal, el otro interior o el extremo del lado del balón a la frontal y el 6 al rechace."
   ],
   "claves": [
-   "Entrar también por los half-spaces, no solo por fuera.",
+   "Entrar también por los carriles interiores, no solo por fuera.",
    "Fijar al lateral (extremo abierto) para que el interior ataque su espalda.",
    "Leer a los defensores: corren a su portería → pase atrás; están colocados → centro tenso.",
    "Ocupar 3+ zonas en el momento del pase; llegar en movimiento, no esperar parado.",
@@ -3403,7 +3403,7 @@
    "Entrar siempre por el mismo carril → contar entradas por carril en el partido."
   ],
   "pizarra": {
-   "titulo": "Del half-space al pase atrás",
+   "titulo": "Del carril interior al pase atrás",
    "frames": [
     {
      "texto": "Entrada por el carril exterior derecho: el 8 abre al ED, el LD sube por fuera. El ED fija al RLI.",
@@ -3652,7 +3652,7 @@
        "w": 11,
        "h": 11,
        "c": "a",
-       "txt": "half-space en el área"
+       "txt": "carril interior en el área"
       }
      ]
     },
@@ -4049,7 +4049,7 @@
     "zonas": []
    }
   },
-  "avisoCabeceo": "Si la tarea incluye centros altos repetidos, en Sub-15 (pico de crecimiento) limita las repeticiones de cabeceo por sesión, usa balón de talla y presión adecuadas y prioriza el pase atrás raso. Las cifras de la guía UEFA por edad deben confirmarse antes de publicarlas.",
+  "avisoCabeceo": "Si la tarea incluye centros altos repetidos, en Sub-15 (pico de crecimiento) limita las repeticiones de cabeceo por sesión, usa balón de talla y presión adecuadas y prioriza el pase atrás raso. El Marco UEFA de cabeceo juvenil (nov. 2026) no fija un tope numérico para Sub-14 y Sub-15.",
   "ejercicio": {
    "nombre": "6v4 + POR: decidir y ocupar",
    "espacio": [
@@ -4060,7 +4060,7 @@
    "duracion": "4 × 5' / 2' rec.",
    "objetivo": "Entrar por los carriles, elegir entre centro y pase atrás y ocupar 3+ zonas de remate.",
    "reglas": [
-    "Inicio desde el 8 en el half-space o desde un lateral.",
+    "Inicio desde el 8 en el carril interior o desde un lateral.",
     "Máximo 12 s para finalizar.",
     "Si los rojos roban, atacan 2 miniporterías en la línea de 35 m.",
     "El entrenador anota remates y goles (eficacia)."
@@ -5283,7 +5283,7 @@
    },
    {
     "tipo": "situacion",
-    "enunciado": "Transferencia, minuto 88 y 0-0: el EI recibe en el half-space izquierdo con presión y el 9 está solo frente a la portería. ¿Qué decide?",
+    "enunciado": "Transferencia, minuto 88 y 0-0: el EI recibe en el carril interior (half-space) izquierdo con presión y el 9 está solo frente a la portería. ¿Qué decide?",
     "frame": {
      "texto": "EI presionado; 9 libre.",
      "eq": [
@@ -8564,7 +8564,7 @@
     "zonas": []
    }
   },
-  "avisoCabeceo": "La parte de centros con 2 rematadores implica cabeceo: en Sub-15 limita las repeticiones por sesión y usa balón adecuado; las cifras de la guía UEFA por edad deben confirmarse antes de publicarlas.",
+  "avisoCabeceo": "La parte de centros con 2 rematadores implica cabeceo: en Sub-15 limita las repeticiones por sesión y usa balón adecuado; el Marco UEFA de cabeceo juvenil (nov. 2026) no fija un tope numérico para Sub-14 y Sub-15.",
   "ejercicio": {
    "nombre": "Portero contra balones a la espalda, centros y salida rápida",
    "espacio": [
@@ -11004,7 +11004,7 @@
    "cognitivo": "Ajustar decisiones al marcador y al reloj.",
    "consigna": "Mira el marcador: ganando, protege; perdiendo, llega con cinco."
   },
-  "colombia": "Montería tiene máximas medias de unos 35 °C en marzo: la gestión de pausas y momentos de presión es estratégica. En el Interclubes de Difútbol son hasta 5 cambios y sin reingreso (art. 42 del reglamento 2026); en los torneos de la Liga de Córdoba hay que confirmarlo.",
+  "colombia": "Montería tiene máximas medias de unos 35 °C en marzo: la gestión de pausas y momentos de presión es estratégica. En el Interclubes de Difútbol son hasta 5 cambios y sin reingreso (art. 42 del reglamento 2026); en los torneos de la Liga de Córdoba hay que confirmarlo en su reglamento; según la Liga, las reglas IFAB se aplican desde el inicio de cada torneo (hacia mayo–junio).",
   "consejos": [
    {
     "autor": "Alfredo Arias (Junior)",
@@ -11291,12 +11291,12 @@
   "resumen": "Cómo reorganizarse en inferioridad sin abandonar el centro y cómo atacar a un rival con uno menos.",
   "concepto": [
    "Una expulsión cambia mucho el partido: un estudio con datos de las grandes ligas europeas estimó que, tras una roja hacia el minuto 65, la tasa de gol del equipo castigado cae a menos de la mitad y la del rival sube claramente; con 30' por jugar equivale a unos 0,4–0,5 goles de diferencia esperada (cifra orientativa del estudio).",
-   "Con 10: no se abandona el centro. Lo habitual es pasar a 1-4-4-1 (o 1-4-3-2 si se necesita gol), sacrificando una punta, para proteger el carril central y los half-spaces y ceder la circulación lejana del rival. El 9 y un medio cercano sostienen la segunda jugada para respirar; el balón parado y la gestión del tiempo pesan más.",
+   "Con 10: no se abandona el centro. Lo habitual es pasar a 1-4-4-1 (o 1-4-3-2 si se necesita gol), sacrificando una punta, para proteger el carril central y los carriles interiores (half-spaces) y ceder la circulación lejana del rival. El 9 y un medio cercano sostienen la segunda jugada para respirar; el balón parado y la gestión del tiempo pesan más.",
    "Contra 10: el rival no puede cubrir los cinco carriles con cuatro por línea. Se ataca con amplitud real (2-3-5), se circula rápido, se cambia de orientación y se busca la superioridad en el lado del jugador que falta, sin descuidar la vigilancia ante su contraataque.",
    "Desde las Reglas 2026/27, el jugador atendido en el campo sale un minuto tras la reanudación: la inferioridad temporal se volverá frecuente y conviene ensayarla."
   ],
   "claves": [
-   "Con 10: proteger centro y half-spaces; ceder la circulación lejana.",
+   "Con 10: proteger centro y carriles interiores; ceder la circulación lejana.",
    "Sacrificar una punta, no un central.",
    "9 + un medio cerca para la segunda jugada.",
    "Contra 10: amplitud total, circulación rápida, atacar el lado del que falta.",
@@ -11535,7 +11535,7 @@
      ]
     },
     {
-     "texto": "Reorganización en 1-4-4-1: el ED baja a lateral (se sacrifica una punta), el 8 se desliza a la derecha y la línea de 4 del medio protege carril central y half-spaces. El 9 queda solo como referencia para la segunda jugada.",
+     "texto": "Reorganización en 1-4-4-1: el ED baja a lateral (se sacrifica una punta), el 8 se desliza a la derecha y la línea de 4 del medio protege carril central y carriles interiores. El 9 queda solo como referencia para la segunda jugada.",
      "eq": [
       {
        "r": "POR",
@@ -12445,7 +12445,7 @@
     "tipo": "situacion",
     "enunciado": "Jugando con 10 en 1-4-4-1, ¿qué zona puedes ceder conscientemente?",
     "frame": {
-     "texto": "Reorganización en 1-4-4-1: el ED baja a lateral (se sacrifica una punta), el 8 se desliza a la derecha y la línea de 4 del medio protege carril central y half-spaces. El 9 queda solo como referencia para la segunda jugada.",
+     "texto": "Reorganización en 1-4-4-1: el ED baja a lateral (se sacrifica una punta), el 8 se desliza a la derecha y la línea de 4 del medio protege carril central y carriles interiores. El 9 queda solo como referencia para la segunda jugada.",
      "eq": [
       {
        "r": "POR",
@@ -12623,7 +12623,7 @@
       ]
      },
      {
-      "texto": "El half-space derecho delante del área",
+      "texto": "El carril interior derecho delante del área",
       "marca": [
        24,
        46
@@ -12631,7 +12631,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "Con uno menos se prioriza el centro y la zona de remate; se deja que el rival circule lejos, entre sus centrales. Ceder el carril central o los half-spaces cerca del área es el error típico.",
+    "explicacion": "Con uno menos se prioriza el centro y la zona de remate; se deja que el rival circule lejos, entre sus centrales. Ceder el carril central o los carriles interiores cerca del área es el error típico.",
     "nivel": 3
    },
    {

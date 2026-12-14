@@ -133,7 +133,7 @@
    "titulo": "El 6 escanea, se perfila y rompe una línea",
    "frames": [
     {
-     "texto": "El DCI tiene el balón. Antes de que salga el pase, el 6 gira la cabeza por encima de los dos hombros: ve al R9 a su espalda y al 8 libre en el half-space derecho.",
+     "texto": "El DCI tiene el balón. Antes de que salga el pase, el 6 gira la cabeza por encima de los dos hombros: ve al R9 a su espalda y al 8 libre en el carril interior (half-space) derecho.",
      "eq": [
       {
        "r": "POR",
@@ -444,7 +444,7 @@
      "material": []
     },
     {
-     "texto": "Decisión: pase entre líneas al 8, que recibe en el half-space detrás del R10. El ED fija al RLI abierto y el 9 fija a los centrales.",
+     "texto": "Decisión: pase entre líneas al 8, que recibe en el carril interior detrás del R10. El ED fija al RLI abierto y el 9 fija a los centrales.",
      "eq": [
       {
        "r": "POR",
@@ -548,7 +548,7 @@
        "w": 14,
        "h": 11,
        "c": "a",
-       "txt": "half-space"
+       "txt": "carril interior"
       }
      ],
      "material": []
@@ -853,7 +853,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "El 8 está libre en el half-space y supera la línea del R10; volver al DCI desperdicia la ventaja ganada al escanear y el 10 está marcado."
+    "explicacion": "El 8 está libre en el carril interior y supera la línea del R10; volver al DCI desperdicia la ventaja ganada al escanear y el 10 está marcado."
    },
    {
     "tipo": "opcion",
@@ -2896,7 +2896,7 @@
    "cognitivo": "Media: competir en igualdad aumenta la motivación de los tardíos",
    "consigna": "Aterriza suave y frena en dos apoyos."
   },
-  "avisoCabeceo": "Si se añaden centros o balón parado en Sub-15, limitar las repeticiones de cabeceo por sesión y usar balón adecuado; seguir la guía UEFA por edades (las cifras exactas son orientativas hasta revisarlas en la guía).",
+  "avisoCabeceo": "Si se añaden centros o balón parado en Sub-15, limitar las repeticiones de cabeceo por sesión y usar balón adecuado con presión pasiva, como pide el Marco UEFA de cabeceo juvenil (nov. 2026): en Sub-14 y Sub-15, repeticiones limitadas y sin tope numérico; de Sub-10 a Sub-13, tantos cabeceos por semana como años.",
   "colombia": "En el Sub-13 de la Liga de Bogotá, el 43 % del club campeón nació en el primer trimestre (Melgarejo Zerda et al., 2023): el mismo sesgo puede darse en las selecciones de Córdoba si no se controla.",
   "consejos": [
    {
@@ -4614,7 +4614,7 @@
    }
   ],
   "verificado": true,
-  "notaVerificacion": "Los umbrales del semáforo (WBGT) y las cantidades de hidratación son orientativos; no hay guía oficial FIFA o FCF verificada para los umbrales."
+  "notaVerificacion": "El 32 °C de WBGT es el umbral de la guía FIFA y alrededor de 28 °C se considera preocupante para deportistas de élite; para juveniles no hay umbral oficial ni de la FCF, así que el semáforo y las cantidades de hidratación son orientativos."
  },
  {
   "id": "t5",
@@ -4721,7 +4721,7 @@
   "concepto": [
    "Desde 2019/20 el balón del saque de meta está en juego en cuanto se golpea y se mueve con claridad, y puede recibirse dentro del área; los rivales deben estar fuera hasta entonces. Esa regla hizo posible la salida en corto con los centrales abiertos dentro del área. Si el balón se recibe directamente de un saque de meta, de banda o de esquina, no hay fuera de juego.",
    "Desde 2025/26, si el portero controla el balón con las manos más de 8 segundos se concede córner al rival; el árbitro muestra los últimos 5 segundos con la mano. Las Reglas 2026/27, aprobadas en la 140.ª Asamblea General de la IFAB (28-2-2026) y vigentes desde el 1-7-2026, añaden una cuenta atrás visual de 5 s cuando el árbitro considera que se retrasa un saque de banda (si no se saca, el saque pasa al rival) o un saque de meta (córner para el rival).",
-   "También cambian la gestión del partido: el sustituido debe salir en 10 s (si no, el sustituto espera hasta la primera interrupción pasado un minuto) y el jugador atendido en el campo, o que obliga a parar el juego por una lesión, sale y espera un minuto tras la reanudación. No sale si es el portero, si chocan el portero y un jugador de campo, o dos jugadores del mismo equipo, si la lesión es grave (por ejemplo, un golpe en la cabeza), si la causó una falta castigada con amarilla o roja, o si va a lanzar el penal, entre otras excepciones. El reglamento Interclubes 2026 de Difútbol remite a las Reglas de la IFAB acogidas por la FCF y Difútbol (art. 30) sin fijar versión: desde cuándo rigen las de 2026/27 depende de lo que adopte la FCF, y en los torneos de la Liga de Córdoba conviene confirmarlo con los árbitros."
+   "También cambian la gestión del partido: el sustituido debe salir en 10 s (si no, el sustituto espera hasta la primera interrupción pasado un minuto) y el jugador atendido en el campo, o que obliga a parar el juego por una lesión, sale y espera un minuto tras la reanudación. No sale si es el portero, si chocan el portero y un jugador de campo, o dos jugadores del mismo equipo, si la lesión es grave (por ejemplo, un golpe en la cabeza), si la causó una falta castigada con amarilla o roja, o si va a lanzar el penal, entre otras excepciones. El reglamento Interclubes 2026 de Difútbol remite a las Reglas de la IFAB acogidas por la FCF y Difútbol (art. 30) sin fijar versión: desde cuándo rigen las de 2026/27 depende de lo que adopte la FCF; según la Liga de Córdoba, en sus torneos se aplican desde el inicio de cada torneo (hacia mayo–junio de cada año)."
   ],
   "claves": [
    "Estructura de salida colocada antes de que el portero tenga el balón listo.",
@@ -5430,7 +5430,7 @@
    "cognitivo": "Alta: leer la presión con el reloj corriendo",
    "consigna": "Ábrete antes de que el portero tenga el balón listo."
   },
-  "colombia": "La Dimayor habría aplicado en el segundo semestre de 2026 las medidas estrenadas en el Mundial 2026 (a confirmar); para Jaguares de Córdoba ya son parte del partido. En el Interclubes de Difútbol rigen las Reglas de la IFAB acogidas por la FCF (art. 30 del reglamento 2026, que no fija versión; las de 2026/27 rigen desde que la FCF las adopte), con hasta 5 cambios sin reingreso (art. 42); en el Interligas de selecciones también rigen las Reglas de la IFAB, con hasta 5 cambios (art. 38 y 45 de su reglamento 2026); en los torneos de la Liga de Córdoba conviene confirmar desde cuándo se aplican.",
+  "colombia": "La Dimayor habría aplicado en el segundo semestre de 2026 las medidas estrenadas en el Mundial 2026 (a confirmar); para Jaguares de Córdoba ya son parte del partido. En el Interclubes de Difútbol rigen las Reglas de la IFAB acogidas por la FCF (art. 30 del reglamento 2026, que no fija versión; las de 2026/27 rigen desde que la FCF las adopte), con hasta 5 cambios sin reingreso (art. 42); en el Interligas de selecciones también rigen las Reglas de la IFAB, con hasta 5 cambios (art. 38 y 45 de su reglamento 2026); en los torneos de la Liga de Córdoba se aplican desde el inicio de cada torneo (hacia mayo–junio de cada año, según la Liga).",
   "consejos": [
    {
     "autor": "Arsène Wenger (FIFA)",

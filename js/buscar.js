@@ -17,7 +17,9 @@
     const n = D.lecciones.length + D.formaciones.length + (D.movimientos || []).length + (D.abp || []).length + E.videos.length + E.inv.length + ((D.enfrentar && D.enfrentar.cruces) || []).length;
     if (IDX && n === IDXn) return IDX;
     const out = [];
-    const add = (tipo, titulo, sub, href, ext, parts) => { const text = [titulo, sub, ...parts].map(flat).filter(Boolean).join(' · '); out.push({ tipo, titulo, sub, href, ext: !!ext, text, nt: norm(titulo), nx: norm(text) }); };
+    // alias en inglés: quien busca "half-space" o "rest defence" encuentra lo que el sitio llama "carril interior" y "vigilancia"
+    const alias = t => { const n = norm(t); return (/carril(es)? interior/.test(n) ? ' half-space half-spaces' : '') + (/vigilancia/.test(n) ? ' rest defence' : ''); };
+    const add = (tipo, titulo, sub, href, ext, parts) => { const text = [titulo, sub, ...parts].map(flat).filter(Boolean).join(' · '); out.push({ tipo, titulo, sub, href, ext: !!ext, text, nt: norm(titulo), nx: norm(text) + alias(text) }); };
     D.lecciones.forEach(l => add('leccion', l.titulo, (MOM && MOM[l.momento]) || '', '#' + lid2hash(l.id), false, [l.resumen, l.problema && l.problema.enunciado, l.concepto, l.claves, l.errores, l.colombia]));
     D.formaciones.forEach(f => add('formacion', f.nombre, '', '#f-' + f.id, false, [f.resumen, f.ataqueTexto, f.defensaTexto, f.transicionDefensiva, f.jaguares, f.fortalezas, f.debilidades]));
     (D.movimientos || []).forEach(m => add('movimiento', m.nombre, '', '#mv/' + m.id, false, [m.descripcion, m.cuando, m.claves, m.errores]));
@@ -56,7 +58,7 @@
   }
   function snippet(d, tk) {
     const i = Math.max(0, Math.min(...tk.map(t => { const k = d.nx.indexOf(t, d.titulo.length); return k < 0 ? Infinity : k; })));
-    const a = Number.isFinite(i) ? Math.max(0, i - 70) : 0;
+    const a = Number.isFinite(i) && i < d.text.length ? Math.max(0, i - 70) : 0;
     let raw = d.text.slice(a, a + 220);
     if (raw.startsWith(d.titulo)) raw = raw.slice(d.titulo.length).replace(/^ · /, '');
     return (a > 0 ? '…' : '') + mark(raw, tk) + (a + 220 < d.text.length ? '…' : '');

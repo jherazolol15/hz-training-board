@@ -147,7 +147,7 @@
    "Escalonamiento: nunca dos compañeros en la misma línea de pase ni a la misma altura en un carril.",
    "Relacional: cercanía, paredes y escalera de receptores en el lado del balón.",
    "En ambos modelos alguien debe quedar en el lado débil para el cambio de orientación.",
-   "Rest defence: atacar juntos no puede dejar sin vigilancia el carril central."
+   "Vigilancia (rest defence): atacar juntos no puede dejar sin vigilancia el carril central."
   ],
   "errores": [
    "En el posicional, jugadores 'pegados' a su zona que no atacan el espacio. Corrección: la posición es el punto de partida; si el rival la cierra, se ataca la espalda.",
@@ -309,7 +309,7 @@
        "w": 105,
        "h": 11,
        "c": "c",
-       "txt": "half-space izq."
+       "txt": "carril interior izq."
       },
       {
        "x": 0,
@@ -317,7 +317,7 @@
        "w": 105,
        "h": 11,
        "c": "c",
-       "txt": "half-space der."
+       "txt": "carril interior der."
       }
      ],
      "material": []
@@ -1450,7 +1450,7 @@
     },
     "opciones": [
      {
-      "texto": "En el half-space izquierdo, entre líneas",
+      "texto": "En el carril interior izquierdo, entre líneas",
       "marca": [
        62,
        20
@@ -1472,7 +1472,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "En el carril exterior ya hay dos jugadores (LI y EI). El 10 debe estar en otro carril y a otra altura: en el half-space, entre la línea de medios y la de defensas. Pegarse al LI amontona tres en un carril; bajar a la altura del 6 lo deja en la misma línea y delante del bloque.",
+    "explicacion": "En el carril exterior ya hay dos jugadores (LI y EI). El 10 debe estar en otro carril y a otra altura: en el carril interior, entre la línea de medios y la de defensas. Pegarse al LI amontona tres en un carril; bajar a la altura del 6 lo deja en la misma línea y delante del bloque.",
     "nivel": 3
    },
    {
@@ -1774,7 +1774,7 @@
   },
   "concepto": [
    "La estructura de salida es la forma que toma el equipo en la primera fase de construcción. La primera cifra indica cuántos forman la primera línea; la segunda, cuántos hay en la segunda: 4+1 (cuatro defensas y el 6), 3+2 (tres atrás y dos por delante), 2+3 (dos centrales y una línea de tres por delante).",
-   "El 3+2 se forma bajando al 6 entre los centrales (salida lavolpiana) o con un lateral que se queda atrás mientras el otro entra al medio. Si además los dos interiores suben a los half-spaces, aparece el box midfield (3-2-2-3): dos pivotes y dos mediapuntas en caja, como el Manchester City con Stones junto a Rodri o equipos de la Euro 2024.",
+   "El 3+2 se forma bajando al 6 entre los centrales (salida lavolpiana) o con un lateral que se queda atrás mientras el otro entra al medio. Si además los dos interiores suben a los carriles interiores (half-spaces), aparece el box midfield (3-2-2-3): dos pivotes y dos mediapuntas en caja, como el Manchester City con Stones junto a Rodri o equipos de la Euro 2024.",
    "La regla de decisión es simple: un jugador más que los presionadores en la primera línea (contando al portero) y una línea de pase limpia hacia la segunda. Si presionan dos, 3+2; si presiona uno, 2+3 o 4+1 bastan y el 6 se queda por delante."
   ],
   "claves": [
@@ -1786,7 +1786,7 @@
   ],
   "errores": [
    "El 6 se queda entre los dos delanteros rivales, en su sombra. Corrección: bajar entre centrales o cambiar de altura y carril.",
-   "Pivotes en la misma vertical que los mediapuntas: un rival tapa dos líneas. Corrección: mediapuntas a los half-spaces.",
+   "Pivotes en la misma vertical que los mediapuntas: un rival tapa dos líneas. Corrección: mediapuntas a los carriles interiores.",
    "Los extremos se meten por dentro y el equipo pierde amplitud. Corrección: si el lateral entra, el extremo sigue abierto.",
    "Bajar el 6 cuando el rival presiona con un solo jugador: se pierde gente en el medio. Corrección: contar presionadores antes de transformar."
   ],
@@ -2248,7 +2248,7 @@
      "material": []
     },
     {
-     "texto": "Otra solución contra la misma presión: 3-2-2-3 (box). El LD se queda como tercer central, el LI entra por dentro junto al 6 y el 8 y el 10 suben a los half-spaces. Los extremos dan la amplitud.",
+     "texto": "Otra solución contra la misma presión: 3-2-2-3 (box). El LD se queda como tercer central, el LI entra por dentro junto al 6 y el 8 y el 10 suben a los carriles interiores. Los extremos dan la amplitud.",
      "eq": [
       {
        "r": "POR",
@@ -2941,7 +2941,7 @@
       ]
      },
      {
-      "texto": "Por dentro, en el half-space junto al 10",
+      "texto": "Por dentro, en el carril interior junto al 10",
       "marca": [
        55,
        18
@@ -2956,7 +2956,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "Si el lateral entra, la amplitud la da el extremo. Meterlo por dentro amontona el half-space con el 10 (error común: se pierde amplitud); bajarlo vacía la última línea.",
+    "explicacion": "Si el lateral entra, la amplitud la da el extremo. Meterlo por dentro amontona el carril interior con el 10 (error común: se pierde amplitud); bajarlo vacía la última línea.",
     "nivel": 2
    },
    {
@@ -3097,7 +3097,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "Error de decisión: pivotes y mediapuntas alineados en la misma vertical permiten que un solo rival tape dos líneas a la vez. Los mediapuntas deben abrirse a los half-spaces (y ≈ 22 y 46) para escalonarse.",
+    "explicacion": "Error de decisión: pivotes y mediapuntas alineados en la misma vertical permiten que un solo rival tape dos líneas a la vez. Los mediapuntas deben abrirse a los carriles interiores (y ≈ 22 y 46) para escalonarse.",
     "nivel": 4
    }
   ],
@@ -3251,7 +3251,7 @@
    }
   },
   "concepto": [
-   "El lateral invertido abandona el carril exterior en posesión y se mete por dentro: como segundo pivote al lado del 6, o más arriba en el half-space como mediapunta. Así el equipo gana un jugador en el centro y, si pierde el balón, ya tiene a alguien cerrando el carril central.",
+   "El lateral invertido abandona el carril exterior en posesión y se mete por dentro: como segundo pivote al lado del 6, o más arriba en el carril interior (half-space) como mediapunta. Así el equipo gana un jugador en el centro y, si pierde el balón, ya tiene a alguien cerrando el carril central.",
    "Guardiola lo hizo con Lahm, Cancelo y Zinchenko; Klopp con Alexander-Arnold; Arteta transformó su 4-3-3 en 2-3-5 metiendo laterales por dentro. En el Mundial de Clubes 2025, el TSG de FIFA destacó a Nuno Mendes (PSG) apareciendo como '10' por el carril interior izquierdo.",
    "Es un recurso de perfil: exige recibir de espaldas, girar y escanear. Normalmente se invierte el lateral del lado débil, y el extremo de su lado sostiene la amplitud."
   ],
@@ -3890,7 +3890,7 @@
    "objetivo": "Automatizar la entrada del lateral del lado débil y la alternancia con el lado fuerte.",
    "reglas": [
     "Azules: DCI, DCD, LI, LD, 6, 8 y 10; dos comodines en las bandas.",
-    "El lateral del lado débil debe ocupar el half-space; si el balón cambia a su lado, vuelve a la banda (regla de alternancia).",
+    "El lateral del lado débil debe ocupar el carril interior; si el balón cambia a su lado, vuelve a la banda (regla de alternancia).",
     "Los 5 rojos que roban buscan conducir por cualquier línea de fondo."
    ],
    "puntuacion": "1 punto por 8 pases; 2 puntos si el lateral invertido recibe de cara y juega a la franja 3.",
@@ -4081,7 +4081,7 @@
    "psicologico": "Valentía para pedirla por dentro rodeado de rivales."
   },
   "ficha4": {
-   "tecnica": "Recepción perfilada y giro del lateral en el half-space.",
+   "tecnica": "Recepción perfilada y giro del lateral en el carril interior.",
    "fisico": "≈125 m²/jugador (14 en 1.800 m²); RPE 5-6.",
    "cognitivo": "Leer dónde está el balón para decidir entrar o abrirse.",
    "consigna": "Balón lejos: entra junto al 6. Balón cerca: abre la banda."
@@ -5432,7 +5432,7 @@
    "cognitivo": "Contar presionadores y decidir en menos de 5 s.",
    "consigna": "Espera a que salte y juega al compañero que dejó libre."
   },
-  "colombia": "En canchas irregulares o muy duras por el calor de Montería, la salida corta tiene más riesgo de control fallido: conviene tener el largo planificado como plan B. Las reglas de 8 s y 5 s rigen en el fútbol IFAB; el reglamento Interclubes 2026 de Difútbol remite a las Reglas de la IFAB acogidas por la FCF y Difútbol (art. 30), sin fijar versión; en los torneos de la Liga de Córdoba conviene confirmar con los árbitros si las aplican igual.",
+  "colombia": "En canchas irregulares o muy duras por el calor de Montería, la salida corta tiene más riesgo de control fallido: conviene tener el largo planificado como plan B. Las reglas de 8 s y 5 s rigen en el fútbol IFAB; el reglamento Interclubes 2026 de Difútbol remite a las Reglas de la IFAB acogidas por la FCF y Difútbol (art. 30), sin fijar versión; según la Liga de Córdoba, sus torneos aplican las reglas desde el inicio de cada torneo (hacia mayo–junio de cada año).",
   "consejos": [
    {
     "autor": "Pascal Zuberbühler (FIFA TSG)",
@@ -6095,7 +6095,7 @@
    "El 6 se queda entre los dos delanteros, en su sombra. Corrección: bajar o cambiar de altura y carril.",
    "El lateral recibe de espaldas pegado a la banda, sin opción interior. Corrección: perfilarse hacia dentro y que el interior dé el apoyo.",
    "El central pasa sin conducir y nadie del rival tiene que saltar. Corrección: conducir hasta que alguien salga.",
-   "Interior y 6 juntos en el centro: un rival tapa a los dos. Corrección: interior al half-space."
+   "Interior y 6 juntos en el centro: un rival tapa a los dos. Corrección: interior al carril interior (half-space)."
   ],
   "pizarra": {
    "titulo": "Salida lavolpiana contra 1-4-4-2",
@@ -6578,7 +6578,7 @@
      "material": []
     },
     {
-     "texto": "El R6 salta sobre el DCD. En ese momento el 8 se separa de la sombra y recibe de cara en el half-space derecho.",
+     "texto": "El R6 salta sobre el DCD. En ese momento el 8 se separa de la sombra y recibe de cara en el carril interior derecho.",
      "eq": [
       {
        "r": "POR",
@@ -7216,7 +7216,7 @@
     },
     "opciones": [
      {
-      "texto": "Bajar al half-space derecho para recibir",
+      "texto": "Bajar al carril interior derecho para recibir",
       "marca": [
        25,
        46
@@ -7238,7 +7238,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "Con el R6 sobre el 6, el 8 baja al half-space y da una línea limpia al DCD. Juntarse con el 6 los mete a los dos en la misma sombra; abrirse a la banda deja dos jugadores en el mismo carril y a la misma altura que el LD.",
+    "explicacion": "Con el R6 sobre el 6, el 8 baja al carril interior y da una línea limpia al DCD. Juntarse con el 6 los mete a los dos en la misma sombra; abrirse a la banda deja dos jugadores en el mismo carril y a la misma altura que el LD.",
     "nivel": 3
    },
    {
@@ -10523,7 +10523,7 @@
   "momento": "of",
   "vuelta": 2,
   "ampliacion": false,
-  "titulo": "Half-spaces y bolsillos entre líneas",
+  "titulo": "Carriles interiores y bolsillos entre líneas",
   "resumen": "El carril interior entre el centro y la banda, y el espacio entre la línea de medios y la de defensas, son las zonas donde un receptor hace más daño.",
   "problema": {
    "enunciado": "Contra un 1-4-4-2 compacto, tus interiores bajan a pedirla delante de la línea de medios. Antes de ver la teoría: ¿dónde deberían recibir para hacer daño?",
@@ -10665,8 +10665,8 @@
    }
   },
   "concepto": [
-   "El half-space es el carril entre el centro y la banda (en nuestro campo, y 13,84–24,84 y 43,16–54,16). Desde ahí se tiene ángulo de pase hacia los dos lados, visión de portería y pases difíciles de leer para el rival. El término viene del alemán Halbraum.",
-   "El bolsillo (pocket) es un espacio pequeño entre la línea de medios y la de defensas rivales, casi siempre en el half-space, donde un jugador recibe sin marca directa. Contra un 1-4-4-2 está entre el volante, el mediocentro, el lateral y el central del mismo lado.",
+   "El carril interior es el carril entre el centro y la banda (en nuestro campo, y 13,84–24,84 y 43,16–54,16). Desde ahí se tiene ángulo de pase hacia los dos lados, visión de portería y pases difíciles de leer para el rival. El término viene del alemán Halbraum.",
+   "El bolsillo (pocket) es un espacio pequeño entre la línea de medios y la de defensas rivales, casi siempre en el carril interior, donde un jugador recibe sin marca directa. Contra un 1-4-4-2 está entre el volante, el mediocentro, el lateral y el central del mismo lado.",
    "Recibir en el bolsillo obliga al rival a decidir: si sale un central, queda su espalda; si sale un medio, se abre el pase al siguiente compañero; si nadie sale, el receptor gira y encara. Por eso el perfil corporal al recibir es tan importante como la posición."
   ],
   "claves": [
@@ -10686,7 +10686,7 @@
    "titulo": "Del bolsillo a la espalda del central",
    "frames": [
     {
-     "texto": "Rival en 1-4-4-2, bloque medio: medios en x≈62 y defensas en x≈75. Los bolsillos están entre las dos líneas, en los half-spaces. El 8 ya ocupa el derecho; el 10 sube al izquierdo, entre el RMD, el R5, el RLD y el RDCD.",
+     "texto": "Rival en 1-4-4-2, bloque medio: medios en x≈62 y defensas en x≈75. Los bolsillos están entre las dos líneas, en los carriles interiores. El 8 ya ocupa el derecho; el 10 sube al izquierdo, entre el RMD, el R5, el RLD y el RDCD.",
      "eq": [
       {
        "r": "POR",
@@ -11483,7 +11483,7 @@
   "categorias": {
    "bf": "—",
    "s13": "'Recibir entre dos rivales'.",
-   "s15": "Introducir el half-space y el perfil corporal.",
+   "s15": "Introducir el carril interior y el perfil corporal.",
    "s17": "Ocupación coordinada de los dos bolsillos y ataque a la espalda.",
    "s20": "Automatismos combinados con los carriles.",
    "s23": "—",
@@ -11506,7 +11506,7 @@
    "cognitivo": "Escanear antes de recibir: ¿sale el central o el medio?",
    "consigna": "Recibe de lado, mirando la portería, lejos del rival."
   },
-  "colombia": "Lorenzo quiere a Luis Díaz por dentro, rodeado de compañeros, y en la Copa América 2024 James jugó de enganche: dos ejemplos de la Selección recibiendo en los half-spaces y entre líneas. Sirven como referencia cercana para los interiores del juvenil.",
+  "colombia": "Lorenzo quiere a Luis Díaz por dentro, rodeado de compañeros, y en la Copa América 2024 James jugó de enganche: dos ejemplos de la Selección recibiendo en los carriles interiores y entre líneas. Sirven como referencia cercana para los interiores del juvenil.",
   "consejos": [
    {
     "autor": "Roberto De Zerbi",
@@ -11646,7 +11646,7 @@
     },
     "opciones": [
      {
-      "texto": "Entre líneas, en el half-space izquierdo",
+      "texto": "Entre líneas, en el carril interior izquierdo",
       "marca": [
        68,
        22
@@ -11939,7 +11939,7 @@
     },
     "opciones": [
      {
-      "texto": "En el half-space, al lado del pivote rival",
+      "texto": "En el carril interior, al lado del pivote rival",
       "marca": [
        70,
        20
@@ -11961,7 +11961,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "El 1-4-1-4-1 protege el centro entre líneas con el pivote; el bolsillo útil se desplaza al half-space, al costado del R6. En el centro te encuentra el pivote; delante de la línea no hay ventaja.",
+    "explicacion": "El 1-4-1-4-1 protege el centro entre líneas con el pivote; el bolsillo útil se desplaza al carril interior, al costado del R6. En el centro te encuentra el pivote; delante de la línea no hay ventaja.",
     "nivel": 3
    },
    {
@@ -15601,7 +15601,7 @@
     ]
    }
   },
-  "avisoCabeceo": "Tarea con duelos aéreos repetidos. En Sub-15 (pico de crecimiento) limita las repeticiones de cabeceo por sesión, usa balón de talla y presión adecuadas y alterna con balones a la espalda o al pie. Las cifras de la guía UEFA de cabeceo por edades no están verificadas aquí: consúltalas antes de fijar un límite.",
+  "avisoCabeceo": "Tarea con duelos aéreos repetidos. En Sub-15 (pico de crecimiento) limita las repeticiones de cabeceo por sesión, usa balón de talla y presión adecuadas y alterna con balones a la espalda o al pie. El Marco UEFA de cabeceo juvenil (nov. 2026) no fija un tope numérico para Sub-14 y Sub-15; sí pide presión pasiva y repeticiones limitadas.",
   "categorias": {
    "bf": "—",
    "s13": "Control orientado de balones aéreos (sin cabeceo repetido).",

@@ -36,7 +36,7 @@
   "formaciones": [],
   "metodologia": "Coerver (bloques 1–4) + juegos reducidos + enfoque basado en restricciones básico; sesiones Jugar–Practicar–Jugar (FIFA / US Soccer).",
   "carga": "Propuesta orientativa (no es norma): 2–3 sesiones/semana de 60–75 min; RPE objetivo 3–5; al menos 70 % del tiempo con balón; pausas de hidratación cada 15–20 min con calor; juegos reducidos de área pequeña (muchos toques).",
-  "nota": "Edades 2026-2027 (art. 12): masculino, nacidos entre el 1-1-2014 y el 31-12-2015; femenino, entre el 1-1-2013 y el 31-12-2015. En las fases eliminatorias cada inscrito debe jugar al menos 60 minutos (en uno o varios partidos); si no, el equipo suma 50 puntos de juego limpio por jugador y no es invitado al festival siguiente (art. 11). En la tabla, si el partido entre los empatados no los separa, el primer criterio es el juego limpio (art. 20). Cabeceo: no se enseña o se limita mucho según la guía UEFA por edades. Formación sugerida para competir: 1-4-3-3 sencillo, sin rigidez; los juegos reducidos (3v3 a 7v7) quedan para el entrenamiento. Datos de la temporada 2026: revisar cuando salgan los reglamentos de 2027."
+  "nota": "Edades 2026-2027 (art. 12): masculino, nacidos entre el 1-1-2014 y el 31-12-2015; femenino, entre el 1-1-2013 y el 31-12-2015. En las fases eliminatorias cada inscrito debe jugar al menos 60 minutos (en uno o varios partidos); si no, el equipo suma 50 puntos de juego limpio por jugador y no es invitado al festival siguiente (art. 11). En la tabla, si el partido entre los empatados no los separa, el primer criterio es el juego limpio (art. 20). Cabeceo (Marco UEFA, nov. 2026): hasta Sub-9 no se entrena; de Sub-10 a Sub-13, ejercicios cortos y sin oposición, con tantos cabeceos por semana como años. Formación sugerida para competir: 1-4-3-3 sencillo, sin rigidez; los juegos reducidos (3v3 a 7v7) quedan para el entrenamiento. Datos de la temporada 2026: revisar cuando salgan los reglamentos de 2027."
  },
  {
   "id": "s13",
@@ -91,7 +91,7 @@
   "prioridades": {
    "tactico": [
     "Salida 4+1 y leer cuántos presionan (corto o largo)",
-    "Half-spaces y tercer hombre",
+    "Carriles interiores y tercer hombre",
     "Cambio de orientación",
     "Salida contra presión 1-4-4-2",
     "Bloque medio 1-4-4-2 / 1-4-5-1 y presión con carrera curva",
@@ -136,7 +136,7 @@
     "Estructuras 3+2 / 2+3 en salida",
     "Salida contra 1-4-4-2, contra 1-4-3-3 espejo y contra hombre a hombre",
     "Plan B directo con segundas jugadas",
-    "Rest defence 2+3 / 3+2",
+    "Vigilancia 2+3 / 3+2",
     "Presión colectiva y bloque bajo para cerrar partidos",
     "2–3 jugadas de balón parado con roles y bloqueos"
    ],
@@ -175,7 +175,7 @@
   "nombre": "Supercopa Juvenil (Sub-19/20)",
   "n": 19,
   "organizador": "Supercopa Juvenil FCF 2026 (Resolución 5127 del 9-1-2026): la organiza la FCF con un comité de FCF, Dimayor y Difútbol. Es invitacional y es el Torneo Nacional Sub-19 Categoría A: 60 clubes profesionales y aficionados, un equipo Sub-19 masculino cada uno. Los 10 últimos pierden la invitación y entran los 10 primeros del Sub-19 B de Difútbol. El campeón representa a Colombia en la CONMEBOL Libertadores Sub-20 2027 (si la CONMEBOL lo acepta). Los clubes aficionados deben jugar al menos una categoría de su liga departamental.",
-  "formato": "Supercopa 2026: Reglas IFAB 2025/26 (art. 7), 2 × 45 min con descanso de hasta 15 (art. 100), hasta 5 cambios y planilla de 18 (11 + 7) (art. 36 y 108). Seis grupos de 10 a ida y vuelta (18 partidos); pasan 1.º, 2.º y los 4 mejores terceros; desde octavos, todo a ida y vuelta (si empatan en puntos: diferencia de goles y luego penales). Solo jugadores colombianos; hasta 30 inscritos: 23 nacidos desde el 1-1-2007 y 7 desde el 1-1-2009, con 2 nacidos en 2009 siempre en la cancha (art. 31 y 36). Director técnico con Licencia A (CONMEBOL o FCF) y asistente con al menos la C (art. 34). Interclubes Sub-19/20 de Difútbol (Res. 06125): 25 nacidos desde 2007 y 5 desde 2006. Interligas Sub-19 (selecciones): nacidos desde 2007, sede fija, 2 × 45 min, hasta 5 cambios.",
+  "formato": "Supercopa 2026: Reglas IFAB 2025/26 (art. 7), 2 × 45 min con descanso de hasta 15 (art. 100), hasta 5 cambios y planilla de 18 (11 + 7) (art. 36 y 108). Seis grupos de 10 a ida y vuelta (18 partidos); pasan 1.º, 2.º y los 4 mejores terceros; desde octavos, todo a ida y vuelta (si empatan en puntos: diferencia de goles y luego penales). Solo jugadores colombianos; hasta 30 inscritos: 23 nacidos desde el 1-1-2007 y 7 desde el 1-1-2009, con 2 nacidos en 2009 siempre en la cancha (art. 31 y 36). Director técnico con Licencia A (CONMEBOL o FCF) y asistente con al menos la C (art. 34); desde el 1-1-2027 el asistente, el preparador físico y el entrenador de arqueros necesitan la B (circular FCF del 2-12-2026). Interclubes Sub-19/20 de Difútbol (Res. 06125): 25 nacidos desde 2007 y 5 desde 2006. Interligas Sub-19 (selecciones): nacidos desde 2007, sede fija, 2 × 45 min, hasta 5 cambios.",
   "aConfirmar": false,
   "prioridades": {
    "tactico": [
@@ -213,7 +213,7 @@
   ],
   "metodologia": "Periodización Táctica / Entrenamiento Estructurado (morfociclo completo).",
   "carga": "Propuesta orientativa: 4–5 sesiones/semana de 90 min; morfociclo completo; sRPE semanal; carga reducida el día previo al partido.",
-  "nota": "En 2026 la categoría es Sub-19 en las tres competencias (Supercopa, Interclubes e Interligas): la base son los nacidos desde 2007, y cada reglamento fija sus cupos (en la Supercopa, 7 cupos y 2 en cancha para los nacidos desde 2009; en el Interclubes, 5 cupos para los de 2006). Un jugador de las divisiones menores de un club profesional puede jugar también con una categoría superior de su club si entre partidos pasan al menos 18 horas (art. 32). Desde 2025-II la Dimayor permite 9 cambios en vez de 7 en el fútbol profesional si hay dos Sub-20 en el banco. Datos de la temporada 2026: revisar cuando salgan los reglamentos de 2027."
+  "nota": "En 2026 la categoría es Sub-19 en las tres competencias (Supercopa, Interclubes e Interligas): la base son los nacidos desde 2007, y cada reglamento fija sus cupos (en la Supercopa, 7 cupos y 2 en cancha para los nacidos desde 2009; en el Interclubes, 5 cupos para los de 2006). Un jugador de las divisiones menores de un club profesional puede jugar también con una categoría superior de su club si entre partidos pasan al menos 18 horas (art. 32). Desde 2025-II la Dimayor permite 9 suplentes en vez de 7 en el fútbol profesional si se incluyen dos Sub-20 en la planilla; los cambios siguen siendo 5. Datos de la temporada 2026: revisar cuando salgan los reglamentos de 2027."
  },
  {
   "id": "s23",
@@ -260,7 +260,7 @@
   "nombre": "Profesional",
   "n": null,
   "organizador": "Dimayor – Liga BetPlay (Primera A, 20 clubes), Torneo BetPlay (Primera B, 16), Copa BetPlay y Superliga. Jaguares de Córdoba juega en Primera A (Estadio Jaraguay, Montería).",
-  "formato": "Fútbol 11 con Reglas IFAB 2026/27; 9 cambios si hay dos Sub-20 en el banco (desde 2025-II); medidas arbitrales nuevas desde el segundo semestre de 2026.",
+  "formato": "Fútbol 11 con Reglas IFAB 2026/27; 9 suplentes si se incluyen dos Sub-20 (desde 2025-II) y 5 cambios; medidas arbitrales nuevas desde el segundo semestre de 2026.",
   "aConfirmar": false,
   "prioridades": {
    "tactico": [

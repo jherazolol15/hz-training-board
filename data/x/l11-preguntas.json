@@ -2896,7 +2896,7 @@
    "lid": "2.1",
    "pregunta": {
     "tipo": "situacion",
-    "enunciado": "Atacas por la izquierda y el rival deja arriba al R9 y al REI. ¿Dónde se ubica el 6 para dar el \"uno más\" de la rest defence?",
+    "enunciado": "Atacas por la izquierda y el rival deja arriba al R9 y al REI. ¿Dónde se ubica el 6 para dar el \"uno más\" de la vigilancia (rest defence)?",
     "frame": {
      "texto": "LI y LD están incorporados al ataque. Detrás del balón solo quedan DCI y DCD frente a los dos puntas rivales.",
      "eq": [
@@ -3016,7 +3016,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "Contra dos puntas, la rest defence necesita tres: los centrales vigilan a R9 y REI y el 6 es el sobrante que cierra el centro y llega a cualquiera de los dos. Doblar al REI deja al R9 en 1v1, y sumarse al ataque deja un 2v2 a la espalda.",
+    "explicacion": "Contra dos puntas, la vigilancia necesita tres: los centrales vigilan a R9 y REI y el 6 es el sobrante que cierra el centro y llega a cualquiera de los dos. Doblar al REI deja al R9 en 1v1, y sumarse al ataque deja un 2v2 a la espalda.",
     "nivel": 3
    }
   }

@@ -176,7 +176,7 @@
     }
    ]
   },
-  "ataqueTexto": "Con balón pasa a 3-2-5: el 6 se incrusta entre centrales (3+2 con los dos interiores delante), los laterales suben a dar amplitud y los extremos se meten a los half-spaces; el 9 fija a los centrales. Variante 2+3 con laterales invertidos desde Sub-17.",
+  "ataqueTexto": "Con balón pasa a 3-2-5: el 6 se incrusta entre centrales (3+2 con los dos interiores delante), los laterales suben a dar amplitud y los extremos se meten a los carriles interiores (half-spaces); el 9 fija a los centrales. Variante 2+3 con laterales invertidos desde Sub-17.",
   "defensaTexto": "Sin balón, bloque medio en 1-4-1-4-1 / 1-4-5-1: los extremos bajan a la línea de medios, el 6 protege por delante de los centrales y el 9 tapa al pivote rival. Unos 30–32 m entre la defensa y el 9. Para presión alta, un interior sube junto al 9 (1-4-4-2).",
   "transicionDefensiva": "Defensa de vigilancia 3+2 mientras atacamos (DCI, 6, DCD + los dos interiores) o 2+3 si los laterales están altos. Tras pérdida, contrapresión de 5 s de los 3–4 más cercanos; si falla, repliegue y los extremos vuelven a cerrar la espalda de los laterales. Nunca suben los dos laterales a la vez sin que el 6 quede detrás del balón.",
   "fortalezas": [
@@ -191,9 +191,9 @@
    "Si los extremos no defienden, los laterales quedan en 1 contra 2."
   ],
   "cruces": {
-   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: todo es 1 contra 1 en el medio. Atacar: el 6 se incrusta para hacer 3 contra 2 frente a los extremos rivales que presionan y los interiores rotan para liberar el half-space. Defender: interiores saltan sobre los interiores rivales y el 9 hace sombra al 6 rival; gana quien tenga mejor duelo y mejores tiempos.",
+   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: todo es 1 contra 1 en el medio. Atacar: el 6 se incrusta para hacer 3 contra 2 frente a los extremos rivales que presionan y los interiores rotan para liberar el carril interior. Defender: interiores saltan sobre los interiores rivales y el 9 hace sombra al 6 rival; gana quien tenga mejor duelo y mejores tiempos.",
    "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 2 en el medio; si las dos puntas rivales presionan a los centrales, baja el 6 o se ofrece libre entre las puntas, y atacamos la espalda de sus volantes con los interiores. Defender: los interiores saltan sobre sus mediocentros y el 6 vigila al segundo delantero que baja; laterales atentos al 2 contra 1 de volante + lateral rival.",
-   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 3 en el medio, así que hay que ganar los half-spaces con rotaciones (interior que sale, extremo que entra) y sobrecargar una banda para cambiar de orientación. Salida cómoda: 2 centrales contra 1 punta. Defender: el 9 hace sombra al pivote rival y los extremos vigilan las subidas de sus laterales.",
+   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 3 en el medio, así que hay que ganar los carriles interiores con rotaciones (interior que sale, extremo que entra) y sobrecargar una banda para cambiar de orientación. Salida cómoda: 2 centrales contra 1 punta. Defender: el 9 hace sombra al pivote rival y los extremos vigilan las subidas de sus laterales.",
    "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: los extremos fijan a los carrileros y los interiores atacan el canal entre carrilero y central exterior; contra su presión 3-4-3 (2 contra 3 en salida) hay que bajar al 6 o usar al POR. Defender: 4 contra 3 atrás; nunca suben los dos laterales a la vez porque sus tres delanteros quedan 3 contra 3.",
    "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: la amplitud está libre (solo tienen carrileros), así que cambio de orientación rápido a la espalda del carrilero y 2 contra 1 de lateral + extremo. Defender: el 6 controla al 10 rival y los centrales a las dos puntas; el lateral del lado contrario cierra por dentro.",
    "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: igual que contra el 1-4-5-1; su 6 protege el pocket, así que el 9 debe bajar para arrastrarlo o los interiores reciben por fuera de él. Defender: el 9 tapa a su 6 y los interiores saltan sobre sus centrales cuando el balón va atrás.",
@@ -1144,7 +1144,7 @@
     "url": "https://www.fifatrainingcentre.com/en/practice/elite-sessions/clubs-and-academies/dutch-academies/nec-nijmegen-u19-denying-central-progression-in-a-4-4-2-versus-a-4-3-3.php"
    }
   ],
-  "jaguares": "Es el sistema principal de línea de 4 del ADN Jaguares y el de referencia de la cantera. Responde a 'amplios atacando y posesión en posición': con balón pasa a 3-2-5 con amplitud de laterales o extremos y juego interior de 8 y 10 en los half-spaces. En Z1 la salida es fácil y al libre con el 6 incrustado; en Z2A se busca el opuesto; en Z2B el extremo o el lateral dan amplitud y hacen el desdoble en el rectángulo exterior, y el interior se ubica a espaldas del medio rival; en Z3 se ocupan las cinco posiciones de remate. La vigilancia 3+2 sostiene la presión tras pérdida (robar sin salir de la zona). Sin balón, defensa zonal plegada en 1-4-5-1 / 1-4-1-4-1 que empieza con el 9 orientando y los extremos saltando sobre los laterales."
+  "jaguares": "Es el sistema principal de línea de 4 del ADN Jaguares y el de referencia de la cantera. Responde a 'amplios atacando y posesión en posición': con balón pasa a 3-2-5 con amplitud de laterales o extremos y juego interior de 8 y 10 en los carriles interiores. En Z1 la salida es fácil y al libre con el 6 incrustado; en Z2A se busca el opuesto; en Z2B el extremo o el lateral dan amplitud y hacen el desdoble en el rectángulo exterior, y el interior se ubica a espaldas del medio rival; en Z3 se ocupan las cinco posiciones de remate. La vigilancia 3+2 sostiene la presión tras pérdida (robar sin salir de la zona). Sin balón, defensa zonal plegada en 1-4-5-1 / 1-4-1-4-1 que empieza con el 9 orientando y los extremos saltando sobre los laterales."
  },
  {
   "id": "442",
@@ -2399,7 +2399,7 @@
     }
    ]
   },
-  "ataqueTexto": "Con balón pasa a 4-1-4-1 / 4-3-3: el 6 sostiene, los interiores (10 y 8) suben a los half-spaces y los volantes se convierten en extremos. El 9 aguanta de espaldas para que lleguen los interiores; los volantes son la salida al contraataque.",
+  "ataqueTexto": "Con balón pasa a 4-1-4-1 / 4-3-3: el 6 sostiene, los interiores (10 y 8) suben a los carriles interiores (half-spaces) y los volantes se convierten en extremos. El 9 aguanta de espaldas para que lleguen los interiores; los volantes son la salida al contraataque.",
   "defensaTexto": "Sin balón, línea de cinco medios a unos 12 m de la defensa y el 9 orientando o tapando al pivote rival (unos 31 m de la defensa al 9). Disparadores: pase al lateral, mal control o pase atrás. Para presionar alto, un medio sube junto al 9 (1-4-4-2).",
   "transicionDefensiva": "Al atacar con pocos (9 + volantes), la vigilancia es amplia: 4 defensas + 6. Tras pérdida, el volante y el interior cercanos frenan; el resto repliega rápido a la línea de cinco. El riesgo es la espalda del volante que subió como extremo.",
   "fortalezas": [
@@ -3284,7 +3284,7 @@
  {
   "id": "343",
   "nombre": "1-3-4-3",
-  "resumen": "Tres centrales, dos carrileros, doble pivote y tres arriba (incluye la variante 1-3-4-2-1 con dos mediapuntas). Sale en 3+2 de serie y crea superioridades por dentro y por fuera, pero exige carrileros con gran capacidad física. En el club, la línea de 3 sale de la línea de 4: el lateral derecho (2) se cierra como central derecho, con el 5 a la izquierda y el 4 en el medio; el 3 y el 8 son los carrileros, el 10 y el 6 el doble pivote y arriba van 11, 9 y 7. Contra dos puntas 9 y 10, el 6 baja entre el 5 y el 4.",
+  "resumen": "Línea de 3 (5, 4 y 2 cerrado), dos carrileros, doble pivote y tres arriba (incluye la variante 1-3-4-2-1 con dos mediapuntas). Sale en 3+2 de serie y crea superioridades por dentro y por fuera, pero exige carrileros con gran capacidad física. En el club, la línea de 3 es el 5, el 4 y el 2 cerrado: sale de la línea de 4, con el lateral derecho (2) cerrándose, el 5 a la izquierda y el 4 en el medio; el 3 y el 8 son los carrileros, el 10 y el 6 el doble pivote y arriba van 11, 9 y 7. Contra dos puntas 9 y 10, la variante es con el 6 bajando entre el 5 y el 4.",
   "posiciones": {
    "nominal": [
     {
@@ -3458,9 +3458,9 @@
     }
    ]
   },
-  "ataqueTexto": "Con balón forma un 3-2-5: tres centrales y doble pivote atrás, carrileros muy altos dando amplitud y los dos de arriba (EI y ED) en los half-spaces junto al 9. Los centrales exteriores conducen para atraer y el POR suma superioridad contra presiones de uno o dos.",
+  "ataqueTexto": "Con balón forma un 3-2-5: la línea de 3 (5, 4 y 2) y el doble pivote atrás, carrileros muy altos dando amplitud y los dos de arriba (EI y ED) en los carriles interiores (half-spaces) junto al 9. Los centrales exteriores conducen para atraer y el POR suma superioridad contra presiones de uno o dos.",
   "defensaTexto": "Sin balón, bloque medio o bajo en 5-4-1: los carrileros bajan a la línea de defensa y los mediapuntas se colocan junto al doble pivote (unos 31 m de la defensa al 9). Presión alta en 5-2-3: el carrilero salta hacia delante con el pase a la banda y el central exterior le cubre la espalda.",
-  "transicionDefensiva": "Clave en la línea de 3: los tres centrales + el doble pivote forman la vigilancia 3+2 mientras atacamos. El punto débil es la banda a la espalda del carrilero: tras pérdida, el central exterior del lado sale a frenar (temporizar, no lanzarse) y el pivote del lado cubre su espacio; el carrilero contrario cierra hacia dentro y el lejano vuelve a la línea. Contrapresión inmediata de los tres de arriba para ganar tiempo.",
+  "transicionDefensiva": "Clave en la línea de 3: la línea de 3 (5, 4 y 2) + el doble pivote forman la vigilancia 3+2 mientras atacamos. El punto débil es la banda a la espalda del carrilero: tras pérdida, el central exterior del lado sale a frenar (temporizar, no lanzarse) y el pivote del lado cubre su espacio; el carrilero contrario cierra hacia dentro y el lejano vuelve a la línea. Contrapresión inmediata de los tres de arriba para ganar tiempo.",
   "fortalezas": [
    "Salida en 3+2 natural.",
    "Superioridades por dentro (mediapuntas) y por fuera (carrileros).",
@@ -3759,7 +3759,7 @@
      ]
     },
     {
-     "texto": "El DCI conduce y atrae al volante rival (RMD). El EI baja al half-space para ofrecerse.",
+     "texto": "El DCI conduce y atrae al volante rival (RMD). El EI baja al carril interior para ofrecerse.",
      "eq": [
       {
        "r": "POR",
@@ -4526,7 +4526,7 @@
  {
   "id": "3412",
   "nombre": "1-3-4-1-2",
-  "resumen": "Sistema de AJUSTE, no formativo: tres centrales, carrileros, doble pivote, un 10 y dos puntas. Tiene sentido si cuentas con un 10 diferencial o contra rivales con dos puntas; columna central muy sólida pero poca amplitud. Casi no hay evidencia de su uso en Colombia ni en la élite actual. En el club, la línea de 3 sale de la línea de 4: el lateral derecho (2) se cierra como central derecho, con el 5 a la izquierda y el 4 en el medio; el 3 y el 7 son los carrileros, el 8 y el 6 el doble pivote, el 10 de enganche y arriba el 11 y el 9. Contra dos puntas 9 y 10, el 6 baja entre el 5 y el 4.",
+  "resumen": "Sistema de AJUSTE, no formativo: línea de 3 (5, 4 y 2 cerrado), carrileros, doble pivote, un 10 y dos puntas. Tiene sentido si cuentas con un 10 diferencial o contra rivales con dos puntas; columna central muy sólida pero poca amplitud. Casi no hay evidencia de su uso en Colombia ni en la élite actual. En el club, la línea de 3 es el 5, el 4 y el 2 cerrado: sale de la línea de 4, con el lateral derecho (2) cerrándose, el 5 a la izquierda y el 4 en el medio; el 3 y el 7 son los carrileros, el 8 y el 6 el doble pivote, el 10 de enganche y arriba el 11 y el 9. Contra dos puntas 9 y 10, la variante es con el 6 bajando entre el 5 y el 4.",
   "posiciones": {
    "nominal": [
     {
@@ -4700,9 +4700,9 @@
     }
    ]
   },
-  "ataqueTexto": "Con balón sale en 3+2 (tres centrales + doble pivote) con el 10 entre líneas como eje creativo. Los carrileros son la única amplitud y suben muy alto; de las dos puntas, una baja y la otra ataca la espalda.",
+  "ataqueTexto": "Con balón sale en 3+2 (línea de 3 + doble pivote) con el 10 entre líneas como eje creativo. Los carrileros son la única amplitud y suben muy alto; de las dos puntas, una baja y la otra ataca la espalda.",
   "defensaTexto": "Sin balón, bloque medio en 5-3-2 (el 10 baja junto a los mediocentros, unos 31 m de la defensa a las puntas) o en 5-2-1-2 con el 10 sobre el pivote rival. En presión alta, las puntas van a los centrales y el 10 al pivote; el disparador es el pase al lateral, con salto del carrilero.",
-  "transicionDefensiva": "Muy vulnerable por las bandas: con los carrileros altos, el rival sale a su espalda. Vigilancia mínima 3+2 (tres centrales + doble pivote) y nunca suben los dos carrileros a la vez si el rival deja dos jugadores abiertos. Tras pérdida, el 10 y las dos puntas contrapresionan por dentro para obligar a jugar largo; el central exterior frena por fuera y el pivote del lado cubre.",
+  "transicionDefensiva": "Muy vulnerable por las bandas: con los carrileros altos, el rival sale a su espalda. Vigilancia mínima 3+2 (línea de 3 + doble pivote) y nunca suben los dos carrileros a la vez si el rival deja dos jugadores abiertos. Tras pérdida, el 10 y las dos puntas contrapresionan por dentro para obligar a jugar largo; el central exterior frena por fuera y el pivote del lado cubre.",
   "fortalezas": [
    "Columna vertebral central muy sólida.",
    "Superioridad atrás contra rivales con una o dos puntas.",
@@ -5816,7 +5816,7 @@
     }
    ]
   },
-  "ataqueTexto": "Con balón pasa a 3-2-4-1 asimétrico: el LI se queda como tercer central, el 8 baja junto al 6 (3+2), el LD da amplitud por la derecha, el MI por la izquierda y el 10 y el MD ocupan los half-spaces. Alternativa: el 6 se incrusta entre centrales (como el 1-4-3-3).",
+  "ataqueTexto": "Con balón pasa a 3-2-4-1 asimétrico: el LI se queda como tercer central, el 8 baja junto al 6 (3+2), el LD da amplitud por la derecha, el MI por la izquierda y el 10 y el MD ocupan los carriles interiores (half-spaces). Alternativa: el 6 se incrusta entre centrales (como el 1-4-3-3).",
   "defensaTexto": "Sin balón, línea de cuatro medios por delante del 6, que protege el espacio delante de los centrales y casi nunca se suma a esa línea. El 9 presiona a los centrales o tapa al pivote (unos 31 m de la defensa al 9). Los volantes cierran por dentro y empujan hacia la banda; para presión alta, los dos interiores suben (4-1-2-3).",
   "transicionDefensiva": "Vigilancia 3+2 con la estructura asimétrica (LI, DCI, DCD + 6 y 8). Tras pérdida, el 6 es el primer freno por dentro y no debe saltar lejos; contrapresión de los cuatro de arriba. El punto débil es la espalda del LD que subió: el DCD temporiza y el 8 cierra.",
   "fortalezas": [
@@ -5833,7 +5833,7 @@
    "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: 6 contra 6 protegiendo pockets. Atacar: el 9 baja para arrastrar a su 6 y liberar a un interior. Defender: nuestros interiores saltan sobre sus interiores cuando reciben de espaldas.",
    "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo práctico: el 6 controla al interior más adelantado del rival y nuestros interiores saltan sobre su 6. Sus extremos contra nuestros laterales: los volantes ayudan.",
    "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: el 6 queda libre a la espalda de sus dos puntas: es el jugador clave de la salida. Defender: 3 contra 2 en el medio; el 6 vigila a la punta que baja.",
-   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 3 por dentro; el 6 juega libre ante su única punta si nuestros centrales se abren. Rotaciones de interior y volante para ganar los half-spaces. Defender: su 9 aislado contra dos centrales + 6.",
+   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 3 por dentro; el 6 juega libre ante su única punta si nuestros centrales se abren. Rotaciones de interior y volante para ganar los carriles interiores. Defender: su 9 aislado contra dos centrales + 6.",
    "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: sus dos mediapuntas a los lados de nuestro 6 crean un 2 contra 1; los interiores deben bajar a ayudar y los volantes siguen a los carrileros. Atacar: la espalda de sus carrileros.",
    "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: el 6 sobre su 10, los centrales sobre las dos puntas y los laterales vigilan a los carrileros con ayuda de los volantes. Atacar: amplitud libre a la espalda de sus carrileros.",
    "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: salida 2 contra 1 frente a su 9; nuestros interiores contra su doble pivote y el 6 controla a su 10. Defender: el 6 vigila al 10 y los interiores saltan sobre sus pivotes cuando el balón va atrás; los volantes vigilan los desdobles de lateral y extremo.",
@@ -6122,7 +6122,7 @@
      ]
     },
     {
-     "texto": "El 6 gira y juega al 8, que se desmarca al half-space derecho. El MD sube para fijar al lateral rival.",
+     "texto": "El 6 gira y juega al 8, que se desmarca al carril interior derecho. El MD sube para fijar al lateral rival.",
      "eq": [
       {
        "r": "POR",
@@ -6899,7 +6899,7 @@
     }
    ]
   },
-  "ataqueTexto": "Con balón sale en 2+2 (dos centrales y el doble pivote en cuadrado, escalonados) o en 3+1 si un pivote baja entre o al lado de los centrales contra dos puntas. Los laterales suben y dan la amplitud, los extremos atacan los half-spaces y el 10 se ubica a espaldas del medio rival: queda un 2-2-6 o 3-1-6 con cinco jugadores en la última línea. Si el extremo es quien da la amplitud, el lateral desdobla por fuera (rectángulo en Z2B).",
+  "ataqueTexto": "Con balón sale en 2+2 (dos centrales y el doble pivote en cuadrado, escalonados) o en 3+1 si un pivote baja entre o al lado de los centrales contra dos puntas. Los laterales suben y dan la amplitud, los extremos atacan los carriles interiores (half-spaces) y el 10 se ubica a espaldas del medio rival: queda un 2-2-6 o 3-1-6 con cinco jugadores en la última línea. Si el extremo es quien da la amplitud, el lateral desdobla por fuera (rectángulo en Z2B).",
   "defensaTexto": "Sin balón, bloque medio en 1-4-4-1-1: los extremos bajan a la línea del doble pivote y el 10 se queda con el pivote rival mientras el 9 orienta la presión hacia una banda. Unos 28–30 m entre la defensa y el 9. Para presionar alto el 10 sube junto al 9 (1-4-4-2) y la presión arranca con los delanteros; el bloque se pliega al lado del balón y el extremo contrario cierra por dentro.",
   "transicionDefensiva": "Vigilancia 2+2 natural (dos centrales + doble pivote) o 3+2 si un lateral se queda. Tras pérdida, los 3–4 más cercanos (10, extremo del lado, lateral y un pivote) presionan unos 5 segundos para robar en la misma zona; el otro pivote cierra el pase interior. Si la presión se supera, repliegue a 1-4-4-1-1 y los extremos cierran la espalda de los laterales. Regla: nunca suben los dos pivotes a la vez.",
   "fortalezas": [
@@ -6921,7 +6921,7 @@
    "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus tres medios (pivote + dos interiores) contra nuestro 5, 6 y 10: el 10 se mueve para sacar de sitio a su pivote. Salida cómoda: dos centrales contra una punta. Sobrecargar una banda con lateral, extremo y 10 y cambiar al opuesto. Defender: el 10 tapa a su pivote y los extremos vigilan a sus laterales.",
    "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus tres centrales contra nuestro 9 (sobra uno). Los extremos fijan a sus carrileros y los laterales quedan libres por fuera; el 10 ataca el canal entre carrilero y central exterior. Defender: sus tres delanteros contra nuestros dos DC (3 contra 2): un pivote baja o el lateral contrario cierra por dentro.",
    "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: tienen poca amplitud, así que lateral + extremo contra carrilero (2 contra 1) y cambio de orientación rápido. Defender: sus dos puntas contra nuestros dos DC y su 10 entre nuestros pivotes: un pivote se queda con el 10 y el otro equilibra.",
-   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su 6 vigila al 10, así que el 9 baja a arrastrarlo o el 10 sale del pocket hacia el half-space. Dos centrales contra una punta: salida limpia. Defender: el 10 tapa a su 6 y nuestros pivotes saltan sobre sus interiores.",
+   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su 6 vigila al 10, así que el 9 baja a arrastrarlo o el 10 sale del pocket hacia el carril interior. Dos centrales contra una punta: salida limpia. Defender: el 10 tapa a su 6 y nuestros pivotes saltan sobre sus interiores.",
    "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus tres centrales contra el 9 (sobra uno y hasta dos si un DC sale). Hay que mover el balón rápido de banda a banda antes de que la línea de cinco bascule: lateral + extremo contra carrilero en el lado débil. El 10 se ubica en el costado de su medio de tres. Defender: sus dos puntas contra nuestros DC (2 contra 2), así que un pivote baja; sus carrileros llegan contra nuestros laterales.",
    "41212": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: extremos y laterales contra sus laterales, que no tienen ayuda por delante (su interior llega tarde). Defender: su rombo contra nuestro doble pivote y el 10 (3 contra 4): el 10 baja a tapar a su 6 y los extremos cierran por dentro sin perder la banda."
   },
@@ -8120,7 +8120,7 @@
  {
   "id": "532",
   "nombre": "1-5-3-2",
-  "resumen": "Tres centrales, dos carrileros, tres medios (6, 8 y 10) y dos puntas. Es uno de los dos sistemas de línea de 3 del ADN Jaguares: muy sólido por dentro y con dos delanteros para la transición. Con balón NO es un bloque bajo: los carrileros se adelantan y queda un 3-5-2 / 3-1-4-2 amplio. En el club, la línea de 3 sale de la línea de 4: el lateral derecho (2) se cierra como central derecho, con el 5 a la izquierda y el 4 en el medio; el 3 y el 7 son los carrileros, el 6 de eje con el 10 y el 8 por delante, y arriba el 11 y el 9. Contra dos puntas 9 y 10, el 6 baja entre el 5 y el 4.",
+  "resumen": "Línea de 3 (5, 4 y 2 cerrado), dos carrileros, tres medios (6, 8 y 10) y dos puntas. Es uno de los dos sistemas de línea de 3 del ADN Jaguares: muy sólido por dentro y con dos delanteros para la transición. Con balón NO es un bloque bajo: los carrileros se adelantan y queda un 3-5-2 / 3-1-4-2 amplio. En el club, la línea de 3 es el 5, el 4 y el 2 cerrado: sale de la línea de 4, con el lateral derecho (2) cerrándose, el 5 a la izquierda y el 4 en el medio; el 3 y el 7 son los carrileros, el 6 de eje con el 10 y el 8 por delante, y arriba el 11 y el 9. Contra dos puntas 9 y 10, la variante es con el 6 bajando entre el 5 y el 4.",
   "posiciones": {
    "nominal": [
     {
@@ -8294,9 +8294,9 @@
     }
    ]
   },
-  "ataqueTexto": "Con balón se transforma en 3-1-4-2: los tres centrales salen (los exteriores abiertos y dispuestos a conducir), el 6 se queda de eje, los carrileros suben a dar toda la amplitud y los interiores (8 y 10) se ubican en los half-spaces. De las dos puntas, una baja al apoyo y la otra ataca la espalda. Si el rival presiona con dos, sobra un central que conduce para atraer y fijar.",
+  "ataqueTexto": "Con balón se transforma en 3-1-4-2: la línea de 3 (5, 4 y 2) sale (los exteriores abiertos y dispuestos a conducir), el 6 se queda de eje, los carrileros suben a dar toda la amplitud y los interiores (8 y 10) se ubican en los carriles interiores (half-spaces). De las dos puntas, una baja al apoyo y la otra ataca la espalda. Si el rival presiona con dos, sobra un central que conduce para atraer y fijar.",
   "defensaTexto": "Sin balón, bloque medio en 1-5-3-2 plegado al lado del balón (unos 27 m de la defensa a las puntas): las puntas tapan el pase al pivote rival y orientan a una banda; el interior del lado salta al lateral rival si recibe alto y el carrilero salta si recibe cerca de nuestra área, con el central exterior cubriendo. La línea de cinco bascula entera; el carrilero contrario cierra por dentro.",
-  "transicionDefensiva": "Vigilancia 3+1 (tres centrales + 6) mientras los carrileros atacan. Nunca suben los dos carrileros a la vez si el rival deja dos jugadores abiertos. Tras pérdida, los interiores y las puntas contrapresionan por dentro para obligar a jugar largo; el central exterior del lado frena por fuera y el 6 cierra el pasillo central. Si no se roba, repliegue rápido a la línea de cinco.",
+  "transicionDefensiva": "Vigilancia 3+1 (línea de 3 + 6) mientras los carrileros atacan. Nunca suben los dos carrileros a la vez si el rival deja dos jugadores abiertos. Tras pérdida, los interiores y las puntas contrapresionan por dentro para obligar a jugar largo; el central exterior del lado frena por fuera y el 6 cierra el pasillo central. Si no se roba, repliegue rápido a la línea de cinco.",
   "fortalezas": [
    "Superioridad atrás contra una o dos puntas: salida limpia con un central sobrante.",
    "Medio de tres compacto: difícil de atravesar por dentro.",
@@ -8311,7 +8311,7 @@
   ],
   "cruces": {
    "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: 3 contra 2 en cada salida y 1 contra 1 en el medio y en las bandas. Atacar: el central sobrante conduce para romper la primera línea y obligar a un interior rival a salir. Defender: las puntas tapan a su 6 y los interiores saltan cuando el balón va al central exterior.",
-   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: dos puntas contra sus dos centrales (2 contra 2) con el 6 rival entre ellas; los interiores atacan los half-spaces y los carrileros fijan a sus laterales. Defender: su 9 contra tres centrales (sobra uno), pero sus extremos van a la espalda de los carrileros y sus laterales quedan libres: el interior del lado salta al lateral y el carrilero se queda con el extremo.",
+   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: dos puntas contra sus dos centrales (2 contra 2) con el 6 rival entre ellas; los interiores atacan los carriles interiores y los carrileros fijan a sus laterales. Defender: su 9 contra tres centrales (sobra uno), pero sus extremos van a la espalda de los carrileros y sus laterales quedan libres: el interior del lado salta al lateral y el carrilero se queda con el extremo.",
    "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Cruce favorable: tres centrales contra dos puntas (sobra uno) y tres medios contra dos (superioridad por dentro). Defender: atención a sus volantes y laterales contra nuestros carrileros (2 contra 1 en banda): el interior del lado bascula a ayudar.",
    "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: tres centrales contra una punta, así que un central exterior conduce hasta el medio. Su línea de cinco medios tapa a los interiores: las puntas deben bajar a recibir o los carrileros fijar muy alto. Defender: sus volantes llegan a la espalda de los carrileros; los centrales exteriores salen a la banda con cobertura del 6.",
    "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: sus tres delanteros contra nuestros tres centrales (3 contra 3): el 6 se queda cerca o un carrilero no sube. Atacar: nuestro medio de tres contra su doble pivote (superioridad); carrilero contra carrilero en las bandas y dos puntas contra tres centrales.",
@@ -8354,7 +8354,7 @@
     "verificado": true
    }
   ],
-  "jaguares": "Es el sistema de línea de 3 más sólido del ADN y su riesgo es convertirse en un equipo especulador, lo que el modelo prohíbe. Para que sea Jaguares: con balón, carrileros altos y abiertos (amplios atacando), central sobrante que conduce para atraer y fijar, interiores en los half-spaces para el juego interior y dos puntas para la profundidad y las posiciones de remate. Sin balón, defensa zonal plegada al lado del balón con la línea de cinco basculando entera, presión que empieza con las dos puntas y trampa en banda (Z2B: identificar al receptor y saltar). Tras robar, 'tener': primer pase hacia delante y ruptura de una punta. Úsalo contra rivales con dos puntas o con laterales muy ofensivos, y alterna con el 1-3-4-1-2 cuando necesites un 10 por dentro.",
+  "jaguares": "Es el sistema de línea de 3 más sólido del ADN y su riesgo es convertirse en un equipo especulador, lo que el modelo prohíbe. Para que sea Jaguares: con balón, carrileros altos y abiertos (amplios atacando), central sobrante que conduce para atraer y fijar, interiores en los carriles interiores para el juego interior y dos puntas para la profundidad y las posiciones de remate. Sin balón, defensa zonal plegada al lado del balón con la línea de cinco basculando entera, presión que empieza con las dos puntas y trampa en banda (Z2B: identificar al receptor y saltar). Tras robar, 'tener': primer pase hacia delante y ruptura de una punta. Úsalo contra rivales con dos puntas o con laterales muy ofensivos, y alterna con el 1-3-4-1-2 cuando necesites un 10 por dentro.",
   "jugada": {
    "titulo": "Defensa plegada, trampa en banda y contraataque con las dos puntas",
    "frames": [
@@ -9296,7 +9296,7 @@
     "nivel": 2,
     "enunciado": "Con balón, ¿cómo cumple el 1-5-3-2 la idea Jaguares de ser 'amplios atacando'?",
     "opciones": [
-     "Los carrileros suben y dan toda la amplitud, los centrales exteriores se abren y los interiores ocupan los half-spaces (3-1-4-2)",
+     "Los carrileros suben y dan toda la amplitud, los centrales exteriores se abren y los interiores ocupan los carriles interiores (3-1-4-2)",
      "Los centrales exteriores se pegan a la banda y los carrileros se quedan en la línea de cinco",
      "Las dos puntas se abren a las bandas para que los carrileros no tengan que subir"
     ],

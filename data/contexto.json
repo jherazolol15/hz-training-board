@@ -236,7 +236,7 @@
     },
     {
      "titulo": "Incentivo a los Sub-20",
-     "texto": "Desde 2025-II un club puede hacer 9 cambios en vez de 7 si lleva dos Sub-20 en el banco.",
+     "texto": "Desde 2025-II un club puede llevar 9 suplentes en vez de 7 si incluye dos Sub-20 en la planilla (no están obligados a ingresar); los cambios siguen siendo 5. Verificado en prensa deportiva, no en el reglamento oficial: confirmar el número base de suplentes en el reglamento 2026.",
      "fuente": {
       "titulo": "Infobae – La regla para potenciar la cantera",
       "url": "https://www.infobae.com/colombia/deportes/2025/06/26/potenciar-la-cantera-la-regla-que-se-implementara-en-el-futbol-profesional-para-que-mas-juveniles-debuten/"
@@ -315,7 +315,7 @@
     },
     {
      "titulo": "Horarios y semáforo (orientativo)",
-     "texto": "Entrenar temprano en la mañana o al final de la tarde y marcar marzo–mayo como meses críticos. Umbrales WBGT orientativos, sin guía oficial verificada: < 25 °C sin restricción; 25–28 °C pausas cada 20–30 min; 28–30 °C reducir intensidad y volumen; > 30–32 °C suspender o trasladar a una hora fresca.",
+     "texto": "Entrenar temprano en la mañana o al final de la tarde y marcar marzo–mayo como meses críticos. Referencias WBGT: 32 °C es el umbral de la guía FIFA (riesgo extremo, pausas de enfriamiento hacia el minuto 30 de cada tiempo y suspensión a criterio del organizador); alrededor de 28 °C se considera preocupante para deportistas de élite (consenso científico, no norma). No hay umbral oficial para juveniles ni de la FCF, así que el semáforo es una precaución propia: < 25 °C sin restricción; 25–28 °C pausas cada 20–30 min; 28–30 °C reducir intensidad y volumen; > 30–32 °C suspender o trasladar a una hora fresca.",
      "fuente": {
       "titulo": "Bergeron (2016) – GSSI SSE #158 (umbrales: guías tipo ACSM, por confirmar)",
       "url": "https://www.gssiweb.org/sports-science-exchange/article/sse-158-hydration-and-thermal-strain-in-youth-sports-responses-and-recommendations-to-minimize-clinical-risk-and-optimize-performance-in-the-heat"
@@ -468,8 +468,13 @@
      "verificado": true
     },
     {
+     "titulo": "Circular de la FCF del 2-12-2026: exigencias 2027, 2028 y 2029",
+     "texto": "Aprobada por el Comité Ejecutivo de la FCF en el marco de la Convención de Licencias de la CONMEBOL; rige para las competencias oficiales del fútbol asociado y sigue vigente en los años posteriores salvo disposición expresa. Desde el 1-1-2027, Supercopa Juvenil Categoría A: director técnico con Licencia A; asistente, preparador físico y entrenador de arqueros con Licencia B (los tres nuevos). Desde el 1-1-2028: torneos nacionales de Difútbol Sub-13, Sub-15 y Sub-17, director técnico y asistente con Licencia A (nuevo); fútbol profesional con Licencia PRO para director técnico y asistente (y PRO o A para preparador físico y arqueros); Liga de Futsal con Licencia A. Desde el 1-1-2029: en esos nacionales Sub-13, Sub-15 y Sub-17 se suman preparador físico y entrenador de arqueros con Licencia B, y la Liga de Futsal pasa a PRO. La circular no menciona las ligas departamentales.",
+     "verificado": true
+    },
+    {
      "titulo": "Qué significa para el cuerpo técnico",
-     "texto": "Según la CLE CONMEBOL 2026, la referencia sería la C para Baby Fútbol (hasta 12 años), la B para Sub-13 y Sub-15 y la A para Sub-17 y la Supercopa Juvenil. En la Supercopa Juvenil FCF 2026 ya es requisito: el director técnico necesita Licencia A (CONMEBOL o FCF) y el asistente, al menos la C (art. 34 de su reglamento). La Sub-23 no aparece en esa tabla (por edad queda fuera del rango Sub-16 a Sub-20): si exige A o PRO lo definirá la FCF o la Dimayor. El trabajo con un club profesional apunta a A/PRO. Desde cuándo y en qué torneos se exige, y qué equivalencia tiene una Licencia C de la FCF, hay que confirmarlo con la FCF. HZ puede servir para preparar los contenidos de la B (planificación, preparación física, psicología) y de la A (sistemas, desarrollo de talentos), sin ser una certificación oficial.",
+     "texto": "Según la CLE CONMEBOL 2026, la referencia sería la C para Baby Fútbol (hasta 12 años), la B para Sub-13 y Sub-15 y la A para Sub-17 y la Supercopa Juvenil. En la Supercopa Juvenil FCF 2026 ya es requisito: el director técnico necesita Licencia A (CONMEBOL o FCF) y el asistente, al menos la C (art. 34 de su reglamento); desde el 1-1-2027 el asistente necesitará la B (circular FCF del 2-12-2026). La Sub-23 no aparece en esa tabla (por edad queda fuera del rango Sub-16 a Sub-20): si exige A o PRO lo definirá la FCF o la Dimayor. El trabajo con un club profesional apunta a A/PRO. Las fechas por torneo están en la circular de la FCF del 2-12-2026 (punto anterior); qué equivalencia tiene una Licencia C de la FCF y qué exigen las ligas departamentales, que la circular no menciona, hay que confirmarlo con la FCF y la Liga de Córdoba. HZ puede servir para preparar los contenidos de la B (planificación, preparación física, psicología) y de la A (sistemas, desarrollo de talentos), sin ser una certificación oficial.",
      "fuente": {
       "titulo": "Minuto30 – CEIPA, FCF y CONMEBOL",
       "url": "https://www.minuto30.com/universidad-ceipa-fcf-y-conmebol-impulsan-la-profesionalizacion-de-los-entrenadores-en-colombia/1710667/"
