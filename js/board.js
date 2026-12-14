@@ -32,7 +32,7 @@
       this.sel = null;
       el.classList.add('board');
       el.innerHTML = `<div class="b-stage"><svg class="b-svg" role="img" aria-label="Pizarra táctica"></svg>${this.o.controls ? '<button class="b-big hidden" aria-label="Reproducir la jugada">▶</button>' : ''}</div>` +
-        (this.o.controls ? `<div class="b-cap"><p class="b-txt" aria-live="polite"></p><div class="b-nav"><button class="b-circ b-prev" aria-label="Paso anterior">‹</button><button class="b-circ b-next" aria-label="Paso siguiente">›</button></div></div><div class="b-bar"><button class="b-btn b-play" aria-label="Reproducir">▶</button><div class="b-dots"></div><button class="b-btn b-grid" aria-label="Mostrar zonas y carriles" title="Zonas y carriles">▦</button><button class="b-btn b-zoom" aria-label="Cambiar vista" title="Vista: automática, área o campo completo">⤢</button></div>` : '');
+        (this.o.controls ? `<div class="b-cap"><p class="b-txt" aria-live="polite"></p><div class="b-nav"><button class="b-circ b-prev" aria-label="Paso anterior">‹</button><button class="b-circ b-next" aria-label="Paso siguiente">›</button></div></div><div class="b-bar"><button class="b-btn b-play" aria-label="Reproducir">▶</button><div class="b-dots"></div><button class="b-btn b-grid" aria-label="Mostrar zonas y carriles" title="Zonas y carriles">▦</button><button class="b-btn b-zoom" aria-label="Cambiar vista" title="Vista: automática, media cancha, área o campo completo">⤢</button></div>` : '');
       if (!this.o.controls) el.classList.add('solo');
       if (this.o.turf || (function () { try { return localStorage.getItem('hz:turf') === '1'; } catch { return false; } })()) el.classList.add('turf');
       this.svg = el.querySelector('svg');
@@ -44,7 +44,7 @@
         el.querySelector('.b-next').onclick = () => { this.stop(); this.go(this.i + 1, true); };
         el.querySelector('.b-play').onclick = () => this.playing ? this.stop() : this.play();
         el.querySelector('.b-big').onclick = () => this.play();
-        el.querySelector('.b-zoom').onclick = () => { this.zoomMode = { auto: 'area', area: 'full', full: 'auto' }[this.zoomMode] || 'auto'; this.draw(); };
+        el.querySelector('.b-zoom').onclick = () => { this.zoomMode = { auto: 'mitad', mitad: 'area', area: 'full', full: 'auto' }[this.zoomMode] || 'auto'; this.draw(); if (this.onZoom) this.onZoom(this.zoomMode); };
         el.querySelector('.b-grid').onclick = () => { this.grid = !this.grid; try { localStorage.setItem('hz:grid', this.grid ? '1' : '0'); } catch { } this.draw(); };
       }
       this.ro = new ResizeObserver(() => { if (!el.isConnected) { this.ro.disconnect(); return; } const v = this.isV(); if (v !== this._v) this.draw(); });
@@ -58,12 +58,13 @@
     // screen → field
     F(sx, sy) { const { L } = this.dims(); return this._v ? [L - sy, sx] : [sx, sy]; }
 
-    load(frames, start = 0) { this.frames = (frames || []).map(clone); this.i = Math.max(0, Math.min(start, this.frames.length - 1)); this.cur = clone(this.frames[this.i]); this.draw(); return this; }
+    load(frames, start = 0) { this.frames = (frames || []).map(clone); this.i = Math.max(0, Math.min(start, this.frames.length - 1)); this.cur = clone(this.frames[this.i]); this.hist = []; this._last = JSON.stringify(this.frames); this.draw(); return this; }
     setFrame(f) { this.frames = [clone(f)]; this.i = 0; this.cur = clone(f); this.draw(); }
     frame() { return this.cur; }
 
     range() {
       const { L, W, drill } = this.dims();
+      if (!drill && this.zoomMode === 'mitad') return [50, 105];
       if (!drill && this.zoomMode === 'area') { const f0 = this.cur || this.frames[0] || {}; const bx = f0.balon ? +f0.balon[0] : 80; return bx > 52.5 ? [64, 105] : [0, 41]; }
       if (drill || this.zoomMode === 'full' || !this.o.auto) return [0, L];
       const xs = [];
@@ -332,7 +333,47 @@
       };
       svg.addEventListener('pointerup', end); svg.addEventListener('pointercancel', end);
     }
-    changed() { if (this.frames.length) this.frames[this.i] = clone(this.cur); this.render(); if (this.onChange) this.onChange(this.cur); }
+    changed() { if (this.frames.length) this.frames[this.i] = clone(this.cur); this.commit(); this.render(); if (this.onChange) this.onChange(this.cur); }
+    // historial para deshacer: guarda el estado anterior cada vez que cambian los pasos
+    commit() { const s = JSON.stringify(this.frames); if (this._last != null && s !== this._last) { (this.hist = this.hist || []).push(this._last); if (this.hist.length > 60) this.hist.shift(); } this._last = s; if (this.onHist) this.onHist(this.canUndo()); }
+    canUndo() { return !!(this.hist && this.hist.length); }
+    undo() {
+      if (!this.canUndo()) return false;
+      const s = this.hist.pop(); this._last = s; this.frames = JSON.parse(s);
+      if (!this.frames.length) this.frames = [{ texto: '', eq: [], rv: [], flechas: [], zonas: [], material: [] }];
+      this.i = Math.min(this.i, this.frames.length - 1); this.cur = clone(this.frames[this.i]); this.sel = null; this.draw();
+      if (this.onChange) this.onChange(this.cur); if (this.onHist) this.onHist(this.canUndo()); return true;
+    }
+    // imagen PNG del paso actual (siempre en horizontal), con título y texto del paso
+    async png(titulo) {
+      const hz = this.o.horizontal, sel = this.sel; this.o.horizontal = true; this.sel = null; this.draw();
+      try {
+        const svg = this.svg, vb = svg.viewBox.baseVal, W = 1600, Hf = Math.round(W * vb.height / vb.width);
+        const cl = svg.cloneNode(true), src = [svg, ...svg.querySelectorAll('*')], dst = [cl, ...cl.querySelectorAll('*')];
+        const props = ['fill', 'fill-opacity', 'stroke', 'stroke-width', 'stroke-opacity', 'stroke-dasharray', 'stroke-linecap', 'stroke-linejoin', 'opacity', 'font-family', 'font-size', 'font-weight', 'text-anchor', 'dominant-baseline', 'paint-order', 'display', 'visibility'];
+        src.forEach((el, k) => { const cs = getComputedStyle(el); dst[k].setAttribute('style', props.map(p => `${p}:${cs.getPropertyValue(p)}`).join(';')); });
+        cl.setAttribute('xmlns', NS); cl.setAttribute('width', W); cl.setAttribute('height', Hf);
+        const img = new Image(); img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(cl));
+        await img.decode();
+        const cap = String((this.cur && this.cur.texto) || '').trim(), head = 84, pad = 36;
+        const cv = document.createElement('canvas'), cx = cv.getContext('2d');
+        cx.font = '30px Archivo, Arial, sans-serif';
+        const lines = []; let ln = '';
+        cap.split(/\s+/).filter(Boolean).forEach(w => { const t = ln ? ln + ' ' + w : w; if (cx.measureText(t).width > W - 2 * pad && ln) { lines.push(ln); ln = w; } else ln = t; });
+        if (ln) lines.push(ln);
+        const foot = lines.length ? lines.length * 42 + 40 : 0;
+        cv.width = W; cv.height = head + Hf + foot;
+        cx.fillStyle = '#0c1a33'; cx.fillRect(0, 0, W, cv.height);
+        cx.fillStyle = '#eef2f7'; cx.font = 'bold 40px Archivo, Arial, sans-serif'; cx.textBaseline = 'middle';
+        cx.fillText(String(titulo || 'Pizarra').slice(0, 80), pad, head / 2);
+        cx.font = '24px Archivo, Arial, sans-serif'; cx.fillStyle = '#93a5c4'; cx.textAlign = 'right';
+        cx.fillText('HZ Training Board' + (this.frames.length > 1 ? ` · paso ${this.i + 1} de ${this.frames.length}` : ''), W - pad, head / 2); cx.textAlign = 'left';
+        cx.drawImage(img, 0, head, W, Hf);
+        cx.fillStyle = '#eef2f7'; cx.font = '30px Archivo, Arial, sans-serif'; cx.textBaseline = 'top';
+        lines.forEach((t, k) => cx.fillText(t, pad, head + Hf + 22 + k * 42));
+        return await new Promise(r => cv.toBlob(r, 'image/png'));
+      } finally { this.o.horizontal = hz; this.sel = sel; this.draw(); }
+    }
     renameSel(r) { if (!this.sel) return; const [col, k] = this.sel.split(':'); if (col === 'eq' || col === 'rv') { this.cur[col][+k].r = r; this.changed(); } }
     selected() { if (!this.sel) return null; const [col, k] = this.sel.split(':'); return { col, k: +k, item: (this.cur[col] || [])[+k] }; }
   }

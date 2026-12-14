@@ -37,6 +37,7 @@
     m.innerHTML = '<p class="muted">Cargando zonas…</p>';
     await loadV2();
     let fase = lsGet('zF', 'of'), sis = lsGet('zS', '433'), zid = lsGet('zZ', 'Z2B-ED'), mf = 'todas';
+    const goM = S.goto && S.goto.k === 'mv' ? mov(S.goto.id) : null; if (S.goto && S.goto.k === 'mv') S.goto = null;
     const Z = D.zonas;
     m.innerHTML = `<section class="band"><h1>Mapa de zonas</h1><p class="lead">La cancha del modelo Jaguares: 5 carriles × 4 zonas por fases. Toca una zona para ver qué debe y qué no debe hacer el equipo y cada puesto, en cada fase.</p></section>
       <div class="chips" id="zf">${Object.entries(FASES).map(([k, n]) => `<button class="chip" data-f="${k}">${n}</button>`).join('')}</div>
@@ -80,6 +81,7 @@
     };
     $$('#mf .chip', m).forEach(c => c.onclick = () => { mf = c.dataset.m; cat(); });
     sync(); cat();
+    if (goM) { showMov($('#mv', m), goM); setTimeout(() => $('#mvh', m).scrollIntoView({ behavior: 'smooth' }), 60); }
   };
 
   /* ---------- ABP ---------- */
@@ -87,6 +89,8 @@
     m.innerHTML = '<p class="muted">Cargando ABP…</p>';
     await loadV2();
     let tab = lsGet('abpT', 'of'), cl = 'todas', sel = null;
+    const goA = S.goto && S.goto.k === 'abp' ? D.abp.find(x => x.id === S.goto.id) : null; if (S.goto && S.goto.k === 'abp') S.goto = null;
+    if (goA) { tab = goA.tipo === 'def' ? 'def' : 'of'; lsSet('abpT', tab); }
     m.innerHTML = `<section class="band"><h1>Acciones a balón parado</h1><p class="lead">Jugadas animadas con roles y señales, la defensa de ABP por puesto y tus propias jugadas para el equipo.</p></section>
       <div class="chips" id="tb">${[['of', 'Ofensivas'], ['def', 'Defensivas'], ['mias', 'Jugadas del cuerpo técnico']].map(([k, n]) => `<button class="chip" data-t="${k}">${n}</button>`).join('')}</div>
       <div id="body"></div>`;
@@ -160,6 +164,7 @@
     const render = () => { drawTabs(); if (tab === 'mias') builder(null); else library(); };
     $$('#tb .chip', m).forEach(c => c.onclick = () => { tab = c.dataset.t; lsSet('abpT', tab); cl = 'todas'; render(); });
     render();
+    if (goA && $('#dt', body)) { sel = goA; detail($('#dt', body), goA); setTimeout(() => $('#dt', body).scrollIntoView({ behavior: 'smooth' }), 60); }
   };
 
   /* ---------- Modelo: base ADN Jaguares ---------- */

@@ -9,7 +9,7 @@
 
   const CATS = [
     { id: 'bf', nombre: 'Baby Fútbol', n: 12 }, { id: 's13', nombre: 'Sub-13', n: 13 }, { id: 's15', nombre: 'Sub-15', n: 15 },
-    { id: 's17', nombre: 'Sub-17', n: 17 }, { id: 's20', nombre: 'Supercopa Juvenil Sub-20', n: 20 }, { id: 's23', nombre: 'Sub-23 (referencia)', n: 23 }, { id: 'pro', nombre: 'Profesional', n: null }
+    { id: 's17', nombre: 'Sub-17', n: 17 }, { id: 's20', nombre: 'Supercopa Juvenil (Sub-19/20)', n: 19 }, { id: 's23', nombre: 'Sub-23 (referencia)', n: 23 }, { id: 'pro', nombre: 'Profesional', n: null }
   ];
   const MOM = {
     mod: 'Nuestro modelo', of: 'Organización ofensiva', tad: 'Transición ataque-defensa', def: 'Organización defensiva',
@@ -367,12 +367,17 @@
     if (hash.startsWith('l-')) { L = findL(hash); view = 'academia'; }
     if (hash.startsWith('f-')) view = 'formaciones';
     if (hash.startsWith('inv-')) view = 'investigacion';
+    if (hash.startsWith('abp/')) { S.goto = { k: 'abp', id: hash.slice(4) }; view = 'abp'; }
+    if (hash.startsWith('mv/')) { S.goto = { k: 'mv', id: hash.slice(3) }; view = 'zonas'; }
+    if (hash === 'buscar' || hash.startsWith('buscar/')) view = 'buscar';
     $$('#nav a').forEach(a => a.classList.toggle('on', a.dataset.v === view));
-    const on = $('#nav a.on'); if (on) on.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    const on = $('#nav a.on'); if (on && on.offsetParent) on.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     try {
       if (L) V.leccion(m, L);
       else if (hash.startsWith('f-') && V.formacion) V.formacion(m, hash.slice(2));
       else if (hash.startsWith('inv-') && window.HZE) HZE.viewFicha(m, hash.slice(4));
+      else if (view === 'buscar' && window.HZS) HZS.view(m, hash.startsWith('buscar/') ? hash.slice(7) : '');
+      else if (view === 'abp' || view === 'zonas') V[view](m);
       else (V[hash] || V.inicio)(m);
     } catch (e) { m.innerHTML = `<div class="empty">Algo falló al mostrar esta sección. ${h(e && e.message)}</div>`; console.error(e); }
     window.scrollTo(0, 0);
@@ -392,6 +397,7 @@
     bg.onclick = () => { dr.classList.remove('hidden'); bg.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; const v = (location.hash.slice(1) || 'inicio'); $$('a', dr).forEach(a => a.classList.toggle('on', a.dataset.v === v)); $('.x', dr).focus(); };
     $('.x', dr).onclick = close; $$('a', dr).forEach(a => a.addEventListener('click', close));
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !dr.classList.contains('hidden')) close(); });
+    if (window.HZS) HZS.header(GROUPS, names);
     route();
     initStore().then(() => { if (!location.hash || location.hash === '#inicio' || location.hash === '#evaluacion' || location.hash === '#academia') route(); });
   }

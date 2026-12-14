@@ -62,6 +62,7 @@
 <script src="js/present.js"></script>
 <script src="js/extras.js"></script>
 <script src="js/estudio.js"></script>
+<script src="js/buscar.js"></script>
 <script>
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost') && !window.claude) navigator.serviceWorker.register('sw.js').catch(() => {});
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); const b = document.createElement('button'); b.className = 'install-btn'; b.textContent = 'Instalar app'; b.onclick = async () => { b.remove(); e.prompt(); try { await e.userChoice; } catch {} }; document.body.appendChild(b); });

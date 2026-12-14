@@ -280,3 +280,23 @@ tr.hl td{background:color-mix(in srgb,var(--yellow) 18%,transparent)}
 .tag.sol-alta{background:#1f7a4d;color:#fff}
 .tag.sol-media{background:#9a6a10;color:#fff}
 .tag.sol-baja{background:#5b6475;color:#fff}
+/* menú agrupado (pantallas grandes) y buscador global */
+nav.scroll.grp{overflow:visible;align-items:center;flex-wrap:nowrap}
+nav.grp .ng{position:relative;flex:none}
+nav.grp .ngb{background:none;border:0;border-bottom:3px solid transparent;color:#c9d4e6;font:600 15px Archivo,system-ui,sans-serif;padding:10px 12px 12px;cursor:pointer;min-height:44px}
+nav.grp .ngb:hover,nav.grp .ng.open .ngb{color:#fff}
+nav.grp .ng:has(a.on) .ngb{color:#fff;border-bottom-color:var(--yellow)}
+nav.grp .ngm{display:none;position:absolute;top:100%;left:0;min-width:230px;background:var(--navy2);border:1px solid var(--navy3);border-radius:12px;padding:6px;z-index:35;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+nav.grp .ng.open .ngm{display:block}
+nav.grp .ngm a{display:block;border:0;padding:10px 12px;border-radius:8px;color:#dfe6f1;font-size:15px}
+nav.grp .ngm a:hover{background:var(--navy3);color:#fff}
+nav.grp .ngm a.on{background:var(--navy3);color:#fff;border:0;box-shadow:inset 3px 0 0 var(--yellow)}
+.gsearch{margin-left:auto;display:flex;padding:4px 0}
+.gsearch input{background:var(--navy2);border:1.5px solid var(--navy3);color:var(--chalk);border-radius:999px;min-height:40px;padding:6px 16px;width:min(300px,28vw);font-size:15px}
+.gsearch input::placeholder{color:#93a5c4}
+.gs-drawer{margin:14px 0 4px;padding:0}.gs-drawer input{width:100%;font-size:17px;min-height:46px}
+.gs-big input{color:var(--ink);width:100%;max-width:720px;min-height:52px;font-size:18px;border-radius:999px;padding:8px 20px;margin-top:6px}
+#gr{display:grid;gap:10px}
+.gres{display:block;text-decoration:none;color:inherit}
+.gres h3{margin:6px 0 4px}.gres p{margin:0}
+.gres mark,#gr mark{background:var(--yellow);color:#111;border-radius:3px;padding:0 2px}

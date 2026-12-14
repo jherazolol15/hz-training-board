@@ -33,6 +33,7 @@
         <div id="eb"></div>
         <label for="tx" style="margin-top:8px">Texto de este paso</label><textarea id="tx" placeholder="Qué pasa en este paso…" style="min-height:60px"></textarea>
         <div class="row" style="margin-top:8px"><button class="btn small" id="add">+ Añadir paso</button><button class="btn ghost small" id="del">Eliminar paso</button><button class="btn ghost small" id="clr">Vaciar</button><button class="btn ghost small" id="ia">Comentar con IA</button><button class="btn ghost small" id="cp">Copiar JSON</button></div>
+        <div class="row" style="margin-top:8px"><button class="btn ghost small" id="un" disabled title="Deshacer (Ctrl+Z)">↶ Deshacer</button><button class="btn ghost small" id="png">Descargar imagen (PNG)</button></div><div id="pngv"></div>
         <p class="muted" id="msg"></p>
       </div><div>
         <h3>Herramienta</h3><div class="tools" id="tl">${tools.map(([k, n]) => `<button class="tool" data-t="${k}">${n}</button>`).join('')}</div>
@@ -41,13 +42,28 @@
         <h3>Formaciones</h3>
         <div class="row"><div style="flex:1 1 140px"><label for="fo">Azul</label><select id="fo"><option value="">—</option>${FIDS.map(id => `<option value="${id}">${h(fName(id))}</option>`).join('')}</select></div><div style="flex:1 1 120px"><label for="fov">Vista</label><select id="fov">${Object.entries(VIEWN).map(([k, n]) => `<option value="${k}">${n}</option>`).join('')}</select></div></div>
         <div class="row"><div style="flex:1 1 140px"><label for="fr">Rojo</label><select id="fr"><option value="">—</option>${FIDS.map(id => `<option value="${id}">${h(fName(id))}</option>`).join('')}</select></div><div style="flex:1 1 120px"><label for="frv">Vista</label><select id="frv">${Object.entries(VIEWN).map(([k, n]) => `<option value="${k}" ${k === 'defensa' ? 'selected' : ''}>${n}</option>`).join('')}</select></div></div>
-        <h3>Campo</h3><div class="row"><select id="cm" style="flex:1 1 140px"><option value="full">Campo completo 105×68</option><option value="drill">Espacio de ejercicio</option></select><input id="cw" type="number" min="5" max="105" value="${campo ? campo.w : 40}" aria-label="Largo (m)" style="width:90px"><input id="ch" type="number" min="5" max="68" value="${campo ? campo.h : 30}" aria-label="Ancho (m)" style="width:90px"></div>
+        <h3>Campo</h3><div class="row"><select id="cm" style="flex:1 1 140px"><option value="full">Campo completo 105×68</option><option value="half">Media cancha (campo rival)</option><option value="drill">Espacio de ejercicio</option></select><input id="cw" type="number" min="5" max="105" value="${campo ? campo.w : 40}" aria-label="Largo (m)" style="width:90px"><input id="ch" type="number" min="5" max="68" value="${campo ? campo.h : 30}" aria-label="Ancho (m)" style="width:90px"></div>
         <h3>Pizarras del cuerpo técnico</h3><div id="ls"></div>
       </div></div>`;
     const B = new HZBoard($('#eb', m), { editable: true, campo });
     B.load(seed && seed.frames && seed.frames.length ? seed.frames : [blank()]);
     if (window.HZPresent) $('#msg', m).before(HZPresent.buttons('pizarra', null, () => ({ titulo: $('#pt', m).value, campo, frames: B.frames })));
-    $('#cm', m).value = campo ? 'drill' : 'full';
+    $('#cm', m).value = campo ? 'drill' : (seed && seed.vista === 'mitad' ? 'half' : 'full');
+    if (!campo && seed && seed.vista === 'mitad') { B.zoomMode = 'mitad'; B.draw(); }
+    B.onZoom = z => { if (!campo) $('#cm', m).value = z === 'mitad' ? 'half' : 'full'; };
+    B.onHist = can => { $('#un', m).disabled = !can; };
+    $('#un', m).onclick = () => { if (!B.undo()) msg('No hay nada que deshacer.'); };
+    const keyU = e => { if (!document.body.contains($('#un', m))) { document.removeEventListener('keydown', keyU); return; } const tag = (e.target && e.target.tagName) || ''; if ((e.ctrlKey || e.metaKey) && !e.shiftKey && (e.key === 'z' || e.key === 'Z') && !/INPUT|TEXTAREA|SELECT/.test(tag)) { e.preventDefault(); B.undo(); } };
+    document.addEventListener('keydown', keyU);
+    $('#png', m).onclick = async () => {
+      const t = $('#pt', m).value || 'Pizarra'; let blob;
+      try { blob = await B.png(t); } catch { blob = null; }
+      if (!blob) { msg('No se pudo crear la imagen en este navegador.'); return; }
+      const u = URL.createObjectURL(blob), name = (t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9 _-]+/g, '').trim().replace(/\s+/g, '-') || 'pizarra') + (B.frames.length > 1 ? '-paso-' + (B.i + 1) : '') + '.png';
+      try { const a = document.createElement('a'); a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove(); } catch { }
+      $('#pngv', m).innerHTML = `<div class="card" style="margin-top:8px"><p class="muted" style="margin-top:0">Imagen del paso ${B.i + 1}. Si no se descargó sola, mantenga presionada la imagen (o clic derecho) y elija «Guardar imagen».</p><img src="${u}" alt="Imagen de la pizarra: ${h(t)}" style="width:100%;border-radius:8px"><div class="row" style="margin-top:8px"><a class="btn small" href="${u}" download="${h(name)}">Descargar</a><button class="btn ghost small" id="pngx">Cerrar</button></div></div>`;
+      $('#pngx', m).onclick = () => { $('#pngv', m).innerHTML = ''; };
+    };
     const tx = $('#tx', m), msg = t => { $('#msg', m).textContent = t; };
     const sync = () => { tx.value = (B.cur && B.cur.texto) || ''; const s = B.selected(); $('#selBox', m).classList.toggle('hidden', !(s && s.item && (s.col === 'eq' || s.col === 'rv'))); if (s && s.item) $('#rn', m).value = String(s.item.r || ''); };
     B.onStep = sync; B.onChange = sync; sync();
@@ -55,6 +71,7 @@
     $$('.tool', m).forEach(b => b.onclick = () => setTool(b.dataset.t)); setTool('mover');
     $('#rn', m).onchange = e => B.renameSel(e.target.value.trim().slice(0, 4));
     tx.oninput = () => { B.cur.texto = tx.value; B.frames[B.i] = clone(B.cur); B.ui(); };
+    tx.onchange = () => B.commit();
     const place = () => {
       const fo = D.formaciones.find(f => f.id === $('#fo', m).value), fr = D.formaciones.find(f => f.id === $('#fr', m).value);
       if (fo) B.cur.eq = clone(fo.posiciones[$('#fov', m).value] || fo.posiciones.nominal);
@@ -62,20 +79,20 @@
       B.changed();
     };
     ['#fo', '#fov', '#fr', '#frv'].forEach(s => $(s, m).onchange = place);
-    const setCampo = () => { const d = $('#cm', m).value === 'drill'; campo = d ? { w: Math.max(5, Math.min(105, +$('#cw', m).value || 40)), h: Math.max(5, Math.min(68, +$('#ch', m).value || 30)) } : null; B.o.campo = campo; B.draw(); };
+    const setCampo = () => { const v = $('#cm', m).value, d = v === 'drill'; campo = d ? { w: Math.max(5, Math.min(105, +$('#cw', m).value || 40)), h: Math.max(5, Math.min(68, +$('#ch', m).value || 30)) } : null; B.o.campo = campo; if (!d) B.zoomMode = v === 'half' ? 'mitad' : 'auto'; B.draw(); };
     ['#cm', '#cw', '#ch'].forEach(s => $(s, m).onchange = setCampo);
-    $('#add', m).onclick = () => { B.frames.splice(B.i + 1, 0, clone(B.cur)); B.frames[B.i + 1].flechas = []; B.frames[B.i + 1].texto = ''; B.go(B.i + 1, false); msg('Paso añadido: mueve los jugadores a su nueva posición; al reproducir se animará el movimiento.'); };
-    $('#del', m).onclick = () => { if (B.frames.length < 2) { B.frames = [blank()]; B.go(0); return; } B.frames.splice(B.i, 1); B.go(Math.max(0, B.i - 1)); };
+    $('#add', m).onclick = () => { B.frames.splice(B.i + 1, 0, clone(B.cur)); B.frames[B.i + 1].flechas = []; B.frames[B.i + 1].texto = ''; B.go(B.i + 1, false); B.commit(); msg('Paso añadido: mueve los jugadores a su nueva posición; al reproducir se animará el movimiento.'); };
+    $('#del', m).onclick = () => { if (B.frames.length < 2) { B.frames = [blank()]; B.go(0); B.commit(); return; } B.frames.splice(B.i, 1); B.go(Math.max(0, B.i - 1)); B.commit(); };
     $('#clr', m).onclick = () => { B.cur = blank(); B.changed(); };
     $('#cp', m).onclick = async () => { try { await navigator.clipboard.writeText(JSON.stringify({ titulo: $('#pt', m).value, campo, frames: B.frames })); msg('JSON copiado.'); } catch { msg('No se pudo copiar en esta vista.'); } };
     $('#ia', m).onclick = () => { S.chatSeed = `Comenta esta pizarra ("${$('#pt', m).value}"). Atacamos hacia x=105. Dime qué funciona, qué riesgos ves y dos alternativas:\n` + JSON.stringify({ campo, frames: B.frames }).slice(0, 6000); location.hash = 'asistente'; };
     $('#sv', m).onclick = async () => {
       if (!S.db || !S.uid) {
         const l = lsGet('pizarras', []); const id = docId || ('p' + Date.now().toString(36)); docId = id;
-        const body = { id, titulo: $('#pt', m).value.slice(0, 120) || 'Pizarra', campo, frames: B.frames, t: Date.now() };
+        const body = { id, titulo: $('#pt', m).value.slice(0, 120) || 'Pizarra', campo, vista: $('#cm', m).value === 'half' ? 'mitad' : '', frames: B.frames, t: Date.now() };
         const i = l.findIndex(x => x.id === id); if (i >= 0) l.splice(i, 1); l.unshift(body); lsSet('pizarras', l.slice(0, 40)); localList(); msg('Guardada en este dispositivo.'); return;
       }
-      const body = { titulo: $('#pt', m).value.slice(0, 120) || 'Pizarra', campo, frames: B.frames, autor: S.uid, t: Date.now() };
+      const body = { titulo: $('#pt', m).value.slice(0, 120) || 'Pizarra', campo, vista: $('#cm', m).value === 'half' ? 'mitad' : '', frames: B.frames, autor: S.uid, t: Date.now() };
       try { if (docId) await S.db.doc('pizarras/' + docId).set(body); else { const ref = await S.db.collection('pizarras').add(body); docId = ref.id; } msg('Guardada y compartida con el cuerpo técnico.'); }
       catch (e) { msg(e && e.code === 'quota_exceeded' ? 'No hay espacio: borra pizarras antiguas.' : 'No se pudo guardar (puede que tu acceso sea solo de lectura).'); }
     };
@@ -84,13 +101,13 @@
       const docs = snap.docs.map(d => ({ id: d.id, ...d.data() }));
       const nm = await names([...new Set(docs.map(d => d.autor).filter(Boolean))]);
       ls.innerHTML = docs.length ? docs.map(d => `<div class="card" style="margin-bottom:8px"><strong>${h(d.titulo)}</strong><p class="muted">${h((nm[d.autor] || {}).name || 'Alguien del cuerpo técnico')} · ${h(fmtDate(d.t))} · ${(d.frames || []).length} pasos</p><div class="row"><button class="btn small" data-o="${h(d.id)}">Abrir</button>${d.autor === S.uid ? `<button class="btn ghost small" data-x="${h(d.id)}">Borrar</button>` : ''}</div></div>`).join('') : '<div class="empty">Aún no hay pizarras guardadas.</div>';
-      $$('[data-o]', ls).forEach(b => b.onclick = () => { const d = docs.find(x => x.id === b.dataset.o); S.boardSeed = { id: d.id, titulo: d.titulo, campo: d.campo, frames: d.frames }; V.pizarra(m); });
+      $$('[data-o]', ls).forEach(b => b.onclick = () => { const d = docs.find(x => x.id === b.dataset.o); S.boardSeed = { id: d.id, titulo: d.titulo, campo: d.campo, vista: d.vista, frames: d.frames }; V.pizarra(m); });
       $$('[data-x]', ls).forEach(b => b.onclick = async () => { try { await S.db.doc('pizarras/' + b.dataset.x).delete(); } catch { } });
     }, ls); else localList();
     function localList() {
       const docs = lsGet('pizarras', []);
       ls.innerHTML = docs.length ? docs.map(d => `<div class="card" style="margin-bottom:8px"><strong>${h(d.titulo)}</strong><p class="muted">En este dispositivo · ${h(fmtDate(d.t))} · ${(d.frames || []).length} pasos</p><div class="row"><button class="btn small" data-o="${h(d.id)}">Abrir</button><button class="btn ghost small" data-x="${h(d.id)}">Borrar</button></div></div>`).join('') : '<div class="empty">Aún no hay pizarras guardadas en este dispositivo.</div>';
-      $$('[data-o]', ls).forEach(b => b.onclick = () => { const d = docs.find(x => x.id === b.dataset.o); S.boardSeed = { id: d.id, titulo: d.titulo, campo: d.campo, frames: d.frames }; V.pizarra(m); });
+      $$('[data-o]', ls).forEach(b => b.onclick = () => { const d = docs.find(x => x.id === b.dataset.o); S.boardSeed = { id: d.id, titulo: d.titulo, campo: d.campo, vista: d.vista, frames: d.frames }; V.pizarra(m); });
       $$('[data-x]', ls).forEach(b => b.onclick = () => { lsSet('pizarras', lsGet('pizarras', []).filter(x => x.id !== b.dataset.x)); if (docId === b.dataset.x) docId = null; localList(); });
     }
   };
