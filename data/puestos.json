@@ -21,10 +21,22 @@
    "aviso": "Prototipo para validar el formato. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está marcado como «por confirmar».",
    "resumen": "El lateral derecho (2) es el puesto que más cambia de función en el modelo del club. Con línea de 4 da amplitud o entra por dentro; con línea de 3 se cierra y es el tercer central (el 5, el 4 y el 2). Por eso se prepara como defensor de duelo y de cobertura y como atacante de recorrido largo.",
    "perfil": [
-    { "t": "Físico", "v": "Carreras largas y repetidas de ida y vuelta, cambios de ritmo y de dirección, y buena tolerancia al calor." },
-    { "t": "Técnico", "v": "Recepción orientada, pase raso y en diagonal con las dos piernas, conducción con la cabeza arriba y centro raso o tenso." },
-    { "t": "Táctico", "v": "Leer la línea de 4 o de 3, decidir cuándo subir y cuándo quedarse, temporizar y cerrar por dentro." },
-    { "t": "Psicológico", "v": "Constancia sin balón, comunicación con el 4 y con el 7, y aceptar que su mejor acción defensiva a veces es no lanzarse." }
+    {
+     "t": "Físico",
+     "v": "Carreras largas y repetidas de ida y vuelta, cambios de ritmo y de dirección, y buena tolerancia al calor."
+    },
+    {
+     "t": "Técnico",
+     "v": "Recepción orientada, pase raso y en diagonal con las dos piernas, conducción con la cabeza arriba y centro raso o tenso."
+    },
+    {
+     "t": "Táctico",
+     "v": "Leer la línea de 4 o de 3, decidir cuándo subir y cuándo quedarse, temporizar y cerrar por dentro."
+    },
+    {
+     "t": "Psicológico",
+     "v": "Constancia sin balón, comunicación con el 4 y con el 7, y aceptar que su mejor acción defensiva a veces es no lanzarse."
+    }
    ],
    "tecnica": [
     {
@@ -124,46 +136,122 @@
     }
    ],
    "zonas": [
-    { "id": "Z1", "rango": "0–33 m (aprox.)", "texto": "Sale abierto y perfilado como primer apoyo. Si la banda se cierra, devuelve al central o al portero y se cambia de lado. Con línea de 3, se cierra como central derecho." },
-    { "id": "Z2A", "rango": "33–52,5 m (aprox.)", "texto": "Progresa por fuera sin encerrarse: atrae al rival en la banda para que otro reciba por dentro, o busca el opuesto." },
-    { "id": "Z2B", "rango": "52,5–72 m (aprox.)", "texto": "Acelera: da amplitud, hace el desdoble por fuera del 7 o entra al carril interior. Antes de subir, comprueba la vigilancia." },
-    { "id": "Z3", "rango": "72–105 m (aprox.)", "texto": "Llega a la línea de fondo o al borde del área para el pase atrás. Su tarea en el balón parado depende del plan del club." }
+    {
+     "id": "Z1",
+     "rango": "0–33 m (aprox.)",
+     "texto": "Sale abierto y perfilado como primer apoyo. Si la banda se cierra, devuelve al central o al portero y se cambia de lado. Con línea de 3, se cierra como central derecho."
+    },
+    {
+     "id": "Z2A",
+     "rango": "33–52,5 m (aprox.)",
+     "texto": "Progresa por fuera sin encerrarse: atrae al rival en la banda para que otro reciba por dentro, o busca el opuesto."
+    },
+    {
+     "id": "Z2B",
+     "rango": "52,5–72 m (aprox.)",
+     "texto": "Acelera: da amplitud, hace el desdoble por fuera del 7 o entra al carril interior. Antes de subir, comprueba la vigilancia."
+    },
+    {
+     "id": "Z3",
+     "rango": "72–105 m (aprox.)",
+     "texto": "Llega a la línea de fondo o al borde del área para el pase atrás. Su tarea en el balón parado depende del plan del club."
+    }
    ],
    "sistemas": [
-    { "s": "1-4-3-3 y 1-4-2-3-1", "t": "Línea de 4: amplitud o carril interior según lo que haga el 7." },
-    { "s": "1-4-4-2, 1-4-5-1 y 1-4-1-4-1", "t": "Sube en secuencia con el 7 y el 8. Contra un rival con muchos medios, el espacio está por fuera." },
-    { "s": "1-4-1-2-1-2 (rombo)", "t": "Los laterales son la única amplitud: suben, pero nunca los dos a la vez." },
-    { "s": "1-3-4-3, 1-3-4-1-2 y 1-5-3-2", "t": "Se cierra como central derecho: línea de 3 con el 5, el 4 y el 2. Variante: baja el 6 y el 2 sigue por fuera." }
+    {
+     "s": "1-4-3-3 y 1-4-2-3-1",
+     "t": "Línea de 4: amplitud o carril interior según lo que haga el 7."
+    },
+    {
+     "s": "1-4-4-2, 1-4-5-1 y 1-4-1-4-1",
+     "t": "Sube en secuencia con el 7 y el 8. Contra un rival con muchos medios, el espacio está por fuera."
+    },
+    {
+     "s": "1-4-1-2-1-2 (rombo)",
+     "t": "Los laterales son la única amplitud: suben, pero nunca los dos a la vez."
+    },
+    {
+     "s": "1-3-4-3, 1-3-4-1-2 y 1-5-3-2",
+     "t": "Se cierra como central derecho: línea de 3 con el 5, el 4 y el 2. Variante: baja el 6 y el 2 sigue por fuera."
+    }
    ],
    "rival": {
     "texto": "El 2 es el tercer central recomendado cuando los dos delanteros rivales son el 9 y el 7. Si son el 9 y el 10, baja el 6; con el 10 y el 11, o con el 7 y el 11, se evita la línea de 3.",
     "enlaces": [
-     { "enf": "4312-3313-lat", "t": "Contra 4-3-1-2, con el lateral derecho" },
-     { "enf": "424-343-lat", "t": "Contra 4-2-4, con el lateral derecho" },
-     { "enf": "4222-3223-lat", "t": "Contra 4-2-2-2, con el lateral derecho" }
+     {
+      "enf": "4312-3313-lat",
+      "t": "Contra 4-3-1-2, con el lateral derecho"
+     },
+     {
+      "enf": "424-343-lat",
+      "t": "Contra 4-2-4, con el lateral derecho"
+     },
+     {
+      "enf": "4222-3223-lat",
+      "t": "Contra 4-2-2-2, con el lateral derecho"
+     }
     ]
    },
    "condiciones": [
-    { "c": "Categoría Sub-15", "t": "En el pico de crecimiento conviene dosificar las carreras repetidas y cuidar la técnica en las etapas de cambio de talla. Priorizar el pase y la decisión sobre el volumen." },
-    { "c": "Calor y cancha sintética", "t": "El 2 acumula muchas carreras largas: rotarlo en los ejercicios, hidratar y entrenar temprano. El sintético sin techo se calienta más de lo que muestra el WBGT." },
-    { "c": "Marcador y minuto", "t": "Ganando y con poco tiempo, se queda y cierra el carril interior. Perdiendo, sube en secuencia con el 7, sin que suban los dos laterales." }
+    {
+     "c": "Categoría Sub-15",
+     "t": "En el pico de crecimiento conviene dosificar las carreras repetidas y cuidar la técnica en las etapas de cambio de talla. Priorizar el pase y la decisión sobre el volumen."
+    },
+    {
+     "c": "Calor y cancha sintética",
+     "t": "El 2 acumula muchas carreras largas: rotarlo en los ejercicios, hidratar y entrenar temprano. El sintético sin techo se calienta más de lo que muestra el WBGT."
+    },
+    {
+     "c": "Marcador y minuto",
+     "t": "Ganando y con poco tiempo, se queda y cierra el carril interior. Perdiendo, sube en secuencia con el 7, sin que suban los dos laterales."
+    }
    ],
    "errores": [
-    { "e": "Suben el 2 y el 3 a la vez", "c": "Uno sube y uno se queda: la vigilancia necesita tres detrás del balón." },
-    { "e": "Recibe de espaldas y pegado a la línea", "c": "Abrirse, perfilarse hacia dentro y recibir con el pie lejano al rival." },
-    { "e": "Cierra tarde como tercer central", "c": "Decidir al ver a los dos delanteros rivales y cerrar junto al 4 con una voz." },
-    { "e": "Se lanza en el 1 contra 1", "c": "Perfilar hacia la banda, temporizar y esperar la cobertura." },
-    { "e": "Centra sin mirar", "c": "Levantar la cabeza: pase atrás raso o centro tenso según dónde estén los rematadores." }
+    {
+     "e": "Suben el 2 y el 3 a la vez",
+     "c": "Uno sube y uno se queda: la vigilancia necesita tres detrás del balón."
+    },
+    {
+     "e": "Recibe de espaldas y pegado a la línea",
+     "c": "Abrirse, perfilarse hacia dentro y recibir con el pie lejano al rival."
+    },
+    {
+     "e": "Cierra tarde como tercer central",
+     "c": "Decidir al ver a los dos delanteros rivales y cerrar junto al 4 con una voz."
+    },
+    {
+     "e": "Se lanza en el 1 contra 1",
+     "c": "Perfilar hacia la banda, temporizar y esperar la cobertura."
+    },
+    {
+     "e": "Centra sin mirar",
+     "c": "Levantar la cabeza: pase atrás raso o centro tenso según dónde estén los rematadores."
+    }
    ],
    "pizarras": [
-    { "t": "El 2 se cierra como tercer central (3-4-3 contra 4-2-4)", "enf": "424-343-lat" },
-    { "t": "Desdoble", "mv": "desdoble" },
-    { "t": "Basculación de la línea", "mv": "basculacion" },
-    { "t": "Centro y pase atrás", "mv": "centro-pase-atras" }
+    {
+     "t": "El 2 se cierra como tercer central (3-4-3 contra 4-2-4)",
+     "enf": "424-343-lat"
+    },
+    {
+     "t": "Desdoble",
+     "mv": "desdoble"
+    },
+    {
+     "t": "Basculación de la línea",
+     "mv": "basculacion"
+    },
+    {
+     "t": "Centro y pase atrás",
+     "mv": "centro-pase-atras"
+    }
    ],
    "ejercicio": {
     "nombre": "Subo o me quedo",
-    "espacio": [60, 40],
+    "espacio": [
+     60,
+     40
+    ],
     "jugadores": "7 azules (2, 4, 5, 6, 7, 8 y 9) + portero contra 6 rojos y portero",
     "duracion": "4 × 4' / 2' rec.",
     "objetivo": "Decidir cuándo sube el 2 y cuándo mantiene la vigilancia.",
@@ -181,22 +269,36 @@
      "Cuatro rojos en vez de seis.",
      "Sin límite de 5 s para volver."
     ],
-    "material": ["2 porterías", "2 mini-porterías", "conos", "petos de 2 colores", "balones"],
+    "material": [
+     "2 porterías",
+     "2 mini-porterías",
+     "conos",
+     "petos de 2 colores",
+     "balones"
+    ],
     "nota": "Propuesta de ejercicio, sin validar en campo."
    },
    "preguntas": [
     {
      "tipo": "opcion",
      "enunciado": "Los dos delanteros rivales son el 9 y el 7. ¿Con quién se forma la línea de 3?",
-     "opciones": ["Con el lateral derecho (2), que se cierra", "Con el lateral izquierdo (3)", "Con los dos laterales"],
+     "opciones": [
+      "Con el lateral derecho (2), que se cierra",
+      "Con el lateral izquierdo (3)",
+      "Con los dos laterales"
+     ],
      "correcta": 0,
-     "explicacion": "Con el 9 y el 7 la línea de 3 se forma con el lateral derecho (2). El izquierdo nunca es el tercer central, porque en el club se considera que suele ser más débil en tareas defensivas.",
+     "explicacion": "Con el 9 y el 7 la línea de 3 se forma con el lateral derecho (2). El izquierdo nunca es el tercer central,.",
      "nivel": 1
     },
     {
      "tipo": "opcion",
      "enunciado": "El 3 sube a dar amplitud y se pierde el balón. ¿Qué hace el 2?",
-     "opciones": ["Sube también para presionar arriba", "Se queda y cierra por dentro con el 4 mientras el 3 vuelve", "Se pega a la banda a esperar"],
+     "opciones": [
+      "Sube también para presionar arriba",
+      "Se queda y cierra por dentro con el 4 mientras el 3 vuelve",
+      "Se pega a la banda a esperar"
+     ],
      "correcta": 1,
      "explicacion": "Uno sube y uno se queda: el 2 sostiene la vigilancia junto al 4, el 5 y el 6 hasta que el 3 vuelve.",
      "nivel": 1
@@ -204,7 +306,11 @@
     {
      "tipo": "opcion",
      "enunciado": "Recibes del 4 con un rival que te cierra por dentro. ¿Cómo recibes?",
-     "opciones": ["De espaldas, pegado a la línea", "Perfilado hacia dentro, con el pie lejano al rival", "Con el pie cercano al rival, para protegerla"],
+     "opciones": [
+      "De espaldas, pegado a la línea",
+      "Perfilado hacia dentro, con el pie lejano al rival",
+      "Con el pie cercano al rival, para protegerla"
+     ],
      "correcta": 1,
      "explicacion": "Perfilado y con el pie lejano al rival tienes salida hacia adelante y hacia dentro. Recibir de espaldas y pegado a la línea convierte la banda en una trampa.",
      "nivel": 1
@@ -216,6 +322,1160 @@
     "Qué hace el 2 cuando baja el 6 como tercer central (línea de 5, 6 y 4).",
     "Su tarea en el balón parado ofensivo y defensivo.",
     "Distancias y carga de carrera del 2 en Jaguares: el sitio no tiene datos propios."
+   ]
+  },
+  {
+   "id": "3",
+   "nombre": "Lateral izquierdo",
+   "estado": "borrador",
+   "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
+   "resumen": "El lateral izquierdo (3) da la amplitud por la izquierda con línea de 4, o entra por dentro si el 11 queda abierto. Por regla del club, nunca es el tercer central de la línea de 3. Sin balón, marca al extremo rival y se queda con el volante cuando el extremo del equipo salta.",
+   "perfil": [
+    {
+     "t": "Físico",
+     "v": "Carreras largas y repetidas, cambios de ritmo y tolerancia al calor, como el 2."
+    },
+    {
+     "t": "Técnico",
+     "v": "Recepción perfilada, pase raso o en diagonal, centro y pase atrás, y defensa 1 contra 1 por fuera."
+    },
+    {
+     "t": "Táctico",
+     "v": "Leer cuándo subir y cuándo quedarse, cerrar por dentro y coordinar con el 5 y con el 11."
+    },
+    {
+     "t": "Psicológico",
+     "v": "Constancia sin balón y comunicación con el 5 y el 11."
+    }
+   ],
+   "tecnica": [
+    {
+     "gesto": "Recepción perfilada",
+     "claves": [
+      "Abrirse pegado a la línea y perfilarse hacia dentro.",
+      "Recibir con el pie lejano al rival.",
+      "Escanear antes de recibir: ver al 5, al 8 y al 11."
+     ],
+     "error": "Recibir de espaldas y pegado a la línea."
+    },
+    {
+     "gesto": "Pase y cambio de orientación",
+     "claves": [
+      "Pase raso al 8 o al 6 con la cabeza arriba.",
+      "Diagonal larga al lado contrario si el rival bascula.",
+      "Trabajar el pie derecho para pasar hacia dentro sin frenar."
+     ],
+     "error": "Rifar el balón sin segunda jugada."
+    },
+    {
+     "gesto": "Centro y pase atrás",
+     "claves": [
+      "Llegar por detrás o por fuera del 11 y levantar la cabeza.",
+      "Pase atrás raso al borde del área o centro tenso al segundo palo.",
+      "Mirar dónde están los rematadores antes de centrar."
+     ],
+     "error": "Centrar por inercia."
+    },
+    {
+     "gesto": "Defender el 1 contra 1 por fuera",
+     "claves": [
+      "Perfilarse hacia la banda y cerrar el pase por dentro.",
+      "Temporizar sin lanzarse.",
+      "Quedarse con el volante rival si el extremo propio salta a presionar."
+     ],
+     "error": "Dejar libre la espalda al salir."
+    }
+   ],
+   "momentos": [
+    {
+     "id": "oo",
+     "titulo": "Organización ofensiva",
+     "hace": [
+      "Da amplitud si el 11 viene por dentro; entra al carril interior si el 11 se queda abierto.",
+      "Con laterales invertidos (desde Sub-17), el 3 puede ocupar el carril interior.",
+      "Apoya bajo y abierto en la salida."
+     ],
+     "noHace": [
+      "Subir al mismo tiempo que el 2.",
+      "Quedarse a la altura del 11 sin ofrecer línea de pase."
+     ]
+    },
+    {
+     "id": "tad",
+     "titulo": "Transición ataque-defensa (vigilancia)",
+     "hace": [
+      "Uno sube y uno se queda: si el 2 ataca, el 3 mantiene la vigilancia con el 5, el 4 y el 6.",
+      "Si el 3 sube, el 5 cierra su lado.",
+      "Vuelve rápido a cerrar por dentro."
+     ],
+     "noHace": [
+      "Perseguir el balón por fuera dejando vacío el carril interior."
+     ]
+    },
+    {
+     "id": "od",
+     "titulo": "Organización defensiva",
+     "hace": [
+      "Marca al extremo rival; se queda con el volante cuando el 11 salta a presionar.",
+      "Cierra el pase interior; bascula con la línea.",
+      "Si sale, deja su espalda libre: el 5 o el 6 cubren."
+     ],
+     "noHace": [
+      "Salir a presionar sin que el 5 cubra su espalda."
+     ]
+    },
+    {
+     "id": "tda",
+     "titulo": "Transición defensa-ataque",
+     "hace": [
+      "Ofrece línea de pase hacia adelante y abre el campo con el desdoble.",
+      "Si el rival queda desordenado, sube; si no, seguridad al 6 o al 8."
+     ],
+     "noHace": [
+      "Salir sin ver quién vigila."
+     ]
+    }
+   ],
+   "zonas": [
+    {
+     "id": "Z1",
+     "rango": "0–33 m (aprox.)",
+     "texto": "Sale abierto y perfilado como primer apoyo; si la banda se cierra, devuelve al 5 o al portero. Nunca baja como tercer central."
+    },
+    {
+     "id": "Z2A",
+     "rango": "33–52,5 m (aprox.)",
+     "texto": "Progresa por fuera sin encerrarse o atrae al rival para que otro reciba por dentro."
+    },
+    {
+     "id": "Z2B",
+     "rango": "52,5–72 m (aprox.)",
+     "texto": "Acelera: da amplitud, hace el desdoble por fuera del 11 o entra al carril interior; antes comprueba la vigilancia."
+    },
+    {
+     "id": "Z3",
+     "rango": "72–105 m (aprox.)",
+     "texto": "Llega a la línea de fondo o al borde del área para el pase atrás; su tarea en balón parado la fija el plan del club."
+    }
+   ],
+   "sistemas": [
+    {
+     "s": "1-4-3-3 y 1-4-2-3-1",
+     "t": "Línea de 4: amplitud o carril interior según lo que haga el 11."
+    },
+    {
+     "s": "1-4-4-2, 1-4-5-1 y 1-4-1-4-1",
+     "t": "Sube en secuencia con el 11 y el 8; nunca los dos laterales a la vez."
+    },
+    {
+     "s": "1-3-4-3, 1-3-4-1-2 y 1-5-3-2",
+     "t": "No es el tercer central: la línea de 3 la forman el 5, el 4 y el 2 (o el 6)."
+    },
+    {
+     "s": "1-4-1-2-1-2 (rombo)",
+     "t": "Los laterales son la única amplitud: suben, pero no los dos a la vez."
+    }
+   ],
+   "rival": {
+    "texto": "Cuando los dos delanteros rivales son el 10 y el 11, la línea de 3 con el 3 no se aplica. Con el 7 y el 11 tampoco: se evita la línea de 3 con los dos laterales.",
+    "enlaces": [
+     {
+      "enf": "4312-3313-lat",
+      "t": "Contra 4-3-1-2, con el 2 como tercer central"
+     }
+    ]
+   },
+   "condiciones": [
+    {
+     "c": "Categoría Sub-15",
+     "t": "Dosificar las carreras repetidas en el pico de crecimiento y cuidar la técnica."
+    },
+    {
+     "c": "Calor y cancha sintética",
+     "t": "Como el 2: acumula muchas carreras largas; rotar, hidratar y entrenar temprano."
+    },
+    {
+     "c": "Marcador y minuto",
+     "t": "Ganando y con poco tiempo, se queda y cierra el carril interior. Perdiendo, sube en secuencia con el 11 sin que suban los dos laterales."
+    }
+   ],
+   "errores": [
+    {
+     "e": "Suben el 2 y el 3 a la vez",
+     "c": "Uno sube y uno se queda: la vigilancia necesita tres detrás del balón."
+    },
+    {
+     "e": "Sale sin cobertura del 5",
+     "c": "Avisar antes de salir; si no hay cobertura, temporizar."
+    },
+    {
+     "e": "Recibe de espaldas y pegado a la línea",
+     "c": "Abrirse, perfilarse hacia dentro y recibir con el pie lejano."
+    },
+    {
+     "e": "Centra sin mirar",
+     "c": "Levantar la cabeza: pase atrás raso o centro tenso según los rematadores."
+    }
+   ],
+   "pizarras": [
+    {
+     "t": "Desdoble",
+     "mv": "desdoble"
+    },
+    {
+     "t": "Basculación",
+     "mv": "basculacion"
+    },
+    {
+     "t": "Centro y pase atrás",
+     "mv": "centro-pase-atras"
+    }
+   ],
+   "ejercicio": {
+    "nombre": "Subo o me quedo (lado izquierdo)",
+    "espacio": [
+     60,
+     40
+    ],
+    "jugadores": "7 azules (2, 4, 5, 6, 3, 11 y 9) + portero contra 6 rojos y portero",
+    "duracion": "4 × 4' / 2' rec.",
+    "objetivo": "Decidir cuándo sube el 3 y cuándo mantiene la vigilancia.",
+    "reglas": [
+     "Los azules atacan una portería; los rojos contraatacan hacia dos mini-porterías en la línea de medio campo.",
+     "Si el 3 pasa la línea de medio campo, el 2 o el 6 deben quedar con el 4 y el 5 detrás del balón.",
+     "El entrenador grita «pérdida» al azar: el 3 tiene 5 s para volver o cerrar por dentro."
+    ],
+    "puntuacion": "Gol azul = 1; gol azul con vigilancia correcta = 2; contragolpe rojo que llega a una mini-portería = 2 para los rojos.",
+    "progresiones": [
+     "Los rojos añaden un extremo muy abierto por la derecha.",
+     "Los dos laterales pueden subir, pero solo uno a la vez."
+    ],
+    "regresiones": [
+     "Cuatro rojos en vez de seis.",
+     "Sin límite de 5 s."
+    ],
+    "material": [
+     "porterías",
+     "conos",
+     "petos de 2 colores",
+     "balones",
+     "mini-porterías"
+    ],
+    "nota": "Propuesta de ejercicio, sin validar en campo."
+   },
+   "preguntas": [
+    {
+     "tipo": "opcion",
+     "enunciado": "¿Puede el 3 ser el tercer central de la línea de 3 del club?",
+     "opciones": [
+      "Sí, si el 9 y el 10 son sus delanteros",
+      "No: la línea de 3 la forman el 5, el 4 y el 2 (o el 6)",
+      "Sí, siempre"
+     ],
+     "correcta": 1,
+     "explicacion": "Por regla del club, el 3 nunca es el tercer central.",
+     "nivel": 1
+    },
+    {
+     "tipo": "opcion",
+     "enunciado": "El 2 sube a dar amplitud y se pierde el balón. ¿Qué hace el 3?",
+     "opciones": [
+      "Sube también",
+      "Se queda y cierra por dentro con el 5, el 4 y el 6",
+      "Se pega a la banda"
+     ],
+     "correcta": 1,
+     "explicacion": "Uno sube y uno se queda: el 3 sostiene la vigilancia.",
+     "nivel": 1
+    },
+    {
+     "tipo": "opcion",
+     "enunciado": "El 11 salta a presionar al lateral rival. ¿Qué hace el 3?",
+     "opciones": [
+      "Se queda con el volante rival",
+      "Se pega al extremo",
+      "Baja a la línea"
+     ],
+     "correcta": 0,
+     "explicacion": "El 3 se queda con el volante rival; si él sale, deja su espalda libre y el 5 o el 6 cubren.",
+     "nivel": 1
+    }
+   ],
+   "porConfirmar": [
+    "Cuándo el 3 entra al carril interior y cuándo da amplitud en el 1-4-3-3.",
+    "Qué hace el 3 cuando el 2 es el tercer central (línea de 3).",
+    "Rol del 3 con laterales invertidos desde Sub-17.",
+    "Su tarea en balón parado.",
+    "Reconciliar la ficha 1-4-1-4-1 del sitio, donde el LI se queda como tercer central, con la regla del club."
+   ]
+  },
+  {
+   "id": "4",
+   "nombre": "Central derecho",
+   "estado": "borrador",
+   "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
+   "resumen": "El central derecho (4) es el eje de la línea de defensa. Con línea de 4 juega junto al 5; con línea de 3 es el central del medio (5, 4 y 2): no debe abandonar el centro. Con balón conduce y juega hacia el 6 o el lateral; sin balón comanda la línea, cubre y decide cuándo achicar.",
+   "perfil": [
+    {
+     "t": "Físico",
+     "v": "Fuerza en el duelo, salto, velocidad de reacción para cubrir espacio a la espalda y capacidad de repetir carreras cortas."
+    },
+    {
+     "t": "Técnico",
+     "v": "Pase corto y largo con las dos piernas, conducción con la cabeza arriba, juego de cabeza y control orientado."
+    },
+    {
+     "t": "Táctico",
+     "v": "Leer la línea, decidir entre achicar y cubrir, y comandar la altura de la línea con el 5 y el 2."
+    },
+    {
+     "t": "Psicológico",
+     "v": "Voz de mando, calma con balón bajo presión y concentración durante todo el partido."
+    }
+   ],
+   "tecnica": [
+    {
+     "gesto": "Salida con balón y conducción",
+     "claves": [
+      "Conducir hacia adelante hasta atraer a un rival y entonces pasar.",
+      "Abrir el ángulo con el portero y el 5 para tener dos opciones de pase.",
+      "Pase al pie del 6 o al lateral con la cabeza arriba."
+     ],
+     "error": "Pasar sin conducir: el rival no se mueve y la presión no se rompe."
+    },
+    {
+     "gesto": "Pase vertical y cambio de orientación",
+     "claves": [
+      "Pase raso al 9 que baja o al 10 entre líneas si se abre la línea de pase.",
+      "Diagonal larga al lateral contrario cuando el rival bascula.",
+      "Elegir antes de recibir: mirar los dos lados."
+     ],
+     "error": "Largo sin compañero que pelee la segunda jugada."
+    },
+    {
+     "gesto": "Defender el espacio a la espalda",
+     "claves": [
+      "Perfilarse con el cuerpo abierto para ver el balón y al delantero.",
+      "Mantener la distancia para reaccionar sin lanzarse.",
+      "Decidir con el 5: uno achica, el otro cubre."
+     ],
+     "error": "Quedarse mirando solo el balón."
+    },
+    {
+     "gesto": "Juego aéreo y despeje orientado",
+     "claves": [
+      "Atacar el balón con el cuerpo, sin esperar.",
+      "Despejar hacia el lado de la banda, no hacia el centro.",
+      "Cuidar los cabeceos según la categoría (ver el criterio de la categoría)."
+     ],
+     "error": "Despejar al centro y regalar el rechace."
+    }
+   ],
+   "momentos": [
+    {
+     "id": "oo",
+     "titulo": "Organización ofensiva",
+     "hace": [
+      "Sale en 2+2 o 3+1 con el 6; con línea de 3, es el central del medio.",
+      "Conduce para atraer y fija al rival antes de pasar.",
+      "Con el portero juega al central abierto cuando las puntas rivales esperan a los dos centrales."
+     ],
+     "noHace": [
+      "Entregar el balón de espaldas a la presión.",
+      "Subir al medio y dejar solo al 5 contra los delanteros."
+     ]
+    },
+    {
+     "id": "tad",
+     "titulo": "Transición ataque-defensa (vigilancia)",
+     "hace": [
+      "Forma la vigilancia con el 5 y el 6 (más los interiores o un lateral).",
+      "Sube la altura de la línea para dejar poco espacio a la espalda.",
+      "Si el balón se pierde, cierra el carril central."
+     ],
+     "noHace": [
+      "Quedarse atrás y dejar un hueco grande con los medios."
+     ]
+    },
+    {
+     "id": "od",
+     "titulo": "Organización defensiva",
+     "hace": [
+      "Comanda la línea con la voz: altura, basculación y quién sale.",
+      "Contra dos puntas, un central marca y el otro cubre; contra un punta, uno cierra y el otro sobra.",
+      "Protege el área y el pocket junto al 6."
+     ],
+     "noHace": [
+      "Salir sin cobertura detrás."
+     ]
+    },
+    {
+     "id": "tda",
+     "titulo": "Transición defensa-ataque",
+     "hace": [
+      "Ofrece el pase de seguridad y se coloca para el cambio de orientación.",
+      "Sube la línea con el equipo si el rival se desordena."
+     ],
+     "noHace": [
+      "Quedarse muy atrás y alargar el equipo."
+     ]
+    }
+   ],
+   "zonas": [
+    {
+     "id": "Z1",
+     "rango": "0–33 m (aprox.)",
+     "texto": "Salida con balón: conduce, abre el ángulo y busca al 6 o al lateral. Con línea de 3 se queda en el centro."
+    },
+    {
+     "id": "Z2A",
+     "rango": "33–52,5 m (aprox.)",
+     "texto": "Progresa con conducción o pase vertical; si el rival cierra, descarga al 6 y cambia de lado."
+    },
+    {
+     "id": "Z2B",
+     "rango": "52,5–72 m (aprox.)",
+     "texto": "Sube la altura de la línea y vigila la espalda: se queda atento al contraataque."
+    },
+    {
+     "id": "Z3",
+     "rango": "72–105 m (aprox.)",
+     "texto": "Defiende el balón parado ofensivo contrario y cubre el rechace; en ataque, su tarea la fija el plan del club."
+    }
+   ],
+   "sistemas": [
+    {
+     "s": "1-4-3-3, 1-4-2-3-1 y 1-4-4-2",
+     "t": "Central derecho de la línea de 4: marca o cubre junto al 5 y sale con el 6."
+    },
+    {
+     "s": "1-4-5-1 y 1-4-1-4-1",
+     "t": "Línea compacta detrás de un bloque medio: pocos metros entre la defensa y el 9."
+    },
+    {
+     "s": "1-3-4-3, 1-3-4-1-2 y 1-5-3-2",
+     "t": "Central del medio (5, 4 y 2): no abandona el centro; los centrales exteriores salen a frenar y el 4 cubre."
+    },
+    {
+     "s": "1-4-1-2-1-2 (rombo)",
+     "t": "Más exigido por dentro: cubre al 10 rival junto al 6."
+    }
+   ],
+   "rival": {
+    "texto": "El 4 mantiene el centro en cualquier línea de 3. Contra dos puntas, la línea de 3 siempre deja uno libre; contra un solo punta, un central sobra y puede conducir.",
+    "enlaces": [
+     {
+      "enf": "424-343-lat",
+      "t": "Contra 4-2-4, línea de 3 con el 2"
+     },
+     {
+      "enf": "424-343-seis",
+      "t": "Contra 4-2-4, línea de 3 con el 6"
+     }
+    ]
+   },
+   "condiciones": [
+    {
+     "c": "Categoría Sub-15",
+     "t": "Cuidar los cabeceos según el criterio de la categoría y priorizar el pase y la lectura sobre el despeje largo."
+    },
+    {
+     "c": "Calor y cancha sintética",
+     "t": "Menos recorrido que los laterales, pero mucha exigencia de concentración y de duelos: hidratar y cuidar los piques cortos."
+    },
+    {
+     "c": "Marcador y minuto",
+     "t": "Ganando, baja la línea y protege el área. Perdiendo, sube la línea y asume el riesgo de la espalda con el 5 y el portero."
+    }
+   ],
+   "errores": [
+    {
+     "e": "No comunica con el 5",
+     "c": "Una voz clara: «sale», «cubro», «sube» antes de que el delantero reciba."
+    },
+    {
+     "e": "Se lanza sin cobertura",
+     "c": "Si no hay cobertura, temporizar y retroceder."
+    },
+    {
+     "e": "Abandona el centro en la línea de 3",
+     "c": "Mantenerse como central del medio; los exteriores salen, él cubre."
+    },
+    {
+     "e": "Despeja al centro",
+     "c": "Despejar hacia la banda o jugar corto si hay línea de pase."
+    }
+   ],
+   "pizarras": [
+    {
+     "t": "Cobertura y permuta",
+     "mv": "cobertura-permuta"
+    },
+    {
+     "t": "Achique (salida de la línea)",
+     "mv": "achique"
+    },
+    {
+     "t": "Línea de 3 contra 4-2-4",
+     "enf": "424-343-lat"
+    }
+   ],
+   "ejercicio": {
+    "nombre": "Sale uno, cubre otro",
+    "espacio": [
+     40,
+     30
+    ],
+    "jugadores": "6 azules (POR, 4, 5, 2, 3 y 6) contra 4 rojos (2 delanteros y 2 apoyos) y portería",
+    "duracion": "4 × 4' / 2' rec.",
+    "objetivo": "Decidir con el 5 quién achica y quién cubre.",
+    "reglas": [
+     "Los rojos atacan una portería; los azules defienden y salen jugando.",
+     "Si un delantero recibe de espaldas, uno de los centrales sale a presionar y el otro cubre.",
+     "El central que cubre debe nombrar su acción antes de que el delantero reciba."
+    ],
+    "puntuacion": "Robo + pase al 6 = 2; gol rojo = 2 para los rojos; salida limpia = 1.",
+    "progresiones": [
+     "Los rojos suman un tercer delantero.",
+     "Los laterales también pueden salir."
+    ],
+    "regresiones": [
+     "Solo un delantero rojo.",
+     "Sin límite de tiempo en la decisión."
+    ],
+    "material": [
+     "porterías",
+     "conos",
+     "petos de 2 colores",
+     "balones"
+    ],
+    "nota": "Propuesta de ejercicio, sin validar en campo."
+   },
+   "preguntas": [
+    {
+     "tipo": "opcion",
+     "enunciado": "En línea de 3 (5, 4 y 2), ¿cuál es la tarea principal del 4?",
+     "opciones": [
+      "Mantener el centro y cubrir a los exteriores",
+      "Salir a la banda a frenar",
+      "Subir al medio"
+     ],
+     "correcta": 0,
+     "explicacion": "El 4 es el central del medio: no abandona el centro y cubre a los exteriores, que son los que salen a frenar.",
+     "nivel": 1
+    },
+    {
+     "tipo": "opcion",
+     "enunciado": "Dos delanteros rivales reciben de espaldas. ¿Qué hacen los centrales?",
+     "opciones": [
+      "Los dos salen a presionar",
+      "Uno sale y el otro cubre",
+      "Los dos retroceden hasta el área"
+     ],
+     "correcta": 1,
+     "explicacion": "Uno sale a presionar y el otro cubre: sin cobertura no hay salida.",
+     "nivel": 1
+    },
+    {
+     "tipo": "opcion",
+     "enunciado": "Tres centrales contra dos puntas rivales: ¿qué se obtiene?",
+     "opciones": [
+      "Superioridad: siempre queda uno libre",
+      "Inferioridad",
+      "Igualdad"
+     ],
+     "correcta": 0,
+     "explicacion": "Con tres centrales contra dos puntas siempre queda uno libre, que puede conducir.",
+     "nivel": 1
+    }
+   ],
+   "porConfirmar": [
+    "Quién comanda la línea cuando 4 y 5 no coinciden en la decisión.",
+    "Criterio de conducción vs pase vertical por categoría.",
+    "Perfil de pierna por lado (derecho/izquierdo) que prefiere el club.",
+    "Tarea del 4 en balón parado ofensivo y defensivo.",
+    "Distancia entre la defensa y el 9 de referencia por sistema."
+   ]
+  },
+  {
+   "id": "5",
+   "nombre": "Central izquierdo",
+   "estado": "borrador",
+   "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
+   "resumen": "El central izquierdo (5) es el segundo central de la línea de 4 y, con línea de 3, el central exterior izquierdo (5, 4 y 2). Tiene la salida por el lado izquierdo, filtra pases al 9 y, tras pérdida, sale a frenar por su banda.",
+   "perfil": [
+    {
+     "t": "Físico",
+     "v": "Velocidad de reacción, fuerza en el duelo y capacidad de cubrir la banda izquierda."
+    },
+    {
+     "t": "Técnico",
+     "v": "Pase con las dos piernas, conducción hacia el costado y pase filtrado al 9."
+    },
+    {
+     "t": "Táctico",
+     "v": "Decidir entre cerrar el centro y salir a la banda, y coordinar con el 3 y el 6."
+    },
+    {
+     "t": "Psicológico",
+     "v": "Calma al recibir con el delantero encima y atención constante a la espalda."
+    }
+   ],
+   "tecnica": [
+    {
+     "gesto": "Salida por el lado izquierdo",
+     "claves": [
+      "Recibir abierto, perfilado hacia el campo.",
+      "Conducir hasta atraer al delantero y pasar al 3, al 6 o al 8.",
+      "Si la banda se cierra, devolver al 4 o al portero."
+     ],
+     "error": "Pasar al pie del 3 pegado a la banda cuando el rival espera ese pase."
+    },
+    {
+     "gesto": "Pase filtrado al 9",
+     "claves": [
+      "Mirar al 9 antes de recibir; pasar cuando el central rival sale a seguirlo.",
+      "Pase raso y tenso, al pie o al espacio.",
+      "Si el central rival cierra, abrir al 3 y buscar el segundo palo."
+     ],
+     "error": "Forzar el pase vertical con el delantero ya cerrado."
+    },
+    {
+     "gesto": "Temporizar tras pérdida",
+     "claves": [
+      "En línea de 3, el exterior del lado sale a frenar, sin lanzarse.",
+      "El 6 cubre el espacio detrás; el 4 sostiene el centro.",
+      "Orientar hacia la banda."
+     ],
+     "error": "Lanzarse y dejar el espacio a la espalda del carrilero."
+    },
+    {
+     "gesto": "Defender por dentro y por fuera",
+     "claves": [
+      "Cerrar el pase por dentro si el delantero se abre.",
+      "Salir de forma curva si el extremo recibe en la banda.",
+      "Hablar con el 3 para decidir quién sale."
+     ],
+     "error": "Salir sin saber si el 3 cubre."
+    }
+   ],
+   "momentos": [
+    {
+     "id": "oo",
+     "titulo": "Organización ofensiva",
+     "hace": [
+      "Con línea de 4: abre la salida por la izquierda y conduce.",
+      "Con línea de 3: central exterior que conduce y atrae hacia la banda.",
+      "Descarga de primera al 6 escalonado, nunca en la misma línea."
+     ],
+     "noHace": [
+      "Recibir de espaldas con el delantero encima.",
+      "Largo sin segunda jugada."
+     ]
+    },
+    {
+     "id": "tad",
+     "titulo": "Transición ataque-defensa (vigilancia)",
+     "hace": [
+      "Forma la vigilancia con el 4 y el 6.",
+      "Tras pérdida, sale a frenar si el balón está en su lado; el 6 cubre su espalda.",
+      "Si el 3 sube, el 5 mantiene el lado izquierdo cerrado."
+     ],
+     "noHace": [
+      "Salir lejos sin cobertura."
+     ]
+    },
+    {
+     "id": "od",
+     "titulo": "Organización defensiva",
+     "hace": [
+      "Basculación junto al 4; marca o cubre según el delantero.",
+      "Cierra el pase interior; deja que el 3 vaya al extremo.",
+      "En presión alta, cubre la espalda del 3 o del 6 que salta."
+     ],
+     "noHace": [
+      "Quedarse pegado al delantero mientras el balón está lejos."
+     ]
+    },
+    {
+     "id": "tda",
+     "titulo": "Transición defensa-ataque",
+     "hace": [
+      "Primer pase seguro al 6 o al 8 tras robar.",
+      "Ofrece cambio de orientación al lado contrario."
+     ],
+     "noHace": [
+      "Subir sin ver quién vigila."
+     ]
+    }
+   ],
+   "zonas": [
+    {
+     "id": "Z1",
+     "rango": "0–33 m (aprox.)",
+     "texto": "Salida por la izquierda: conduce y pasa al 3, al 6 o al 8. Con línea de 3, se queda abierto como exterior."
+    },
+    {
+     "id": "Z2A",
+     "rango": "33–52,5 m (aprox.)",
+     "texto": "Progresa con conducción o con pase filtrado al 9; descarga al 6 si hay presión."
+    },
+    {
+     "id": "Z2B",
+     "rango": "52,5–72 m (aprox.)",
+     "texto": "Sube la línea con el equipo; se mantiene atento a la espalda del 3."
+    },
+    {
+     "id": "Z3",
+     "rango": "72–105 m (aprox.)",
+     "texto": "Vigila el contraataque y cubre el lado izquierdo; en balón parado, su tarea la fija el plan del club."
+    }
+   ],
+   "sistemas": [
+    {
+     "s": "1-4-3-3, 1-4-2-3-1 y 1-4-4-2",
+     "t": "Central izquierdo de la línea de 4, junto al 4 y detrás del 3."
+    },
+    {
+     "s": "1-4-5-1 y 1-4-1-4-1",
+     "t": "Línea compacta detrás del bloque medio; basculación hacia el balón."
+    },
+    {
+     "s": "1-3-4-3, 1-3-4-1-2 y 1-5-3-2",
+     "t": "Central exterior izquierdo (5, 4 y 2): conduce con balón y sale a frenar si el balón va por su banda."
+    },
+    {
+     "s": "1-4-1-2-1-2 (rombo)",
+     "t": "Se ocupa del carril interior izquierdo cuando el 3 sube."
+    }
+   ],
+   "rival": {
+    "texto": "El 5 es siempre parte de la línea de 3 del club: con el 9 y el 7 la completan el 4 y el 2; con el 9 y el 10, el 4 y el 6. Contra dos puntas, la línea de 3 deja uno libre.",
+    "enlaces": [
+     {
+      "enf": "424-343-lat",
+      "t": "Contra 4-2-4, línea de 3 con el 2"
+     },
+     {
+      "enf": "424-343-seis",
+      "t": "Contra 4-2-4, línea de 3 con el 6"
+     }
+    ]
+   },
+   "condiciones": [
+    {
+     "c": "Categoría Sub-15",
+     "t": "Priorizar la conducción hacia el costado y el pase filtrado: se aprende mejor con situaciones reales que con repeticiones aisladas."
+    },
+    {
+     "c": "Calor y cancha sintética",
+     "t": "Conducir en el calor aumenta el esfuerzo: rotar al 5 con el 4 en la conducción para repartir la carga."
+    },
+    {
+     "c": "Marcador y minuto",
+     "t": "Ganando, baja la línea y juega más simple. Perdiendo, sube la línea y conduce más para atraer."
+    }
+   ],
+   "errores": [
+    {
+     "e": "Sale sin cobertura",
+     "c": "Si no hay cobertura, temporizar y esperar al 6."
+    },
+    {
+     "e": "Pasa al 3 pegado a la banda cuando el rival lo espera",
+     "c": "Atraer primero con conducción y pasar al 6 o al 8."
+    },
+    {
+     "e": "No habla con el 3",
+     "c": "Decir antes quién sale y quién cubre."
+    },
+    {
+     "e": "Recibe de espaldas",
+     "c": "Abrirse y perfilarse antes de recibir."
+    }
+   ],
+   "pizarras": [
+    {
+     "t": "Conducir para atraer y fijar",
+     "mv": "conducir-fijar"
+    },
+    {
+     "t": "Temporización",
+     "mv": "temporizacion"
+    },
+    {
+     "t": "Línea de 3 contra 4-2-4",
+     "enf": "424-343-lat"
+    }
+   ],
+   "ejercicio": {
+    "nombre": "Conduzco, atraigo, paso",
+    "espacio": [
+     40,
+     30
+    ],
+    "jugadores": "6 azules (POR, 4, 5, 6, 3 y 8) contra 4 rojos (2 puntas y 2 medios)",
+    "duracion": "4 × 4' / 2' rec.",
+    "objetivo": "Que el 5 conduzca hasta atraer y pase al lado libre.",
+    "reglas": [
+     "Los azules salen jugando y deben cruzar la línea de medios.",
+     "El 5 debe conducir al menos 3 metros antes de pasar.",
+     "Si el rojo salta al 5, el pase va al 6 o al 8."
+    ],
+    "puntuacion": "Cruce limpio = 1; cruce con conducción previa = 2; pérdida = 2 para los rojos.",
+    "progresiones": [
+     "Un tercer rojo presiona al 3.",
+     "Se reduce el campo a 35 × 25 m."
+    ],
+    "regresiones": [
+     "Solo dos rojos.",
+     "Sin mínimo de conducción."
+    ],
+    "material": [
+     "porterías",
+     "conos",
+     "petos de 2 colores",
+     "balones"
+    ],
+    "nota": "Propuesta de ejercicio, sin validar en campo."
+   },
+   "preguntas": [
+    {
+     "tipo": "opcion",
+     "enunciado": "¿Con quién forma la línea de 3 el 5 en el club?",
+     "opciones": [
+      "Con el 4 y con el 2 (o el 6)",
+      "Con el 3 y con el 2",
+      "Con el 3 y con el 6"
+     ],
+     "correcta": 0,
+     "explicacion": "La línea de 3 es siempre el 5, el 4 y un tercero: el 2 o el 6. El 3 nunca es el tercer central.",
+     "nivel": 1
+    },
+    {
+     "tipo": "opcion",
+     "enunciado": "Tras pérdida por el lado izquierdo en línea de 3, ¿qué hace el 5?",
+     "opciones": [
+      "Sale a frenar (temporiza) y el 6 cubre su espalda",
+      "Se lanza al balón",
+      "Se queda parado"
+     ],
+     "correcta": 0,
+     "explicacion": "El central exterior del lado sale a frenar sin lanzarse; el 6 cubre el espacio que deja.",
+     "nivel": 1
+    },
+    {
+     "tipo": "opcion",
+     "enunciado": "El rival espera el pase al 3 pegado a la banda. ¿Qué hace el 5?",
+     "opciones": [
+      "Pasa igual al 3",
+      "Conduce para atraer y pasa al 6 o al 8",
+      "Rifa el balón"
+     ],
+     "correcta": 1,
+     "explicacion": "Conducir para atraer rompe la presión. El pase al lateral pegado a la banda es el disparador que busca el rival.",
+     "nivel": 1
+    }
+   ],
+   "porConfirmar": [
+    "Criterio de pierna (zurda/diestra) para el 5 en el club.",
+    "Quién decide la altura de la línea: 4 o 5.",
+    "Tarea del 5 en balón parado.",
+    "Cómo se reparte la conducción entre el 5 y el 4 en línea de 3.",
+    "Datos de carga del 5 en Jaguares."
+   ]
+  },
+  {
+   "id": "6",
+   "nombre": "Volante de recuperación",
+   "estado": "borrador",
+   "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
+   "resumen": "El volante de recuperación (6) es el eje de la salida y de la vigilancia. Con balón se incrusta entre los centrales (3+2) o se ofrece libre a la espalda de las puntas rivales. Sin balón protege el espacio delante de los centrales y casi nunca salta lejos. En la línea de 3 del club, baja como tercer central cuando los delanteros rivales son el 9 y el 10.",
+   "perfil": [
+    {
+     "t": "Físico",
+     "v": "Resistencia para cubrir mucho espacio central, buen cambio de dirección corto y fuerza para el duelo de espaldas."
+    },
+    {
+     "t": "Técnico",
+     "v": "Recepción perfilada bajo presión, pase corto y medio con las dos piernas, giro con el primer toque y juego de cabeza para despejar o descargar."
+    },
+    {
+     "t": "Táctico",
+     "v": "Leer a las puntas y al 10 rival, decidir entre incrustarse o quedarse libre, y mantener la distancia con los centrales y con los interiores."
+    },
+    {
+     "t": "Psicológico",
+     "v": "Calma para recibir de cara a la presión, comunicación constante y disciplina para no abandonar su zona."
+    }
+   ],
+   "tecnica": [
+    {
+     "gesto": "Recibir libre entre las puntas",
+     "claves": [
+      "Esconderse en la sombra de las dos puntas rivales, en el hueco entre ellas.",
+      "Perfilarse para ver el balón y el espacio, con el cuerpo abierto hacia el lado de salida.",
+      "Girar con el primer toque o jugar al 8 que se desmarca al carril interior."
+     ],
+     "error": "Recibir de espaldas y frenado, sin ver qué hay detrás."
+    },
+    {
+     "gesto": "Incrustarse entre centrales",
+     "claves": [
+      "Bajar cuando las dos puntas rivales presionan a los centrales, para formar 3 contra 2.",
+      "Escalonarse con los centrales: nunca en la misma línea que ellos.",
+      "Ofrecer el pase de seguridad y pedir el balón con la voz."
+     ],
+     "error": "Bajar demasiado pronto y dejar vacío el espacio delante de los centrales."
+    },
+    {
+     "gesto": "Cambio de orientación y pase entre líneas",
+     "claves": [
+      "Descarga de primera cuando el 5 o el 4 lo busca, para alejar el balón de la presión.",
+      "Pase al 10 o al 8 entre líneas cuando se abre la línea de pase.",
+      "Cambio de orientación al lado libre si el rival bascula."
+     ],
+     "error": "Jugar siempre hacia el mismo lado y dejarse leer."
+    },
+    {
+     "gesto": "Frenar y cubrir tras pérdida",
+     "claves": [
+      "Primer freno por dentro: orientar al rival hacia la banda, sin lanzarse.",
+      "Temporizar hasta que lleguen los compañeros que contrapresionan.",
+      "Cubrir el espacio del central o del lateral que sale a presionar."
+     ],
+     "error": "Saltar lejos y dejar el pocket vacío."
+    }
+   ],
+   "momentos": [
+    {
+     "id": "oo",
+     "titulo": "Organización ofensiva",
+     "hace": [
+      "Con línea de 4: se incrusta entre los centrales (3+2) o se queda libre entre las puntas, según cómo presione el rival.",
+      "Si su 10 se queda con él, se incrusta o baja un interior para darle salida.",
+      "Sostiene mientras los interiores suben a los carriles interiores."
+     ],
+     "noHace": [
+      "Quedarse pegado a un central sin ofrecer línea de pase.",
+      "Subir con el balón y dejar a los centrales sin cobertura."
+     ]
+    },
+    {
+     "id": "tad",
+     "titulo": "Transición ataque-defensa (vigilancia)",
+     "hace": [
+      "Forma la vigilancia con los centrales (3+2 con los interiores o 2+3 si los laterales están altos).",
+      "Es el primer freno por dentro; no debe saltar lejos.",
+      "Contrapresiona solo si el balón está a su alcance; si no, se coloca."
+     ],
+     "noHace": [
+      "Quedarse solo cuando los dos interiores suben a la vez."
+     ]
+    },
+    {
+     "id": "od",
+     "titulo": "Organización defensiva",
+     "hace": [
+      "Protege el espacio delante de los centrales, como escoba, casi sin sumarse a la línea de medios.",
+      "Vigila al 10 rival o al punta que baja; contra dos puntas y un 10, controla al 10.",
+      "Marca la distancia con los interiores: si el interior sale, el 6 cierra su espalda."
+     ],
+     "noHace": [
+      "Salir a presionar lejos de su zona y dejar vacío el pocket."
+     ]
+    },
+    {
+     "id": "tda",
+     "titulo": "Transición defensa-ataque",
+     "hace": [
+      "Ofrecer el primer pase seguro tras recuperar y girar hacia adelante si hay espacio.",
+      "Cambiar el lado del juego si el rival queda desordenado por un costado."
+     ],
+     "noHace": [
+      "Salir corriendo con el balón sin ver la posición de los interiores."
+     ]
+    }
+   ],
+   "zonas": [
+    {
+     "id": "Z1",
+     "rango": "0–33 m (aprox.)",
+     "texto": "Se incrusta entre centrales o se ofrece libre entre las puntas. Es la pieza que da la superioridad en la salida."
+    },
+    {
+     "id": "Z2A",
+     "rango": "33–52,5 m (aprox.)",
+     "texto": "Recibe de cara a la línea de presión; si la presión es alta, juega de primera al 8 o descarga a un central."
+    },
+    {
+     "id": "Z2B",
+     "rango": "52,5–72 m (aprox.)",
+     "texto": "Sostiene mientras los interiores atacan los carriles interiores; cubre la espalda de los laterales."
+    },
+    {
+     "id": "Z3",
+     "rango": "72–105 m (aprox.)",
+     "texto": "Vigila la segunda jugada fuera del área y protege el borde contra el rechace."
+    }
+   ],
+   "sistemas": [
+    {
+     "s": "1-4-3-3 y 1-4-1-4-1",
+     "t": "Sostiene el medio: sale con la incrustación (3+2) y defiende como escoba delante de los centrales."
+    },
+    {
+     "s": "1-4-2-3-1 y 1-4-4-2",
+     "t": "En el doble pivote o en la caja 2+2, comparte la vigilancia con el otro pivote: uno de los dos nunca pasa la línea del balón."
+    },
+    {
+     "s": "1-3-4-3, 1-3-4-1-2 y 1-5-3-2",
+     "t": "Doble pivote delante de la línea de 3 (vigilancia 3+2). Cuando es el tercer central, baja y la línea es 5, 6 y 4."
+    },
+    {
+     "s": "Contra rival con tres medios",
+     "t": "Es el que más sufre: si el 6 queda solo contra dos mediapuntas, se necesita ayuda de un interior."
+    }
+   ],
+   "rival": {
+    "texto": "El 6 es el tercer central recomendado cuando los dos delanteros rivales son el 9 y el 10. Contra dos puntas, el 6 a su espalda es el hombre libre; contra un 10 rival que se queda con él, se incrusta entre centrales o un interior baja.",
+    "enlaces": [
+     {
+      "enf": "4312-3313-seis",
+      "t": "Contra 4-3-1-2, con el 6 de tercer central"
+     },
+     {
+      "enf": "424-343-seis",
+      "t": "Contra 4-2-4, con el 6 de tercer central"
+     },
+     {
+      "enf": "4222-3223-seis",
+      "t": "Contra 4-2-2-2, con el 6 de tercer central"
+     }
+    ]
+   },
+   "condiciones": [
+    {
+     "c": "Categoría Sub-15",
+     "t": "Priorizar la orientación del cuerpo y la decisión antes de recibir. En esta edad el 6 que se incrusta ya sirve para formar la línea de 3 como exposición."
+    },
+    {
+     "c": "Calor y cancha sintética",
+     "t": "Cubre mucho espacio central: dosificar la carga y rotar en los ejercicios de alta intensidad; hidratar con frecuencia."
+    },
+    {
+     "c": "Marcador y minuto",
+     "t": "Ganando, se queda delante de los centrales y no sube. Perdiendo, se incrusta menos y sube un interior para acercar el juego a la presión."
+    }
+   ],
+   "errores": [
+    {
+     "e": "Queda solo si los dos interiores suben a la vez",
+     "c": "Al menos un interior debe quedar a su altura mientras el otro sube."
+    },
+    {
+     "e": "Salta lejos y deja el pocket vacío",
+     "c": "Orientar y temporizar desde su zona; que el compañero más cercano salte."
+    },
+    {
+     "e": "Se incrusta en la misma línea que los centrales",
+     "c": "Escalonarse: un paso por delante, entre ellos o al lado."
+    },
+    {
+     "e": "Recibe de espaldas sin mirar",
+     "c": "Escanear antes: ver las puntas, el 8 y el lado libre."
+    }
+   ],
+   "pizarras": [
+    {
+     "t": "El 6 se incrusta entre centrales",
+     "mv": "incrustacion-6"
+    },
+    {
+     "t": "Vigilancia (balance defensivo)",
+     "mv": "vigilancia"
+    },
+    {
+     "t": "El 6 baja como tercer central contra 4-2-4",
+     "enf": "424-343-seis"
+    }
+   ],
+   "ejercicio": {
+    "nombre": "Libre entre las puntas",
+    "espacio": [
+     50,
+     40
+    ],
+    "jugadores": "7 azules (POR, 2, 4, 5, 3, 6 y 8) contra 4 rojos (2 puntas y 2 medios)",
+    "duracion": "4 × 4' / 2' rec.",
+    "objetivo": "Que el 6 reciba libre a la espalda de las puntas y progrese.",
+    "reglas": [
+     "Los azules salen desde el portero y deben cruzar la línea de medios con el balón controlado.",
+     "Si las dos puntas presionan a los centrales, el 6 se ofrece entre ellas; si no, se incrusta.",
+     "El 6 tiene dos toques como máximo."
+    ],
+    "puntuacion": "Cruce con control = 1; cruce con pase al 8 desde el 6 = 2; pérdida y gol rojo en mini-portería = 2 para los rojos.",
+    "progresiones": [
+     "Un tercer rojo presiona al 6 por detrás.",
+     "El 8 también tiene dos toques."
+    ],
+    "regresiones": [
+     "Sin límite de toques.",
+     "Solo dos rojos presionan."
+    ],
+    "material": [
+     "porterías",
+     "conos",
+     "petos de 2 colores",
+     "balones",
+     "mini-porterías"
+    ],
+    "nota": "Propuesta de ejercicio, sin validar en campo."
+   },
+   "preguntas": [
+    {
+     "tipo": "opcion",
+     "enunciado": "Los dos delanteros rivales son el 9 y el 10. ¿Con quién se forma la línea de 3?",
+     "opciones": [
+      "Con el lateral derecho (2)",
+      "Con el volante de recuperación (6), que baja",
+      "Con el lateral izquierdo (3)"
+     ],
+     "correcta": 1,
+     "explicacion": "Con el 9 y el 10 la línea de 3 se forma con el 6. Con el 9 y el 7 se forma con el 2.",
+     "nivel": 1
+    },
+    {
+     "tipo": "opcion",
+     "enunciado": "Dos puntas rivales presionan a tus dos centrales. ¿Qué hace el 6?",
+     "opciones": [
+      "Se incrusta entre los centrales (3 contra 2) o se ofrece libre entre las puntas",
+      "Se pega a la banda para dar amplitud",
+      "Sube junto al 9"
+     ],
+     "correcta": 0,
+     "explicacion": "Con el 6 incrustado hay 3 contra 2 en primera línea; también puede ofrecerse libre a la espalda de las puntas.",
+     "nivel": 1
+    },
+    {
+     "tipo": "opcion",
+     "enunciado": "Los dos interiores suben a la vez y se pierde el balón. ¿Cuál es el problema?",
+     "opciones": [
+      "El 6 queda solo",
+      "El 9 queda aislado",
+      "El portero queda adelantado"
+     ],
+     "correcta": 0,
+     "explicacion": "Si los dos interiores suben, el 6 queda solo en la vigilancia: al menos uno debe quedarse a su altura.",
+     "nivel": 1
+    }
+   ],
+   "porConfirmar": [
+    "Cuándo el 6 se incrusta y cuándo se ofrece libre, según el criterio del club por categoría.",
+    "Qué hace el 6 cuando baja como tercer central (línea de 5, 6 y 4) y cómo cambian el 8 y el 2.",
+    "Distancias de referencia entre el 6, los centrales y los interiores.",
+    "Qué se pide al 6 en el balón parado.",
+    "Datos de carga y recorrido del 6 en Jaguares."
    ]
   }
  ]
