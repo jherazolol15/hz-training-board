@@ -27,7 +27,7 @@
     const seed = S.boardSeed; S.boardSeed = null;
     let titulo = seed ? seed.titulo : 'Nueva pizarra', docId = seed && seed.id || null, campo = seed && seed.campo || null;
     const tools = [['mover', 'Mover'], ['eq', '<span class="sw" style="background:var(--blue)"></span>Azul'], ['rv', '<span class="sw" style="background:var(--red)"></span>Rojo'], ['balon', '⚪ Balón'], ['pase', 'Pase'], ['conduccion', 'Conducción'], ['desmarque', 'Desmarque'], ['presion', 'Presión'], ['zona-a', 'Zona verde'], ['zona-b', 'Zona roja'], ['zona-c', 'Zona amarilla'], ['borrar', 'Borrar']];
-    m.innerHTML = `<h1>Pizarra táctica</h1><p class="muted">Coloca formaciones, mueve jugadores, dibuja pases y desmarques, y crea jugadas paso a paso. Atacamos hacia la derecha (hacia arriba en el teléfono).</p>
+    m.innerHTML = `<h1>Pizarra táctica</h1><p class="muted">Coloca formaciones, mueve jugadores, dibuja pases y desmarques, y crea jugadas paso a paso. Atacamos hacia la derecha (hacia arriba en el teléfono). En el celular, con «Mover» la pantalla desliza al pasar el dedo por el césped; para mover una ficha, tóquela para seleccionarla y arrástrela (toque el césped para soltarla y volver a deslizar). El botón «12» cambia las fichas entre números y puestos.</p>
       <div class="two"><div>
         <div class="row" style="margin-bottom:8px"><input id="pt" value="${h(titulo)}" aria-label="Título de la pizarra" style="flex:1 1 220px"><button class="btn" id="sv">Guardar</button></div>
         <div id="eb"></div>

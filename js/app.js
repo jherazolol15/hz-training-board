@@ -137,17 +137,20 @@
     qs = qs.map(shuffleQ);
     el.innerHTML = qs.map((q, i) => `<div class="q" data-i="${i}">
       <p class="muted">Pregunta ${i + 1} de ${qs.length} · ${h(NIVELES[qLevel(q)] || '')}${ctx.lid ? '' : (q._lid ? ' · ' + h(q._titulo || '') : '')}</p>
-      <p><strong>${h(q.enunciado)}</strong></p>
+      <p><strong class="qen">${h(q.enunciado)}</strong></p>
       ${q.tipo === 'situacion' && q.frame ? '<div class="qb"></div>' : ''}
       <div class="conf" role="group" aria-label="Seguridad"><span class="muted">¿Qué tan seguro estás?</span>${['seguro', 'dudo', 'adivino'].map(c => `<button class="chip" data-c="${c}">${c}</button>`).join('')}</div>
-      ${(q.opciones || []).map((o, k) => `<button class="opt" data-k="${k}">${q.tipo === 'situacion' ? `<strong>${k + 1}.</strong> ` : ''}${h(typeof o === 'string' ? o : o.texto)}</button>`).join('')}
+      ${(q.opciones || []).map((o, k) => `<button class="opt" data-k="${k}">${q.tipo === 'situacion' ? `<strong>${k + 1}.</strong> ` : ''}<span class="otx">${h(typeof o === 'string' ? o : o.texto)}</span></button>`).join('')}
       <div class="exp hidden"></div></div>`).join('');
     $$('.q', el).forEach(box => {
       const i = +box.dataset.i, q = qs[i]; let conf = null, done = false, b = null;
       if (q.tipo === 'situacion' && q.frame) {
         b = boardIn($('.qb', box), [q.frame], { controls: false });
         b.setMarks((q.opciones || []).map(o => ({ marca: o.marca || [0, 0] })), k => answer(k));
+        // con fichas numeradas, los textos de la pregunta usan los mismos números que la pizarra
+        if (b.lbl) { $('.qen', box).textContent = b.lbl(q.enunciado); $$('.opt .otx', box).forEach((sp, k) => { const o = (q.opciones || [])[k]; sp.textContent = b.lbl(typeof o === 'string' ? o : (o && o.texto) || ''); }); }
       }
+      const L = t => (b && b.lbl) ? b.lbl(t) : t;
       $$('.conf .chip', box).forEach(c => c.onclick = () => { conf = c.dataset.c; $$('.conf .chip', box).forEach(x => x.classList.toggle('on', x === c)); });
       $$('.opt', box).forEach(btn => btn.onclick = () => answer(+btn.dataset.k));
       function answer(k) {
@@ -156,7 +159,7 @@
         $$('.opt', box).forEach(btn => { const kk = +btn.dataset.k; if (kk === +q.correcta) btn.classList.add('ok'); else if (kk === k) btn.classList.add('no'); btn.disabled = true; });
         if (b) b.setMarks((q.opciones || []).map((o, kk) => ({ marca: o.marca || [0, 0], estado: kk === +q.correcta ? 'ok' : (kk === k ? 'no' : '') })), () => { });
         const ex = $('.exp', box); ex.classList.remove('hidden');
-        ex.innerHTML = `<strong>${ok ? '¡Bien leído!' : 'No es la mejor opción.'}</strong> ${h(q.explicacion || '')}${conf === 'seguro' && !ok ? '<br><span class="muted">Respondiste "seguro" y fallaste: este error vuelve en tu repaso.</span>' : ''}`;
+        ex.innerHTML = `<strong>${ok ? '¡Bien leído!' : 'No es la mejor opción.'}</strong> ${h(L(q.explicacion || ''))}${conf === 'seguro' && !ok ? '<br><span class="muted">Respondiste "seguro" y fallaste: este error vuelve en tu repaso.</span>' : ''}`;
         const lid = ctx.lid || q._lid, qi = ctx.lid ? i : q._qi;
         if (lid != null) { if (ctx.review) reviewDone(lid + '#' + qi, ok); else record(lid, qi, q, ok, conf); }
         if (ctx.onAnswer) ctx.onAnswer(ok);

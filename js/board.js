@@ -21,6 +21,24 @@
   };
   const MAT_NOMBRES = { cono: 'Cono', pica: 'Pica', valla: 'Valla', aro: 'Aro', escalera: 'Escalera', mini: 'Miniportería', porteria: 'Portería', balon: 'Balón', peto: 'Peto' };
 
+  /* numeración 1–11 de las fichas (convención: 1 POR, 2 LD, 3 LI, 4 DCD, 5 DCI, 6 pivote, 7 ED, 8 interior, 9 punta, 10 mediapunta, 11 EI).
+     Las etiquetas que ya son números se respetan; si un número está ocupado se usa el primero libre. Etiquetas de ejercicio (C1, A1…) no cambian. */
+  const PREF = { POR: [1], LD: [2], CAD: [2], LI: [3], CAI: [3], DCD: [4], DCI: [5], DC: [4, 5], ED: [7], MD: [7], EI: [11], MI: [11], '9b': [10, 11, 7], '8b': [10, 7, 11] };
+  const ORDER = ['POR', 'LD', 'LI', 'CAD', 'CAI', 'DCD', 'DCI', 'DC', 'ED', 'EI', 'MD', 'MI', '9b', '8b'];
+  const FALL = [2, 3, 4, 5, 7, 8, 10, 11, 1, 6, 9];
+  function numMap(labels) {
+    const used = new Set(), m = {};
+    // en 1-4-4-2 y 1-4-2-3-1 el sitio llama 5 al segundo pivote: el DCI se queda con el 5 y ese pivote pasa a ser el 8
+    const defer5 = labels.includes('DCI') && labels.includes('5') && !labels.includes('8');
+    labels.forEach(l => { if (/^\d+$/.test(l) && +l >= 1 && +l <= 11 && !(defer5 && l === '5')) { m[l] = +l; used.add(+l); } });
+    const todo = ORDER.filter(l => labels.includes(l));
+    todo.forEach(l => { const n = (PREF[l] || []).find(x => !used.has(x)); if (n) { m[l] = n; used.add(n); } });
+    todo.forEach(l => { if (m[l]) return; const n = FALL.find(x => !used.has(x)); if (n) { m[l] = n; used.add(n); } });
+    if (defer5) { const n = used.has(8) ? FALL.find(x => !used.has(x)) : 8; if (n) { m['5'] = n; used.add(n); } }
+    return m;
+  }
+  const lblMode = () => { try { return localStorage.getItem('hz:lbl') || 'num'; } catch { return 'num'; } };
+
   class Board {
     constructor(el, opts = {}) {
       this.el = el;
@@ -32,7 +50,7 @@
       this.sel = null;
       el.classList.add('board');
       el.innerHTML = `<div class="b-stage"><svg class="b-svg" role="img" aria-label="Pizarra táctica"></svg>${this.o.controls ? '<button class="b-big hidden" aria-label="Reproducir la jugada">▶</button>' : ''}</div>` +
-        (this.o.controls ? `<div class="b-cap"><p class="b-txt" aria-live="polite"></p><div class="b-nav"><button class="b-circ b-prev" aria-label="Paso anterior">‹</button><button class="b-circ b-next" aria-label="Paso siguiente">›</button></div></div><div class="b-bar"><button class="b-btn b-play" aria-label="Reproducir">▶</button><div class="b-dots"></div><button class="b-btn b-grid" aria-label="Mostrar zonas y carriles" title="Zonas y carriles">▦</button><button class="b-btn b-zoom" aria-label="Cambiar vista" title="Vista: automática, media cancha, área o campo completo">⤢</button></div>` : '');
+        (this.o.controls ? `<div class="b-cap"><p class="b-txt" aria-live="polite"></p><div class="b-nav"><button class="b-circ b-prev" aria-label="Paso anterior">‹</button><button class="b-circ b-next" aria-label="Paso siguiente">›</button></div></div><div class="b-bar"><button class="b-btn b-play" aria-label="Reproducir">▶</button><div class="b-dots"></div><button class="b-btn b-grid" aria-label="Mostrar zonas y carriles" title="Zonas y carriles">▦</button><button class="b-btn b-lbl" aria-label="Cambiar etiquetas: números o puestos" title="Fichas con números (1–11) o con el puesto">12</button><button class="b-btn b-zoom" aria-label="Cambiar vista" title="Vista: automática, media cancha, área o campo completo">⤢</button></div>` : '');
       if (!this.o.controls) el.classList.add('solo');
       if (this.o.turf || (function () { try { return localStorage.getItem('hz:turf') === '1'; } catch { return false; } })()) el.classList.add('turf');
       this.svg = el.querySelector('svg');
@@ -45,12 +63,18 @@
         el.querySelector('.b-play').onclick = () => this.playing ? this.stop() : this.play();
         el.querySelector('.b-big').onclick = () => this.play();
         el.querySelector('.b-zoom').onclick = () => { this.zoomMode = { auto: 'mitad', mitad: 'area', area: 'full', full: 'auto' }[this.zoomMode] || 'auto'; this.draw(); if (this.onZoom) this.onZoom(this.zoomMode); };
+        el.querySelector('.b-lbl').onclick = () => { try { localStorage.setItem('hz:lbl', lblMode() === 'num' ? 'pos' : 'num'); } catch { } this.render(); this.ui(); };
         el.querySelector('.b-grid').onclick = () => { this.grid = !this.grid; try { localStorage.setItem('hz:grid', this.grid ? '1' : '0'); } catch { } this.draw(); };
       }
       this.ro = new ResizeObserver(() => { if (!el.isConnected) { this.ro.disconnect(); return; } const v = this.isV(); if (v !== this._v) this.draw(); });
       this.ro.observe(el);
       if (this.o.editable) this.bindEdit();
     }
+    // herramienta activa: con flechas y zonas el dedo dibuja (no desliza la página)
+    get tool() { return this._tool || 'mover'; }
+    set tool(t) { this._tool = t; this._ta(); }
+    // en el celular: con una ficha seleccionada (o dibujando) el dedo mueve/dibuja; sin selección, desliza la página
+    _ta() { if (!this.svg || !this.o.editable) return; const t = this.tool; this.svg.style.touchAction = (['pase', 'conduccion', 'desmarque', 'presion'].includes(t) || String(t).startsWith('zona') || (t === 'mover' && this.sel)) ? 'none' : 'manipulation'; }
     isV() { if (this.zoomMode === 'area' && !this.o.campo) return true; if (this.o.horizontal) return false; const w = this.el.clientWidth; return w > 0 && w < 560; }
     dims() { const c = this.o.campo; return c ? { L: num(c.w) || 40, W: num(c.h) || 30, drill: true } : { L: 105, W: 68, drill: false }; }
     // field → screen (svg units)
@@ -169,6 +193,7 @@
     }
 
     render() {
+      this._ta();
       const f = this.cur || {};
       let s = '';
       (f.zonas || []).forEach((z, k) => {
@@ -187,9 +212,9 @@
       const { L: LL } = this.dims(); const k0 = Math.max(.5, Math.min(1, LL / 75)) * (this._span && this._span < 60 ? Math.max(.82, this._span / 75) : 1) * (this._v && this.el.clientWidth < 560 ? 1.3 : 1);
       const pl = (p, team, k) => {
         const [x, y] = this.P(num(p.x), num(p.y));
-        const lab = String(p.r || '').replace(/^R(?=[A-Z0-9])/, '');
+        const lab0 = String(p.r || '').replace(/^R(?=[A-Z0-9])/, ''), nm = this.nums()[team], isNum = lblMode() === 'num' && nm[lab0] != null, lab = isNum ? String(nm[lab0]) : lab0;
         const sel = this.sel === `${team}:${k}` ? ' sel' : '';
-        return `<g class="pl pl-${team}${sel}" data-k="${team}:${k}" data-r="${esc(p.r)}" transform="translate(${x} ${y}) scale(${k0})"><circle r="1.75"/><text y=".62">${esc(lab.slice(0, 3))}</text></g>`;
+        return `<g class="pl pl-${team}${sel}" data-k="${team}:${k}" data-r="${esc(p.r)}" transform="translate(${x} ${y}) scale(${k0})"><title>${esc((team === 'rv' ? 'Rival ' : '') + lab0)}</title><circle r="1.75"/><text y="${isNum ? '.78' : '.62'}"${isNum ? ' class="n"' : ''}>${esc(lab.slice(0, 3))}</text></g>`;
       };
       (f.rv || []).forEach((p, k) => s += pl(p, 'rv', k));
       (f.eq || []).forEach((p, k) => s += pl(p, 'eq', k));
@@ -218,8 +243,9 @@
       el.querySelectorAll('.b-dot').forEach(b => b.onclick = () => { this.stop(); this.go(+b.dataset.i, true); });
       el.querySelector('.b-play').textContent = this.playing ? '❚❚' : '▶';
       el.querySelector('.b-grid').classList.toggle('on', !!this.grid);
+      el.querySelector('.b-lbl').classList.toggle('on', lblMode() === 'num');
       const t = (this.cur && this.cur.texto) || '';
-      if (this.txt) { this.txt.textContent = t; el.querySelector('.b-cap').style.display = (t || n > 1) ? '' : 'none'; }
+      if (this.txt) { this.txt.textContent = this.lbl(t); el.querySelector('.b-cap').style.display = (t || n > 1) ? '' : 'none'; }
       if (this.onStep) this.onStep(this.i);
     }
 
@@ -279,21 +305,37 @@
     }
     bindEdit() {
       const svg = this.svg;
-      svg.style.touchAction = 'none';
-      let drag = null;
+      // el dedo desliza la página sobre el césped; solo se bloquea el desplazamiento al arrastrar una ficha o dibujar flechas y zonas
+      this.el.classList.add('edit'); this.tool = this.tool;
+      const dragTool = t => ['pase', 'conduccion', 'desmarque', 'presion'].includes(t) || String(t).startsWith('zona');
+      svg.addEventListener('touchstart', e => { const onPiece = e.target && e.target.closest && e.target.closest('[data-k]'); if (dragTool(this.tool) || (this.tool === 'mover' && onPiece && !onPiece.dataset.k.startsWith('flechas'))) e.preventDefault(); }, { passive: false });
+      let drag = null, tap = null;
+      const doTap = (tp) => {
+        const f = this.cur; const { t, g, x, y } = tp;
+        if (t === 'borrar') { if (g) { const { col, k } = get(g.dataset.k); if (col === 'balon') delete f.balon; else f[col].splice(k, 1); this.changed(); } return; }
+        if (t === 'mover') { this.sel = null; this.render(); return; }
+        if (t === 'eq' || t === 'rv') {
+          const list = f[t] = f[t] || [];
+          const used = new Set(list.map(p => p.r));
+          let n = list.length + 1, r = t === 'eq' ? String(n) : 'R' + n;
+          while (used.has(r)) { n++; r = t === 'eq' ? String(n) : 'R' + n; }
+          list.push({ r, x, y }); this.changed(); return;
+        }
+        if (t === 'balon') { f.balon = [x, y]; this.changed(); return; }
+        if (MAT[t]) { f.material = f.material || []; f.material.push({ t, x, y }); this.changed(); }
+      };
       const get = (key) => { const [col, k] = key.split(':'); return { col, k: +k }; };
       svg.addEventListener('pointerdown', e => {
         if (!this.cur) this.cur = { eq: [], rv: [], flechas: [], zonas: [], material: [] };
         const f = this.cur; const [x, y] = this.pt(e);
         const g = e.target.closest('[data-k]');
         const t = this.tool;
-        if (t === 'borrar') { if (g) { const { col, k } = get(g.dataset.k); if (col === 'balon') delete f.balon; else f[col].splice(k, 1); this.changed(); } return; }
+        if (t === 'borrar' || (t === 'mover' && !g) || t === 'eq' || t === 'rv' || t === 'balon' || MAT[t]) { tap = { t, g, x, y, cx: e.clientX, cy: e.clientY }; return; }
         if (t === 'mover') {
-          if (!g) { this.sel = null; this.render(); return; }
           const { col, k } = get(g.dataset.k);
           if (col === 'flechas') return;
           this.sel = `${col}:${k}`;
-          drag = { col, k, x0: x, y0: y };
+          const it0 = col === 'balon' ? f.balon : (f[col] || [])[k]; drag = { col, k, x0: x, y0: y, orig: JSON.stringify(it0) };
           svg.setPointerCapture(e.pointerId); this.render(); return;
         }
         if (['pase', 'conduccion', 'desmarque', 'presion'].includes(t)) {
@@ -304,15 +346,6 @@
           f.zonas = f.zonas || []; f.zonas.push({ x, y, w: 0.1, h: 0.1, c: t.slice(5) || 'a' });
           drag = { col: 'zonas', k: f.zonas.length - 1, zone: true, x0: x, y0: y }; svg.setPointerCapture(e.pointerId); return;
         }
-        if (t === 'eq' || t === 'rv') {
-          const list = f[t] = f[t] || [];
-          const used = new Set(list.map(p => p.r));
-          let n = list.length + 1, r = t === 'eq' ? String(n) : 'R' + n;
-          while (used.has(r)) { n++; r = t === 'eq' ? String(n) : 'R' + n; }
-          list.push({ r, x, y }); this.changed(); return;
-        }
-        if (t === 'balon') { f.balon = [x, y]; this.changed(); return; }
-        if (MAT[t]) { f.material = f.material || []; f.material.push({ t, x, y }); this.changed(); return; }
       });
       svg.addEventListener('pointermove', e => {
         if (!drag) return;
@@ -324,14 +357,39 @@
         else { const it = f[drag.col][drag.k]; it.x = x; it.y = y; }
         this.render();
       });
-      const end = () => {
+      const end = (e) => {
+        if (tap) { const tp = tap; tap = null; if (e && e.type === 'pointerup' && Math.hypot(e.clientX - tp.cx, e.clientY - tp.cy) < 12) doTap(tp); }
         if (!drag) return;
         const f = this.cur;
         if (drag.arrow) { const a = f.flechas[drag.k]; if (Math.hypot(a.a[0] - a.de[0], a.a[1] - a.de[1]) < 1.5) f.flechas.splice(drag.k, 1); }
         if (drag.zone) { const z = f.zonas[drag.k]; if (z.w < 1.5 || z.h < 1.5) f.zonas.splice(drag.k, 1); }
         drag = null; this.changed();
       };
-      svg.addEventListener('pointerup', end); svg.addEventListener('pointercancel', end);
+      svg.addEventListener('pointerup', end);
+      // si el navegador se queda con el gesto (desplazamiento), la ficha vuelve a su sitio y queda seleccionada para el siguiente arrastre
+      svg.addEventListener('pointercancel', () => { tap = null; if (drag && drag.orig && !drag.arrow && !drag.zone) { const o = JSON.parse(drag.orig); if (drag.col === 'balon') this.cur.balon = o; else if (this.cur[drag.col]) this.cur[drag.col][drag.k] = o; } else if (drag) { end(); return; } drag = null; this.render(); });
+    }
+    // mapa de números por equipo, común a todos los pasos (para que la animación conserve el número)
+    nums() {
+      const key = JSON.stringify(this.frames.map(f => [(f.eq || []).map(p => p.r), (f.rv || []).map(p => p.r)])) + '|' + JSON.stringify([(this.cur && this.cur.eq || []).map(p => p.r), (this.cur && this.cur.rv || []).map(p => p.r)]);
+      if (this._nk === key) return this._nm;
+      const seen = { eq: [], rv: [] };
+      [...this.frames, this.cur || {}].forEach(f => ['eq', 'rv'].forEach(t => (f[t] || []).forEach(p => { const l = String(p.r || '').replace(/^R(?=[A-Z0-9])/, ''); if (!seen[t].includes(l)) seen[t].push(l); })));
+      this._nk = key; this._nm = { eq: numMap(seen.eq), rv: numMap(seen.rv) }; return this._nm;
+    }
+    // en modo números, cambia en el texto del paso las etiquetas de puesto por su número (rivales: R + número)
+    lbl(t) {
+      if (!t || lblMode() !== 'num') return t;
+      const nm = this.nums(), rep = [];
+      Object.entries(nm.rv).forEach(([l, n]) => { if (String(n) !== l) rep.push(['R' + l, 'R' + n]); });
+      Object.entries(nm.eq).forEach(([l, n]) => { if (String(n) !== l && !/^\d+$/.test(l)) rep.push([l, String(n)]); });
+      // el pivote «5» renumerado: solo se cambia cuando el texto habla del jugador (el 5, al 5, 5 y 6…), no de cifras (5 s, 5 m…)
+      if (nm.eq['5'] && nm.eq['5'] !== 5) t = String(t).replace(/(\b(?:el|al|del|su|nuestro|y)\s)5(?![\d,.]?\d)(?!\s*(?:s\b|m\b|seg|metros|min|contra|jugador|paso|vece|%|°|x))/g, '$1' + nm.eq['5']).replace(/\b5 y (el )?6\b/g, nm.eq['5'] + ' y $16');
+      if (!rep.length) return t;
+      rep.sort((a, b) => b[0].length - a[0].length);
+      const re = new RegExp('(^|[^A-Za-zÁÉÍÓÚÑáéíóúñ0-9])(' + rep.map(r => r[0].replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![A-Za-zÁÉÍÓÚÑáéíóúñ0-9])', 'g');
+      const map = Object.fromEntries(rep);
+      return String(t).replace(re, (m0, pre, w) => pre + map[w]);
     }
     changed() { if (this.frames.length) this.frames[this.i] = clone(this.cur); this.commit(); this.render(); if (this.onChange) this.onChange(this.cur); }
     // historial para deshacer: guarda el estado anterior cada vez que cambian los pasos
