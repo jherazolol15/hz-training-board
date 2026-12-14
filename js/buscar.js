@@ -7,14 +7,14 @@
   const norm = s => [...String(s || '')].map(c => (c.normalize('NFD')[0] || c).toLowerCase()).join('');
   const httpsOk = u => (typeof u === 'string' && /^https:\/\//.test(u)) ? u : '';
   const flat = v => Array.isArray(v) ? v.map(flat).join(' · ') : (v && typeof v === 'object') ? Object.values(v).map(flat).join(' · ') : (v == null ? '' : String(v));
-  const TIPOS = { leccion: 'Lección', formacion: 'Formación', movimiento: 'Movimiento', abp: 'ABP', consejo: 'Consejo', recurso: 'Biblioteca', video: 'Video', inv: 'Investigación', colombia: 'Colombia', enfrentar: 'Enfrentar al rival' };
+  const TIPOS = { leccion: 'Lección', formacion: 'Formación', movimiento: 'Movimiento', abp: 'ABP', consejo: 'Consejo', recurso: 'Biblioteca', video: 'Video', inv: 'Investigación', colombia: 'Colombia', enfrentar: 'Enfrentar al rival', puesto: 'Puesto' };
   const STOP = new Set(['de', 'la', 'el', 'en', 'y', 'a', 'los', 'las', 'del', 'con', 'por', 'para', 'un', 'una', 'al', 'que', 'o', 'se']);
 
   let IDX = null, IDXn = -1;
   function build() {
     const { D, lid2hash, MOM } = HZ();
     const E = window.HZE && HZE.V ? HZE.V : { videos: [], inv: [] };
-    const n = D.lecciones.length + D.formaciones.length + (D.movimientos || []).length + (D.abp || []).length + E.videos.length + E.inv.length + ((D.enfrentar && D.enfrentar.cruces) || []).length;
+    const n = D.lecciones.length + D.formaciones.length + (D.movimientos || []).length + (D.abp || []).length + E.videos.length + E.inv.length + ((D.enfrentar && D.enfrentar.cruces) || []).length + ((D.puestos && D.puestos.puestos) || []).length;
     if (IDX && n === IDXn) return IDX;
     const out = [];
     // alias en inglés: quien busca "half-space" o "rest defence" encuentra lo que el sitio llama "carril interior" y "vigilancia"
@@ -28,6 +28,7 @@
     (D.recursos || []).forEach(r => add('recurso', r.titulo, r.autor || '', httpsOk(r.url) || '#biblioteca', !!httpsOk(r.url), [r.ideas, r.pregunta, r.tema]));
     E.videos.forEach(v => add('video', v.titulo, v.canal || '', v.yt ? 'https://www.youtube.com/watch?v=' + v.yt : (httpsOk(v.url) || '#videos'), true, [v.tema, v.por_que]));
     E.inv.forEach(f => add('inv', f.titulo, '', '#inv-' + f.id, false, [f.idea, f.claves, f.hallazgos, f.para_ti]));
+    ((D.puestos && D.puestos.puestos) || []).forEach(p => add('puesto', p.id + ' · ' + p.nombre, 'Puesto', '#puesto/' + p.id, false, [p.resumen, p.perfil, p.tecnica, p.momentos, p.zonas, p.sistemas, p.rival && p.rival.texto, p.condiciones, p.errores]));
     ((D.contexto && D.contexto.secciones) || []).forEach(s => (s.puntos || []).forEach(p => add('colombia', p.titulo, s.titulo, '#colombia', false, [p.texto])));
     ((D.enfrentar && D.enfrentar.cruces) || []).forEach(c => add('enfrentar', c.titulo, 'Rival ' + c.rival, '#enf/' + c.id, false, [c.texto, 'Bielsa', (c.marcas || []).map(x => x.propio + ' con ' + x.rival).join(', ')]));
     (D.categorias || []).forEach(c => add('colombia', c.nombre, 'Categoría', '#colombia', false, [c.organizador, c.formato, c.nota]));
@@ -86,6 +87,7 @@
     $('.gs-big', m).onsubmit = e => { e.preventDefault(); draw(); };
     draw();
     if (HZ().loadEnfrentar && !HZ().D.enfrentar) HZ().loadEnfrentar().then(() => { IDX = null; draw(); });
+    if (HZ().loadPuestos && !HZ().D.puestos) HZ().loadPuestos().then(() => { IDX = null; draw(); });
     if (!q0) inp.focus();
   }
 
