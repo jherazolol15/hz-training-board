@@ -1,0 +1,8235 @@
+{
+ "fuente": "Apuntes de Juan Pablo Herazo sobre la conferencia de Marcelo Bielsa \"Sistemas de juego, táctica y estrategia\" (La Academia RFEF), adaptados a la numeración del club.",
+ "numeracion": "1 portero, 2 lateral derecho, 3 lateral izquierdo, 4 central derecho, 5 central izquierdo, 6 volante de recuperación, 7 extremo o volante derecho, 8 volante mixto, 9 delantero centro, 10 volante ofensivo o segundo delantero, 11 extremo o volante izquierdo.",
+ "principios": [
+  "Sistema táctico: la distribución de los jugadores en el campo en las diferentes líneas (de 8 a 11). Sus variantes dependen del cierre de los partidos y de la inferioridad numérica.",
+  "Distribuimos a nuestros jugadores según dónde están los rivales.",
+  "Donde hay un rival debe haber un jugador propio.",
+  "Donde hay zonas sin rival no pongo un jugador.",
+  "Atrás, uno más que sus delanteros: contra tres delanteros, línea de 4; contra dos, línea de 3.",
+  "En el medio, inversión de volantes: nuestro 8 marca a su 8, nuestro 6 a su 10 y nuestro 10 a su 6.",
+  "Arriba, uno menos: nuestros delanteros contra sus defensas (en el 4-3-3 contra 4-3-3: 4 contra 3, 1 contra 2, 2 contra 1 y 3 contra 4)."
+ ],
+ "deriva": [
+  [
+   "4-2-1-3",
+   "3-3-1-3 (rombo) o 3-2-2-3 (cuadrado)"
+  ],
+  [
+   "4-3-3",
+   "3-4-3"
+  ],
+  [
+   "4-3-1-2",
+   "3-4-1-2"
+  ],
+  [
+   "4-2-4",
+   "3-3-4"
+  ],
+  [
+   "4-2-2-2",
+   "3-3-2-2"
+  ]
+ ],
+ "tercerCentral": [
+  {
+   "si": "Sus dos delanteros son el 9 y el 7",
+   "entonces": "Línea de 3 con el lateral derecho (2)",
+   "ok": true
+  },
+  {
+   "si": "Sus dos delanteros son el 9 y el 10",
+   "entonces": "Línea de 3 con el volante de recuperación (6)",
+   "ok": true
+  },
+  {
+   "si": "Sus dos delanteros son el 10 y el 11",
+   "entonces": "Línea de 3 con el lateral izquierdo (3): mejor no aplicarlo",
+   "ok": false
+  },
+  {
+   "si": "Sus dos delanteros son el 7 y el 11",
+   "entonces": "Línea de 3 con los dos laterales: mejor no aplicarlo",
+   "ok": false
+  }
+ ],
+ "porQue": "El lateral izquierdo nunca es el tercer central: en el club se considera que suele ser más débil en tareas defensivas que el derecho.",
+ "tabla": [
+  [
+   "4-2-1-3",
+   "4-3-3"
+  ],
+  [
+   "4-3-3",
+   "4-2-1-3"
+  ],
+  [
+   "4-3-1-2",
+   "3-3-1-3 (rombo)"
+  ],
+  [
+   "4-2-4",
+   "3-4-3"
+  ],
+  [
+   "4-2-2-2",
+   "3-2-2-3 (cuadrado)"
+  ],
+  [
+   "3-3-1-3 (rombo)",
+   "4-3-1-2"
+  ],
+  [
+   "3-2-2-3 (cuadrado)",
+   "4-2-2-2"
+  ],
+  [
+   "3-4-3",
+   "4-2-4"
+  ],
+  [
+   "3-4-1-2",
+   "3-3-2-2"
+  ],
+  [
+   "3-3-4",
+   "3-3-4"
+  ],
+  [
+   "3-3-2-2",
+   "3-4-1-2"
+  ]
+ ],
+ "cruces": [
+  {
+   "id": "433-4213-mi",
+   "rival": "4-3-3",
+   "propio": "4-2-1-3",
+   "version": "mi",
+   "titulo": "4-2-1-3 contra 4-3-3 (8 por izquierda)",
+   "texto": "Con línea de 4 contra sus tres delanteros (4 contra 3): el 5 y el 4 con el 9, el 3 con su 7 y el 2 con su 11. En el medio, inversión de volantes: el 8 va por izquierda con su 8, el 6 toma al 10 y el 10 al 6. Arriba, 11, 9 y 7 contra sus cuatro defensas (3 contra 4).",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "7"
+    },
+    {
+     "propio": "2",
+     "rival": "11"
+    },
+    {
+     "propio": "8",
+     "rival": "8"
+    },
+    {
+     "propio": "6",
+     "rival": "10"
+    },
+    {
+     "propio": "10",
+     "rival": "6"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Con línea de 4 contra sus tres delanteros (4 contra 3): el 5 y el 4 con el 9, el 3 con su 7 y el 2 con su 11. En el medio, inversión de volantes: el 8 va por izquierda con su 8, el 6 toma al 10 y el 10 al 6. Arriba, 11, 9 y 7 contra sus cuatro defensas (3 contra 4).",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 29
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 39
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 36.5,
+       "y": 10
+      },
+      {
+       "r": "2",
+       "x": 36.5,
+       "y": 58
+      },
+      {
+       "r": "8",
+       "x": 52.5,
+       "y": 22
+      },
+      {
+       "r": "6",
+       "x": 52.5,
+       "y": 46
+      },
+      {
+       "r": "10",
+       "x": 64.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R6",
+       "x": 68,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 56,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 56,
+       "y": 46
+      },
+      {
+       "r": "R7",
+       "x": 40,
+       "y": 10
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 40,
+       "y": 58
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 7; el 2 con el 11; el 8 con el 8; el 6 con el 10; el 10 con el 6.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 29
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 39
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 36.5,
+       "y": 10
+      },
+      {
+       "r": "2",
+       "x": 36.5,
+       "y": 58
+      },
+      {
+       "r": "8",
+       "x": 52.5,
+       "y": 22
+      },
+      {
+       "r": "6",
+       "x": 52.5,
+       "y": 46
+      },
+      {
+       "r": "10",
+       "x": 64.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R6",
+       "x": 68,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 56,
+       "y": 22
+      },
+      {
+       "r": "R10",
+       "x": 56,
+       "y": 46
+      },
+      {
+       "r": "R7",
+       "x": 40,
+       "y": 10
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 40,
+       "y": 58
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        36.5,
+        10
+       ],
+       "a": [
+        38.4,
+        10
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        36.5,
+        58
+       ],
+       "a": [
+        38.4,
+        58
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        52.5,
+        22
+       ],
+       "a": [
+        54.4,
+        22
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        52.5,
+        46
+       ],
+       "a": [
+        54.4,
+        46
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        64.5,
+        34
+       ],
+       "a": [
+        66.4,
+        34
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "433-4213-md",
+   "rival": "4-3-3",
+   "propio": "4-2-1-3",
+   "version": "md",
+   "titulo": "4-2-1-3 contra 4-3-3 (8 por derecha)",
+   "texto": "Con línea de 4 contra sus tres delanteros (4 contra 3): el 5 y el 4 con el 9, el 3 con su 7 y el 2 con su 11. En el medio, inversión de volantes: el 8 va por derecha con su 8, el 6 toma al 10 y el 10 al 6. Arriba, 11, 9 y 7 contra sus cuatro defensas (3 contra 4).",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "7"
+    },
+    {
+     "propio": "2",
+     "rival": "11"
+    },
+    {
+     "propio": "8",
+     "rival": "8"
+    },
+    {
+     "propio": "6",
+     "rival": "10"
+    },
+    {
+     "propio": "10",
+     "rival": "6"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Con línea de 4 contra sus tres delanteros (4 contra 3): el 5 y el 4 con el 9, el 3 con su 7 y el 2 con su 11. En el medio, inversión de volantes: el 8 va por derecha con su 8, el 6 toma al 10 y el 10 al 6. Arriba, 11, 9 y 7 contra sus cuatro defensas (3 contra 4).",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 29
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 39
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 36.5,
+       "y": 10
+      },
+      {
+       "r": "2",
+       "x": 36.5,
+       "y": 58
+      },
+      {
+       "r": "8",
+       "x": 52.5,
+       "y": 46
+      },
+      {
+       "r": "6",
+       "x": 52.5,
+       "y": 22
+      },
+      {
+       "r": "10",
+       "x": 64.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R6",
+       "x": 68,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 56,
+       "y": 46
+      },
+      {
+       "r": "R10",
+       "x": 56,
+       "y": 22
+      },
+      {
+       "r": "R7",
+       "x": 40,
+       "y": 10
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 40,
+       "y": 58
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 7; el 2 con el 11; el 8 con el 8; el 6 con el 10; el 10 con el 6.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 29
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 39
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 36.5,
+       "y": 10
+      },
+      {
+       "r": "2",
+       "x": 36.5,
+       "y": 58
+      },
+      {
+       "r": "8",
+       "x": 52.5,
+       "y": 46
+      },
+      {
+       "r": "6",
+       "x": 52.5,
+       "y": 22
+      },
+      {
+       "r": "10",
+       "x": 64.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R6",
+       "x": 68,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 56,
+       "y": 46
+      },
+      {
+       "r": "R10",
+       "x": 56,
+       "y": 22
+      },
+      {
+       "r": "R7",
+       "x": 40,
+       "y": 10
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 40,
+       "y": 58
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        36.5,
+        10
+       ],
+       "a": [
+        38.4,
+        10
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        36.5,
+        58
+       ],
+       "a": [
+        38.4,
+        58
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        52.5,
+        46
+       ],
+       "a": [
+        54.4,
+        46
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        52.5,
+        22
+       ],
+       "a": [
+        54.4,
+        22
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        64.5,
+        34
+       ],
+       "a": [
+        66.4,
+        34
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4213-433",
+   "rival": "4-2-1-3",
+   "propio": "4-3-3",
+   "version": null,
+   "titulo": "4-3-3 contra 4-2-1-3",
+   "texto": "Línea de 4 contra sus tres delanteros (4 contra 3). En el medio, la misma inversión: el 6 toma a su 10, el 8 a su 8 y el 10 a su 6. Arriba, 11, 9 y 7 contra sus cuatro defensas.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "7"
+    },
+    {
+     "propio": "2",
+     "rival": "11"
+    },
+    {
+     "propio": "6",
+     "rival": "10"
+    },
+    {
+     "propio": "8",
+     "rival": "8"
+    },
+    {
+     "propio": "10",
+     "rival": "6"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Línea de 4 contra sus tres delanteros (4 contra 3). En el medio, la misma inversión: el 6 toma a su 10, el 8 a su 8 y el 10 a su 6. Arriba, 11, 9 y 7 contra sus cuatro defensas.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 29
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 39
+      },
+      {
+       "r": "11",
+       "x": 77,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 77,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 36.5,
+       "y": 10
+      },
+      {
+       "r": "2",
+       "x": 36.5,
+       "y": 58
+      },
+      {
+       "r": "6",
+       "x": 46.5,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 60.5,
+       "y": 24
+      },
+      {
+       "r": "10",
+       "x": 60.5,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 80,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 80,
+       "y": 58
+      },
+      {
+       "r": "R8",
+       "x": 64,
+       "y": 24
+      },
+      {
+       "r": "R6",
+       "x": 64,
+       "y": 44
+      },
+      {
+       "r": "R10",
+       "x": 50,
+       "y": 34
+      },
+      {
+       "r": "R7",
+       "x": 40,
+       "y": 10
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 40,
+       "y": 58
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 7; el 2 con el 11; el 6 con el 10; el 8 con el 8; el 10 con el 6.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 29
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 39
+      },
+      {
+       "r": "11",
+       "x": 77,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 77,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 36.5,
+       "y": 10
+      },
+      {
+       "r": "2",
+       "x": 36.5,
+       "y": 58
+      },
+      {
+       "r": "6",
+       "x": 46.5,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 60.5,
+       "y": 24
+      },
+      {
+       "r": "10",
+       "x": 60.5,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 80,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 80,
+       "y": 58
+      },
+      {
+       "r": "R8",
+       "x": 64,
+       "y": 24
+      },
+      {
+       "r": "R6",
+       "x": 64,
+       "y": 44
+      },
+      {
+       "r": "R10",
+       "x": 50,
+       "y": 34
+      },
+      {
+       "r": "R7",
+       "x": 40,
+       "y": 10
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 40,
+       "y": 58
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        36.5,
+        10
+       ],
+       "a": [
+        38.4,
+        10
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        36.5,
+        58
+       ],
+       "a": [
+        38.4,
+        58
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        46.5,
+        34
+       ],
+       "a": [
+        48.4,
+        34
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        60.5,
+        24
+       ],
+       "a": [
+        62.4,
+        24
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        60.5,
+        44
+       ],
+       "a": [
+        62.4,
+        44
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4312-3313-lat",
+   "rival": "4-3-1-2",
+   "propio": "3-3-1-3 (rombo)",
+   "version": "lateral",
+   "titulo": "3-3-1-3 en rombo contra 4-3-1-2 (con el lateral derecho)",
+   "texto": "Línea de 3 (5, 4 y 2) contra sus dos puntas: 3 contra 2. Rombo en el medio: el 3 es el vértice izquierdo, el 6 el de atrás, el 8 el derecho y el 10 el de arriba. Arriba, 11, 9 y 7 contra sus cuatro defensas.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "8"
+    },
+    {
+     "propio": "6",
+     "rival": "10"
+    },
+    {
+     "propio": "8",
+     "rival": "7"
+    },
+    {
+     "propio": "10",
+     "rival": "6"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Partimos de la línea de 4. Contra dos delanteros sobra uno atrás: el lateral derecho (2) se cierra y forma la línea de 3 con el 5 y el 4; el 3 sube.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "2",
+       "x": 30,
+       "y": 60
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 30,
+       "y": 8
+      },
+      {
+       "r": "6",
+       "x": 44.5,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 56.5,
+       "y": 50
+      },
+      {
+       "r": "10",
+       "x": 64.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R8",
+       "x": 60,
+       "y": 18
+      },
+      {
+       "r": "R6",
+       "x": 68,
+       "y": 34
+      },
+      {
+       "r": "R7",
+       "x": 60,
+       "y": 50
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        26
+       ],
+       "a": [
+        24,
+        19
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        42
+       ],
+       "a": [
+        23,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        60
+       ],
+       "a": [
+        24,
+        49
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        8
+       ],
+       "a": [
+        56.5,
+        18
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Línea de 3 (5, 4 y 2) contra sus dos puntas: 3 contra 2. Rombo en el medio: el 3 es el vértice izquierdo, el 6 el de atrás, el 8 el derecho y el 10 el de arriba. Arriba, 11, 9 y 7 contra sus cuatro defensas.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "4",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 56.5,
+       "y": 18
+      },
+      {
+       "r": "6",
+       "x": 44.5,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 56.5,
+       "y": 50
+      },
+      {
+       "r": "10",
+       "x": 64.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R8",
+       "x": 60,
+       "y": 18
+      },
+      {
+       "r": "R6",
+       "x": 68,
+       "y": 34
+      },
+      {
+       "r": "R7",
+       "x": 60,
+       "y": 50
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 41
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 8; el 6 con el 10; el 8 con el 7; el 10 con el 6.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "4",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 56.5,
+       "y": 18
+      },
+      {
+       "r": "6",
+       "x": 44.5,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 56.5,
+       "y": 50
+      },
+      {
+       "r": "10",
+       "x": 64.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R8",
+       "x": 60,
+       "y": 18
+      },
+      {
+       "r": "R6",
+       "x": 68,
+       "y": 34
+      },
+      {
+       "r": "R7",
+       "x": 60,
+       "y": 50
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        56.5,
+        18
+       ],
+       "a": [
+        58.4,
+        18
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        44.5,
+        34
+       ],
+       "a": [
+        46.4,
+        34
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        56.5,
+        50
+       ],
+       "a": [
+        58.4,
+        50
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        64.5,
+        34
+       ],
+       "a": [
+        66.4,
+        34
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4312-3313-seis",
+   "rival": "4-3-1-2",
+   "propio": "3-3-1-3 (rombo)",
+   "version": "seis",
+   "titulo": "3-3-1-3 en rombo contra 4-3-1-2 (con el volante de recuperación)",
+   "texto": "Línea de 3 (5, 6 y 4) contra sus dos puntas. Los laterales son los vértices del rombo (3 por izquierda, 2 por derecha), el 8 queda de base y toma a su 10, y el 10 va arriba con su 6.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "8"
+    },
+    {
+     "propio": "8",
+     "rival": "10"
+    },
+    {
+     "propio": "2",
+     "rival": "7"
+    },
+    {
+     "propio": "10",
+     "rival": "6"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Partimos de la línea de 4. Contra dos delanteros sobra uno atrás: el volante de recuperación (6) baja entre el 5 y el 4; los laterales 3 y 2 suben.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "6",
+       "x": 40,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 30,
+       "y": 8
+      },
+      {
+       "r": "8",
+       "x": 44.5,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 30,
+       "y": 60
+      },
+      {
+       "r": "10",
+       "x": 64.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R8",
+       "x": 60,
+       "y": 18
+      },
+      {
+       "r": "R6",
+       "x": 68,
+       "y": 34
+      },
+      {
+       "r": "R7",
+       "x": 60,
+       "y": 50
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        26
+       ],
+       "a": [
+        24,
+        19
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        42
+       ],
+       "a": [
+        24,
+        49
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        40,
+        34
+       ],
+       "a": [
+        23,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        8
+       ],
+       "a": [
+        56.5,
+        18
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        60
+       ],
+       "a": [
+        56.5,
+        50
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Línea de 3 (5, 6 y 4) contra sus dos puntas. Los laterales son los vértices del rombo (3 por izquierda, 2 por derecha), el 8 queda de base y toma a su 10, y el 10 va arriba con su 6.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "6",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 56.5,
+       "y": 18
+      },
+      {
+       "r": "8",
+       "x": 44.5,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 56.5,
+       "y": 50
+      },
+      {
+       "r": "10",
+       "x": 64.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R8",
+       "x": 60,
+       "y": 18
+      },
+      {
+       "r": "R6",
+       "x": 68,
+       "y": 34
+      },
+      {
+       "r": "R7",
+       "x": 60,
+       "y": 50
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 41
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 8; el 8 con el 10; el 2 con el 7; el 10 con el 6.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "6",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 56.5,
+       "y": 18
+      },
+      {
+       "r": "8",
+       "x": 44.5,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 56.5,
+       "y": 50
+      },
+      {
+       "r": "10",
+       "x": 64.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R8",
+       "x": 60,
+       "y": 18
+      },
+      {
+       "r": "R6",
+       "x": 68,
+       "y": 34
+      },
+      {
+       "r": "R7",
+       "x": 60,
+       "y": 50
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 34
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        56.5,
+        18
+       ],
+       "a": [
+        58.4,
+        18
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        44.5,
+        34
+       ],
+       "a": [
+        46.4,
+        34
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        56.5,
+        50
+       ],
+       "a": [
+        58.4,
+        50
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        64.5,
+        34
+       ],
+       "a": [
+        66.4,
+        34
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "424-343-lat",
+   "rival": "4-2-4",
+   "propio": "3-4-3",
+   "version": "lateral",
+   "titulo": "3-4-3 contra 4-2-4 (con el lateral derecho)",
+   "texto": "Línea de 3 (5, 4 y 2) contra sus dos puntas. Medio en línea de 4: el 3 por izquierda con su 7, el 10 y el 6 por dentro con sus dos volantes y el 8 abierto por derecha con su 10. Arriba, 11, 9 y 7.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "7"
+    },
+    {
+     "propio": "10",
+     "rival": "6"
+    },
+    {
+     "propio": "6",
+     "rival": "8"
+    },
+    {
+     "propio": "8",
+     "rival": "10"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Partimos de la línea de 4. Contra dos delanteros sobra uno atrás: el lateral derecho (2) se cierra y forma la línea de 3 con el 5 y el 4; el 3 sube.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "2",
+       "x": 30,
+       "y": 60
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 30,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 58.5,
+       "y": 27
+      },
+      {
+       "r": "6",
+       "x": 58.5,
+       "y": 41
+      },
+      {
+       "r": "8",
+       "x": 44.5,
+       "y": 59
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 27
+      },
+      {
+       "r": "R8",
+       "x": 62,
+       "y": 41
+      },
+      {
+       "r": "R7",
+       "x": 48,
+       "y": 9
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 59
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        26
+       ],
+       "a": [
+        24,
+        19
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        42
+       ],
+       "a": [
+        23,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        60
+       ],
+       "a": [
+        24,
+        49
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        8
+       ],
+       "a": [
+        44.5,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Línea de 3 (5, 4 y 2) contra sus dos puntas. Medio en línea de 4: el 3 por izquierda con su 7, el 10 y el 6 por dentro con sus dos volantes y el 8 abierto por derecha con su 10. Arriba, 11, 9 y 7.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "4",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 44.5,
+       "y": 9
+      },
+      {
+       "r": "10",
+       "x": 58.5,
+       "y": 27
+      },
+      {
+       "r": "6",
+       "x": 58.5,
+       "y": 41
+      },
+      {
+       "r": "8",
+       "x": 44.5,
+       "y": 59
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 27
+      },
+      {
+       "r": "R8",
+       "x": 62,
+       "y": 41
+      },
+      {
+       "r": "R7",
+       "x": 48,
+       "y": 9
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 59
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 7; el 10 con el 6; el 6 con el 8; el 8 con el 10.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "4",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 44.5,
+       "y": 9
+      },
+      {
+       "r": "10",
+       "x": 58.5,
+       "y": 27
+      },
+      {
+       "r": "6",
+       "x": 58.5,
+       "y": 41
+      },
+      {
+       "r": "8",
+       "x": 44.5,
+       "y": 59
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 27
+      },
+      {
+       "r": "R8",
+       "x": 62,
+       "y": 41
+      },
+      {
+       "r": "R7",
+       "x": 48,
+       "y": 9
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 59
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        44.5,
+        9
+       ],
+       "a": [
+        46.4,
+        9
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        58.5,
+        27
+       ],
+       "a": [
+        60.4,
+        27
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        58.5,
+        41
+       ],
+       "a": [
+        60.4,
+        41
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        44.5,
+        59
+       ],
+       "a": [
+        46.4,
+        59
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "424-343-seis",
+   "rival": "4-2-4",
+   "propio": "3-4-3",
+   "version": "seis",
+   "titulo": "3-4-3 contra 4-2-4 (con el volante de recuperación)",
+   "texto": "Línea de 3 (5, 6 y 4). Medio en línea de 4: el 3 y el 2 por fuera con sus extremos, el 10 y el 8 por dentro con sus dos volantes. Arriba, 11, 9 y 7.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "7"
+    },
+    {
+     "propio": "10",
+     "rival": "6"
+    },
+    {
+     "propio": "8",
+     "rival": "8"
+    },
+    {
+     "propio": "2",
+     "rival": "10"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Partimos de la línea de 4. Contra dos delanteros sobra uno atrás: el volante de recuperación (6) baja entre el 5 y el 4; los laterales 3 y 2 suben.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "6",
+       "x": 40,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 30,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 58.5,
+       "y": 27
+      },
+      {
+       "r": "8",
+       "x": 58.5,
+       "y": 41
+      },
+      {
+       "r": "2",
+       "x": 30,
+       "y": 60
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 27
+      },
+      {
+       "r": "R8",
+       "x": 62,
+       "y": 41
+      },
+      {
+       "r": "R7",
+       "x": 48,
+       "y": 9
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 59
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        26
+       ],
+       "a": [
+        24,
+        19
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        42
+       ],
+       "a": [
+        24,
+        49
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        40,
+        34
+       ],
+       "a": [
+        23,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        8
+       ],
+       "a": [
+        44.5,
+        9
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        60
+       ],
+       "a": [
+        44.5,
+        59
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Línea de 3 (5, 6 y 4). Medio en línea de 4: el 3 y el 2 por fuera con sus extremos, el 10 y el 8 por dentro con sus dos volantes. Arriba, 11, 9 y 7.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "6",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 44.5,
+       "y": 9
+      },
+      {
+       "r": "10",
+       "x": 58.5,
+       "y": 27
+      },
+      {
+       "r": "8",
+       "x": 58.5,
+       "y": 41
+      },
+      {
+       "r": "2",
+       "x": 44.5,
+       "y": 59
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 27
+      },
+      {
+       "r": "R8",
+       "x": 62,
+       "y": 41
+      },
+      {
+       "r": "R7",
+       "x": 48,
+       "y": 9
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 59
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 7; el 10 con el 6; el 8 con el 8; el 2 con el 10.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "6",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 44.5,
+       "y": 9
+      },
+      {
+       "r": "10",
+       "x": 58.5,
+       "y": 27
+      },
+      {
+       "r": "8",
+       "x": 58.5,
+       "y": 41
+      },
+      {
+       "r": "2",
+       "x": 44.5,
+       "y": 59
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 27
+      },
+      {
+       "r": "R8",
+       "x": 62,
+       "y": 41
+      },
+      {
+       "r": "R7",
+       "x": 48,
+       "y": 9
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      },
+      {
+       "r": "R10",
+       "x": 48,
+       "y": 59
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        44.5,
+        9
+       ],
+       "a": [
+        46.4,
+        9
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        58.5,
+        27
+       ],
+       "a": [
+        60.4,
+        27
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        58.5,
+        41
+       ],
+       "a": [
+        60.4,
+        41
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        44.5,
+        59
+       ],
+       "a": [
+        46.4,
+        59
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4222-3223-lat",
+   "rival": "4-2-2-2",
+   "propio": "3-2-2-3 (cuadrado)",
+   "version": "lateral",
+   "titulo": "3-2-2-3 en cuadrado contra 4-2-2-2 (con el lateral derecho)",
+   "texto": "Línea de 3 (5, 4 y 2) contra sus dos puntas. Cuadrado: atrás el 3 y el 6 con sus dos mediapuntas, adelante el 10 y el 8 con sus dos volantes. Arriba, 11, 9 y 7.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "7"
+    },
+    {
+     "propio": "6",
+     "rival": "10"
+    },
+    {
+     "propio": "10",
+     "rival": "6"
+    },
+    {
+     "propio": "8",
+     "rival": "8"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Partimos de la línea de 4. Contra dos delanteros sobra uno atrás: el lateral derecho (2) se cierra y forma la línea de 3 con el 5 y el 4; el 3 sube.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "2",
+       "x": 30,
+       "y": 60
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 30,
+       "y": 8
+      },
+      {
+       "r": "6",
+       "x": 40.5,
+       "y": 45
+      },
+      {
+       "r": "10",
+       "x": 62.5,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 62.5,
+       "y": 42
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R6",
+       "x": 66,
+       "y": 26
+      },
+      {
+       "r": "R8",
+       "x": 66,
+       "y": 42
+      },
+      {
+       "r": "R7",
+       "x": 44,
+       "y": 23
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 45
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        26
+       ],
+       "a": [
+        24,
+        19
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        42
+       ],
+       "a": [
+        23,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        60
+       ],
+       "a": [
+        24,
+        49
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        8
+       ],
+       "a": [
+        40.5,
+        23
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Línea de 3 (5, 4 y 2) contra sus dos puntas. Cuadrado: atrás el 3 y el 6 con sus dos mediapuntas, adelante el 10 y el 8 con sus dos volantes. Arriba, 11, 9 y 7.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "4",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 40.5,
+       "y": 23
+      },
+      {
+       "r": "6",
+       "x": 40.5,
+       "y": 45
+      },
+      {
+       "r": "10",
+       "x": 62.5,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 62.5,
+       "y": 42
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R6",
+       "x": 66,
+       "y": 26
+      },
+      {
+       "r": "R8",
+       "x": 66,
+       "y": 42
+      },
+      {
+       "r": "R7",
+       "x": 44,
+       "y": 23
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 45
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 7; el 6 con el 10; el 10 con el 6; el 8 con el 8.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "4",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "3",
+       "x": 40.5,
+       "y": 23
+      },
+      {
+       "r": "6",
+       "x": 40.5,
+       "y": 45
+      },
+      {
+       "r": "10",
+       "x": 62.5,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 62.5,
+       "y": 42
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R6",
+       "x": 66,
+       "y": 26
+      },
+      {
+       "r": "R8",
+       "x": 66,
+       "y": 42
+      },
+      {
+       "r": "R7",
+       "x": 44,
+       "y": 23
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 45
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        23
+       ],
+       "a": [
+        42.4,
+        23
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        45
+       ],
+       "a": [
+        42.4,
+        45
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        62.5,
+        26
+       ],
+       "a": [
+        64.4,
+        26
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        62.5,
+        42
+       ],
+       "a": [
+        64.4,
+        42
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4222-3223-seis",
+   "rival": "4-2-2-2",
+   "propio": "3-2-2-3 (cuadrado)",
+   "version": "seis",
+   "titulo": "3-2-2-3 en cuadrado contra 4-2-2-2 (con el volante de recuperación)",
+   "texto": "Línea de 3 (5, 6 y 4). Cuadrado: atrás el 8 y el 2 con sus dos mediapuntas, adelante el 3 y el 10 con sus dos volantes. Arriba, 11, 9 y 7.",
+   "marcas": [
+    {
+     "propio": "8",
+     "rival": "7"
+    },
+    {
+     "propio": "2",
+     "rival": "10"
+    },
+    {
+     "propio": "3",
+     "rival": "8"
+    },
+    {
+     "propio": "10",
+     "rival": "6"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Partimos de la línea de 4. Contra dos delanteros sobra uno atrás: el volante de recuperación (6) baja entre el 5 y el 4; los laterales 3 y 2 suben.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "6",
+       "x": 40,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 23
+      },
+      {
+       "r": "2",
+       "x": 30,
+       "y": 60
+      },
+      {
+       "r": "3",
+       "x": 30,
+       "y": 8
+      },
+      {
+       "r": "10",
+       "x": 62.5,
+       "y": 42
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R8",
+       "x": 66,
+       "y": 26
+      },
+      {
+       "r": "R6",
+       "x": 66,
+       "y": 42
+      },
+      {
+       "r": "R7",
+       "x": 44,
+       "y": 23
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 45
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        26
+       ],
+       "a": [
+        24,
+        19
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        42
+       ],
+       "a": [
+        24,
+        49
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        40,
+        34
+       ],
+       "a": [
+        23,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        8
+       ],
+       "a": [
+        62.5,
+        26
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        60
+       ],
+       "a": [
+        40.5,
+        45
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Línea de 3 (5, 6 y 4). Cuadrado: atrás el 8 y el 2 con sus dos mediapuntas, adelante el 3 y el 10 con sus dos volantes. Arriba, 11, 9 y 7.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "6",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 23
+      },
+      {
+       "r": "2",
+       "x": 40.5,
+       "y": 45
+      },
+      {
+       "r": "3",
+       "x": 62.5,
+       "y": 26
+      },
+      {
+       "r": "10",
+       "x": 62.5,
+       "y": 42
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R8",
+       "x": 66,
+       "y": 26
+      },
+      {
+       "r": "R6",
+       "x": 66,
+       "y": 42
+      },
+      {
+       "r": "R7",
+       "x": 44,
+       "y": 23
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 45
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 8 con el 7; el 2 con el 10; el 3 con el 8; el 10 con el 6.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "6",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 78,
+       "y": 11
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 78,
+       "y": 57
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 23
+      },
+      {
+       "r": "2",
+       "x": 40.5,
+       "y": 45
+      },
+      {
+       "r": "3",
+       "x": 62.5,
+       "y": 26
+      },
+      {
+       "r": "10",
+       "x": 62.5,
+       "y": 42
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 82,
+       "y": 10
+      },
+      {
+       "r": "R4",
+       "x": 85,
+       "y": 26
+      },
+      {
+       "r": "R5",
+       "x": 85,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 82,
+       "y": 58
+      },
+      {
+       "r": "R8",
+       "x": 66,
+       "y": 26
+      },
+      {
+       "r": "R6",
+       "x": 66,
+       "y": 42
+      },
+      {
+       "r": "R7",
+       "x": 44,
+       "y": 23
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 45
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        23
+       ],
+       "a": [
+        42.4,
+        23
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        45
+       ],
+       "a": [
+        42.4,
+        45
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        62.5,
+        26
+       ],
+       "a": [
+        64.4,
+        26
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        62.5,
+        42
+       ],
+       "a": [
+        64.4,
+        42
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3313-4312",
+   "rival": "3-3-1-3 (rombo)",
+   "propio": "4-3-1-2",
+   "version": null,
+   "titulo": "4-3-1-2 contra 3-3-1-3 en rombo",
+   "texto": "Línea de 4 contra sus tres delanteros (4 contra 3). En el medio: el 11 por izquierda con su 8, el 6 con su 10 y el 8 por derecha con su 3; el 10 de enganche con su 6. Arriba, el 9 y el 7 contra sus tres centrales.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "7"
+    },
+    {
+     "propio": "2",
+     "rival": "11"
+    },
+    {
+     "propio": "11",
+     "rival": "8"
+    },
+    {
+     "propio": "6",
+     "rival": "10"
+    },
+    {
+     "propio": "8",
+     "rival": "3"
+    },
+    {
+     "propio": "10",
+     "rival": "6"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Línea de 4 contra sus tres delanteros (4 contra 3). En el medio: el 11 por izquierda con su 8, el 6 con su 10 y el 8 por derecha con su 3; el 10 de enganche con su 6. Arriba, el 9 y el 7 contra sus tres centrales.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 29
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 39
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "7",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "3",
+       "x": 36.5,
+       "y": 10
+      },
+      {
+       "r": "2",
+       "x": 36.5,
+       "y": 58
+      },
+      {
+       "r": "11",
+       "x": 56.5,
+       "y": 18
+      },
+      {
+       "r": "6",
+       "x": 42.5,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 56.5,
+       "y": 50
+      },
+      {
+       "r": "10",
+       "x": 68.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R6",
+       "x": 72,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 60,
+       "y": 18
+      },
+      {
+       "r": "R3",
+       "x": 60,
+       "y": 50
+      },
+      {
+       "r": "R10",
+       "x": 46,
+       "y": 34
+      },
+      {
+       "r": "R7",
+       "x": 40,
+       "y": 10
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 40,
+       "y": 58
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 7; el 2 con el 11; el 11 con el 8; el 6 con el 10; el 8 con el 3; el 10 con el 6.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 29
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 39
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "7",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "3",
+       "x": 36.5,
+       "y": 10
+      },
+      {
+       "r": "2",
+       "x": 36.5,
+       "y": 58
+      },
+      {
+       "r": "11",
+       "x": 56.5,
+       "y": 18
+      },
+      {
+       "r": "6",
+       "x": 42.5,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 56.5,
+       "y": 50
+      },
+      {
+       "r": "10",
+       "x": 68.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R6",
+       "x": 72,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 60,
+       "y": 18
+      },
+      {
+       "r": "R3",
+       "x": 60,
+       "y": 50
+      },
+      {
+       "r": "R10",
+       "x": 46,
+       "y": 34
+      },
+      {
+       "r": "R7",
+       "x": 40,
+       "y": 10
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 40,
+       "y": 58
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        36.5,
+        10
+       ],
+       "a": [
+        38.4,
+        10
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        36.5,
+        58
+       ],
+       "a": [
+        38.4,
+        58
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        56.5,
+        18
+       ],
+       "a": [
+        58.4,
+        18
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        42.5,
+        34
+       ],
+       "a": [
+        44.4,
+        34
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        56.5,
+        50
+       ],
+       "a": [
+        58.4,
+        50
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        68.5,
+        34
+       ],
+       "a": [
+        70.4,
+        34
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3223-4222",
+   "rival": "3-2-2-3 (cuadrado)",
+   "propio": "4-2-2-2",
+   "version": null,
+   "titulo": "4-2-2-2 contra 3-2-2-3 en cuadrado",
+   "texto": "Línea de 4 contra sus tres delanteros. Doble pivote 6 y 8 con sus dos mediapuntas, el 11 y el 10 con sus dos volantes. Arriba, el 9 y el 7 contra sus tres centrales.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "7"
+    },
+    {
+     "propio": "2",
+     "rival": "11"
+    },
+    {
+     "propio": "6",
+     "rival": "10"
+    },
+    {
+     "propio": "8",
+     "rival": "6"
+    },
+    {
+     "propio": "11",
+     "rival": "8"
+    },
+    {
+     "propio": "10",
+     "rival": "3"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Línea de 4 contra sus tres delanteros. Doble pivote 6 y 8 con sus dos mediapuntas, el 11 y el 10 con sus dos volantes. Arriba, el 9 y el 7 contra sus tres centrales.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 29
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 39
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "7",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "3",
+       "x": 36.5,
+       "y": 10
+      },
+      {
+       "r": "2",
+       "x": 36.5,
+       "y": 58
+      },
+      {
+       "r": "6",
+       "x": 40.5,
+       "y": 25
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 43
+      },
+      {
+       "r": "11",
+       "x": 62.5,
+       "y": 24
+      },
+      {
+       "r": "10",
+       "x": 62.5,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 66,
+       "y": 24
+      },
+      {
+       "r": "R3",
+       "x": 66,
+       "y": 44
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 25
+      },
+      {
+       "r": "R6",
+       "x": 44,
+       "y": 43
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R7",
+       "x": 40,
+       "y": 10
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 40,
+       "y": 58
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 7; el 2 con el 11; el 6 con el 10; el 8 con el 6; el 11 con el 8; el 10 con el 3.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 29
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 39
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "7",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "3",
+       "x": 36.5,
+       "y": 10
+      },
+      {
+       "r": "2",
+       "x": 36.5,
+       "y": 58
+      },
+      {
+       "r": "6",
+       "x": 40.5,
+       "y": 25
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 43
+      },
+      {
+       "r": "11",
+       "x": 62.5,
+       "y": 24
+      },
+      {
+       "r": "10",
+       "x": 62.5,
+       "y": 44
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R8",
+       "x": 66,
+       "y": 24
+      },
+      {
+       "r": "R3",
+       "x": 66,
+       "y": 44
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 25
+      },
+      {
+       "r": "R6",
+       "x": 44,
+       "y": 43
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R7",
+       "x": 40,
+       "y": 10
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 40,
+       "y": 58
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        36.5,
+        10
+       ],
+       "a": [
+        38.4,
+        10
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        36.5,
+        58
+       ],
+       "a": [
+        38.4,
+        58
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        25
+       ],
+       "a": [
+        42.4,
+        25
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        43
+       ],
+       "a": [
+        42.4,
+        43
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        62.5,
+        24
+       ],
+       "a": [
+        64.4,
+        24
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        62.5,
+        44
+       ],
+       "a": [
+        64.4,
+        44
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "343-424",
+   "rival": "3-4-3",
+   "propio": "4-2-4",
+   "version": null,
+   "titulo": "4-2-4 contra 3-4-3",
+   "texto": "Línea de 4 contra sus tres delanteros. Doble pivote: el 6 con su 10 y el 8 con su 8. Arriba cuatro: el 11 con su 3, el 7 con su 2, y el 9 y el 10 contra sus centrales.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "7"
+    },
+    {
+     "propio": "2",
+     "rival": "11"
+    },
+    {
+     "propio": "6",
+     "rival": "10"
+    },
+    {
+     "propio": "8",
+     "rival": "8"
+    },
+    {
+     "propio": "11",
+     "rival": "3"
+    },
+    {
+     "propio": "7",
+     "rival": "2"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Línea de 4 contra sus tres delanteros. Doble pivote: el 6 con su 10 y el 8 con su 8. Arriba cuatro: el 11 con su 3, el 7 con su 2, y el 9 y el 10 contra sus centrales.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 29
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 39
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 27
+      },
+      {
+       "r": "10",
+       "x": 81,
+       "y": 41
+      },
+      {
+       "r": "3",
+       "x": 36.5,
+       "y": 10
+      },
+      {
+       "r": "2",
+       "x": 36.5,
+       "y": 58
+      },
+      {
+       "r": "6",
+       "x": 56.5,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 56.5,
+       "y": 42
+      },
+      {
+       "r": "11",
+       "x": 66.5,
+       "y": 9
+      },
+      {
+       "r": "7",
+       "x": 66.5,
+       "y": 59
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R4",
+       "x": 84,
+       "y": 20
+      },
+      {
+       "r": "R6",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 48
+      },
+      {
+       "r": "R3",
+       "x": 70,
+       "y": 9
+      },
+      {
+       "r": "R10",
+       "x": 60,
+       "y": 26
+      },
+      {
+       "r": "R8",
+       "x": 60,
+       "y": 42
+      },
+      {
+       "r": "R2",
+       "x": 70,
+       "y": 59
+      },
+      {
+       "r": "R7",
+       "x": 40,
+       "y": 10
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 40,
+       "y": 58
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 7; el 2 con el 11; el 6 con el 10; el 8 con el 8; el 11 con el 3; el 7 con el 2.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 29
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 39
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 27
+      },
+      {
+       "r": "10",
+       "x": 81,
+       "y": 41
+      },
+      {
+       "r": "3",
+       "x": 36.5,
+       "y": 10
+      },
+      {
+       "r": "2",
+       "x": 36.5,
+       "y": 58
+      },
+      {
+       "r": "6",
+       "x": 56.5,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 56.5,
+       "y": 42
+      },
+      {
+       "r": "11",
+       "x": 66.5,
+       "y": 9
+      },
+      {
+       "r": "7",
+       "x": 66.5,
+       "y": 59
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R4",
+       "x": 84,
+       "y": 20
+      },
+      {
+       "r": "R6",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 48
+      },
+      {
+       "r": "R3",
+       "x": 70,
+       "y": 9
+      },
+      {
+       "r": "R10",
+       "x": 60,
+       "y": 26
+      },
+      {
+       "r": "R8",
+       "x": 60,
+       "y": 42
+      },
+      {
+       "r": "R2",
+       "x": 70,
+       "y": 59
+      },
+      {
+       "r": "R7",
+       "x": 40,
+       "y": 10
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 40,
+       "y": 58
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        36.5,
+        10
+       ],
+       "a": [
+        38.4,
+        10
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        36.5,
+        58
+       ],
+       "a": [
+        38.4,
+        58
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        56.5,
+        26
+       ],
+       "a": [
+        58.4,
+        26
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        56.5,
+        42
+       ],
+       "a": [
+        58.4,
+        42
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        66.5,
+        9
+       ],
+       "a": [
+        68.4,
+        9
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        66.5,
+        59
+       ],
+       "a": [
+        68.4,
+        59
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "343-424-b",
+   "rival": "3-4-3",
+   "propio": "4-2-4",
+   "version": "b",
+   "titulo": "4-2-4 contra 3-4-3 (variante: el 8 abierto)",
+   "texto": "Variante: el 6 toma a su 10, el 10 a su 8 y el 8 va abierto por derecha con su 2. Arriba, el 11 con su 3, y el 9 y el 7 contra sus centrales.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "7"
+    },
+    {
+     "propio": "2",
+     "rival": "11"
+    },
+    {
+     "propio": "6",
+     "rival": "10"
+    },
+    {
+     "propio": "10",
+     "rival": "8"
+    },
+    {
+     "propio": "8",
+     "rival": "2"
+    },
+    {
+     "propio": "11",
+     "rival": "3"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Variante: el 6 toma a su 10, el 10 a su 8 y el 8 va abierto por derecha con su 2. Arriba, el 11 con su 3, y el 9 y el 7 contra sus centrales.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 29
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 39
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 27
+      },
+      {
+       "r": "7",
+       "x": 81,
+       "y": 41
+      },
+      {
+       "r": "3",
+       "x": 36.5,
+       "y": 10
+      },
+      {
+       "r": "2",
+       "x": 36.5,
+       "y": 58
+      },
+      {
+       "r": "6",
+       "x": 56.5,
+       "y": 26
+      },
+      {
+       "r": "10",
+       "x": 56.5,
+       "y": 42
+      },
+      {
+       "r": "8",
+       "x": 66.5,
+       "y": 59
+      },
+      {
+       "r": "11",
+       "x": 66.5,
+       "y": 9
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R4",
+       "x": 84,
+       "y": 20
+      },
+      {
+       "r": "R6",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 48
+      },
+      {
+       "r": "R3",
+       "x": 70,
+       "y": 9
+      },
+      {
+       "r": "R10",
+       "x": 60,
+       "y": 26
+      },
+      {
+       "r": "R8",
+       "x": 60,
+       "y": 42
+      },
+      {
+       "r": "R2",
+       "x": 70,
+       "y": 59
+      },
+      {
+       "r": "R7",
+       "x": 40,
+       "y": 10
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 40,
+       "y": 58
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 7; el 2 con el 11; el 6 con el 10; el 10 con el 8; el 8 con el 2; el 11 con el 3.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 29
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 39
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 27
+      },
+      {
+       "r": "7",
+       "x": 81,
+       "y": 41
+      },
+      {
+       "r": "3",
+       "x": 36.5,
+       "y": 10
+      },
+      {
+       "r": "2",
+       "x": 36.5,
+       "y": 58
+      },
+      {
+       "r": "6",
+       "x": 56.5,
+       "y": 26
+      },
+      {
+       "r": "10",
+       "x": 56.5,
+       "y": 42
+      },
+      {
+       "r": "8",
+       "x": 66.5,
+       "y": 59
+      },
+      {
+       "r": "11",
+       "x": 66.5,
+       "y": 9
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R4",
+       "x": 84,
+       "y": 20
+      },
+      {
+       "r": "R6",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 48
+      },
+      {
+       "r": "R3",
+       "x": 70,
+       "y": 9
+      },
+      {
+       "r": "R10",
+       "x": 60,
+       "y": 26
+      },
+      {
+       "r": "R8",
+       "x": 60,
+       "y": 42
+      },
+      {
+       "r": "R2",
+       "x": 70,
+       "y": 59
+      },
+      {
+       "r": "R7",
+       "x": 40,
+       "y": 10
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 40,
+       "y": 58
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        36.5,
+        10
+       ],
+       "a": [
+        38.4,
+        10
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        36.5,
+        58
+       ],
+       "a": [
+        38.4,
+        58
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        56.5,
+        26
+       ],
+       "a": [
+        58.4,
+        26
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        56.5,
+        42
+       ],
+       "a": [
+        58.4,
+        42
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        66.5,
+        59
+       ],
+       "a": [
+        68.4,
+        59
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        66.5,
+        9
+       ],
+       "a": [
+        68.4,
+        9
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3412-3322-lat",
+   "rival": "3-4-1-2",
+   "propio": "3-3-2-2",
+   "version": "lateral",
+   "titulo": "3-3-2-2 contra 3-4-1-2 (con el lateral derecho)",
+   "texto": "Línea de 3 (5, 4 y 2) contra sus dos puntas. Medio: el 3 por izquierda con su 7, el 6 con su 10 y el 7 por derecha con su 3; delante, el 10 con su 6 y el 8 con su 8. Arriba, el 11 y el 9 contra sus tres centrales.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "7"
+    },
+    {
+     "propio": "6",
+     "rival": "10"
+    },
+    {
+     "propio": "7",
+     "rival": "3"
+    },
+    {
+     "propio": "10",
+     "rival": "6"
+    },
+    {
+     "propio": "8",
+     "rival": "8"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Partimos de la línea de 4. Contra dos delanteros sobra uno atrás: el lateral derecho (2) se cierra y forma la línea de 3 con el 5 y el 4; el 3 sube.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "2",
+       "x": 30,
+       "y": 60
+      },
+      {
+       "r": "11",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "3",
+       "x": 30,
+       "y": 8
+      },
+      {
+       "r": "6",
+       "x": 40.5,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 46.5,
+       "y": 59
+      },
+      {
+       "r": "10",
+       "x": 58.5,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 58.5,
+       "y": 42
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R7",
+       "x": 50,
+       "y": 9
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 26
+      },
+      {
+       "r": "R8",
+       "x": 62,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 50,
+       "y": 59
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        26
+       ],
+       "a": [
+        24,
+        19
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        42
+       ],
+       "a": [
+        23,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        60
+       ],
+       "a": [
+        24,
+        49
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        8
+       ],
+       "a": [
+        46.5,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Línea de 3 (5, 4 y 2) contra sus dos puntas. Medio: el 3 por izquierda con su 7, el 6 con su 10 y el 7 por derecha con su 3; delante, el 10 con su 6 y el 8 con su 8. Arriba, el 11 y el 9 contra sus tres centrales.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "4",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "3",
+       "x": 46.5,
+       "y": 9
+      },
+      {
+       "r": "6",
+       "x": 40.5,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 46.5,
+       "y": 59
+      },
+      {
+       "r": "10",
+       "x": 58.5,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 58.5,
+       "y": 42
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R7",
+       "x": 50,
+       "y": 9
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 26
+      },
+      {
+       "r": "R8",
+       "x": 62,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 50,
+       "y": 59
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 7; el 6 con el 10; el 7 con el 3; el 10 con el 6; el 8 con el 8.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "4",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "3",
+       "x": 46.5,
+       "y": 9
+      },
+      {
+       "r": "6",
+       "x": 40.5,
+       "y": 34
+      },
+      {
+       "r": "7",
+       "x": 46.5,
+       "y": 59
+      },
+      {
+       "r": "10",
+       "x": 58.5,
+       "y": 26
+      },
+      {
+       "r": "8",
+       "x": 58.5,
+       "y": 42
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R7",
+       "x": 50,
+       "y": 9
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 26
+      },
+      {
+       "r": "R8",
+       "x": 62,
+       "y": 42
+      },
+      {
+       "r": "R3",
+       "x": 50,
+       "y": 59
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        46.5,
+        9
+       ],
+       "a": [
+        48.4,
+        9
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        34
+       ],
+       "a": [
+        42.4,
+        34
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        46.5,
+        59
+       ],
+       "a": [
+        48.4,
+        59
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        58.5,
+        26
+       ],
+       "a": [
+        60.4,
+        26
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        58.5,
+        42
+       ],
+       "a": [
+        60.4,
+        42
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3412-3322-seis",
+   "rival": "3-4-1-2",
+   "propio": "3-3-2-2",
+   "version": "seis",
+   "titulo": "3-3-2-2 contra 3-4-1-2 (con el volante de recuperación)",
+   "texto": "Línea de 3 (5, 6 y 4). Medio: el 3 por izquierda con su 7, el 8 con su 10 y el 2 por derecha con su 3; delante, el 11 con su 8 y el 10 con su 6. Arriba, el 9 y el 7 contra sus tres centrales.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "7"
+    },
+    {
+     "propio": "8",
+     "rival": "10"
+    },
+    {
+     "propio": "2",
+     "rival": "3"
+    },
+    {
+     "propio": "11",
+     "rival": "8"
+    },
+    {
+     "propio": "10",
+     "rival": "6"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Partimos de la línea de 4. Contra dos delanteros sobra uno atrás: el volante de recuperación (6) baja entre el 5 y el 4; los laterales 3 y 2 suben.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "6",
+       "x": 40,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "7",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "3",
+       "x": 30,
+       "y": 8
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 30,
+       "y": 60
+      },
+      {
+       "r": "11",
+       "x": 58.5,
+       "y": 26
+      },
+      {
+       "r": "10",
+       "x": 58.5,
+       "y": 42
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R7",
+       "x": 50,
+       "y": 9
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 42
+      },
+      {
+       "r": "R8",
+       "x": 62,
+       "y": 26
+      },
+      {
+       "r": "R3",
+       "x": 50,
+       "y": 59
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        26
+       ],
+       "a": [
+        24,
+        19
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        42
+       ],
+       "a": [
+        24,
+        49
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        40,
+        34
+       ],
+       "a": [
+        23,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        8
+       ],
+       "a": [
+        46.5,
+        9
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        60
+       ],
+       "a": [
+        46.5,
+        59
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Línea de 3 (5, 6 y 4). Medio: el 3 por izquierda con su 7, el 8 con su 10 y el 2 por derecha con su 3; delante, el 11 con su 8 y el 10 con su 6. Arriba, el 9 y el 7 contra sus tres centrales.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "6",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "7",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "3",
+       "x": 46.5,
+       "y": 9
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 46.5,
+       "y": 59
+      },
+      {
+       "r": "11",
+       "x": 58.5,
+       "y": 26
+      },
+      {
+       "r": "10",
+       "x": 58.5,
+       "y": 42
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R7",
+       "x": 50,
+       "y": 9
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 42
+      },
+      {
+       "r": "R8",
+       "x": 62,
+       "y": 26
+      },
+      {
+       "r": "R3",
+       "x": 50,
+       "y": 59
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 7; el 8 con el 10; el 2 con el 3; el 11 con el 8; el 10 con el 6.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "6",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "7",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "3",
+       "x": 46.5,
+       "y": 9
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 46.5,
+       "y": 59
+      },
+      {
+       "r": "11",
+       "x": 58.5,
+       "y": 26
+      },
+      {
+       "r": "10",
+       "x": 58.5,
+       "y": 42
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R7",
+       "x": 50,
+       "y": 9
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 42
+      },
+      {
+       "r": "R8",
+       "x": 62,
+       "y": 26
+      },
+      {
+       "r": "R3",
+       "x": 50,
+       "y": 59
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 34
+      },
+      {
+       "r": "R11",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        46.5,
+        9
+       ],
+       "a": [
+        48.4,
+        9
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        34
+       ],
+       "a": [
+        42.4,
+        34
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        46.5,
+        59
+       ],
+       "a": [
+        48.4,
+        59
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        58.5,
+        26
+       ],
+       "a": [
+        60.4,
+        26
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        58.5,
+        42
+       ],
+       "a": [
+        60.4,
+        42
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "334-334-lat",
+   "rival": "3-3-4",
+   "propio": "3-3-4",
+   "version": "lateral",
+   "titulo": "3-3-4 contra 3-3-4 (con el lateral derecho)",
+   "texto": "Línea de 3 (5, 4 y 2) contra sus dos puntas (9 y 10). Medio: el 3 con su 7, el 6 con su 6 y el 8 por derecha con su 11. Arriba cuatro: 11 extremo izquierdo con su 8, 10 delantero izquierdo, 9 delantero derecho y 7 extremo derecho con su 3.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "7"
+    },
+    {
+     "propio": "6",
+     "rival": "6"
+    },
+    {
+     "propio": "8",
+     "rival": "11"
+    },
+    {
+     "propio": "11",
+     "rival": "8"
+    },
+    {
+     "propio": "7",
+     "rival": "3"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Partimos de la línea de 4. Contra dos delanteros sobra uno atrás: el lateral derecho (2) se cierra y forma la línea de 3 con el 5 y el 4; el 3 sube.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "2",
+       "x": 30,
+       "y": 60
+      },
+      {
+       "r": "10",
+       "x": 81,
+       "y": 27
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 41
+      },
+      {
+       "r": "3",
+       "x": 30,
+       "y": 8
+      },
+      {
+       "r": "6",
+       "x": 58.5,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 59
+      },
+      {
+       "r": "11",
+       "x": 64.5,
+       "y": 10
+      },
+      {
+       "r": "7",
+       "x": 64.5,
+       "y": 58
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 68,
+       "y": 10
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 34
+      },
+      {
+       "r": "R3",
+       "x": 68,
+       "y": 58
+      },
+      {
+       "r": "R7",
+       "x": 44,
+       "y": 9
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 41
+      },
+      {
+       "r": "R11",
+       "x": 44,
+       "y": 59
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        26
+       ],
+       "a": [
+        24,
+        19
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        42
+       ],
+       "a": [
+        23,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        60
+       ],
+       "a": [
+        24,
+        49
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        8
+       ],
+       "a": [
+        40.5,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Línea de 3 (5, 4 y 2) contra sus dos puntas (9 y 10). Medio: el 3 con su 7, el 6 con su 6 y el 8 por derecha con su 11. Arriba cuatro: 11 extremo izquierdo con su 8, 10 delantero izquierdo, 9 delantero derecho y 7 extremo derecho con su 3.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "4",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "10",
+       "x": 81,
+       "y": 27
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 41
+      },
+      {
+       "r": "3",
+       "x": 40.5,
+       "y": 9
+      },
+      {
+       "r": "6",
+       "x": 58.5,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 59
+      },
+      {
+       "r": "11",
+       "x": 64.5,
+       "y": 10
+      },
+      {
+       "r": "7",
+       "x": 64.5,
+       "y": 58
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 68,
+       "y": 10
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 34
+      },
+      {
+       "r": "R3",
+       "x": 68,
+       "y": 58
+      },
+      {
+       "r": "R7",
+       "x": 44,
+       "y": 9
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 41
+      },
+      {
+       "r": "R11",
+       "x": 44,
+       "y": 59
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 7; el 6 con el 6; el 8 con el 11; el 11 con el 8; el 7 con el 3.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "4",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "10",
+       "x": 81,
+       "y": 27
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 41
+      },
+      {
+       "r": "3",
+       "x": 40.5,
+       "y": 9
+      },
+      {
+       "r": "6",
+       "x": 58.5,
+       "y": 34
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 59
+      },
+      {
+       "r": "11",
+       "x": 64.5,
+       "y": 10
+      },
+      {
+       "r": "7",
+       "x": 64.5,
+       "y": 58
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 68,
+       "y": 10
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 34
+      },
+      {
+       "r": "R3",
+       "x": 68,
+       "y": 58
+      },
+      {
+       "r": "R7",
+       "x": 44,
+       "y": 9
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 41
+      },
+      {
+       "r": "R11",
+       "x": 44,
+       "y": 59
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        9
+       ],
+       "a": [
+        42.4,
+        9
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        58.5,
+        34
+       ],
+       "a": [
+        60.4,
+        34
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        59
+       ],
+       "a": [
+        42.4,
+        59
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        64.5,
+        10
+       ],
+       "a": [
+        66.4,
+        10
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        64.5,
+        58
+       ],
+       "a": [
+        66.4,
+        58
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "334-334-seis",
+   "rival": "3-3-4",
+   "propio": "3-3-4",
+   "version": "seis",
+   "titulo": "3-3-4 contra 3-3-4 (con el volante de recuperación)",
+   "texto": "Línea de 3 (5, 6 y 4). Medio: el 3 con su 7, el 8 con su 6 y el 2 por derecha con su 11. Arriba cuatro: 11, 10, 9 y 7.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "7"
+    },
+    {
+     "propio": "8",
+     "rival": "6"
+    },
+    {
+     "propio": "2",
+     "rival": "11"
+    },
+    {
+     "propio": "11",
+     "rival": "8"
+    },
+    {
+     "propio": "7",
+     "rival": "3"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Partimos de la línea de 4. Contra dos delanteros sobra uno atrás: el volante de recuperación (6) baja entre el 5 y el 4; los laterales 3 y 2 suben.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "6",
+       "x": 40,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "10",
+       "x": 81,
+       "y": 27
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 41
+      },
+      {
+       "r": "3",
+       "x": 30,
+       "y": 8
+      },
+      {
+       "r": "8",
+       "x": 58.5,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 30,
+       "y": 60
+      },
+      {
+       "r": "11",
+       "x": 64.5,
+       "y": 10
+      },
+      {
+       "r": "7",
+       "x": 64.5,
+       "y": 58
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 68,
+       "y": 10
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 34
+      },
+      {
+       "r": "R3",
+       "x": 68,
+       "y": 58
+      },
+      {
+       "r": "R7",
+       "x": 44,
+       "y": 9
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 41
+      },
+      {
+       "r": "R11",
+       "x": 44,
+       "y": 59
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        26
+       ],
+       "a": [
+        24,
+        19
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        42
+       ],
+       "a": [
+        24,
+        49
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        40,
+        34
+       ],
+       "a": [
+        23,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        8
+       ],
+       "a": [
+        40.5,
+        9
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        60
+       ],
+       "a": [
+        40.5,
+        59
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Línea de 3 (5, 6 y 4). Medio: el 3 con su 7, el 8 con su 6 y el 2 por derecha con su 11. Arriba cuatro: 11, 10, 9 y 7.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "6",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "10",
+       "x": 81,
+       "y": 27
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 41
+      },
+      {
+       "r": "3",
+       "x": 40.5,
+       "y": 9
+      },
+      {
+       "r": "8",
+       "x": 58.5,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 40.5,
+       "y": 59
+      },
+      {
+       "r": "11",
+       "x": 64.5,
+       "y": 10
+      },
+      {
+       "r": "7",
+       "x": 64.5,
+       "y": 58
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 68,
+       "y": 10
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 34
+      },
+      {
+       "r": "R3",
+       "x": 68,
+       "y": 58
+      },
+      {
+       "r": "R7",
+       "x": 44,
+       "y": 9
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 41
+      },
+      {
+       "r": "R11",
+       "x": 44,
+       "y": 59
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 7; el 8 con el 6; el 2 con el 11; el 11 con el 8; el 7 con el 3.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "6",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "10",
+       "x": 81,
+       "y": 27
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 41
+      },
+      {
+       "r": "3",
+       "x": 40.5,
+       "y": 9
+      },
+      {
+       "r": "8",
+       "x": 58.5,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 40.5,
+       "y": 59
+      },
+      {
+       "r": "11",
+       "x": 64.5,
+       "y": 10
+      },
+      {
+       "r": "7",
+       "x": 64.5,
+       "y": 58
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R2",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R4",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R8",
+       "x": 68,
+       "y": 10
+      },
+      {
+       "r": "R6",
+       "x": 62,
+       "y": 34
+      },
+      {
+       "r": "R3",
+       "x": 68,
+       "y": 58
+      },
+      {
+       "r": "R7",
+       "x": 44,
+       "y": 9
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R10",
+       "x": 28,
+       "y": 41
+      },
+      {
+       "r": "R11",
+       "x": 44,
+       "y": 59
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        9
+       ],
+       "a": [
+        42.4,
+        9
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        58.5,
+        34
+       ],
+       "a": [
+        60.4,
+        34
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        59
+       ],
+       "a": [
+        42.4,
+        59
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        64.5,
+        10
+       ],
+       "a": [
+        66.4,
+        10
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        64.5,
+        58
+       ],
+       "a": [
+        66.4,
+        58
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3322-3412-lat",
+   "rival": "3-3-2-2",
+   "propio": "3-4-1-2",
+   "version": "lateral",
+   "titulo": "3-4-1-2 contra 3-3-2-2 (con el lateral derecho)",
+   "texto": "Línea de 3 (5, 4 y 2) contra sus dos puntas. Medio en línea de 4: el 3 por izquierda con su 2, el 8 con su 10, el 6 con su 11 y el 7 por derecha con su 3; el 10 con su 8. Arriba, el 11 y el 9 contra sus tres centrales.",
+   "marcas": [
+    {
+     "propio": "3",
+     "rival": "2"
+    },
+    {
+     "propio": "8",
+     "rival": "10"
+    },
+    {
+     "propio": "6",
+     "rival": "11"
+    },
+    {
+     "propio": "7",
+     "rival": "3"
+    },
+    {
+     "propio": "10",
+     "rival": "8"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Partimos de la línea de 4. Contra dos delanteros sobra uno atrás: el lateral derecho (2) se cierra y forma la línea de 3 con el 5 y el 4; el 3 sube.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "2",
+       "x": 30,
+       "y": 60
+      },
+      {
+       "r": "11",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "3",
+       "x": 30,
+       "y": 8
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 25
+      },
+      {
+       "r": "6",
+       "x": 40.5,
+       "y": 43
+      },
+      {
+       "r": "7",
+       "x": 52.5,
+       "y": 59
+      },
+      {
+       "r": "10",
+       "x": 62.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R4",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R6",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R2",
+       "x": 56,
+       "y": 9
+      },
+      {
+       "r": "R8",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "R3",
+       "x": 56,
+       "y": 59
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 25
+      },
+      {
+       "r": "R11",
+       "x": 44,
+       "y": 43
+      },
+      {
+       "r": "R7",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        26
+       ],
+       "a": [
+        24,
+        19
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        42
+       ],
+       "a": [
+        23,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        60
+       ],
+       "a": [
+        24,
+        49
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        8
+       ],
+       "a": [
+        52.5,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Línea de 3 (5, 4 y 2) contra sus dos puntas. Medio en línea de 4: el 3 por izquierda con su 2, el 8 con su 10, el 6 con su 11 y el 7 por derecha con su 3; el 10 con su 8. Arriba, el 11 y el 9 contra sus tres centrales.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "4",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "3",
+       "x": 52.5,
+       "y": 9
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 25
+      },
+      {
+       "r": "6",
+       "x": 40.5,
+       "y": 43
+      },
+      {
+       "r": "7",
+       "x": 52.5,
+       "y": 59
+      },
+      {
+       "r": "10",
+       "x": 62.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R4",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R6",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R2",
+       "x": 56,
+       "y": 9
+      },
+      {
+       "r": "R8",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "R3",
+       "x": 56,
+       "y": 59
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 25
+      },
+      {
+       "r": "R11",
+       "x": 44,
+       "y": 43
+      },
+      {
+       "r": "R7",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 3 con el 2; el 8 con el 10; el 6 con el 11; el 7 con el 3; el 10 con el 8.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "4",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "2",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "11",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "3",
+       "x": 52.5,
+       "y": 9
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 25
+      },
+      {
+       "r": "6",
+       "x": 40.5,
+       "y": 43
+      },
+      {
+       "r": "7",
+       "x": 52.5,
+       "y": 59
+      },
+      {
+       "r": "10",
+       "x": 62.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R4",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R6",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R2",
+       "x": 56,
+       "y": 9
+      },
+      {
+       "r": "R8",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "R3",
+       "x": 56,
+       "y": 59
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 25
+      },
+      {
+       "r": "R11",
+       "x": 44,
+       "y": 43
+      },
+      {
+       "r": "R7",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        52.5,
+        9
+       ],
+       "a": [
+        54.4,
+        9
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        25
+       ],
+       "a": [
+        42.4,
+        25
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        43
+       ],
+       "a": [
+        42.4,
+        43
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        52.5,
+        59
+       ],
+       "a": [
+        54.4,
+        59
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        62.5,
+        34
+       ],
+       "a": [
+        64.4,
+        34
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3322-3412-seis",
+   "rival": "3-3-2-2",
+   "propio": "3-4-1-2",
+   "version": "seis",
+   "titulo": "3-4-1-2 contra 3-3-2-2 (con el volante de recuperación)",
+   "texto": "Línea de 3 (5, 6 y 4). Medio en línea de 4: el 11 por izquierda con su 2, el 3 con su 11, el 8 con su 10 y el 2 por derecha con su 3; el 10 con su 8. Arriba, el 9 y el 7 contra sus tres centrales.",
+   "marcas": [
+    {
+     "propio": "11",
+     "rival": "2"
+    },
+    {
+     "propio": "3",
+     "rival": "11"
+    },
+    {
+     "propio": "8",
+     "rival": "10"
+    },
+    {
+     "propio": "2",
+     "rival": "3"
+    },
+    {
+     "propio": "10",
+     "rival": "8"
+    }
+   ],
+   "frames": [
+    {
+     "texto": "Partimos de la línea de 4. Contra dos delanteros sobra uno atrás: el volante de recuperación (6) baja entre el 5 y el 4; los laterales 3 y 2 suben.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 26
+      },
+      {
+       "r": "6",
+       "x": 40,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 42
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "7",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "11",
+       "x": 52.5,
+       "y": 9
+      },
+      {
+       "r": "3",
+       "x": 30,
+       "y": 8
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 43
+      },
+      {
+       "r": "2",
+       "x": 30,
+       "y": 60
+      },
+      {
+       "r": "10",
+       "x": 62.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R4",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R6",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R2",
+       "x": 56,
+       "y": 9
+      },
+      {
+       "r": "R8",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "R3",
+       "x": 56,
+       "y": 59
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 43
+      },
+      {
+       "r": "R11",
+       "x": 44,
+       "y": 25
+      },
+      {
+       "r": "R7",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        26
+       ],
+       "a": [
+        24,
+        19
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        24,
+        42
+       ],
+       "a": [
+        24,
+        49
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        40,
+        34
+       ],
+       "a": [
+        23,
+        34
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        8
+       ],
+       "a": [
+        40.5,
+        25
+       ]
+      },
+      {
+       "t": "desmarque",
+       "de": [
+        30,
+        60
+       ],
+       "a": [
+        52.5,
+        59
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Línea de 3 (5, 6 y 4). Medio en línea de 4: el 11 por izquierda con su 2, el 3 con su 11, el 8 con su 10 y el 2 por derecha con su 3; el 10 con su 8. Arriba, el 9 y el 7 contra sus tres centrales.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "6",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "7",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "11",
+       "x": 52.5,
+       "y": 9
+      },
+      {
+       "r": "3",
+       "x": 40.5,
+       "y": 25
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 43
+      },
+      {
+       "r": "2",
+       "x": 52.5,
+       "y": 59
+      },
+      {
+       "r": "10",
+       "x": 62.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R4",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R6",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R2",
+       "x": 56,
+       "y": 9
+      },
+      {
+       "r": "R8",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "R3",
+       "x": 56,
+       "y": 59
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 43
+      },
+      {
+       "r": "R11",
+       "x": 44,
+       "y": 25
+      },
+      {
+       "r": "R7",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ]
+    },
+    {
+     "texto": "Marcas: el 11 con el 2; el 3 con el 11; el 8 con el 10; el 2 con el 3; el 10 con el 8.",
+     "eq": [
+      {
+       "r": "1",
+       "x": 4,
+       "y": 34
+      },
+      {
+       "r": "5",
+       "x": 24,
+       "y": 19
+      },
+      {
+       "r": "6",
+       "x": 23,
+       "y": 34
+      },
+      {
+       "r": "4",
+       "x": 24,
+       "y": 49
+      },
+      {
+       "r": "9",
+       "x": 81,
+       "y": 26
+      },
+      {
+       "r": "7",
+       "x": 81,
+       "y": 42
+      },
+      {
+       "r": "11",
+       "x": 52.5,
+       "y": 9
+      },
+      {
+       "r": "3",
+       "x": 40.5,
+       "y": 25
+      },
+      {
+       "r": "8",
+       "x": 40.5,
+       "y": 43
+      },
+      {
+       "r": "2",
+       "x": 52.5,
+       "y": 59
+      },
+      {
+       "r": "10",
+       "x": 62.5,
+       "y": 34
+      }
+     ],
+     "rv": [
+      {
+       "r": "R1",
+       "x": 101,
+       "y": 34
+      },
+      {
+       "r": "R4",
+       "x": 84,
+       "y": 18
+      },
+      {
+       "r": "R6",
+       "x": 86,
+       "y": 34
+      },
+      {
+       "r": "R5",
+       "x": 84,
+       "y": 50
+      },
+      {
+       "r": "R2",
+       "x": 56,
+       "y": 9
+      },
+      {
+       "r": "R8",
+       "x": 66,
+       "y": 34
+      },
+      {
+       "r": "R3",
+       "x": 56,
+       "y": 59
+      },
+      {
+       "r": "R10",
+       "x": 44,
+       "y": 43
+      },
+      {
+       "r": "R11",
+       "x": 44,
+       "y": 25
+      },
+      {
+       "r": "R7",
+       "x": 28,
+       "y": 27
+      },
+      {
+       "r": "R9",
+       "x": 28,
+       "y": 41
+      }
+     ],
+     "flechas": [
+      {
+       "t": "presion",
+       "de": [
+        52.5,
+        9
+       ],
+       "a": [
+        54.4,
+        9
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        25
+       ],
+       "a": [
+        42.4,
+        25
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        40.5,
+        43
+       ],
+       "a": [
+        42.4,
+        43
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        52.5,
+        59
+       ],
+       "a": [
+        54.4,
+        59
+       ]
+      },
+      {
+       "t": "presion",
+       "de": [
+        62.5,
+        34
+       ],
+       "a": [
+        64.4,
+        34
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

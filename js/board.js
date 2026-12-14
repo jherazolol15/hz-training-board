@@ -21,15 +21,15 @@
   };
   const MAT_NOMBRES = { cono: 'Cono', pica: 'Pica', valla: 'Valla', aro: 'Aro', escalera: 'Escalera', mini: 'Miniportería', porteria: 'Portería', balon: 'Balón', peto: 'Peto' };
 
-  /* numeración 1–11 de las fichas (convención: 1 POR, 2 LD, 3 LI, 4 DCI, 5 DCD, 6 volante de recuperación, 7 ED, 8 volante mixto, 9 delantero centro, 10 volante ofensivo, 11 EI).
+  /* numeración 1–11 de las fichas (convención: 1 POR, 2 LD, 3 LI, 4 DCD, 5 DCI, 6 volante de recuperación, 7 ED, 8 volante mixto, 9 delantero centro, 10 volante ofensivo, 11 EI).
      Las etiquetas que ya son números se respetan; si un número está ocupado se usa el primero libre. Etiquetas de ejercicio (C1, A1…) no cambian. */
-  const PREF = { POR: [1], LD: [2], CAD: [2], LI: [3], CAI: [3], DCD: [5], DCI: [4], DC: [4, 5], ED: [7], MD: [7], EI: [11], MI: [11], '9b': [10, 11, 7], '8b': [10, 7, 11] };
+  const PREF = { POR: [1], LD: [2], CAD: [2], LI: [3], CAI: [3], DCD: [4], DCI: [5], DC: [5, 4], ED: [7], MD: [7], EI: [11], MI: [11], '9b': [10, 11, 7], '8b': [10, 7, 11] };
   const ORDER = ['POR', 'LD', 'LI', 'CAD', 'CAI', 'DCD', 'DCI', 'DC', 'ED', 'EI', 'MD', 'MI', '9b', '8b'];
   const FALL = [2, 3, 4, 5, 7, 8, 10, 11, 1, 6, 9];
   function numMap(labels) {
     const used = new Set(), m = {};
-    // en 1-4-4-2 y 1-4-2-3-1 el sitio llama 5 al segundo pivote: el central derecho se queda con el 5 y ese volante pasa a ser el 8 (volante mixto)
-    const defer5 = ['DCD', 'DC'].some(x => labels.includes(x)) && labels.includes('5') && !labels.includes('8');
+    // en 1-4-4-2 y 1-4-2-3-1 el sitio llama 5 al segundo pivote: el central izquierdo se queda con el 5 y ese volante pasa a ser el 8 (volante mixto)
+    const defer5 = ['DCI', 'DC'].some(x => labels.includes(x)) && labels.includes('5') && !labels.includes('8');
     labels.forEach(l => { if (/^\d+$/.test(l) && +l >= 1 && +l <= 11 && !(defer5 && l === '5')) { m[l] = +l; used.add(+l); } });
     const todo = ORDER.filter(l => labels.includes(l));
     todo.forEach(l => { const n = (PREF[l] || []).find(x => !used.has(x)); if (n) { m[l] = n; used.add(n); } });
