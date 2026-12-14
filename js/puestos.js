@@ -17,7 +17,7 @@
       const ok = hay.has(n);
       return `<${ok ? `a href="#puesto/${n}"` : 'div'} class="card" style="text-decoration:none;color:inherit${ok ? '' : ';opacity:.55'}"><h3 style="margin:0">${n} · ${h(nom(P, n))}</h3><p class="muted" style="margin:6px 0 0">${ok ? 'Ficha disponible' : 'Próximamente'}</p></${ok ? 'a' : 'div'}>`;
     }).join('')}</div>
-      <p class="muted">Orden de trabajo: primero los puestos con reglas propias del club (2, 3, 4, 5 y 6, ya disponibles), después el portero, los volantes y los delanteros.</p>`;
+      <p class="muted">Las 11 fichas están en borrador: revísalas con el cuerpo técnico antes de usarlas en clase.</p>`;
   }
 
   async function ficha(m, P, id) {
