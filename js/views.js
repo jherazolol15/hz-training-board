@@ -7,6 +7,34 @@
   const mirror = list => (list || []).map(p => ({ r: 'R' + String(p.r).replace(/^R/, ''), x: +(105 - p.x).toFixed(1), y: +(68 - p.y).toFixed(1) }));
   const VIEWN = { nominal: 'Nominal', ataque: 'Con balón', defensa: 'Sin balón' };
   const OPP = { nominal: 'nominal', ataque: 'defensa', defensa: 'ataque' };
+  /* Bloques alto, medio y bajo: sube o baja todas las líneas (distancia de la línea defensiva a su propia portería) y el rival se acomoda en sentido contrario.
+     Cifras de referencia aproximadas; la compactación de unos 30–32 m entre la defensa y el 9 sale del ADN Jaguares. */
+  const BLOQUES = { orig: 'Original', alto: 'Alto', medio: 'Medio', bajo: 'Bajo' };
+  const BLQ = {
+    nominal: { dl: { alto: 38, medio: 28, bajo: 18 }, sp: { alto: 33, medio: 33, bajo: 30 } },
+    ataque: { dl: { alto: 36, medio: 26, bajo: 16 } },
+    defensa: { dl: { alto: 44, medio: 32, bajo: 20 }, sp: { alto: 30, medio: 31, bajo: 28 } },
+    rvAtaca: { dl: { alto: 16, medio: 26, bajo: 38 } },
+    rvDefiende: { dl: { alto: 18, medio: 32, bajo: 44 }, sp: { alto: 28, medio: 31, bajo: 30 } }
+  };
+  const BTXT = {
+    alto: 'Bloque alto: la línea defensiva sube hacia el medio campo y las líneas quedan juntas para presionar arriba; el rival queda hundido cerca de su área y la espalda de la defensa es el riesgo.',
+    medio: 'Bloque medio: la línea defensiva se coloca alrededor de los 30 m de nuestra portería, con unos 30–32 m entre la defensa y el 9; el rival juega en su campo y el espacio está entre líneas.',
+    bajo: 'Bloque bajo: todas las líneas bajan cerca del área; el rival sube y domina el balón, y el espacio está a la espalda de su línea para el contraataque.'
+  };
+  // d = distancia a la propia portería; mueve las líneas de campo (no el portero) conservando las posiciones laterales
+  const reflow = (list, own, p, b) => {
+    if (!p) return list;
+    const isGk = q => /POR$/.test(String(q.r)); const dist = q => own ? q.x : 105 - q.x;
+    const field = list.filter(q => !isGk(q)); if (!field.length) return list;
+    const ds = field.map(dist), d0 = Math.min(...ds), d1 = Math.max(...ds);
+    const k = p.sp && d1 > d0 ? p.sp[b] / (d1 - d0) : 1, dl = p.dl[b];
+    return list.map(q => { if (isGk(q)) return q; const d = Math.max(3, Math.min(100, dl + (dist(q) - d0) * k)); return { ...q, x: +(own ? d : 105 - d).toFixed(1) }; });
+  };
+  const aplicaBloque = (eq, rv, b, vista) => {
+    if (!b || b === 'orig') return { eq, rv };
+    return { eq: reflow(eq, true, BLQ[vista], b), rv: reflow(rv, false, vista === 'defensa' ? BLQ.rvAtaca : vista === 'ataque' ? BLQ.rvDefiende : null, b) };
+  };
   const blank = () => ({ texto: '', eq: [], rv: [], flechas: [], zonas: [], material: [] });
   const dbReady = () => !!(S.db);
   const CLAUDE_URL = 'https://claude.ai/artifact/R14dwrQt21zk8xJbtMVZru';
@@ -125,9 +153,10 @@
   };
   V.formacion = (m, id) => {
     const f = D.formaciones.find(x => x.id === id); if (!f) { V.formaciones(m); return; }
-    let vs = lsGet('vs:' + id, '');
+    let vs = lsGet('vs:' + id, ''), bq = lsGet('bq', 'orig'); if (!BLOQUES[bq]) bq = 'orig';
     m.innerHTML = `<section class="band"><p style="margin:0 0 10px"><a href="#formaciones" style="color:#9cc8ff">Formaciones</a></p><h1>${h(f.nombre)}</h1><p class="lead">${h(f.resumen)}</p></section>
       <div class="two"><div><div class="chips" id="vw">${Object.entries(VIEWN).map(([k, n], i) => `<button class="chip ${i ? '' : 'on'}" data-i="${i}">${n}</button>`).join('')}</div><div id="fb"></div>
+        <label style="margin-top:8px">Bloque</label><div class="chips" id="bq" style="margin:4px 0 0">${Object.entries(BLOQUES).map(([k, n]) => `<button class="chip ${k === bq ? 'on' : ''}" data-b="${k}">${n}</button>`).join('')}</div><p class="muted" id="bqt" style="margin:6px 0 0"></p>
         <label for="vs" style="margin-top:8px">Ver contra</label><select id="vs"><option value="">Sin rival</option>${FIDS.map(x => `<option value="${x}" ${x === vs ? 'selected' : ''}>${h(fName(x))}</option>`).join('')}</select>
       </div><div>
         <h3>Con balón</h3><p>${h(f.ataqueTexto)}</p><h3>Sin balón</h3><p>${h(f.defensaTexto)}</p>
@@ -145,11 +174,14 @@
       ${f.categorias ? `<div class="note"><strong>Por categoría:</strong> ${h(f.categorias)}</div>` : ''}
       <h2>Evalúate</h2><div id="qz"></div>
       ${f.recursos && f.recursos.length ? `<h2>Para profundizar</h2><ul class="clean">${f.recursos.map(r => `<li>${url(r.url) ? `<a href="${h(url(r.url))}" target="_blank" rel="noopener">${h(r.titulo)}</a>` : h(r.titulo)}</li>`).join('')}</ul>` : ''}`;
-    const frames = () => ['nominal', 'ataque', 'defensa'].map(k => { const r = D.formaciones.find(x => x.id === vs); return { texto: `${f.nombre} · ${VIEWN[k]}${r ? ' contra ' + r.nombre + ' (' + VIEWN[OPP[k]].toLowerCase() + ')' : ''}`, eq: f.posiciones[k] || f.posiciones.nominal, rv: r ? mirror(r.posiciones[OPP[k]] || r.posiciones.nominal) : [] }; });
+    const frames = () => ['nominal', 'ataque', 'defensa'].map(k => { const r = D.formaciones.find(x => x.id === vs); const a = aplicaBloque(f.posiciones[k] || f.posiciones.nominal, r ? mirror(r.posiciones[OPP[k]] || r.posiciones.nominal) : [], bq, k); return { texto: `${f.nombre} · ${VIEWN[k]}${bq !== 'orig' ? ' · bloque ' + bq : ''}${r ? ' contra ' + r.nombre + ' (' + VIEWN[OPP[k]].toLowerCase() + ')' : ''}`, eq: a.eq, rv: a.rv }; });
+    const bqInfo = () => { $('#bqt', m).textContent = bq === 'orig' ? 'Posiciones originales de cada vista.' : BTXT[bq] + ' Cifras aproximadas, por confirmar con el cuerpo técnico.'; };
+    bqInfo();
     if (window.HZPresent) $('.band', m).appendChild(HZPresent.buttons('formacion', f.id, null, true));
     const B = boardIn($('#fb', m), frames(), { auto: false });
     B.onStep = i => $$('#vw .chip', m).forEach(c => c.classList.toggle('on', +c.dataset.i === i));
     $$('#vw .chip', m).forEach(c => c.onclick = () => B.go(+c.dataset.i, true));
+    $$('#bq .chip', m).forEach(c => c.onclick = () => { bq = c.dataset.b; lsSet('bq', bq); $$('#bq .chip', m).forEach(x => x.classList.toggle('on', x === c)); B.load(frames(), B.i); bqInfo(); });
     $('#vs', m).onchange = e => { vs = e.target.value; lsSet('vs:' + id, vs); const i = B.i; B.load(frames(), i); $$('tbody tr', m).forEach(tr => { }); V.formacion(m, id); };
     if (f.jugada) boardIn($('#jb', m), f.jugada.frames || []);
     if (window.HZX) HZX.cruces($('#xcru', m), f, fName);
