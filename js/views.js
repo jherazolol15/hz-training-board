@@ -29,7 +29,17 @@
     const po = BLQ[vista], ide = x => x; if (!po) return { fe: ide, fr: ide };
     const eo = ext(eq, true), er = ext(rv, false), dlo = po.dl[b];
     const ko = po.sp && eo && eo.d1 > eo.d0 ? po.sp[b] / (eo.d1 - eo.d0) : 1;
-    let dlr = null, kr = 1; if (er) { const front = 105 - dlo - (vista === 'defensa' ? 2 : 3), sp = er.d1 - er.d0; dlr = front - sp; if (dlr < 14 && sp > 0) { dlr = 14; kr = Math.max(.4, (front - 14) / sp); } }
+    let dlr = null, kr = 1;
+    if (er) {
+      const front = 105 - dlo - (vista === 'defensa' ? 2 : 3), sp = er.d1 - er.d0;
+      if (vista === 'defensa' && sp > 0) {
+        // el rival tiene el balón: su línea defensiva sube o baja al revés que la nuestra (nuestro bloque bajo = el suyo alto) y su delantero sigue sobre nuestra línea
+        const inv = { alto: 'bajo', medio: 'medio', bajo: 'alto' }[b], back = BLQ.ataque.dl[inv];
+        kr = Math.max(.45, Math.min(1.25, (front - back) / sp)); dlr = front - sp * kr;
+      } else {
+        dlr = front - sp; if (dlr < 14 && sp > 0) { dlr = 14; kr = Math.max(.4, (front - 14) / sp); }
+      }
+    }
     const cap = vista === 'ataque' && dlr != null ? 105 - dlr - 1 : 100;
     const fe = eo ? (x => +Math.max(3, Math.min(cap, dlo + (x - eo.d0) * ko)).toFixed(1)) : ide;
     const fr = er ? (x => { const d = 105 - x; return +(105 - Math.max(3, Math.min(100, dlr + (d - er.d0) * kr))).toFixed(1); }) : ide;
