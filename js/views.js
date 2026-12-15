@@ -12,38 +12,38 @@
   const BLOQUES = { orig: 'Original', alto: 'Alto', medio: 'Medio', bajo: 'Bajo' };
   const BLQ = {
     nominal: { dl: { alto: 38, medio: 28, bajo: 18 }, sp: { alto: 33, medio: 33, bajo: 30 } },
-    ataque: { dl: { alto: 36, medio: 26, bajo: 16 } },
-    defensa: { dl: { alto: 44, medio: 32, bajo: 20 }, sp: { alto: 30, medio: 31, bajo: 28 } },
-    rvAtaca: { dl: { alto: 16, medio: 26, bajo: 38 } },
-    rvDefiende: { dl: { alto: 18, medio: 32, bajo: 44 }, sp: { alto: 28, medio: 31, bajo: 30 } }
+    ataque: { dl: { alto: 49, medio: 35, bajo: 21 } },
+    defensa: { dl: { alto: 44, medio: 32, bajo: 20 }, sp: { alto: 30, medio: 31, bajo: 28 } }
   };
   const BTXT = {
-    alto: 'Bloque alto: la línea defensiva sube hacia el medio campo y las líneas quedan juntas para presionar arriba; el rival queda hundido cerca de su área y la espalda de la defensa es el riesgo.',
-    medio: 'Bloque medio: la línea defensiva se coloca alrededor de los 30 m de nuestra portería, con unos 30–32 m entre la defensa y el 9; el rival juega en su campo y el espacio está entre líneas.',
-    bajo: 'Bloque bajo: todas las líneas bajan cerca del área; el rival sube y domina el balón, y el espacio está a la espalda de su línea para el contraataque.'
+    alto: 'Bloque alto: la línea defensiva sube hasta cerca del medio campo y las líneas quedan juntas para presionar arriba. El rival se acomoda: su delantero queda sobre nuestros defensores y sus volantes frente a los nuestros. El riesgo es la espalda de la defensa.',
+    medio: 'Bloque medio: la línea defensiva se coloca alrededor de los 30 m de nuestra portería, con unos 30–32 m entre la defensa y el 9. El rival se acomoda en su campo, con su delantero referenciado a nuestros defensores; el espacio está entre líneas.',
+    bajo: 'Bloque bajo: todas las líneas bajan cerca del área. El rival sube con su delantero sobre nuestros defensores y domina el balón; el espacio está a la espalda de su línea para el contraataque.'
   };
-  // d = distancia a la propia portería; mueve las líneas de campo (no el portero) conservando las posiciones laterales
+  // d = distancia a la propia portería. Las líneas propias suben o bajan con el bloque (el portero no se mueve).
+  // El rival se acomoda al bloque propio: su jugador más adelantado queda referenciado a nuestra línea defensiva (nunca en fuera de juego),
+  // conserva su estructura y, por tanto, sus líneas medias quedan frente a las nuestras.
   const isGk = q => /POR$|^R?1$/.test(String(q.r));
-  const mkAff = (list, own, p, b, cap) => {
-    const dist = x => own ? x : 105 - x;
-    const ds = (list || []).filter(q => !isGk(q)).map(q => dist(q.x));
-    if (!p || !ds.length) return x => x;
-    const d0 = Math.min(...ds), d1 = Math.max(...ds), dl = p.dl[b]; let k = p.sp && d1 > d0 ? p.sp[b] / (d1 - d0) : 1;
-    // fuera de juego: el delantero más adelantado nunca pasa la línea defensiva contraria (cap = distancia máxima a su propia portería)
-    if (cap != null && d1 > d0 && dl + (d1 - d0) * k > cap) k = Math.max(10, cap - dl) / (d1 - d0);
-    return x => { const d = Math.max(3, Math.min(100, dl + (dist(x) - d0) * k)); return +(own ? d : 105 - d).toFixed(1); };
+  const ext = (list, own) => { const ds = (list || []).filter(q => !isGk(q)).map(q => own ? q.x : 105 - q.x); return ds.length ? { d0: Math.min(...ds), d1: Math.max(...ds) } : null; };
+  const mkAffs = (eq, rv, b, vista) => {
+    const po = BLQ[vista], ide = x => x; if (!po) return { fe: ide, fr: ide };
+    const eo = ext(eq, true), er = ext(rv, false), dlo = po.dl[b];
+    const ko = po.sp && eo && eo.d1 > eo.d0 ? po.sp[b] / (eo.d1 - eo.d0) : 1;
+    let dlr = null, kr = 1; if (er) { const front = 105 - dlo - (vista === 'defensa' ? 2 : 3), sp = er.d1 - er.d0; dlr = front - sp; if (dlr < 14 && sp > 0) { dlr = 14; kr = Math.max(.4, (front - 14) / sp); } }
+    const cap = vista === 'ataque' && dlr != null ? 105 - dlr - 1 : 100;
+    const fe = eo ? (x => +Math.max(3, Math.min(cap, dlo + (x - eo.d0) * ko)).toFixed(1)) : ide;
+    const fr = er ? (x => { const d = 105 - x; return +(105 - Math.max(3, Math.min(100, dlr + (d - er.d0) * kr))).toFixed(1); }) : ide;
+    return { fe, fr };
   };
-  const reflow = (list, own, p, b, cap) => { const f = mkAff(list, own, p, b, cap); return (list || []).map(q => isGk(q) ? q : { ...q, x: f(q.x) }); };
   const aplicaBloque = (eq, rv, b, vista) => {
     if (!b || b === 'orig') return { eq, rv };
-    const pr = vista === 'defensa' ? BLQ.rvAtaca : vista === 'ataque' ? BLQ.rvDefiende : null, po = BLQ[vista];
-    return { eq: reflow(eq, true, po, b, pr ? 105 - pr.dl[b] - 1 : null), rv: reflow(rv, false, pr, b, po ? 105 - po.dl[b] - 2 : null) };
+    const { fe, fr } = mkAffs(eq, rv, b, vista);
+    return { eq: eq.map(q => isGk(q) ? q : { ...q, x: fe(q.x) }), rv: rv.map(q => isGk(q) ? q : { ...q, x: fr(q.x) }) };
   };
   // pizarras con varios pasos: la misma transformación en todos los pasos (se calcula con el primero); flechas, balón y zonas siguen a la ficha más cercana
   const bloqueFrames = (frames, b, vista = 'defensa') => {
     if (!b || b === 'orig' || !frames || !frames.length) return frames;
-    const f0 = frames[0], po = BLQ[vista], pr = vista === 'defensa' ? BLQ.rvAtaca : vista === 'ataque' ? BLQ.rvDefiende : null;
-    const fe = mkAff(f0.eq, true, po, b, pr ? 105 - pr.dl[b] - 1 : null), fr = mkAff(f0.rv, false, pr, b, po ? 105 - po.dl[b] - 2 : null);
+    const f0 = frames[0], { fe, fr } = mkAffs(f0.eq || [], f0.rv || [], b, vista);
     return frames.map(f => {
       const near = (x, y) => { let best = null, bd = 1e9; (f.eq || []).forEach(q => { const d = Math.hypot(q.x - x, q.y - y); if (d < bd) { bd = d; best = ['e', q]; } }); (f.rv || []).forEach(q => { const d = Math.hypot(q.x - x, q.y - y); if (d < bd) { bd = d; best = ['r', q]; } }); return best; };
       const mp = (pt) => { const n = near(pt[0], pt[1]); if (!n || isGk(n[1])) return pt; return [(n[0] === 'e' ? fe : fr)(pt[0]), pt[1]]; };
@@ -57,112 +57,6 @@
       return o;
     });
   };
-  const blank = () => ({ texto: '', eq: [], rv: [], flechas: [], zonas: [], material: [] });
-  const dbReady = () => !!(S.db);
-  const CLAUDE_URL = 'https://claude.ai/artifact/R14dwrQt21zk8xJbtMVZru';
-  const enApp = () => !(window.claude && window.claude.use);
-  const linkClaude = t => `<a href="${CLAUDE_URL}" target="_blank" rel="noopener">${t}</a>`;
-  const fmtDate = t => t ? new Date(t).toLocaleDateString('es-CO', { day: 'numeric', month: 'short' }) : '';
-  async function names(ids) { try { if (!S.user || !ids.length) return {}; return await S.user.profiles(ids) || {}; } catch { return {}; } }
-  const subs = [];
-  window.addEventListener('hashchange', () => { while (subs.length) { try { subs.pop()(); } catch { } } });
-  function listen(q, cb, el) {
-    if (!S.db) { if (el) el.innerHTML = enApp() ? `<div class="empty">En la app esto se guarda solo en este dispositivo. Para compartirlo con el cuerpo técnico usa la ${linkClaude('versión en Claude')}.</div>` : '<div class="empty">Para guardar y compartir con el cuerpo técnico abre la plataforma con tu cuenta.</div>'; return; }
-    let timer = setTimeout(() => { if (el) el.insertAdjacentHTML('afterbegin', '<p class="muted">Los datos aún no responden; puede que la lista esté desactualizada.</p>'); }, 10000);
-    try { subs.push(q.onSnapshot(s => { clearTimeout(timer); cb(s); }, () => { clearTimeout(timer); if (el) el.innerHTML = '<div class="empty">No se pudo leer la lista compartida.</div>'; })); } catch { clearTimeout(timer); }
-  }
-
-  /* ---------- PIZARRA ---------- */
-  V.pizarra = (m) => {
-    const seed = S.boardSeed; S.boardSeed = null;
-    let titulo = seed ? seed.titulo : 'Nueva pizarra', docId = seed && seed.id || null, campo = seed && seed.campo || null;
-    const tools = [['mover', 'Mover'], ['eq', '<span class="sw" style="background:var(--blue)"></span>Azul'], ['rv', '<span class="sw" style="background:var(--red)"></span>Rojo'], ['balon', '⚪ Balón'], ['pase', 'Pase'], ['conduccion', 'Conducción'], ['desmarque', 'Desmarque'], ['presion', 'Presión'], ['zona-a', 'Zona verde'], ['zona-b', 'Zona roja'], ['zona-c', 'Zona amarilla'], ['borrar', 'Borrar']];
-    m.innerHTML = `<h1>Pizarra táctica</h1><p class="muted">Coloca formaciones, mueve jugadores, dibuja pases y desmarques, y crea jugadas paso a paso. Atacamos hacia la derecha (hacia arriba en el teléfono). En el celular, con «Mover» la pantalla desliza al pasar el dedo por el césped; para mover una ficha, tóquela para seleccionarla y arrástrela (toque el césped para soltarla y volver a deslizar). El botón «12» cambia las fichas entre números y puestos.</p>
-      <div class="two"><div>
-        <div class="row" style="margin-bottom:8px"><input id="pt" value="${h(titulo)}" aria-label="Título de la pizarra" style="flex:1 1 220px"><button class="btn" id="sv">Guardar</button></div>
-        <div id="eb"></div>
-        <label for="tx" style="margin-top:8px">Texto de este paso</label><textarea id="tx" placeholder="Qué pasa en este paso…" style="min-height:60px"></textarea>
-        <div class="row" style="margin-top:8px"><button class="btn small" id="add">+ Añadir paso</button><button class="btn ghost small" id="del">Eliminar paso</button><button class="btn ghost small" id="clr">Vaciar</button><button class="btn ghost small" id="ia">Comentar con IA</button><button class="btn ghost small" id="cp">Copiar JSON</button></div>
-        <div class="row" style="margin-top:8px"><button class="btn ghost small" id="un" disabled title="Deshacer (Ctrl+Z)">↶ Deshacer</button><button class="btn ghost small" id="png">Descargar imagen (PNG)</button></div><div id="pngv"></div>
-        <p class="muted" id="msg"></p>
-      </div><div>
-        <h3>Herramienta</h3><div class="tools" id="tl">${tools.map(([k, n]) => `<button class="tool" data-t="${k}">${n}</button>`).join('')}</div>
-        <h3>Material</h3><div class="tools" id="mt">${Object.entries(window.HZMat).map(([k, n]) => `<button class="tool" data-t="${k}">${h(n)}</button>`).join('')}</div>
-        <div id="selBox" class="hidden"><label for="rn">Etiqueta del jugador seleccionado</label><input id="rn" maxlength="4"></div>
-        <h3>Formaciones</h3>
-        <div class="row"><div style="flex:1 1 140px"><label for="fo">Azul</label><select id="fo"><option value="">—</option>${FIDS.map(id => `<option value="${id}">${h(fName(id))}</option>`).join('')}</select></div><div style="flex:1 1 120px"><label for="fov">Vista</label><select id="fov">${Object.entries(VIEWN).map(([k, n]) => `<option value="${k}">${n}</option>`).join('')}</select></div></div>
-        <div class="row"><div style="flex:1 1 140px"><label for="fr">Rojo</label><select id="fr"><option value="">—</option>${FIDS.map(id => `<option value="${id}">${h(fName(id))}</option>`).join('')}</select></div><div style="flex:1 1 120px"><label for="frv">Vista</label><select id="frv">${Object.entries(VIEWN).map(([k, n]) => `<option value="${k}" ${k === 'defensa' ? 'selected' : ''}>${n}</option>`).join('')}</select></div></div>
-        <h3>Campo</h3><div class="row"><select id="cm" style="flex:1 1 140px"><option value="full">Campo completo 105×68</option><option value="half">Media cancha (campo rival)</option><option value="drill">Espacio de ejercicio</option></select><input id="cw" type="number" min="5" max="105" value="${campo ? campo.w : 40}" aria-label="Largo (m)" style="width:90px"><input id="ch" type="number" min="5" max="68" value="${campo ? campo.h : 30}" aria-label="Ancho (m)" style="width:90px"></div>
-        <h3>Pizarras del cuerpo técnico</h3><div id="ls"></div>
-      </div></div>`;
-    const B = new HZBoard($('#eb', m), { editable: true, campo });
-    B.load(seed && seed.frames && seed.frames.length ? seed.frames : [blank()]);
-    if (window.HZPresent) $('#msg', m).before(HZPresent.buttons('pizarra', null, () => ({ titulo: $('#pt', m).value, campo, frames: B.frames })));
-    $('#cm', m).value = campo ? 'drill' : (seed && seed.vista === 'mitad' ? 'half' : 'full');
-    if (!campo && seed && seed.vista === 'mitad') { B.zoomMode = 'mitad'; B.draw(); }
-    B.onZoom = z => { if (!campo) $('#cm', m).value = z === 'mitad' ? 'half' : 'full'; };
-    B.onHist = can => { $('#un', m).disabled = !can; };
-    $('#un', m).onclick = () => { if (!B.undo()) msg('No hay nada que deshacer.'); };
-    const keyU = e => { if (!document.body.contains($('#un', m))) { document.removeEventListener('keydown', keyU); return; } const tag = (e.target && e.target.tagName) || ''; if ((e.ctrlKey || e.metaKey) && !e.shiftKey && (e.key === 'z' || e.key === 'Z') && !/INPUT|TEXTAREA|SELECT/.test(tag)) { e.preventDefault(); B.undo(); } };
-    document.addEventListener('keydown', keyU);
-    $('#png', m).onclick = async () => {
-      const t = $('#pt', m).value || 'Pizarra'; let blob;
-      try { blob = await B.png(t); } catch { blob = null; }
-      if (!blob) { msg('No se pudo crear la imagen en este navegador.'); return; }
-      const u = URL.createObjectURL(blob), name = (t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9 _-]+/g, '').trim().replace(/\s+/g, '-') || 'pizarra') + (B.frames.length > 1 ? '-paso-' + (B.i + 1) : '') + '.png';
-      try { const a = document.createElement('a'); a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove(); } catch { }
-      $('#pngv', m).innerHTML = `<div class="card" style="margin-top:8px"><p class="muted" style="margin-top:0">Imagen del paso ${B.i + 1}. Si no se descargó sola, mantenga presionada la imagen (o clic derecho) y elija «Guardar imagen».</p><img src="${u}" alt="Imagen de la pizarra: ${h(t)}" style="width:100%;border-radius:8px"><div class="row" style="margin-top:8px"><a class="btn small" href="${u}" download="${h(name)}">Descargar</a><button class="btn ghost small" id="pngx">Cerrar</button></div></div>`;
-      $('#pngx', m).onclick = () => { $('#pngv', m).innerHTML = ''; };
-    };
-    const tx = $('#tx', m), msg = t => { $('#msg', m).textContent = t; };
-    const sync = () => { tx.value = (B.cur && B.cur.texto) || ''; const s = B.selected(); $('#selBox', m).classList.toggle('hidden', !(s && s.item && (s.col === 'eq' || s.col === 'rv'))); if (s && s.item) $('#rn', m).value = String(s.item.r || ''); };
-    B.onStep = sync; B.onChange = sync; sync();
-    const setTool = t => { B.tool = t; $$('.tool', m).forEach(b => b.classList.toggle('on', b.dataset.t === t)); };
-    $$('.tool', m).forEach(b => b.onclick = () => setTool(b.dataset.t)); setTool('mover');
-    $('#rn', m).onchange = e => B.renameSel(e.target.value.trim().slice(0, 4));
-    tx.oninput = () => { B.cur.texto = tx.value; B.frames[B.i] = clone(B.cur); B.ui(); };
-    tx.onchange = () => B.commit();
-    const place = () => {
-      const fo = D.formaciones.find(f => f.id === $('#fo', m).value), fr = D.formaciones.find(f => f.id === $('#fr', m).value);
-      if (fo) B.cur.eq = clone(fo.posiciones[$('#fov', m).value] || fo.posiciones.nominal);
-      if (fr) B.cur.rv = mirror(fr.posiciones[$('#frv', m).value] || fr.posiciones.nominal);
-      B.changed();
-    };
-    ['#fo', '#fov', '#fr', '#frv'].forEach(s => $(s, m).onchange = place);
-    const setCampo = () => { const v = $('#cm', m).value, d = v === 'drill'; campo = d ? { w: Math.max(5, Math.min(105, +$('#cw', m).value || 40)), h: Math.max(5, Math.min(68, +$('#ch', m).value || 30)) } : null; B.o.campo = campo; if (!d) B.zoomMode = v === 'half' ? 'mitad' : 'auto'; B.draw(); };
-    ['#cm', '#cw', '#ch'].forEach(s => $(s, m).onchange = setCampo);
-    $('#add', m).onclick = () => { B.frames.splice(B.i + 1, 0, clone(B.cur)); B.frames[B.i + 1].flechas = []; B.frames[B.i + 1].texto = ''; B.go(B.i + 1, false); B.commit(); msg('Paso añadido: mueve los jugadores a su nueva posición; al reproducir se animará el movimiento.'); };
-    $('#del', m).onclick = () => { if (B.frames.length < 2) { B.frames = [blank()]; B.go(0); B.commit(); return; } B.frames.splice(B.i, 1); B.go(Math.max(0, B.i - 1)); B.commit(); };
-    $('#clr', m).onclick = () => { B.cur = blank(); B.changed(); };
-    $('#cp', m).onclick = async () => { try { await navigator.clipboard.writeText(JSON.stringify({ titulo: $('#pt', m).value, campo, frames: B.frames })); msg('JSON copiado.'); } catch { msg('No se pudo copiar en esta vista.'); } };
-    $('#ia', m).onclick = () => { S.chatSeed = `Comenta esta pizarra ("${$('#pt', m).value}"). Atacamos hacia x=105. Dime qué funciona, qué riesgos ves y dos alternativas:\n` + JSON.stringify({ campo, frames: B.frames }).slice(0, 6000); location.hash = 'asistente'; };
-    $('#sv', m).onclick = async () => {
-      if (!S.db || !S.uid) {
-        const l = lsGet('pizarras', []); const id = docId || ('p' + Date.now().toString(36)); docId = id;
-        const body = { id, titulo: $('#pt', m).value.slice(0, 120) || 'Pizarra', campo, vista: $('#cm', m).value === 'half' ? 'mitad' : '', frames: B.frames, t: Date.now() };
-        const i = l.findIndex(x => x.id === id); if (i >= 0) l.splice(i, 1); l.unshift(body); lsSet('pizarras', l.slice(0, 40)); localList(); msg('Guardada en este dispositivo.'); return;
-      }
-      const body = { titulo: $('#pt', m).value.slice(0, 120) || 'Pizarra', campo, vista: $('#cm', m).value === 'half' ? 'mitad' : '', frames: B.frames, autor: S.uid, t: Date.now() };
-      try { if (docId) await S.db.doc('pizarras/' + docId).set(body); else { const ref = await S.db.collection('pizarras').add(body); docId = ref.id; } msg('Guardada y compartida con el cuerpo técnico.'); }
-      catch (e) { msg(e && e.code === 'quota_exceeded' ? 'No hay espacio: borra pizarras antiguas.' : 'No se pudo guardar (puede que tu acceso sea solo de lectura).'); }
-    };
-    const ls = $('#ls', m);
-    if (S.db) listen(S.db.collection('pizarras').orderBy('t', 'desc').limit(60), async snap => {
-      const docs = snap.docs.map(d => ({ id: d.id, ...d.data() }));
-      const nm = await names([...new Set(docs.map(d => d.autor).filter(Boolean))]);
-      ls.innerHTML = docs.length ? docs.map(d => `<div class="card" style="margin-bottom:8px"><strong>${h(d.titulo)}</strong><p class="muted">${h((nm[d.autor] || {}).name || 'Alguien del cuerpo técnico')} · ${h(fmtDate(d.t))} · ${(d.frames || []).length} pasos</p><div class="row"><button class="btn small" data-o="${h(d.id)}">Abrir</button>${d.autor === S.uid ? `<button class="btn ghost small" data-x="${h(d.id)}">Borrar</button>` : ''}</div></div>`).join('') : '<div class="empty">Aún no hay pizarras guardadas.</div>';
-      $$('[data-o]', ls).forEach(b => b.onclick = () => { const d = docs.find(x => x.id === b.dataset.o); S.boardSeed = { id: d.id, titulo: d.titulo, campo: d.campo, vista: d.vista, frames: d.frames }; V.pizarra(m); });
-      $$('[data-x]', ls).forEach(b => b.onclick = async () => { try { await S.db.doc('pizarras/' + b.dataset.x).delete(); } catch { } });
-    }, ls); else localList();
-    function localList() {
-      const docs = lsGet('pizarras', []);
-      ls.innerHTML = docs.length ? docs.map(d => `<div class="card" style="margin-bottom:8px"><strong>${h(d.titulo)}</strong><p class="muted">En este dispositivo · ${h(fmtDate(d.t))} · ${(d.frames || []).length} pasos</p><div class="row"><button class="btn small" data-o="${h(d.id)}">Abrir</button><button class="btn ghost small" data-x="${h(d.id)}">Borrar</button></div></div>`).join('') : '<div class="empty">Aún no hay pizarras guardadas en este dispositivo.</div>';
-      $$('[data-o]', ls).forEach(b => b.onclick = () => { const d = docs.find(x => x.id === b.dataset.o); S.boardSeed = { id: d.id, titulo: d.titulo, campo: d.campo, vista: d.vista, frames: d.frames }; V.pizarra(m); });
-      $$('[data-x]', ls).forEach(b => b.onclick = () => { lsSet('pizarras', lsGet('pizarras', []).filter(x => x.id !== b.dataset.x)); if (docId === b.dataset.x) docId = null; localList(); });
-    }
-  };
-
-  /* ---------- FORMACIONES ---------- */
   const CRUCES = [['4-3-3', ['2v1 (+POR) / 3v3', '2v2 → bajar el 6 / 3v2', '2v1 / 3v3', '2v3 → bajar el 6 / 3v2+2', '2v2 / 3v3', '2v1 / 3v3']],
     ['4-4-2', ['2v3 / 2v3', '2v2 / 2v2', '2v1 / 2v3', '2v3 / 2v4', '2v2 / 2v3', '2v1 / 2v3']], ['3-4-3', ['3v3 (+POR) / 2v3', '3v2 / 2v2', '3v1 / 2v3', '3v3 / 2v2', '3v2 / 2v3', '3v1 / 2v3']],
     ['3-4-1-2', ['3v3 / 3v3', '3v2 / 3v2', '3v1 / 3v3', '3v3 / 3v2', '3v2 / 3v3', '3v1 / 3v3']], ['4-5-1 / 4-1-4-1', ['2v3 / 3v3', '2v2 / 3v2', '2v1 / 3v3', '2v3 / 3v2', '2v2 / 3v3', '2v1 / 3v3']]];
