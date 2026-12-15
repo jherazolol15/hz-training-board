@@ -24,22 +24,26 @@
   };
   // d = distancia a la propia portería; mueve las líneas de campo (no el portero) conservando las posiciones laterales
   const isGk = q => /POR$|^R?1$/.test(String(q.r));
-  const mkAff = (list, own, p, b) => {
+  const mkAff = (list, own, p, b, cap) => {
     const dist = x => own ? x : 105 - x;
     const ds = (list || []).filter(q => !isGk(q)).map(q => dist(q.x));
     if (!p || !ds.length) return x => x;
-    const d0 = Math.min(...ds), d1 = Math.max(...ds), k = p.sp && d1 > d0 ? p.sp[b] / (d1 - d0) : 1, dl = p.dl[b];
+    const d0 = Math.min(...ds), d1 = Math.max(...ds), dl = p.dl[b]; let k = p.sp && d1 > d0 ? p.sp[b] / (d1 - d0) : 1;
+    // fuera de juego: el delantero más adelantado nunca pasa la línea defensiva contraria (cap = distancia máxima a su propia portería)
+    if (cap != null && d1 > d0 && dl + (d1 - d0) * k > cap) k = Math.max(10, cap - dl) / (d1 - d0);
     return x => { const d = Math.max(3, Math.min(100, dl + (dist(x) - d0) * k)); return +(own ? d : 105 - d).toFixed(1); };
   };
-  const reflow = (list, own, p, b) => { const f = mkAff(list, own, p, b); return (list || []).map(q => isGk(q) ? q : { ...q, x: f(q.x) }); };
+  const reflow = (list, own, p, b, cap) => { const f = mkAff(list, own, p, b, cap); return (list || []).map(q => isGk(q) ? q : { ...q, x: f(q.x) }); };
   const aplicaBloque = (eq, rv, b, vista) => {
     if (!b || b === 'orig') return { eq, rv };
-    return { eq: reflow(eq, true, BLQ[vista], b), rv: reflow(rv, false, vista === 'defensa' ? BLQ.rvAtaca : vista === 'ataque' ? BLQ.rvDefiende : null, b) };
+    const pr = vista === 'defensa' ? BLQ.rvAtaca : vista === 'ataque' ? BLQ.rvDefiende : null, po = BLQ[vista];
+    return { eq: reflow(eq, true, po, b, pr ? 105 - pr.dl[b] - 1 : null), rv: reflow(rv, false, pr, b, po ? 105 - po.dl[b] - 2 : null) };
   };
   // pizarras con varios pasos: la misma transformación en todos los pasos (se calcula con el primero); flechas, balón y zonas siguen a la ficha más cercana
   const bloqueFrames = (frames, b, vista = 'defensa') => {
     if (!b || b === 'orig' || !frames || !frames.length) return frames;
-    const f0 = frames[0], fe = mkAff(f0.eq, true, BLQ[vista], b), fr = mkAff(f0.rv, false, vista === 'defensa' ? BLQ.rvAtaca : vista === 'ataque' ? BLQ.rvDefiende : null, b);
+    const f0 = frames[0], po = BLQ[vista], pr = vista === 'defensa' ? BLQ.rvAtaca : vista === 'ataque' ? BLQ.rvDefiende : null;
+    const fe = mkAff(f0.eq, true, po, b, pr ? 105 - pr.dl[b] - 1 : null), fr = mkAff(f0.rv, false, pr, b, po ? 105 - po.dl[b] - 2 : null);
     return frames.map(f => {
       const near = (x, y) => { let best = null, bd = 1e9; (f.eq || []).forEach(q => { const d = Math.hypot(q.x - x, q.y - y); if (d < bd) { bd = d; best = ['e', q]; } }); (f.rv || []).forEach(q => { const d = Math.hypot(q.x - x, q.y - y); if (d < bd) { bd = d; best = ['r', q]; } }); return best; };
       const mp = (pt) => { const n = near(pt[0], pt[1]); if (!n || isGk(n[1])) return pt; return [(n[0] === 'e' ? fe : fr)(pt[0]), pt[1]]; };
