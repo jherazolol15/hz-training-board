@@ -70,10 +70,10 @@
     ov = document.createElement('div');
     ov.className = 'pr' + (S.turf ? ' turf' : ''); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'Modo proyector');
     ov.innerHTML = `<div class="pr-top"><span class="pr-t"></span><span class="pr-n"></span>
-      <button class="pr-b" data-a="grid" title="Zonas (G)" aria-label="Mostrar zonas">▦</button><button class="pr-b" data-a="turf" title="Césped u oscuro (T)" aria-label="Cambiar fondo de la pizarra">◐</button><button class="pr-b" data-a="fs" title="Pantalla completa (F)" aria-label="Pantalla completa">⛶</button><button class="pr-b" data-a="help" title="Atajos (?)" aria-label="Atajos de teclado">?</button><button class="pr-b" data-a="close" title="Salir (Esc)" aria-label="Salir del modo proyector">✕</button></div>
+      <button class="pr-b" data-a="zout" title="Alejar (−)" aria-label="Alejar">−</button><button class="pr-b" data-a="zin" title="Acercar (+)" aria-label="Acercar">+</button><button class="pr-b" data-a="grid" title="Zonas (G)" aria-label="Mostrar zonas">▦</button><button class="pr-b" data-a="turf" title="Césped u oscuro (T)" aria-label="Cambiar fondo de la pizarra">◐</button><button class="pr-b" data-a="fs" title="Pantalla completa (F)" aria-label="Pantalla completa">⛶</button><button class="pr-b" data-a="help" title="Atajos (?)" aria-label="Atajos de teclado">?</button><button class="pr-b" data-a="close" title="Salir (Esc)" aria-label="Salir del modo proyector">✕</button></div>
       <div class="pr-stage"></div>
       <div class="pr-foot"><button class="pr-nav" data-a="prev" aria-label="Anterior">‹</button><div class="pr-prog"><i></i></div><button class="pr-b" data-a="play" title="Reproducir (P)" aria-label="Reproducir">▶</button><button class="pr-nav" data-a="next" aria-label="Siguiente">›</button></div>
-      <div class="pr-help hidden"><div><h2>Atajos</h2><p><b>→ / Espacio / AvPág</b> siguiente paso o diapositiva · <b>← / RePág</b> anterior</p><p><b>P</b> reproducir la jugada · <b>R</b> mostrar la respuesta · <b>G</b> zonas · <b>Z</b> zoom · <b>T</b> césped u oscuro</p><p><b>B</b> pantalla en negro · <b>F</b> pantalla completa · <b>Inicio / Fin</b> primera y última · <b>Esc</b> salir</p><p class="muted">Los controles de presentación (clickers) funcionan: envían AvPág y RePág.</p><button class="cta" data-a="help">Entendido</button></div></div>
+      <div class="pr-help hidden"><div><h2>Atajos</h2><p><b>→ / Espacio / AvPág</b> siguiente paso o diapositiva · <b>← / RePág</b> anterior</p><p><b>P</b> reproducir la jugada · <b>R</b> mostrar la respuesta · <b>G</b> zonas · <b>Z</b> vista · <b>+ / −</b> acercar y alejar (arrastra para moverte, 0 restablece) · <b>T</b> césped u oscuro</p><p><b>B</b> pantalla en negro · <b>F</b> pantalla completa · <b>Inicio / Fin</b> primera y última · <b>Esc</b> salir</p><p class="muted">Los controles de presentación (clickers) funcionan: envían AvPág y RePág.</p><button class="cta" data-a="help">Entendido</button></div></div>
       <div class="pr-black hidden"></div>`;
     document.body.appendChild(ov); document.body.style.overflow = 'hidden';
     ov.addEventListener('click', e => { const a = e.target.closest('[data-a]'); if (a) act(a.dataset.a); });
@@ -94,7 +94,7 @@
   function key(e) {
     if (!ov) return;
     const k = e.key;
-    const map = { ArrowRight: 'next', PageDown: 'next', ' ': 'next', Enter: 'next', ArrowLeft: 'prev', PageUp: 'prev', Backspace: 'prev', Home: 'first', End: 'last', Escape: 'close', p: 'play', P: 'play', r: 'reveal', R: 'reveal', g: 'grid', G: 'grid', z: 'zoom', Z: 'zoom', t: 'turf', T: 'turf', b: 'black', B: 'black', '.': 'black', f: 'fs', F: 'fs', '?': 'help' };
+    const map = { ArrowRight: 'next', PageDown: 'next', ' ': 'next', Enter: 'next', ArrowLeft: 'prev', PageUp: 'prev', Backspace: 'prev', Home: 'first', End: 'last', Escape: 'close', p: 'play', P: 'play', r: 'reveal', R: 'reveal', g: 'grid', G: 'grid', z: 'zoom', Z: 'zoom', '+': 'zin', '=': 'zin', '-': 'zout', '_': 'zout', 0: 'zreset', t: 'turf', T: 'turf', b: 'black', B: 'black', '.': 'black', f: 'fs', F: 'fs', '?': 'help' };
     if (map[k]) { e.preventDefault(); act(map[k]); }
   }
   function act(a) {
@@ -107,6 +107,9 @@
     if (a === 'turf') { S.turf = !S.turf; H.lsSet('prTurf', S.turf); ov.classList.toggle('turf', S.turf); return render(true); }
     if (a === 'grid') { S.grid = !S.grid; if (b) { b.grid = S.grid; b.draw(); } return; }
     if (a === 'zoom') { if (b) { b.zoomMode = { auto: 'area', area: 'full', full: 'auto' }[b.zoomMode] || 'auto'; b.draw(); fit(); } return; }
+    if (a === 'zin') { if (b) b.zoomBy(1); return; }
+    if (a === 'zout') { if (b) b.zoomBy(-1); return; }
+    if (a === 'zreset') { if (b) b.zoomReset(); return; }
     if (a === 'play') { if (b) b.playing ? b.stop() : b.play(); return; }
     if (a === 'reveal') { if (sl.t === 'question') { S.reveal = !S.reveal; render(true); } return; }
     if (a === 'next') {

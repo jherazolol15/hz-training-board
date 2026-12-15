@@ -53,12 +53,13 @@
       this.sel = null;
       el.classList.add('board');
       el.innerHTML = `<div class="b-stage"><svg class="b-svg" role="img" aria-label="Pizarra táctica"></svg>${this.o.controls ? '<button class="b-big hidden" aria-label="Reproducir la jugada">▶</button>' : ''}</div>` +
-        (this.o.controls ? `<div class="b-cap"><p class="b-txt" aria-live="polite"></p><div class="b-nav"><button class="b-circ b-prev" aria-label="Paso anterior">‹</button><button class="b-circ b-next" aria-label="Paso siguiente">›</button></div></div><div class="b-bar"><button class="b-btn b-play" aria-label="Reproducir">▶</button><div class="b-dots"></div><button class="b-btn b-grid" aria-label="Mostrar zonas y carriles" title="Zonas y carriles">▦</button><button class="b-btn b-lbl" aria-label="Cambiar etiquetas: números o puestos" title="Fichas con números (1–11) o con el puesto">12</button><button class="b-btn b-zoom" aria-label="Cambiar vista" title="Vista: automática, media cancha, área o campo completo">⤢</button></div>` : '');
+        (this.o.controls ? `<div class="b-cap"><p class="b-txt" aria-live="polite"></p><div class="b-nav"><button class="b-circ b-prev" aria-label="Paso anterior">‹</button><button class="b-circ b-next" aria-label="Paso siguiente">›</button></div></div><div class="b-bar"><button class="b-btn b-play" aria-label="Reproducir">▶</button><div class="b-dots"></div><button class="b-btn b-grid" aria-label="Mostrar zonas y carriles" title="Zonas y carriles">▦</button><button class="b-btn b-lbl" aria-label="Cambiar etiquetas: números o puestos" title="Fichas con números (1–11) o con el puesto">12</button><button class="b-btn b-zout" aria-label="Alejar" title="Alejar">−</button><button class="b-btn b-zin" aria-label="Acercar" title="Acercar la pizarra (arrastra para moverte)">+</button><button class="b-btn b-zoom" aria-label="Cambiar vista" title="Vista: automática, media cancha, área o campo completo">⤢</button></div>` : '');
       if (!this.o.controls) el.classList.add('solo');
       if (this.o.turf || (function () { try { return localStorage.getItem('hz:turf') === '1'; } catch { return false; } })()) el.classList.add('turf');
       this.svg = el.querySelector('svg');
       this.txt = el.querySelector('.b-txt');
       this.zoomMode = this.o.zoom || 'auto';
+      this.zf = 1; this.zc = null;
       this.grid = this.o.grid != null ? this.o.grid : (function () { try { return localStorage.getItem('hz:grid') === '1'; } catch { return false; } })();
       if (this.o.controls) {
         el.querySelector('.b-prev').onclick = () => { this.stop(); this.go(this.i - 1, true); };
@@ -66,11 +67,14 @@
         el.querySelector('.b-play').onclick = () => this.playing ? this.stop() : this.play();
         el.querySelector('.b-big').onclick = () => this.play();
         el.querySelector('.b-zoom').onclick = () => { this.zoomMode = { auto: 'mitad', mitad: 'area', area: 'full', full: 'auto' }[this.zoomMode] || 'auto'; this.draw(); if (this.onZoom) this.onZoom(this.zoomMode); };
+        el.querySelector('.b-zin').onclick = () => this.zoomBy(1);
+        el.querySelector('.b-zout').onclick = () => this.zoomBy(-1);
         el.querySelector('.b-lbl').onclick = () => { try { localStorage.setItem('hz:lbl', lblMode() === 'num' ? 'pos' : 'num'); } catch { } this.render(); this.ui(); };
         el.querySelector('.b-grid').onclick = () => { this.grid = !this.grid; try { localStorage.setItem('hz:grid', this.grid ? '1' : '0'); } catch { } this.draw(); };
       }
       this.ro = new ResizeObserver(() => { if (!el.isConnected) { this.ro.disconnect(); return; } const v = this.isV(); if (v !== this._v) this.draw(); });
       this.ro.observe(el);
+      this.bindPan();
       if (this.o.editable) this.bindEdit();
     }
     // herramienta activa: con flechas y zonas el dedo dibuja (no desliza la página)
@@ -78,6 +82,53 @@
     set tool(t) { this._tool = t; this._ta(); }
     // en el celular: con una ficha seleccionada (o dibujando) el dedo mueve/dibuja; sin selección, desliza la página
     _ta() { if (!this.svg || !this.o.editable) return; const t = this.tool; this.svg.style.touchAction = (['pase', 'conduccion', 'desmarque', 'presion'].includes(t) || String(t).startsWith('zona') || (t === 'mover' && this.sel)) ? 'none' : 'manipulation'; }
+    // zoom continuo: acerca la pizarra (sigue al balón) y se arrastra para moverse
+    zoomBy(d) {
+      const L = [1, 1.6, 2.5, 4], i = L.findIndex(v => Math.abs(v - this.zf) < .01);
+      const n = Math.max(0, Math.min(L.length - 1, (i < 0 ? 0 : i) + d));
+      this.zf = L[n]; if (this.zf === 1) this.zc = null;
+      this.applyView(); this.syncZ();
+    }
+    zoomReset() { this.zf = 1; this.zc = null; this.applyView(); this.syncZ(); }
+    syncZ() {
+      const zi = this.el.querySelector('.b-zin'), zo = this.el.querySelector('.b-zout');
+      if (zi) zi.disabled = this.zf >= 4; if (zo) zo.disabled = this.zf <= 1;
+      this.el.classList.toggle('zoomed', this.zf > 1);
+      if (this.svg && !this.o.editable) this.svg.style.touchAction = this.zf > 1 ? 'none' : '';
+    }
+    applyView() {
+      const vb = this._vb; if (!vb || !this.svg) return;
+      if (!(this.zf > 1)) { this.svg.setAttribute('viewBox', vb.join(' ')); this.syncZ(); return; }
+      const w = vb[2] / this.zf, h = vb[3] / this.zf; let c = this.zc;
+      if (!c) {
+        const f = this.cur || {}; let p = null;
+        if (f.balon) p = this.P(num(f.balon[0]), num(f.balon[1]));
+        else { const q = (f.eq || []).concat(f.rv || []); if (q.length) { let sx = 0, sy = 0; q.forEach(a => { const r = this.P(num(a.x), num(a.y)); sx += r[0]; sy += r[1]; }); p = [sx / q.length, sy / q.length]; } }
+        c = p || [vb[0] + vb[2] / 2, vb[1] + vb[3] / 2];
+      }
+      const cx = Math.max(vb[0] + w / 2, Math.min(vb[0] + vb[2] - w / 2, c[0])), cy = Math.max(vb[1] + h / 2, Math.min(vb[1] + vb[3] - h / 2, c[1]));
+      this.svg.setAttribute('viewBox', [cx - w / 2, cy - h / 2, w, h].join(' ')); this.syncZ();
+    }
+    bindPan() {
+      const svg = this.svg; let pan = null;
+      svg.addEventListener('pointerdown', e => {
+        if (!(this.zf > 1) || e.button > 0) return;
+        const t = e.target.closest && e.target.closest('[data-k],[data-mark],.gz');
+        if (t || (this.o.editable && this.tool !== 'mover')) return;
+        const vbv = svg.viewBox.baseVal; pan = { x: e.clientX, y: e.clientY, cx: vbv.x + vbv.width / 2, cy: vbv.y + vbv.height / 2, moved: false, id: e.pointerId };
+      });
+      svg.addEventListener('pointermove', e => {
+        if (!pan || e.pointerId !== pan.id) return;
+        const dx = e.clientX - pan.x, dy = e.clientY - pan.y;
+        if (!pan.moved && Math.hypot(dx, dy) < 5) return;
+        if (!pan.moved) { pan.moved = true; try { svg.setPointerCapture(e.pointerId); } catch { } }
+        const r = svg.getBoundingClientRect(), vbv = svg.viewBox.baseVal;
+        this.zc = [pan.cx - dx * vbv.width / r.width, pan.cy - dy * vbv.height / r.height]; this.applyView();
+      });
+      const end = e => { if (pan && e.pointerId === pan.id) pan = null; };
+      svg.addEventListener('pointerup', end); svg.addEventListener('pointercancel', end);
+      svg.addEventListener('dblclick', () => { if (this.zf > 1) this.zoomReset(); });
+    }
     isV() { if (this.zoomMode === 'area' && !this.o.campo) return true; if (this.o.horizontal) return false; const w = this.el.clientWidth; return w > 0 && w < 560; }
     dims() { const c = this.o.campo; return c ? { L: num(c.w) || 40, W: num(c.h) || 30, drill: true } : { L: 105, W: 68, drill: false }; }
     // field → screen (svg units)
@@ -117,7 +168,7 @@
       let vb;
       if (this._v) vb = [-m, (L - x1) - m, W + 2 * m, (x1 - x0) + 2 * m];
       else vb = [x0 - m, -m, (x1 - x0) + 2 * m, W + 2 * m];
-      this.svg.setAttribute('viewBox', vb.join(' '));
+      this._vb = vb; this.applyView();
       this.el.querySelector('.b-stage').style.aspectRatio = this.o.aspect || `${vb[2]} / ${vb[3]}`;
       this.svg.innerHTML = this.pitch(L, W, drill) + '<g class="b-layer"></g>';
       this.layer = this.svg.querySelector('.b-layer');
@@ -228,6 +279,7 @@
       });
       const defs = `<defs>${['pase', 'conduccion', 'desmarque', 'presion'].map(t => `<marker id="mk-${t}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk mk-${t}"/></marker>`).join('')}</defs>`;
       this.layer.innerHTML = defs + s;
+      if (this.zf > 1 && !this.zc) this.applyView();
       if (this.marks && this.onMark) this.layer.querySelectorAll('.mark').forEach(g => {
         const k = +g.dataset.mark;
         g.onclick = () => this.onMark(k);
