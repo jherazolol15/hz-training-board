@@ -87,9 +87,9 @@
       const L = [1, 1.6, 2.5, 4], i = L.findIndex(v => Math.abs(v - this.zf) < .01);
       const n = Math.max(0, Math.min(L.length - 1, (i < 0 ? 0 : i) + d));
       this.zf = L[n]; if (this.zf === 1) this.zc = null;
-      this.applyView(); this.syncZ();
+      this.applyView(); this.render();
     }
-    zoomReset() { this.zf = 1; this.zc = null; this.applyView(); this.syncZ(); }
+    zoomReset() { this.zf = 1; this.zc = null; this.applyView(); this.render(); }
     syncZ() {
       const zi = this.el.querySelector('.b-zin'), zo = this.el.querySelector('.b-zout');
       if (zi) zi.disabled = this.zf >= 4; if (zo) zo.disabled = this.zf <= 1;
@@ -263,7 +263,7 @@
       (f.flechas || []).forEach((a, k) => {
         s += `<path class="fl fl-${esc(a.t || 'pase')}" d="${this.arrowPath(a)}" marker-end="url(#mk-${esc(a.t || 'pase')})" data-k="flechas:${k}"/>`;
       });
-      const { L: LL } = this.dims(); const k0 = Math.max(.5, Math.min(1, LL / 75)) * (this._span && this._span < 60 ? Math.max(.82, this._span / 75) : 1) * (this._v && this.el.clientWidth < 560 ? 1.3 : 1);
+      const { L: LL } = this.dims(); const k0 = Math.max(.5, Math.min(1, LL / 75)) * (this._span && this._span < 60 ? Math.max(.82, this._span / 75) : 1) * (this._v && this.el.clientWidth < 560 ? 1.3 : 1) / Math.pow(this.zf > 1 ? this.zf : 1, .8);
       const pl = (p, team, k) => {
         const [x, y] = this.P(num(p.x), num(p.y));
         const lab0 = String(p.r || '').replace(/^R(?=[A-Z0-9])/, ''), nm = this.nums()[team], isNum = lblMode() === 'num' && nm[lab0] != null, lab = isNum ? String(nm[lab0]) : lab0;
