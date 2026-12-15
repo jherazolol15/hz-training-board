@@ -567,7 +567,7 @@
       "Con los dos laterales"
      ],
      "correcta": 0,
-     "explicacion": "Con el 9 y el 7 la línea de 3 se forma con el lateral derecho (2). El izquierdo nunca es el tercer central,.",
+     "explicacion": "Con el 9 y el 7 la línea de 3 se forma con el lateral derecho (2). El izquierdo nunca es el tercer central: en el club se considera que suele ser más débil en tareas defensivas que el derecho.",
      "nivel": 1
     },
     {
@@ -608,7 +608,7 @@
    "nombre": "Lateral izquierdo",
    "estado": "borrador",
    "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
-   "resumen": "El lateral izquierdo (3) da la amplitud por la izquierda con línea de 4, o entra por dentro si el 11 queda abierto. Por regla del club, nunca es el tercer central de la línea de 3. Sin balón, marca al extremo rival y se queda con el volante cuando el extremo del equipo salta.",
+   "resumen": "El lateral izquierdo (3) da la amplitud por la izquierda con línea de 4, o entra por dentro si el 11 queda abierto. Por regla del club, nunca es el tercer central de la línea de 3 (suele ser más débil en tareas defensivas que el derecho). Sin balón, marca al extremo rival y se queda con el volante cuando el extremo del equipo salta.",
    "perfil": [
     {
      "t": "Físico",
@@ -852,7 +852,7 @@
       "Sí, siempre"
      ],
      "correcta": 1,
-     "explicacion": "Por regla del club, el 3 nunca es el tercer central.",
+     "explicacion": "Por regla del club, el 3 nunca es el tercer central: en el club se considera que suele ser más débil en tareas defensivas que el derecho.",
      "nivel": 1
     },
     {
