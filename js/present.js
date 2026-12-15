@@ -29,7 +29,7 @@
   };
   B.formacion = f => {
     const s = [{ t: 'title', kicker: 'Formación', title: f.nombre, sub: f.resumen }];
-    s.push({ t: 'board', title: f.nombre + ': nominal, con balón y sin balón', frames: ['nominal', 'ataque', 'defensa'].map(k => ({ texto: VIEWN[k], eq: f.posiciones[k] || f.posiciones.nominal })) });
+    s.push({ t: 'board', title: f.nombre + ': nominal, con balón y sin balón', frames: ['nominal', 'ataque', 'defensa'].map(k => { const bq = H.lsGet('bq', 'orig'), BQ = window.HZ.bloques, eq = f.posiciones[k] || f.posiciones.nominal; return { texto: VIEWN[k] + (bq !== 'orig' ? ' · bloque ' + bq : ''), eq: BQ ? BQ.aplicaBloque(eq, [], bq, k).eq : eq }; }) });
     s.push({ t: 'list', title: 'Con balón', items: [f.ataqueTexto].filter(Boolean), side: { title: 'Sin balón', items: [f.defensaTexto].filter(Boolean) } });
     s.push({ t: 'list', title: 'Fortalezas', items: f.fortalezas, cls: 'do', side: { title: 'Debilidades', items: f.debilidades, cls: 'dont' } });
     if (f.jugada) s.push({ t: 'board', title: 'Jugada tipo: ' + f.jugada.titulo, frames: f.jugada.frames });

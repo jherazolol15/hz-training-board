@@ -23,17 +23,35 @@
     bajo: 'Bloque bajo: todas las líneas bajan cerca del área; el rival sube y domina el balón, y el espacio está a la espalda de su línea para el contraataque.'
   };
   // d = distancia a la propia portería; mueve las líneas de campo (no el portero) conservando las posiciones laterales
-  const reflow = (list, own, p, b) => {
-    if (!p) return list;
-    const isGk = q => /POR$/.test(String(q.r)); const dist = q => own ? q.x : 105 - q.x;
-    const field = list.filter(q => !isGk(q)); if (!field.length) return list;
-    const ds = field.map(dist), d0 = Math.min(...ds), d1 = Math.max(...ds);
-    const k = p.sp && d1 > d0 ? p.sp[b] / (d1 - d0) : 1, dl = p.dl[b];
-    return list.map(q => { if (isGk(q)) return q; const d = Math.max(3, Math.min(100, dl + (dist(q) - d0) * k)); return { ...q, x: +(own ? d : 105 - d).toFixed(1) }; });
+  const isGk = q => /POR$|^R?1$/.test(String(q.r));
+  const mkAff = (list, own, p, b) => {
+    const dist = x => own ? x : 105 - x;
+    const ds = (list || []).filter(q => !isGk(q)).map(q => dist(q.x));
+    if (!p || !ds.length) return x => x;
+    const d0 = Math.min(...ds), d1 = Math.max(...ds), k = p.sp && d1 > d0 ? p.sp[b] / (d1 - d0) : 1, dl = p.dl[b];
+    return x => { const d = Math.max(3, Math.min(100, dl + (dist(x) - d0) * k)); return +(own ? d : 105 - d).toFixed(1); };
   };
+  const reflow = (list, own, p, b) => { const f = mkAff(list, own, p, b); return (list || []).map(q => isGk(q) ? q : { ...q, x: f(q.x) }); };
   const aplicaBloque = (eq, rv, b, vista) => {
     if (!b || b === 'orig') return { eq, rv };
     return { eq: reflow(eq, true, BLQ[vista], b), rv: reflow(rv, false, vista === 'defensa' ? BLQ.rvAtaca : vista === 'ataque' ? BLQ.rvDefiende : null, b) };
+  };
+  // pizarras con varios pasos: la misma transformación en todos los pasos (se calcula con el primero); flechas, balón y zonas siguen a la ficha más cercana
+  const bloqueFrames = (frames, b, vista = 'defensa') => {
+    if (!b || b === 'orig' || !frames || !frames.length) return frames;
+    const f0 = frames[0], fe = mkAff(f0.eq, true, BLQ[vista], b), fr = mkAff(f0.rv, false, vista === 'defensa' ? BLQ.rvAtaca : vista === 'ataque' ? BLQ.rvDefiende : null, b);
+    return frames.map(f => {
+      const near = (x, y) => { let best = null, bd = 1e9; (f.eq || []).forEach(q => { const d = Math.hypot(q.x - x, q.y - y); if (d < bd) { bd = d; best = ['e', q]; } }); (f.rv || []).forEach(q => { const d = Math.hypot(q.x - x, q.y - y); if (d < bd) { bd = d; best = ['r', q]; } }); return best; };
+      const mp = (pt) => { const n = near(pt[0], pt[1]); if (!n || isGk(n[1])) return pt; return [(n[0] === 'e' ? fe : fr)(pt[0]), pt[1]]; };
+      const o = { ...f };
+      o.eq = (f.eq || []).map(q => isGk(q) ? q : { ...q, x: fe(q.x) });
+      o.rv = (f.rv || []).map(q => isGk(q) ? q : { ...q, x: fr(q.x) });
+      if (f.flechas) o.flechas = f.flechas.map(a => { const n = near(a.de[0], a.de[1]); const g = !n || isGk(n[1]) ? (x => x) : (n[0] === 'e' ? fe : fr); return { ...a, de: [g(a.de[0]), a.de[1]], a: [g(a.a[0]), a.a[1]] }; });
+      if (f.balon) o.balon = mp(f.balon);
+      if (f.zonas) o.zonas = f.zonas.map(z => { const x1 = fe(+z.x), x2 = fe(+z.x + +z.w); return { ...z, x: Math.min(x1, x2), w: Math.abs(x2 - x1) }; });
+      if (f.material) o.material = f.material.map(t => ({ ...t, x: fe(+t.x) }));
+      return o;
+    });
   };
   const blank = () => ({ texto: '', eq: [], rv: [], flechas: [], zonas: [], material: [] });
   const dbReady = () => !!(S.db);
@@ -425,4 +443,5 @@ Reglas: responde en español, claro y práctico, de entrenador a entrenador, en 
       tb.innerHTML = docs.length ? `<div class="tbl"><table class="stack"><thead><tr><th>Entrenador</th><th>Lecciones vistas</th><th>Dominadas (nivel 4+)</th><th>Nivel medio</th><th>Repaso pendiente</th><th>Actualizado</th></tr></thead><tbody>${docs.map(d => { const r = d.resumen || {}; return `<tr${d.id === S.uid ? ' class="hl"' : ''}><td data-l="Entrenador"><strong>${h((nm[d.id] || {}).name || 'Entrenador')}</strong></td><td data-l="Vistas">${h(r.vistas || 0)}</td><td data-l="Dominadas">${h(r.dominadas || 0)}</td><td data-l="Nivel medio">${h(r.nivelMedio || 0)}</td><td data-l="Repaso">${h(r.fallosPendientes || 0)}</td><td data-l="Actualizado">${h(fmtDate(d.t))}</td></tr>`; }).join('')}</tbody></table></div>` : '<div class="empty">Nadie ha registrado progreso todavía.</div>';
     }, tb);
   };
+  window.HZ.bloques = { BLOQUES, BTXT, aplicaBloque, bloqueFrames };
 }

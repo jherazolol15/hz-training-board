@@ -29,7 +29,8 @@
         <div><h3>Lo usamos contra</h3>${comoPropio.length ? `<ul class="clean">${uniq(comoPropio).map(c => `<li>Rival en ${h(c.rival)}: ${lnk(c)}</li>`).join('')}</ul>` : '<p class="muted">Los apuntes no lo recomiendan como respuesta a ningún sistema.</p>'}</div>
         <div><h3>Si el rival lo juega</h3>${comoRival.length ? `<ul class="clean">${uniq(comoRival).map(c => `<li>Nosotros en ${h(c.propio)}: ${lnk(c)}</li>`).join('')}</ul>` : '<p class="muted">Sin respuesta en los apuntes.</p>'}</div>
       </div>`;
-    if (par) { const b = boardIn($('#xeb', el), par.frames); setTimeout(() => { try { b.play(); } catch { } }, 400); }
+    const BQ = window.HZ.bloques, bq0 = BQ ? lsGet('bq', 'orig') : 'orig';
+    if (par) { const b = boardIn($('#xeb', el), BQ ? BQ.bloqueFrames(par.frames, bq0, 'defensa') : par.frames); setTimeout(() => { try { b.play(); } catch { } }, 400); }
   };
   V.enfrentar = async (m) => {
     m.innerHTML = '<p class="muted">Cargando…</p>';
@@ -54,17 +55,19 @@
         <p class="muted">Numeración: ${h(E.numeracion)}</p>
       </div></div>`;
     let B = null;
+    const bqUI = () => { const BQ = window.HZ.bloques; if (!BQ) return ''; const cur = lsGet('bq', 'orig'); return `<label>Bloque (nuestras líneas y el rival se acomodan)</label><div class="chips" id="ebq" style="margin:4px 0 8px">${Object.entries(BQ.BLOQUES).map(([k, n]) => `<button class="chip${k === cur ? ' on' : ''}" data-b="${k}">${n}</button>`).join('')}</div>${cur !== 'orig' ? `<p class="muted">${h(BQ.BTXT[cur])} Cifras aproximadas.</p>` : ''}`; };
     const show = () => {
       const cs = E.cruces.filter(c => c.rival === riv);
       const c = cs.find(x => x.id === cid) || cs[0]; cid = c.id;
       const ec = $('#ec', m);
       ec.innerHTML = `<h2>${h(c.titulo)}</h2>${cs.length > 1 ? `<div class="chips" id="ev">${cs.map(x => `<button class="chip${x.id === c.id ? ' on' : ''}" data-c="${h(x.id)}">${h(VER[x.version] || x.titulo)}</button>`).join('')}</div>` : ''}
-        <div id="eb"></div><p>${h(c.texto)}</p>
+        ${bqUI()}<div id="eb"></div><p>${h(c.texto)}</p>
         <h3>Marcas en el medio y en las bandas</h3><ul class="clean">${c.marcas.map(x => `<li>Nuestro <strong>${h(x.propio)}</strong> marca a su <strong>${h(x.rival)}</strong></li>`).join('')}</ul>
         <p class="muted">Nuestro equipo ataca hacia la derecha; los rivales llevan la R.</p>`;
       $$('#ev .chip', ec).forEach(b => b.onclick = () => { cid = b.dataset.c; show(); });
       if (B && B.stop) try { B.stop(); } catch { }
-      B = boardIn($('#eb', ec), c.frames);
+      $$('#ebq .chip', ec).forEach(b => b.onclick = () => { lsSet('bq', b.dataset.b); show(); });
+      B = boardIn($('#eb', ec), window.HZ.bloques ? window.HZ.bloques.bloqueFrames(c.frames, lsGet('bq', 'orig'), 'defensa') : c.frames);
       setTimeout(() => { try { B.play(); } catch { } }, 400);
       try { history.replaceState(null, '', '#enf/' + c.id); } catch { }
     };
