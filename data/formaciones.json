@@ -1145,7 +1145,7 @@
    }
   ],
   "jaguares": "Es el sistema principal de línea de 4 del ADN Jaguares y el de referencia de la cantera. Responde a 'amplios atacando y posesión en posición': con balón pasa a 3-2-5 con amplitud de laterales o extremos y juego interior de 8 y 10 en los carriles interiores. En Z1 la salida es fácil y al libre con el 6 incrustado; en Z2A se busca el opuesto; en Z2B el extremo o el lateral dan amplitud y hacen el desdoble en el rectángulo exterior, y el interior se ubica a espaldas del medio rival; en Z3 se ocupan las cinco posiciones de remate. La vigilancia 3+2 sostiene la presión tras pérdida (robar sin salir de la zona). Sin balón, defensa zonal plegada en 1-4-5-1 / 1-4-1-4-1 que empieza con el 9 orientando y los extremos saltando sobre los laterales.",
-  "calidosos": "La opción con línea de 4 cuando no había perfiles para el 1-3-4-3: se sacrifica menos a los carrileros y la defensa se fortalece con cuatro."
+  "propio": "La opción con línea de 4 cuando no hay perfiles para el 1-3-4-3: se sacrifica menos a los carrileros y la defensa se fortalece con cuatro."
  },
  {
   "id": "442",
@@ -4523,7 +4523,7 @@
     "url": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/building-up-in-a-back-three-and-exploiting-inside-channels.php"
    }
   ],
-  "calidosos": "Era el sistema base: tres centrales dominantes, rápidos y decididos a neutralizar el peligro; carrileros de ida y vuelta, con sacrificio físico por el equipo; volantes todoterreno, con recuperación constante y entrega segura del balón; extremos rápidos, creativos y que se cierran al área como delanteros; y un centrodelantero imponente, fuerte en el 1 contra 1 y con olfato goleador. Con un 10 creativo pasaba al 1-3-4-1-2; si no había esos perfiles, línea de 4 en 1-4-3-3 o 1-4-2-3-1."
+  "propio": "Es el sistema base: tres centrales dominantes, rápidos y decididos a neutralizar el peligro; carrileros de ida y vuelta, con sacrificio físico por el equipo; volantes todoterreno, con recuperación constante y entrega segura del balón; extremos rápidos, creativos y que se cierran al área como delanteros; y un centrodelantero imponente, fuerte en el 1 contra 1 y con olfato goleador. Con un 10 creativo pasa al 1-3-4-1-2; si no hay esos perfiles, línea de 4 en 1-4-3-3 o 1-4-2-3-1."
  },
  {
   "id": "3412",
@@ -5640,7 +5640,7 @@
    }
   ],
   "jaguares": "Es uno de los dos sistemas de línea de 3 del ADN, pensado para cuando hay un 10 diferencial. Para cumplir el modelo hay que forzar la amplitud: los carrileros siempre abiertos y altos (es la única amplitud del sistema) y los centrales exteriores dispuestos a conducir. El 10 da el juego interior a espaldas del medio rival y las dos puntas, la profundidad (una baja, otra rompe) y la ocupación del área. Sin balón, defensa zonal en 5-3-2 plegada al lado del balón, con el 10 sobre el pivote rival. Tras pérdida, vigilancia 3+2 y contrapresión del 10 y las puntas por dentro. Recomendado desde Sub-17, alternando con el 1-5-3-2.",
-  "calidosos": "La transformación del 1-3-4-3 cuando había un volante 10 o creativo con ese perfil."
+  "propio": "La transformación del 1-3-4-3 cuando hay un volante 10 o creativo con ese perfil."
  },
  {
   "id": "4141",
@@ -6968,7 +6968,7 @@
    }
   ],
   "jaguares": "Es la alternativa de línea de 4 al 1-4-3-3 dentro del ADN. Encaja con 'tener / no tener / tener': el doble pivote deja siempre un 2+2 detrás del balón, lo que permite atacar amplio con laterales y extremos y presionar tras pérdida sin quedar partidos. En Z1 la salida 2+2 es fácil y al libre; en Z2A el doble pivote busca el opuesto; en Z2B el 10 se ubica a espaldas del medio rival y lateral-extremo hacen el desdoble en el rectángulo exterior; en Z3 el 10 y el extremo contrario completan las posiciones de remate junto al 9. Sin balón es una defensa zonal plegada en 1-4-4-1-1 que empieza con el 9 y el 10 orientando la presión. Úsalo cuando el rival tiene un medio de dos o cuando quieres más control y seguridad que en el 1-4-3-3.",
-  "calidosos": "La opción con línea de 4 cuando no había perfiles para el 1-3-4-3: se sacrifica menos a los carrileros y la defensa se fortalece con cuatro.",
+  "propio": "La opción con línea de 4 cuando no hay perfiles para el 1-3-4-3: se sacrifica menos a los carrileros y la defensa se fortalece con cuatro.",
   "jugada": {
    "titulo": "Del 2+2 al opuesto: desdoble en el rectángulo de 2B y pase atrás",
    "frames": [

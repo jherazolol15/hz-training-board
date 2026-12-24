@@ -167,8 +167,8 @@
     if (goA && $('#dt', body)) { sel = goA; detail($('#dt', body), goA); setTimeout(() => $('#dt', body).scrollIntoView({ behavior: 'smooth' }), 60); }
   };
 
-  /* ---------- Modelo Los Calidosos (principios de Juan, 24/12/2026) ---------- */
-  window.HZ.MODELO_CALIDOSOS = {
+  /* ---------- Modelo propio de Juan (construido en Los Calidosos; 24/12/2026) ---------- */
+  window.HZ.MODELO_PROPIO = {
     sistema: '1-3-4-3 (1-3-4-1-2 con un 10 creativo) · sin esos perfiles, línea de 4: 1-4-3-3 o 1-4-2-3-1',
     idea: 'Equipo sólido y concentrado que alterna el juego directo y vertiginoso con la tenencia, ataca con mucho volumen y presiona de forma asfixiante.',
     of: 'Alternancia: juego directo, vertical y vertiginoso, o tenencia, pase progresivo y juego más horizontal\nZona 1 – Evitar la lateralización: no pasar entre centrales a la misma altura si hay marca cerca\nTercer hombre: toco y paso por la espalda, pase al vacío, triangular al rival para llevar el balón a zonas sin rival\nVolumen de ataque alto: los extremos entran al área y el 9 lee el juego buscando el momento preciso\nCarrileros de ida y vuelta: pisan el área o los carriles exteriores para surtir el área de balón aéreo\nVolante creativo (10): rompe esquemas, guiones y partidos trabados\nVolante de recuperación (6): arma, construye y surte el ataque\nRaumdeuter: el jugador que interpreta y ataca los espacios\nCreatividad con responsabilidad táctica: atreverse a romper el esquema tras leer el juego; si no se arriesga no se llega al arco rival',
@@ -178,7 +178,7 @@
     bp: '',
     innegociables: 'Pase preciso: con la fuerza justa y con intención de progresar\nLa voz: cada pase con un impulso que motive, contagie al equipo y presione psicológicamente al rival\nCalidad técnica e inteligencia de juego'
   };
-  // comparación de los dos modelos: lo que coincide se trabaja en ambos clubes (principios que Juan trae de años)
+  // comparación del modelo Jaguares con el modelo propio: lo que coincide son principios que Juan trae trabajando desde hace años
   const DOS = {
     ambos: [['Presionar siempre', 'predisposición a presionar y presión tras pérdida', 'presión asfixiante, hacer daño constantemente'],
       ['Atacar lejos de nuestro arco', 'jugar el mayor tiempo en campo rival', 'atacar con bloques medios y altos'],
@@ -188,15 +188,15 @@
       ['Atacar rápido al recuperar', 'contraataque como recurso', 'ataque directo del portero a los extremos'],
       ['Entrega', 'entrega total y permanente', 'preparación para la máxima exigencia']],
     jaguares: ['Tener la pelota es obligación: posesión en posición. En Jaguares hay más calidad y más cantidad, también en los centrales.', 'Defensa zonal plegada y compacta, con tareas por zona (Z1 a Z3).', 'No pelotero, no especulador, no violento, no dependiente.'],
-    calidosos: ['Defenderse sin la pelota: muchas veces no había centrales tan técnicos como en Jaguares, y era mejor entregarla y defender cada espacio.', 'Alternar juego directo y tenencia.', 'La voz como herramienta en cada pase.', 'Creatividad con responsabilidad táctica.', 'El 10 creativo y el Raumdeuter.', 'El 6 que arma y construye.', 'El sistema según los perfiles: 1-3-4-3, 1-3-4-1-2 con un 10, o línea de 4.']
+    propio: ['Defenderse sin la pelota cuando los centrales no son tan técnicos (así se trabajó en Los Calidosos): entregarla y defender cada espacio.', 'Alternar juego directo y tenencia.', 'La voz como herramienta en cada pase.', 'Creatividad con responsabilidad táctica.', 'El 10 creativo y el Raumdeuter.', 'El 6 que arma y construye.', 'El sistema según los perfiles: 1-3-4-3, 1-3-4-1-2 con un 10, o línea de 4.']
   };
   window.HZ.dosClubes = el => {
     if (!el) return;
-    el.innerHTML = `<h2>Jaguares y Los Calidosos</h2><p class="muted">Lo que coincide se trabaja en ambos clubes: son principios que Juan trae trabajando desde hace años. Cada club tiene además lo suyo.</p>
-      <div class="tbl"><table class="stack"><thead><tr><th>En ambos clubes</th><th>Cómo lo dice Jaguares</th><th>Cómo lo dice Los Calidosos</th></tr></thead><tbody>${DOS.ambos.map(([a, j, c]) => `<tr><td data-l="En ambos clubes"><strong>${h(a)}</strong></td><td data-l="Jaguares">${h(j)}</td><td data-l="Los Calidosos">${h(c)}</td></tr>`).join('')}</tbody></table></div>
+    el.innerHTML = `<h2>Modelo Jaguares y modelo propio</h2><p class="muted">El modelo propio es el trabajo de Juan, construido en Los Calidosos. Lo que coincide se trabaja en los dos: son principios que Juan trae trabajando desde hace años. Cada modelo tiene además lo suyo.</p>
+      <div class="tbl"><table class="stack"><thead><tr><th>En los dos modelos</th><th>Cómo lo dice el modelo Jaguares</th><th>Cómo lo dice el modelo propio</th></tr></thead><tbody>${DOS.ambos.map(([a, j, c]) => `<tr><td data-l="En los dos modelos"><strong>${h(a)}</strong></td><td data-l="Modelo Jaguares">${h(j)}</td><td data-l="Modelo propio">${h(c)}</td></tr>`).join('')}</tbody></table></div>
       <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">
-        <div><h3>Solo en Jaguares</h3><ul class="clean">${DOS.jaguares.map(t => `<li>${h(t)}</li>`).join('')}</ul></div>
-        <div><h3>Solo en Los Calidosos</h3><ul class="clean">${DOS.calidosos.map(t => `<li>${h(t)}</li>`).join('')}</ul></div>
+        <div><h3>Solo en el modelo Jaguares</h3><ul class="clean">${DOS.jaguares.map(t => `<li>${h(t)}</li>`).join('')}</ul></div>
+        <div><h3>Solo en el modelo propio</h3><ul class="clean">${DOS.propio.map(t => `<li>${h(t)}</li>`).join('')}</ul></div>
       </div>`;
   };
 
