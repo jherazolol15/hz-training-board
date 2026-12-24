@@ -72,7 +72,7 @@
     ['3-4-1-2', ['3v3 / 3v3', '3v2 / 3v2', '3v1 / 3v3', '3v3 / 3v2', '3v2 / 3v3', '3v1 / 3v3']], ['4-5-1 / 4-1-4-1', ['2v3 / 3v3', '2v2 / 3v2', '2v1 / 3v3', '2v3 / 3v2', '2v2 / 3v3', '2v1 / 3v3']]];
   V.formaciones = (m) => {
     m.innerHTML = `<section class="band"><h1>Formaciones</h1><p class="lead">${D.formaciones.length} sistemas, cada uno en tres vistas (nominal, con balón y sin balón), con sus cruces, su transición defensiva y una jugada animada.</p></section>
-      <div class="grid" id="fg">${D.formaciones.map(f => `<a class="tile of" href="#f-${h(f.id)}"><div class="thumb" data-fid="${h(f.id)}"></div><div class="tb">${f.jaguares ? '<span class="tag mod">Modelo Jaguares</span>' : ''}<h3>${h(f.nombre)}</h3><p class="muted">${h(f.resumen)}</p></div></a>`).join('') || '<div class="empty">Cargando formaciones…</div>'}</div>
+      <div class="grid" id="fg">${D.formaciones.map(f => `<a class="tile of" href="#f-${h(f.id)}"><div class="thumb" data-fid="${h(f.id)}"></div><div class="tb">${f.jaguares ? '<span class="tag mod">Modelo Jaguares</span>' : ''}${f.calidosos ? '<span class="tag">Los Calidosos</span>' : ''}<h3>${h(f.nombre)}</h3><p class="muted">${h(f.resumen)}</p></div></a>`).join('') || '<div class="empty">Cargando formaciones…</div>'}</div>
       <h2>Quién gana cada zona</h2><p class="muted">Recuento teórico de superioridades: salida propia / centro del campo, desde el sistema de la fila contra el de la columna. Cambia según la presión sea zonal o al hombre.</p>
       <div class="tbl"><table><thead><tr><th>Sistema ↓ vs →</th>${['4-3-3', '4-4-2', '4-5-1', '3-4-3', '3-4-1-2', '4-1-4-1'].map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${CRUCES.map(([a, r]) => `<tr><th>${a}</th>${r.map(c => `<td style="white-space:nowrap">${h(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
     $$('[data-fid]', m).forEach(el => { const f = D.formaciones.find(x => x.id === el.dataset.fid); window.HZ.thumb(el, { eq: f.posiciones.nominal }); });
@@ -88,6 +88,7 @@
         <h3>Con balón</h3><p>${h(f.ataqueTexto)}</p><h3>Sin balón</h3><p>${h(f.defensaTexto)}</p>
         ${f.transicionDefensiva ? `<h3>Tras pérdida</h3><p>${h(f.transicionDefensiva)}</p>` : ''}
         ${f.jaguares ? `<div class="note"><strong>En el modelo Jaguares:</strong> ${h(f.jaguares)}</div>` : ''}
+        ${f.calidosos ? `<div class="note"><strong>En Los Calidosos:</strong> ${h(f.calidosos)}</div>` : ''}
         <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))"><div><h3>Fortalezas</h3><ul class="clean">${(f.fortalezas || []).map(t => `<li>${h(t)}</li>`).join('')}</ul></div><div><h3>Debilidades</h3><ul class="clean">${(f.debilidades || []).map(t => `<li>${h(t)}</li>`).join('')}</ul></div></div>
       </div></div>
       <h2>Cruces</h2><div class="tbl"><table class="stack"><thead><tr><th>Contra</th><th>Cómo atacarla y defenderla</th></tr></thead><tbody>${Object.entries(f.cruces || {}).map(([k, t]) => `<tr class="${k === vs ? 'hl' : ''}"><td data-l="Contra"><strong>${h(fName(k))}</strong></td><td data-l="Claves">${h(t)}</td></tr>`).join('')}</tbody></table></div>
@@ -201,11 +202,14 @@
       <div class="grid">${ls.map(l => `<a class="card" href="#${lid2hash(l.id)}"><span class="tag mod">Módulo 0</span><h3>${h(l.titulo)}</h3><p class="muted">${h(l.resumen)}</p></a>`).join('')}</div>
       <h2>El modelo del club</h2><p class="muted" id="st">Escribe un principio por línea; el subprincipio después de dos puntos.</p>
       <div class="two"><div id="fm">${K.map(([k, l]) => `<label for="mo-${k}" style="margin-top:10px">${h(l)}</label>${k === 'sistema' || k === 'idea' ? `<input id="mo-${k}">` : `<textarea id="mo-${k}"></textarea>`}`).join('')}
-        <div class="row" style="margin-top:12px"><button class="btn" id="sv">Guardar modelo</button><button class="btn ghost" id="adn">Cargar ADN Jaguares</button><button class="btn ghost" id="ex">Cargar ejemplo juvenil</button></div><p class="muted" id="msg"></p></div>
-      <div><div class="card" id="pv"></div></div></div>`;
+        <div class="row" style="margin-top:12px"><button class="btn" id="sv">Guardar modelo</button><button class="btn ghost" id="adn">Cargar ADN Jaguares</button><button class="btn ghost" id="cal">Cargar modelo Los Calidosos</button><button class="btn ghost" id="ex">Cargar ejemplo juvenil</button></div><p class="muted" id="msg"></p></div>
+      <div><div class="card" id="pv"></div></div></div>
+      <div id="dosclubes"></div>`;
+    if (window.HZ.dosClubes) window.HZ.dosClubes($('#dosclubes', m));
     const fill = d => K.forEach(([k]) => { const e = $('#mo-' + k, m); if (e && d && d[k] != null) e.value = d[k]; });
     const prev = () => { const d = {}; K.forEach(([k]) => d[k] = $('#mo-' + k, m).value); $('#pv', m).innerHTML = `<div class="disp" style="font-size:30px">${h(d.sistema || 'Sistema')}</div><p>${h(d.idea)}</p>${K.slice(2).map(([k, l]) => d[k].trim() ? `<h3>${h(l)}</h3><ul class="clean">${d[k].split('\n').filter(Boolean).map(x => { const [a, b] = x.split(':'); return `<li><strong>${h(a)}</strong>${b ? ': ' + h(b) : ''}</li>`; }).join('')}</ul>` : '').join('')}`; };
     $('#fm', m).addEventListener('input', prev);
+    $('#cal', m).onclick = () => { fill(window.HZ.MODELO_CALIDOSOS); prev(); $('#msg', m).textContent = 'Modelo de Los Calidosos cargado. Guárdalo si quieres compartirlo con el cuerpo técnico.'; };
     $('#adn', m).onclick = () => { fill(window.HZ.ADN_JAGUARES); prev(); $('#msg', m).textContent = 'Modelo de base del ADN Futbolístico de Jaguares cargado. Guárdalo para compartirlo con el cuerpo técnico.'; };
     $('#ex', m).onclick = () => { fill(EJEMPLO); prev(); $('#msg', m).textContent = 'Ejemplo cargado: es una base de partida, ajústalo a tu equipo.'; };
     fill(lsGet('modelo', {})); prev();
