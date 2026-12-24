@@ -168,6 +168,12 @@
       let vb;
       if (this._v) vb = [-m, (L - x1) - m, W + 2 * m, (x1 - x0) + 2 * m];
       else vb = [x0 - m, -m, (x1 - x0) + 2 * m, W + 2 * m];
+      // con una proporción fija (miniaturas) el recorte se ensancha hasta llenar el recuadro, sin salirse de la cancha
+      const ar = this.o.aspect ? String(this.o.aspect).split('/').map(Number) : null;
+      if (ar && ar[0] > 0 && ar[1] > 0 && !this._v) {
+        const want = Math.min(L + 2 * m, vb[3] * ar[0] / ar[1]);
+        if (vb[2] < want) { let a0 = vb[0] - (want - vb[2]) / 2; a0 = Math.max(-m, Math.min(L + m - want, a0)); vb = [a0, vb[1], want, vb[3]]; }
+      }
       this._vb = vb; this.applyView();
       this.el.querySelector('.b-stage').style.aspectRatio = this.o.aspect || `${vb[2]} / ${vb[3]}`;
       this.svg.innerHTML = this.pitch(L, W, drill) + '<g class="b-layer"></g>';
