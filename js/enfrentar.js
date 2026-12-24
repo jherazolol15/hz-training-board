@@ -9,11 +9,14 @@
   }
   window.HZ.loadEnfrentar = load;
   // equivalencia entre las fichas de formación del sitio y los esquemas de los apuntes (solo las que coinciden)
-  const EQUIV = { '433': '4-3-3', '4231': '4-2-1-3', '343': '3-4-3', '3412': '3-4-1-2', '532': '3-3-2-2', '41212': '4-3-1-2', '442': '4-2-2-2', '451': '4-3-3', '4141': '4-3-3' };
-  // sistemas que los apuntes no dibujan y el club asimila a otro (confirmado por Juan, 14/12/2026)
-  const ASIM = { '442': 'se trata como un 4-2-2-2 (doble pivote y dos volantes de banda)', '451': 'se trata como un 4-3-3 con los extremos bajando', '4141': 'se trata como un 4-3-3 con el pivote fijo' };
+  const EQUIV = { '433': '4-3-3', '4231': '4-2-1-3', '343': '3-4-3', '3412': '3-4-1-2', '532': '3-3-2-2', '41212': '4-3-1-2', '442': '4-2-2-2', '451': '4-2-1-3' };
+  // el 1-4-1-4-1 queda como sistema adicional del modelo Jaguares, fuera de los cruces (Juan, 24/12/2026)
+  const ADICIONAL = { '4141': 'El 1-4-1-4-1 es un sistema adicional del modelo Jaguares: no forma parte de los cruces de los apuntes de Bielsa.' };
+  // sistemas que los apuntes no dibujan y el club asimila a otro (confirmado por Juan, 14/12/2026; el 1-4-5-1 corregido a 4-2-3-1 el 24/12/2026)
+  const ASIM = { '442': 'es básicamente un 4-2-2-2', '451': 'es básicamente un 4-2-3-1 (el 4-2-1-3 de los apuntes)' };
   const base = s => String(s).replace(/ \(.*\)$/, '');
   window.HZ.enfFormacion = async (el, fid, vs, fName) => {
+    if (el && ADICIONAL[fid]) { el.innerHTML = `<h2>Cruces del club (Bielsa)</h2><p class="muted">${h(ADICIONAL[fid])}</p>`; return; }
     const yo = EQUIV[fid]; if (!el || !yo) return;
     const E = await load(); if (!E || !el.isConnected) return;
     const comoRival = E.cruces.filter(c => base(c.rival) === yo);
