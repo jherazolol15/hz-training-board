@@ -335,8 +335,8 @@
   {
    "id": "2",
    "nombre": "Lateral derecho",
-   "estado": "prototipo",
-   "aviso": "Prototipo para validar el formato. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está marcado como «por confirmar».",
+   "estado": "revisada",
+   "aviso": "Ficha revisada: el criterio de Juan manda. El resto reúne lo que el sitio ya dice del puesto y principios generales de juego.",
    "resumen": "El lateral derecho (2) es el puesto que más cambia de función en el modelo del club. Con línea de 4 da amplitud o entra por dentro; con línea de 3 se cierra y es el tercer central (el 5, el 4 y el 2). Por eso se prepara como defensor de duelo y de cobertura y como atacante de recorrido largo.",
    "perfil": [
     {
@@ -410,10 +410,12 @@
      "hace": [
       "Con línea de 4: da amplitud si el 7 viene por dentro y entra al carril interior si el 7 se queda abierto.",
       "En la salida: apoyo bajo y abierto para recibir del portero o del 4 y progresar hacia el 6 o el 8.",
-      "Con línea de 3: sale conduciendo si el rival presiona con dos, para atraer y fijar."
+      "Con línea de 3: sale conduciendo si el rival presiona con dos, para atraer y fijar.",
+      "Balón por el centro: pueden subir los dos. Balón por una banda: el de ese lado se suma del todo y el contrario es más conservador.",
+      "Como lateral interiorizado (desde Sub-15), ocupa el carril interior como un volante más."
      ],
      "noHace": [
-      "Subir al mismo tiempo que el 3.",
+      "Subir a fondo cuando el balón va por la banda del 3.",
       "Quedarse a la altura del 7 sin ofrecer una línea de pase."
      ]
     },
@@ -421,7 +423,7 @@
      "id": "tad",
      "titulo": "Transición ataque-defensa (vigilancia)",
      "hace": [
-      "Uno sube y uno se queda: si el 3 ataca, el 2 mantiene la vigilancia con el 4, el 5 y el 6.",
+      "Si el ataque va por la banda del 3, el 2 se guarda y mantiene la vigilancia con el 4, el 5 y el 6.",
       "Si el balón se pierde por el lado contrario, cierra por dentro hacia el 4.",
       "Contrapresiona solo si está cerca del balón; si no, se coloca."
      ],
@@ -472,7 +474,7 @@
     {
      "id": "Z3",
      "rango": "72–105 m (aprox.)",
-     "texto": "Llega a la línea de fondo o al borde del área para el pase atrás. Su tarea en el balón parado depende del plan del club."
+     "texto": "Llega a la línea de fondo o al borde del área para el pase atrás. En el córner a favor se queda para el rebote o para cortar la contra."
     }
    ],
    "sistemas": [
@@ -486,7 +488,7 @@
     },
     {
      "s": "1-4-1-2-1-2 (rombo)",
-     "t": "Los laterales son la única amplitud: suben, pero nunca los dos a la vez."
+     "t": "Los laterales son la única amplitud: suben los dos si la jugada va por el centro; si va por una banda, el contrario se guarda."
     },
     {
      "s": "1-3-4-3, 1-3-4-1-2 y 1-5-3-2",
@@ -521,13 +523,13 @@
     },
     {
      "c": "Marcador y minuto",
-     "t": "Ganando y con poco tiempo, se queda y cierra el carril interior. Perdiendo, sube en secuencia con el 7, sin que suban los dos laterales."
+     "t": "Ganando y con poco tiempo, se queda y cierra el carril interior. Perdiendo, sube en secuencia con el 7; si suben los dos laterales, el 6 y los centrales sostienen la vigilancia."
     }
    ],
    "errores": [
     {
-     "e": "Suben el 2 y el 3 a la vez",
-     "c": "Uno sube y uno se queda: la vigilancia necesita tres detrás del balón."
+     "e": "Suben los dos a fondo con el balón en una banda",
+     "c": "El del lado contrario se guarda. Solo suben a la par si la jugada va por el centro y el 6 y los centrales quedan detrás del balón."
     },
     {
      "e": "Recibe de espaldas y pegado a la línea",
@@ -581,7 +583,7 @@
     "puntuacion": "Gol azul = 1; gol azul con vigilancia correcta = 2; contragolpe rojo que llega a una mini-portería = 2 puntos rojos.",
     "progresiones": [
      "Los rojos añaden un extremo muy abierto por la izquierda.",
-     "El 3 también puede subir: solo uno de los dos laterales a la vez."
+     "Regla de Juan: si el balón va por el centro pueden subir los dos laterales; si va por una banda, solo el de ese lado."
     ],
     "regresiones": [
      "Cuatro rojos en vez de seis.",
@@ -611,14 +613,14 @@
     },
     {
      "tipo": "opcion",
-     "enunciado": "El 3 sube a dar amplitud y se pierde el balón. ¿Qué hace el 2?",
+     "enunciado": "El ataque va por la banda del 3, que sube, y se pierde el balón. ¿Qué hace el 2?",
      "opciones": [
       "Sube también para presionar arriba",
       "Se queda y cierra por dentro con el 4 mientras el 3 vuelve",
       "Se pega a la banda a esperar"
      ],
      "correcta": 1,
-     "explicacion": "Uno sube y uno se queda: el 2 sostiene la vigilancia junto al 4, el 5 y el 6 hasta que el 3 vuelve.",
+     "explicacion": "Con el balón en una banda, el lateral contrario es más conservador: el 2 sostiene la vigilancia junto al 4, el 5 y el 6 hasta que el 3 vuelve.",
      "nivel": 1
     },
     {
@@ -634,13 +636,7 @@
      "nivel": 1
     }
    ],
-   "porConfirmar": [
-    "Cuál de los dos laterales se queda por defecto en la vigilancia.",
-    "Cuándo el 2 entra al carril interior y cuándo da amplitud en el 1-4-3-3, según lo que haga el 7.",
-    "Qué hace el 2 cuando baja el 6 como tercer central (línea de 5, 6 y 4).",
-    "Su tarea en el balón parado ofensivo y defensivo.",
-    "Distancias y carga de carrera del 2 en Jaguares: el sitio no tiene datos propios."
-   ],
+   "porConfirmar": [],
    "propio": {
     "claves": [
      "En la versión preferida del 1-3-4-3 es el carrilero derecho: ida y vuelta por todo el carril, con el 6 cubriendo entre los centrales.",
@@ -651,13 +647,35 @@
      "carrilero-2",
      "defender-sin-pelota"
     ]
-   }
+   },
+   "criterio": [
+    {
+     "t": "Quién sube y quién se queda",
+     "v": "Si la jugada va por el carril central, el 2 y el 3 pueden progresar a la par. Si va por una banda, el de ese lado se suma totalmente y el contrario es un poco más conservador. En el 1-3-4-3, los dos se suman al ataque para formar una línea de 5."
+    },
+    {
+     "t": "Por fuera o por dentro",
+     "v": "Depende del extremo: si el 7 se queda abierto, el 2 va por dentro; si el 7 se cierra, el 2 da la amplitud."
+    },
+    {
+     "t": "Lateral interiorizado",
+     "v": "Se usa desde Sub-15: el lateral se mete al carril interior como un volante más."
+    },
+    {
+     "t": "Córner a favor",
+     "v": "Se queda cazando el rebote o listo para cortar la contra."
+    },
+    {
+     "t": "Córner en contra",
+     "v": "Cuida un palo."
+    }
+   ]
   },
   {
    "id": "3",
    "nombre": "Lateral izquierdo",
-   "estado": "borrador",
-   "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
+   "estado": "revisada",
+   "aviso": "Ficha revisada: el criterio de Juan manda. El resto reúne lo que el sitio ya dice del puesto y principios generales de juego.",
    "resumen": "El lateral izquierdo (3) da la amplitud por la izquierda con línea de 4, o entra por dentro si el 11 queda abierto. Por regla del club, nunca es el tercer central de la línea de 3 (suele ser más débil en tareas defensivas que el derecho). Sin balón, marca al extremo rival y se queda con el volante cuando el extremo del equipo salta.",
    "perfil": [
     {
@@ -721,11 +739,12 @@
      "titulo": "Organización ofensiva",
      "hace": [
       "Da amplitud si el 11 viene por dentro; entra al carril interior si el 11 se queda abierto.",
-      "Con laterales invertidos (desde Sub-17), el 3 puede ocupar el carril interior.",
-      "Apoya bajo y abierto en la salida."
+      "Como lateral interiorizado (desde Sub-15), ocupa el carril interior como un volante más.",
+      "Apoya bajo y abierto en la salida.",
+      "Balón por el centro: pueden subir los dos. Balón por una banda: el de ese lado se suma del todo y el contrario es más conservador."
      ],
      "noHace": [
-      "Subir al mismo tiempo que el 2.",
+      "Subir a fondo cuando el balón va por la banda del 2.",
       "Quedarse a la altura del 11 sin ofrecer línea de pase."
      ]
     },
@@ -733,7 +752,7 @@
      "id": "tad",
      "titulo": "Transición ataque-defensa (vigilancia)",
      "hace": [
-      "Uno sube y uno se queda: si el 2 ataca, el 3 mantiene la vigilancia con el 5, el 4 y el 6.",
+      "Si el ataque va por la banda del 2, el 3 se guarda y mantiene la vigilancia con el 5, el 4 y el 6.",
       "Si el 3 sube, el 5 cierra su lado.",
       "Vuelve rápido a cerrar por dentro."
      ],
@@ -784,7 +803,7 @@
     {
      "id": "Z3",
      "rango": "72–105 m (aprox.)",
-     "texto": "Llega a la línea de fondo o al borde del área para el pase atrás; su tarea en balón parado la fija el plan del club."
+     "texto": "Llega a la línea de fondo o al borde del área para el pase atrás. En el córner a favor se queda para el rebote o para cortar la contra."
     }
    ],
    "sistemas": [
@@ -794,7 +813,7 @@
     },
     {
      "s": "1-4-4-2, 1-4-5-1 y 1-4-1-4-1",
-     "t": "Sube en secuencia con el 11 y el 8; nunca los dos laterales a la vez."
+     "t": "Sube en secuencia con el 11 y el 8; los dos a la vez solo si la jugada va por el centro."
     },
     {
      "s": "1-3-4-3, 1-3-4-1-2 y 1-5-3-2",
@@ -802,7 +821,7 @@
     },
     {
      "s": "1-4-1-2-1-2 (rombo)",
-     "t": "Los laterales son la única amplitud: suben, pero no los dos a la vez."
+     "t": "Los laterales son la única amplitud: suben los dos si la jugada va por el centro; si va por una banda, el contrario se guarda."
     }
    ],
    "rival": {
@@ -825,13 +844,13 @@
     },
     {
      "c": "Marcador y minuto",
-     "t": "Ganando y con poco tiempo, se queda y cierra el carril interior. Perdiendo, sube en secuencia con el 11 sin que suban los dos laterales."
+     "t": "Ganando y con poco tiempo, se queda y cierra el carril interior. Perdiendo, sube en secuencia con el 11; si suben los dos laterales, el 6 y los centrales sostienen la vigilancia."
     }
    ],
    "errores": [
     {
-     "e": "Suben el 2 y el 3 a la vez",
-     "c": "Uno sube y uno se queda: la vigilancia necesita tres detrás del balón."
+     "e": "Suben los dos a fondo con el balón en una banda",
+     "c": "El del lado contrario se guarda. Solo suben a la par si la jugada va por el centro y el 6 y los centrales quedan detrás del balón."
     },
     {
      "e": "Sale sin cobertura del 5",
@@ -877,7 +896,7 @@
     "puntuacion": "Gol azul = 1; gol azul con vigilancia correcta = 2; contragolpe rojo que llega a una mini-portería = 2 para los rojos.",
     "progresiones": [
      "Los rojos añaden un extremo muy abierto por la derecha.",
-     "Los dos laterales pueden subir, pero solo uno a la vez."
+     "Regla de Juan: si el balón va por el centro pueden subir los dos laterales; si va por una banda, solo el de ese lado."
     ],
     "regresiones": [
      "Cuatro rojos en vez de seis.",
@@ -907,14 +926,14 @@
     },
     {
      "tipo": "opcion",
-     "enunciado": "El 2 sube a dar amplitud y se pierde el balón. ¿Qué hace el 3?",
+     "enunciado": "El ataque va por la banda del 2, que sube, y se pierde el balón. ¿Qué hace el 3?",
      "opciones": [
       "Sube también",
       "Se queda y cierra por dentro con el 5, el 4 y el 6",
       "Se pega a la banda"
      ],
      "correcta": 1,
-     "explicacion": "Uno sube y uno se queda: el 3 sostiene la vigilancia.",
+     "explicacion": "Con el balón en una banda, el lateral contrario es más conservador: el 3 sostiene la vigilancia con el 5, el 4 y el 6.",
      "nivel": 1
     },
     {
@@ -930,13 +949,7 @@
      "nivel": 1
     }
    ],
-   "porConfirmar": [
-    "Cuándo el 3 entra al carril interior y cuándo da amplitud en el 1-4-3-3.",
-    "Qué hace el 3 cuando el 2 es el tercer central (línea de 3).",
-    "Rol del 3 con laterales invertidos desde Sub-17.",
-    "Su tarea en balón parado.",
-    "Confirmar la estructura 3-2-4-1 de la tarjeta 1-4-1-4-1 (corregida a 2 como tercer central): quién da la amplitud por cada lado."
-   ],
+   "porConfirmar": [],
    "propio": {
     "claves": [
      "Carrilero de ida y vuelta, con sacrificio físico por el equipo.",
@@ -946,7 +959,37 @@
     "mv": [
      "defender-sin-pelota"
     ]
-   }
+   },
+   "criterio": [
+    {
+     "t": "Quién sube y quién se queda",
+     "v": "Si la jugada va por el carril central, el 3 y el 2 pueden progresar a la par. Si va por una banda, el de ese lado se suma totalmente y el contrario es un poco más conservador. En el 1-3-4-3, los dos se suman al ataque para formar una línea de 5."
+    },
+    {
+     "t": "Por fuera o por dentro",
+     "v": "Depende del extremo: si el 11 se queda abierto, el 3 va por dentro; si el 11 se cierra, el 3 da la amplitud."
+    },
+    {
+     "t": "Lateral interiorizado",
+     "v": "Se usa desde Sub-15: el lateral se mete al carril interior como un volante más."
+    },
+    {
+     "t": "Cuando el 2 se cierra como central",
+     "v": "El 3 espera a que la jugada sea segura y entonces sube como carrilero."
+    },
+    {
+     "t": "1-4-1-4-1 con balón",
+     "v": "El 3 da la amplitud por la izquierda y el 7 por la derecha; el 10 y el 11 van por dentro."
+    },
+    {
+     "t": "Córner a favor",
+     "v": "Se queda cazando el rebote o listo para cortar la contra."
+    },
+    {
+     "t": "Córner en contra",
+     "v": "Cuida un palo."
+    }
+   ]
   },
   {
    "id": "4",

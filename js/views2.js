@@ -211,7 +211,7 @@
         <div><h3>Solo en el modelo Jaguares</h3><ul class="clean">${DOS.jaguares.map(t => `<li>${h(t)}</li>`).join('')}</ul></div>
         <div><h3>Solo en el modelo propio</h3><ul class="clean">${DOS.propio.map(t => `<li>${h(t)}</li>`).join('')}</ul></div>
       </div>
-      <h2>La voz: innegociable del modelo propio</h2><p>Cada pase va acompañado de un impulso con la voz que motiva, contagia al equipo y presiona psicológicamente al rival. Los jugadores usan voces de alerta, de dirección de juego, de motivación y de corrección. Estas son algunas:</p>
+      <h2>La voz: innegociable del modelo propio</h2><p>Cada pase va acompañado de un impulso con la voz que motiva, contagia al equipo y presiona psicológicamente al rival. Los jugadores usan voces de alerta, de dirección de juego, de motivación y de corrección. Para corregir usan casi las mismas indicaciones. Estas son algunas:</p>
       <div class="tbl"><table class="stack"><thead><tr><th>Tipo</th><th>Voz</th><th>Qué significa</th></tr></thead><tbody>${VOCES.map(([a, b, c]) => `<tr><td data-l="Tipo"><strong>${h(a)}</strong></td><td data-l="Voz">${h(b)}</td><td data-l="Qué significa">${h(c)}</td></tr>`).join('')}</tbody></table></div>
       <ul class="clean"><li>Voces cortas, de una o dos palabras, y las mismas para todos.</li><li>En las tareas: el pase sin voz no vale, o el punto vale doble si hubo voz antes del pase.</li><li>La presión al rival se hace con energía y volumen, nunca con insultos ni gritándole para distraerlo: eso se sanciona con amarilla.</li></ul>
       <h2>Pizarras del modelo propio</h2><div class="grid" id="mpz"></div>`;
