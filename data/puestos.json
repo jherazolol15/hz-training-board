@@ -1776,7 +1776,7 @@
     {
      "id": "Z3",
      "rango": "72–105 m (aprox.)",
-     "texto": "Corta la contra y protege el borde del área. Si recupera en un córner a favor, reparte hacia afuera para lanzar otra vez."
+     "texto": "Se queda afuera del área, pero cerca: gana el rebote y corta la contra mientras el 8 entra. Si recupera en un córner a favor, reparte hacia afuera para lanzar otra vez."
     }
    ],
    "sistemas": [
@@ -1956,6 +1956,10 @@
     {
      "t": "Vigilancia",
      "v": "Cuando suben los dos laterales, se queda armando la línea de 3 con los centrales."
+    },
+    {
+     "t": "Cuando el equipo ataca el área",
+     "v": "Se queda afuera, pero cerca, atento al rebote y a la contra. El que entra es el 8."
     },
     {
      "t": "Córner a favor",
@@ -2257,7 +2261,7 @@
    "nombre": "Volante mixto",
    "estado": "revisada",
    "aviso": "Ficha revisada: el criterio de Juan manda. El resto reúne lo que el sitio ya dice del puesto y principios generales de juego.",
-   "resumen": "El volante mixto (8) conecta la salida con el ataque: baja junto al 6 para formar el 3+2, sube a los carriles interiores y espera cerca del área para el rebote. Sin balón salta sobre los pivotes rivales, cierra la espalda de los laterales que suben y contrapresiona tras pérdida.",
+   "resumen": "El volante mixto (8) conecta la salida con el ataque: baja junto al 6 para formar el 3+2, sube a los carriles interiores y llega de segunda línea al área. Sin balón salta sobre los pivotes rivales, cierra la espalda de los laterales que suben y contrapresiona tras pérdida.",
    "perfil": [
     {
      "t": "Físico",
@@ -2298,11 +2302,11 @@
     {
      "gesto": "Llegada de segunda línea",
      "claves": [
-      "Quedarse cerca del borde del área cuando el 10 recibe entre líneas.",
-      "Estar perfilado al arco para el rebote o el pase atrás.",
-      "Rematar de primera o volver a abrir la jugada."
+      "Salir de detrás del 9 cuando el 10 recibe en el pocket.",
+      "Atacar el segundo palo en los centros.",
+      "Rematar de primera tras pase atrás."
      ],
-     "error": "Meterse al área y dejar el borde sin nadie."
+     "error": "Llegar al mismo espacio que el 10."
     },
     {
      "gesto": "Salto y contrapresión",
@@ -2357,7 +2361,7 @@
      "titulo": "Transición defensa-ataque",
      "hace": [
       "Ofrecer una línea de pase vertical al recuperar y atacar el espacio.",
-      "Acompañar al 9 desde atrás, cerca del borde del área."
+      "Acompañar al 9 con una llegada desde segunda línea."
      ],
      "noHace": [
       "Salir sin ver quién vigila."
@@ -2383,7 +2387,7 @@
     {
      "id": "Z3",
      "rango": "72–105 m (aprox.)",
-     "texto": "Espera afuera, cerca del borde del área, para el rebote o el pase atrás. En balón parado, también el rechace."
+     "texto": "Llega de segunda línea; en balón parado, rechace en el borde del área."
     }
    ],
    "sistemas": [
@@ -2428,7 +2432,7 @@
     },
     {
      "c": "Marcador y minuto",
-     "t": "Ganando, se queda cerca del 6. Perdiendo, se acerca más al área."
+     "t": "Ganando, se queda cerca del 6. Perdiendo, llega más al área."
     }
    ],
    "errores": [
@@ -2446,7 +2450,7 @@
     },
     {
      "e": "Llega al mismo sitio que el 10",
-     "c": "Escalonarse: el 10 entra y el 8 queda cerca del borde."
+     "c": "Escalonarse: uno al primer palo, otro al borde."
     }
    ],
    "pizarras": [
@@ -2509,14 +2513,14 @@
     },
     {
      "tipo": "opcion",
-     "enunciado": "El 10 recibe entre líneas y el equipo ataca el área. ¿Dónde se ubica el 8?",
+     "enunciado": "¿Cuándo llega el 8 de segunda línea?",
      "opciones": [
-      "Afuera, cerca del borde, para el rebote o el pase atrás",
-      "En el área chica, junto al 9",
-      "A la altura de los centrales"
+      "Cuando el 10 recibe en el pocket y el 9 fija",
+      "Siempre que el 6 recibe",
+      "Nunca"
      ],
      "correcta": 0,
-     "explicacion": "El 8 espera afuera pero cerca: gana el rebote, remata el pase atrás y ayuda a cortar la contra.",
+     "explicacion": "Cuando el 10 recibe entre líneas, el 8 llega por detrás.",
      "nivel": 1
     },
     {
@@ -2535,7 +2539,7 @@
    "porConfirmar": [],
    "propio": {
     "claves": [
-     "Volante todoterreno: recupera, entrega seguro y acompaña el ataque cerca del área.",
+     "Volante todoterreno: recupera, entrega seguro y llega.",
      "En la versión preferida del 1-3-4-3 juega por dentro junto al 10, y el 2 es el carrilero derecho.",
      "En la alternativa, con el 2 cerrado como central, el 8 va por la banda: ida y vuelta, con llegada al área o centro.",
      "En el 1-3-4-1-2 juega por dentro junto al 6."
@@ -2552,7 +2556,7 @@
     },
     {
      "t": "Llegada al área",
-     "v": "Es preferible que espere afuera, pero cerca, listo para el rebote."
+     "v": "Entra al área desde segunda línea. El que se queda afuera es el 6."
     }
    ]
   },
