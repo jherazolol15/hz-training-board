@@ -1647,9 +1647,9 @@
   {
    "id": "6",
    "nombre": "Volante de recuperación",
-   "estado": "borrador",
-   "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
-   "resumen": "El volante de recuperación (6) es el eje de la salida y de la vigilancia. Con balón se incrusta entre los centrales (3+2) o se ofrece libre a la espalda de las puntas rivales. Sin balón protege el espacio delante de los centrales y casi nunca salta lejos. En la línea de 3 del club, baja como tercer central cuando los delanteros rivales son el 9 y el 10.",
+   "estado": "revisada",
+   "aviso": "Ficha revisada: el criterio de Juan manda. El resto reúne lo que el sitio ya dice del puesto y principios generales de juego.",
+   "resumen": "El volante de recuperación (6) es el eje de la salida y de la vigilancia. Con balón se incrusta entre los centrales (3+2) o se ofrece libre a la espalda de las puntas rivales. Sin balón protege el espacio delante de los centrales y, si el bloque está compacto, sale a presionar. En la línea de 3 del club, baja como tercer central cuando los delanteros rivales son el 9 y el 10.",
    "perfil": [
     {
      "t": "Físico",
@@ -1713,7 +1713,8 @@
      "hace": [
       "Con línea de 4: se incrusta entre los centrales (3+2) o se queda libre entre las puntas, según cómo presione el rival.",
       "Si su 10 se queda con él, se incrusta o baja un interior para darle salida.",
-      "Sostiene mientras los interiores suben a los carriles interiores."
+      "Sostiene mientras los interiores suben a los carriles interiores.",
+      "Baja a recibir, triangula y juega un pase que supere una línea rival."
      ],
      "noHace": [
       "Quedarse pegado a un central sin ofrecer línea de pase.",
@@ -1736,12 +1737,12 @@
      "id": "od",
      "titulo": "Organización defensiva",
      "hace": [
-      "Protege el espacio delante de los centrales, como escoba, casi sin sumarse a la línea de medios.",
+      "Protege el espacio delante de los centrales y sale a presionar cuando el bloque está compacto.",
       "Vigila al 10 rival o al punta que baja; contra dos puntas y un 10, controla al 10.",
       "Marca la distancia con los interiores: si el interior sale, el 6 cierra su espalda."
      ],
      "noHace": [
-      "Salir a presionar lejos de su zona y dejar vacío el pocket."
+      "Salir a presionar con el equipo partido: deja vacío el espacio delante de los centrales."
      ]
     },
     {
@@ -1775,7 +1776,7 @@
     {
      "id": "Z3",
      "rango": "72–105 m (aprox.)",
-     "texto": "Vigila la segunda jugada fuera del área y protege el borde contra el rechace."
+     "texto": "Corta la contra y protege el borde del área. Si recupera en un córner a favor, reparte hacia afuera para lanzar otra vez."
     }
    ],
    "sistemas": [
@@ -1833,8 +1834,8 @@
      "c": "Al menos un interior debe quedar a su altura mientras el otro sube."
     },
     {
-     "e": "Salta lejos y deja el pocket vacío",
-     "c": "Orientar y temporizar desde su zona; que el compañero más cercano salte."
+     "e": "Sale a presionar con el equipo partido",
+     "c": "Salir solo si las líneas están juntas; si no, orientar y temporizar desde su zona."
     },
     {
      "e": "Se incrusta en la misma línea que los centrales",
@@ -1929,13 +1930,7 @@
      "nivel": 1
     }
    ],
-   "porConfirmar": [
-    "Cuándo el 6 se incrusta y cuándo se ofrece libre, según el criterio del club por categoría.",
-    "Qué hace el 6 cuando baja como tercer central (línea de 5, 6 y 4) y cómo cambian el 8 y el 2.",
-    "Distancias de referencia entre el 6, los centrales y los interiores.",
-    "Qué se pide al 6 en el balón parado.",
-    "Datos de carga y recorrido del 6 en Jaguares."
-   ],
+   "porConfirmar": [],
    "propio": {
     "claves": [
      "Es el volante de recuperación que además arma, construye y surte el ataque: no solo corta. Juan lo llama «el 5»; en la numeración del sitio es el 6.",
@@ -1948,7 +1943,25 @@
      "lateralizar-z1",
      "raumdeuter"
     ]
-   }
+   },
+   "criterio": [
+    {
+     "t": "En la salida",
+     "v": "Baja para recibir, triangular al rival y superar una línea con el pase. Así se genera superioridad numérica y ventaja para progresar."
+    },
+    {
+     "t": "Al defender",
+     "v": "Si el equipo tiene un bloque compacto, sale a presionar para que el rival no progrese."
+    },
+    {
+     "t": "Vigilancia",
+     "v": "Cuando suben los dos laterales, se queda armando la línea de 3 con los centrales."
+    },
+    {
+     "t": "Córner a favor",
+     "v": "Vigila y corta cualquier contra. Si recupera la pelota, la reparte hacia afuera para lanzar de nuevo."
+    }
+   ]
   },
   {
    "id": "7",
@@ -2242,9 +2255,9 @@
   {
    "id": "8",
    "nombre": "Volante mixto",
-   "estado": "borrador",
-   "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
-   "resumen": "El volante mixto (8) conecta la salida con el ataque: baja junto al 6 para formar el 3+2, sube a los carriles interiores y llega de segunda línea al área. Sin balón salta sobre los pivotes rivales, cierra la espalda de los laterales que suben y contrapresiona tras pérdida.",
+   "estado": "revisada",
+   "aviso": "Ficha revisada: el criterio de Juan manda. El resto reúne lo que el sitio ya dice del puesto y principios generales de juego.",
+   "resumen": "El volante mixto (8) conecta la salida con el ataque: baja junto al 6 para formar el 3+2, sube a los carriles interiores y espera cerca del área para el rebote. Sin balón salta sobre los pivotes rivales, cierra la espalda de los laterales que suben y contrapresiona tras pérdida.",
    "perfil": [
     {
      "t": "Físico",
@@ -2285,11 +2298,11 @@
     {
      "gesto": "Llegada de segunda línea",
      "claves": [
-      "Salir de detrás del 9 cuando el 10 recibe en el pocket.",
-      "Atacar el segundo palo en los centros.",
-      "Rematar de primera tras pase atrás."
+      "Quedarse cerca del borde del área cuando el 10 recibe entre líneas.",
+      "Estar perfilado al arco para el rebote o el pase atrás.",
+      "Rematar de primera o volver a abrir la jugada."
      ],
-     "error": "Llegar al mismo espacio que el 10."
+     "error": "Meterse al área y dejar el borde sin nadie."
     },
     {
      "gesto": "Salto y contrapresión",
@@ -2344,7 +2357,7 @@
      "titulo": "Transición defensa-ataque",
      "hace": [
       "Ofrecer una línea de pase vertical al recuperar y atacar el espacio.",
-      "Acompañar al 9 con una llegada desde segunda línea."
+      "Acompañar al 9 desde atrás, cerca del borde del área."
      ],
      "noHace": [
       "Salir sin ver quién vigila."
@@ -2370,7 +2383,7 @@
     {
      "id": "Z3",
      "rango": "72–105 m (aprox.)",
-     "texto": "Llega de segunda línea; en balón parado, rechace en el borde del área."
+     "texto": "Espera afuera, cerca del borde del área, para el rebote o el pase atrás. En balón parado, también el rechace."
     }
    ],
    "sistemas": [
@@ -2415,7 +2428,7 @@
     },
     {
      "c": "Marcador y minuto",
-     "t": "Ganando, se queda cerca del 6. Perdiendo, llega más al área."
+     "t": "Ganando, se queda cerca del 6. Perdiendo, se acerca más al área."
     }
    ],
    "errores": [
@@ -2433,7 +2446,7 @@
     },
     {
      "e": "Llega al mismo sitio que el 10",
-     "c": "Escalonarse: uno al primer palo, otro al borde."
+     "c": "Escalonarse: el 10 entra y el 8 queda cerca del borde."
     }
    ],
    "pizarras": [
@@ -2496,14 +2509,14 @@
     },
     {
      "tipo": "opcion",
-     "enunciado": "¿Cuándo llega el 8 de segunda línea?",
+     "enunciado": "El 10 recibe entre líneas y el equipo ataca el área. ¿Dónde se ubica el 8?",
      "opciones": [
-      "Cuando el 10 recibe en el pocket y el 9 fija",
-      "Siempre que el 6 recibe",
-      "Nunca"
+      "Afuera, cerca del borde, para el rebote o el pase atrás",
+      "En el área chica, junto al 9",
+      "A la altura de los centrales"
      ],
      "correcta": 0,
-     "explicacion": "Cuando el 10 recibe entre líneas, el 8 llega por detrás.",
+     "explicacion": "El 8 espera afuera pero cerca: gana el rebote, remata el pase atrás y ayuda a cortar la contra.",
      "nivel": 1
     },
     {
@@ -2519,16 +2532,10 @@
      "nivel": 1
     }
    ],
-   "porConfirmar": [
-    "Cuándo el 8 baja junto al 6 y cuándo el 10.",
-    "Jerarquía de rotaciones con el lateral y el extremo.",
-    "Tarea del 8 en el balón parado (rechace en el borde).",
-    "Carga de carrera del 8 en Jaguares.",
-    "Quién salta primero entre el 8 y el 10."
-   ],
+   "porConfirmar": [],
    "propio": {
     "claves": [
-     "Volante todoterreno: recupera, entrega seguro y llega.",
+     "Volante todoterreno: recupera, entrega seguro y acompaña el ataque cerca del área.",
      "En la versión preferida del 1-3-4-3 juega por dentro junto al 10, y el 2 es el carrilero derecho.",
      "En la alternativa, con el 2 cerrado como central, el 8 va por la banda: ida y vuelta, con llegada al área o centro.",
      "En el 1-3-4-1-2 juega por dentro junto al 6."
@@ -2537,7 +2544,17 @@
      "carrilero-2",
      "lateralizar-z1"
     ]
-   }
+   },
+   "criterio": [
+    {
+     "t": "Apoyo al 6",
+     "v": "Si el 6 necesita ayuda en la salida, el que baja es el 8, no el 10."
+    },
+    {
+     "t": "Llegada al área",
+     "v": "Es preferible que espere afuera, pero cerca, listo para el rebote."
+    }
+   ]
   },
   {
    "id": "9",
@@ -2831,8 +2848,8 @@
   {
    "id": "10",
    "nombre": "Volante ofensivo",
-   "estado": "borrador",
-   "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
+   "estado": "revisada",
+   "aviso": "Ficha revisada: el criterio de Juan manda. El resto reúne lo que el sitio ya dice del puesto y principios generales de juego.",
    "resumen": "El volante ofensivo (10) vive entre líneas, a la espalda del medio rival. Recibe en el pocket, gira y filtra al 9 o al extremo. Con 3-2-5 ocupa el carril interior junto al 8. Si su marcador (el 6 rival) lo vigila, el 9 baja a arrastrarlo o el 10 sale por fuera de él. En balón parado ocupa al portero o lanza.",
    "perfil": [
     {
@@ -2884,7 +2901,7 @@
      "gesto": "Remate y balón parado",
      "claves": [
       "Rematar de primera tras pase atrás.",
-      "Lanzar con rosca al palo largo.",
+      "Si cobra, preferir el balón que se abre, alejándose del portero.",
       "En córner, ocupar al portero sin agarrarlo."
      ],
      "error": "Rematar sin mirar el arco."
@@ -2920,7 +2937,8 @@
      "titulo": "Organización defensiva",
      "hace": [
       "Tapa a su 6 o al pivote, como una punta, orientando hacia fuera.",
-      "En 1-4-4-2, el 10 es la segunda punta junto al 9."
+      "En 1-4-4-2, el 10 es la segunda punta junto al 9.",
+      "Si el 6 rival se suma al ataque, lo sigue para no quedar en inferioridad en el medio."
      ],
      "noHace": [
       "Salir a presionar sin que el 9 cierre el pase."
@@ -2993,7 +3011,7 @@
     },
     {
      "c": "Marcador y minuto",
-     "t": "Ganando, baja a ayudar a los mediocentros. Perdiendo, se queda entre líneas."
+     "t": "Ganando, baja a ayudar a los volantes. Perdiendo, se queda entre líneas, salvo que el 6 rival suba y deje al equipo en inferioridad."
     }
    ],
    "errores": [
@@ -3010,8 +3028,8 @@
      "c": "Mirar al 9 antes de recibir."
     },
     {
-     "e": "Lanza sin planificar",
-     "c": "Fijar el rol en el balón parado."
+     "e": "Cobra sin haberlo demostrado",
+     "c": "Cobra el que tiene seguridad y ya probó en los entrenamientos que lo hace bien."
     }
    ],
    "pizarras": [
@@ -3097,13 +3115,7 @@
      "nivel": 1
     }
    ],
-   "porConfirmar": [
-    "Cuándo el 10 baja y cuándo el 8.",
-    "Su tarea defensiva en presión alta por categoría.",
-    "Quién lanza tiros libres y córners.",
-    "Carga y recorrido del 10 en Jaguares.",
-    "Perfil de pierna para el lanzamiento."
-   ],
+   "porConfirmar": [],
    "propio": {
     "claves": [
      "El volante creativo es fundamental en este modelo: rompe esquemas, guiones y partidos trabados.",
@@ -3114,7 +3126,25 @@
      "lateralizar-z1",
      "raumdeuter"
     ]
-   }
+   },
+   "criterio": [
+    {
+     "t": "Sin balón",
+     "v": "Defiende cuanto sea necesario: entre más difícil es el rival, más debe defender, sobre todo si su 6 se suma al ataque. La clave está en el mediocampo: nunca en inferioridad, siempre igualdad o superioridad."
+    },
+    {
+     "t": "Libertad",
+     "v": "Se mueve con libertad, siempre y cuando sea funcional para el equipo."
+    },
+    {
+     "t": "En la salida",
+     "v": "No es el que baja a ayudar al 6: esa tarea es del 8."
+    },
+    {
+     "t": "Tiros libres y córners",
+     "v": "Los cobradores los determinan los jugadores. La exigencia es que quien cobre lo haga con seguridad y confianza, y que ya haya demostrado que lo hace bien. Preferencia: el balón abriéndose."
+    }
+   ]
   },
   {
    "id": "11",
