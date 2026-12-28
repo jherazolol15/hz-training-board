@@ -15,9 +15,9 @@
     m.innerHTML = `<section class="band"><h1>Puestos</h1><p class="lead">${h(P.intro)}</p></section>
       <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))">${Array.from({ length: 11 }, (_, i) => String(i + 1)).map(n => {
       const ok = hay.has(n);
-      return `<${ok ? `a href="#puesto/${n}"` : 'div'} class="card" style="text-decoration:none;color:inherit${ok ? '' : ';opacity:.55'}"><h3 style="margin:0">${n} · ${h(nom(P, n))}</h3><p class="muted" style="margin:6px 0 0">${ok ? 'Ficha disponible' : 'Próximamente'}</p></${ok ? 'a' : 'div'}>`;
+      return `<${ok ? `a href="#puesto/${n}"` : 'div'} class="card" style="text-decoration:none;color:inherit${ok ? '' : ';opacity:.55'}"><h3 style="margin:0">${n} · ${h(nom(P, n))}</h3><p class="muted" style="margin:6px 0 0">${ok ? (P.puestos.find(p => String(p.id) === n).estado === 'revisada' ? '✓ Revisada por Juan' : 'En borrador') : 'Próximamente'}</p></${ok ? 'a' : 'div'}>`;
     }).join('')}</div>
-      <p class="muted">Las 11 fichas están en borrador: revísalas con el cuerpo técnico antes de usarlas en clase.</p>`;
+      <p class="muted">Las fichas en borrador todavía tienen puntos por confirmar: revísalas con el cuerpo técnico antes de usarlas en clase.</p>`;
   }
 
   async function ficha(m, P, id) {
@@ -28,7 +28,8 @@
     const ej = p.ejercicio;
     m.innerHTML = `<section class="band"><p class="muted" style="margin:0"><a href="#puestos">← Puestos</a></p><h1>${h(p.id)} · ${h(p.nombre)}</h1><p class="lead">${h(p.resumen)}</p></section>
       ${p.aviso ? `<div class="note">${h(p.aviso)}</div>` : ''}
-      <nav class="subtabs" aria-label="Partes de la ficha">${[['pf', 'Perfil'], ...(p.propio ? [['mp', 'Modelo propio']] : []), ['te', 'Técnica'], ['mo', 'Momentos'], ['zo', 'Zonas'], ['si', 'Sistemas y rival'], ['co', 'Condiciones'], ['er', 'Errores'], ['pz', 'Pizarras'], ['ej', 'Ejercicio'], ['ev', 'Evalúate'], ['pc', 'Por confirmar']].map(([k, t]) => `<a href="#puesto/${h(p.id)}" data-s="p-${k}">${t}</a>`).join('')}</nav>
+      <nav class="subtabs" aria-label="Partes de la ficha">${[...(p.criterio ? [['cr', 'Criterio de Juan']] : []), ['pf', 'Perfil'], ...(p.propio ? [['mp', 'Modelo propio']] : []), ['te', 'Técnica'], ['mo', 'Momentos'], ['zo', 'Zonas'], ['si', 'Sistemas y rival'], ['co', 'Condiciones'], ['er', 'Errores'], ['pz', 'Pizarras'], ['ej', 'Ejercicio'], ['ev', 'Evalúate'], ...((p.porConfirmar || []).length ? [['pc', 'Por confirmar']] : [])].map(([k, t]) => `<a href="#puesto/${h(p.id)}" data-s="p-${k}">${t}</a>`).join('')}</nav>
+      ${p.criterio ? sec('cr', 'Criterio de Juan', `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">${p.criterio.map(x => `<div class="card"><h3>${h(x.t)}</h3><p>${h(x.v)}</p></div>`).join('')}</div>`) : ''}
       ${sec('pf', 'Perfil del puesto', `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))">${p.perfil.map(x => `<div class="card"><h3>${h(x.t)}</h3><p>${h(x.v)}</p></div>`).join('')}</div>`)}
       ${p.propio ? sec('mp', 'En el modelo propio', `<div class="card"><span class="tag mod">Modelo propio</span>${ul(p.propio.claves)}<p style="margin-bottom:0"><strong>Pizarras:</strong> ${p.propio.mv.map(i => (D.movimientos || []).find(x => x.id === i)).filter(Boolean).map(x => `<a href="#mv/${h(x.id)}">${h(x.nombre)}</a>`).join(' · ')}</p></div>`) : ''}
       ${sec('te', 'Técnica específica', `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">${p.tecnica.map(g => `<div class="card"><h3>${h(g.gesto)}</h3>${ul(g.claves)}<p class="muted"><strong>Error típico:</strong> ${h(g.error)}</p></div>`).join('')}</div>`)}
@@ -41,7 +42,7 @@
       ${sec('pz', 'Pizarras', `<p class="muted">Estas pizarras ya existen en el sitio; aquí se muestran con el foco en el ${h(p.id)}.</p><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">${p.pizarras.map((z, i) => `<div><h3>${h(z.t)}</h3><div id="pz${i}"></div></div>`).join('')}</div>`)}
       ${sec('ej', 'Ejercicio: ' + (ej && ej.nombre || ''), ej ? `<div class="card"><p><strong>Objetivo:</strong> ${h(ej.objetivo)}</p><p class="muted">${h(ej.jugadores)} · campo de ${ej.espacio[0]} × ${ej.espacio[1]} m · ${h(ej.duracion)}</p><h3>Reglas</h3>${ul(ej.reglas)}<p><strong>Puntuación:</strong> ${h(ej.puntuacion)}</p><h3>Progresiones</h3>${ul(ej.progresiones)}<h3>Regresiones</h3>${ul(ej.regresiones)}<p class="muted">Material: ${h((ej.material || []).join(', '))}.</p>${ej.nota ? `<p class="muted"><em>${h(ej.nota)}</em></p>` : ''}</div>` : '')}
       ${sec('ev', 'Evalúate', '<div id="pq"></div>')}
-      ${sec('pc', 'Por confirmar con el cuerpo técnico', `<div class="note">${ul(p.porConfirmar)}</div>`)}`;
+      ${(p.porConfirmar || []).length ? sec('pc', 'Por confirmar con el cuerpo técnico', `<div class="note">${ul(p.porConfirmar)}</div>`) : ''}`;
     // pizarras reutilizadas
     p.pizarras.forEach((z, i) => {
       const fr = z.enf ? (E && (E.cruces.find(c => c.id === z.enf) || {}).frames) : ((D.movimientos || []).find(x => x.id === z.mv) || {}).frames;

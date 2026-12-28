@@ -17,7 +17,7 @@
   {
    "id": "1",
    "nombre": "Portero",
-   "estado": "borrador",
+   "estado": "revisada",
    "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
    "resumen": "El portero (1) es el jugador extra de la salida y el último defensor. Con balón es el +1 de la primera línea: fija a un presionador y suelta el pase. Sin balón comanda la defensa con la voz, se adelanta como líbero cuando la línea sube y se queda con el tiro lejano. Además tiene reglas propias de tiempo (8 s con las manos) que cambian su rutina.",
    "perfil": [
@@ -83,7 +83,9 @@
      "hace": [
       "Es el +1 de la primera línea: si presionan dos, 3+2; si presiona uno, 2+3 o 4+1.",
       "Juega al central abierto o al 6 libre, después de fijar.",
-      "Contra hombre a hombre, es el libre: fija a un presionador y suelta."
+      "Contra hombre a hombre, es el libre: fija a un presionador y suelta.",
+      "Sale en largo si la presión no deja huecos, si los extremos tienen espacio o si el rival está descolocado.",
+      "Después de pasar se ofrece otra vez, para que la pelota siga circulando."
      ],
      "noHace": [
       "Pasar al central presionado sin fijar.",
@@ -108,7 +110,8 @@
      "hace": [
       "Comunica y coloca la barrera en los tiros libres (9,15 m, cierra el palo cercano; él cubre el lejano).",
       "En inferioridad: el defensor tapa el pase y el portero se queda con el tiro lejano.",
-      "Se queda con los centros que puede atrapar y avisa al zonal."
+      "Se queda con los centros que puede atrapar y avisa al zonal.",
+      "Con la línea alta se adelanta hasta la línea del mediocampo."
      ],
      "noHace": [
       "Salir sin avisar."
@@ -119,7 +122,8 @@
      "titulo": "Transición defensa-ataque",
      "hace": [
       "Reanuda rápido con la mano o el pie, tras comprobar a quién se la juega.",
-      "Con balón en las manos tiene 8 s (córner para el rival si se pasa): los compañeros se abren ya."
+      "Con balón en las manos tiene 8 s (córner para el rival si se pasa): los compañeros se abren ya.",
+      "Mira primero a los extremos y al 9; si no están libres, juega rápido con el lateral de la banda despoblada."
      ],
      "noHace": [
       "Retener el balón 8 s sin que la estructura esté colocada."
@@ -285,13 +289,7 @@
      "nivel": 1
     }
    ],
-   "porConfirmar": [
-    "Cuándo el portero sale corto o largo según la presión.",
-    "Altura del portero como líbero por categoría.",
-    "Tarea del portero en el balón parado ofensivo y en el penal.",
-    "Perfil de pierna para el pase.",
-    "Rutina de reanudación en la Liga de Córdoba."
-   ],
+   "porConfirmar": [],
    "propio": {
     "claves": [
      "Es el primer atacante: si recupera con las manos y el rival quedó volcado, busca de inmediato la carrera del 7 o del 11.",
@@ -302,7 +300,37 @@
      "portero-extremo",
      "lateralizar-z1"
     ]
-   }
+   },
+   "criterio": [
+    {
+     "t": "Salir en corto",
+     "v": "Cuando queremos tener la pelota y jugar con seguridad, y cuando el rival planta bloque medio o bajo. También si presiona arriba pero deja huecos: mientras la presión no sea efectiva, seguimos saliendo en corto."
+    },
+    {
+     "t": "Salir en largo",
+     "v": "Cuando la presión es asfixiante y no deja huecos; cuando nuestros extremos tienen buen espacio; o para un ataque rápido con el rival descolocado."
+    },
+    {
+     "t": "Altura como líbero",
+     "v": "Con la línea arriba, llega hasta pisar la línea del mediocampo."
+    },
+    {
+     "t": "Córner a favor",
+     "v": "Se adelanta hasta el mediocampo, siempre que el rival no esté buscando el contraataque."
+    },
+    {
+     "t": "Penal en contra",
+     "v": "Espera y elige un lado."
+    },
+    {
+     "t": "Pie",
+     "v": "Basta con uno bueno. Lo importante es que sea una opción más para que la pelota siga circulando."
+    },
+    {
+     "t": "Al atrapar el balón",
+     "v": "Primero busca a los extremos o al delantero. Si no están, juega rápido con los laterales por las bandas, que suelen quedar despobladas después de un ataque rival."
+    }
+   ]
   },
   {
    "id": "2",

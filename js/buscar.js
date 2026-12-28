@@ -28,7 +28,7 @@
     (D.recursos || []).forEach(r => add('recurso', r.titulo, r.autor || '', httpsOk(r.url) || '#biblioteca', !!httpsOk(r.url), [r.ideas, r.pregunta, r.tema]));
     E.videos.forEach(v => add('video', v.titulo, v.canal || '', v.yt ? 'https://www.youtube.com/watch?v=' + v.yt : (httpsOk(v.url) || '#videos'), true, [v.tema, v.por_que]));
     E.inv.forEach(f => add('inv', f.titulo, '', '#inv-' + f.id, false, [f.idea, f.claves, f.hallazgos, f.para_ti]));
-    ((D.puestos && D.puestos.puestos) || []).forEach(p => add('puesto', p.id + ' · ' + p.nombre, 'Puesto', '#puesto/' + p.id, false, [p.resumen, p.perfil, p.tecnica, p.momentos, p.zonas, p.sistemas, p.rival && p.rival.texto, p.condiciones, p.errores, p.propio && ['Modelo propio', p.propio.claves]]));
+    ((D.puestos && D.puestos.puestos) || []).forEach(p => add('puesto', p.id + ' · ' + p.nombre, 'Puesto', '#puesto/' + p.id, false, [p.resumen, p.perfil, p.tecnica, p.momentos, p.zonas, p.sistemas, p.rival && p.rival.texto, p.condiciones, p.errores, p.propio && ['Modelo propio', p.propio.claves], p.criterio]));
     ((D.contexto && D.contexto.secciones) || []).forEach(s => (s.puntos || []).forEach(p => add('colombia', p.titulo, s.titulo, '#colombia', false, [p.texto])));
     ((D.enfrentar && D.enfrentar.cruces) || []).forEach(c => add('enfrentar', c.titulo, 'Rival ' + c.rival, '#enf/' + c.id, false, [c.texto, 'Bielsa', (c.marcas || []).map(x => x.propio + ' con ' + x.rival).join(', ')]));
     (D.categorias || []).forEach(c => add('colombia', c.nombre, 'Categoría', '#colombia', false, [c.organizador, c.formato, c.nota]));
