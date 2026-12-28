@@ -87,6 +87,112 @@
   const CRUCES = [['4-3-3', ['2v1 (+POR) / 3v3', '2v2 → bajar el 6 / 3v2', '2v1 / 3v3', '2v3 → bajar el 6 / 3v2+2', '2v2 / 3v3', '2v1 / 3v3']],
     ['4-4-2', ['2v3 / 2v3', '2v2 / 2v2', '2v1 / 2v3', '2v3 / 2v4', '2v2 / 2v3', '2v1 / 2v3']], ['3-4-3', ['3v3 (+POR) / 2v3', '3v2 / 2v2', '3v1 / 2v3', '3v3 / 2v2', '3v2 / 2v3', '3v1 / 2v3']],
     ['3-4-1-2', ['3v3 / 3v3', '3v2 / 3v2', '3v1 / 3v3', '3v3 / 3v2', '3v2 / 3v3', '3v1 / 3v3']], ['4-5-1 / 4-1-4-1', ['2v3 / 3v3', '2v2 / 3v2', '2v1 / 3v3', '2v3 / 3v2', '2v2 / 3v3', '2v1 / 3v3']]];
+  const blank = () => ({ texto: '', eq: [], rv: [], flechas: [], zonas: [], material: [] });
+  const dbReady = () => !!(S.db);
+  const CLAUDE_URL = 'https://claude.ai/artifact/R14dwrQt21zk8xJbtMVZru';
+  const enApp = () => !(window.claude && window.claude.use);
+  const linkClaude = t => `<a href="${CLAUDE_URL}" target="_blank" rel="noopener">${t}</a>`;
+  const fmtDate = t => t ? new Date(t).toLocaleDateString('es-CO', { day: 'numeric', month: 'short' }) : '';
+  async function names(ids) { try { if (!S.user || !ids.length) return {}; return await S.user.profiles(ids) || {}; } catch { return {}; } }
+  const subs = [];
+  window.addEventListener('hashchange', () => { while (subs.length) { try { subs.pop()(); } catch { } } });
+  function listen(q, cb, el) {
+    if (!S.db) { if (el) el.innerHTML = enApp() ? `<div class="empty">En la app esto se guarda solo en este dispositivo. Para compartirlo con el cuerpo técnico usa la ${linkClaude('versión en Claude')}.</div>` : '<div class="empty">Para guardar y compartir con el cuerpo técnico abre la plataforma con tu cuenta.</div>'; return; }
+    let timer = setTimeout(() => { if (el) el.insertAdjacentHTML('afterbegin', '<p class="muted">Los datos aún no responden; puede que la lista esté desactualizada.</p>'); }, 10000);
+    try { subs.push(q.onSnapshot(s => { clearTimeout(timer); cb(s); }, () => { clearTimeout(timer); if (el) el.innerHTML = '<div class="empty">No se pudo leer la lista compartida.</div>'; })); } catch { clearTimeout(timer); }
+  }
+
+  /* ---------- PIZARRA ---------- */
+  V.pizarra = (m) => {
+    const seed = S.boardSeed; S.boardSeed = null;
+    let titulo = seed ? seed.titulo : 'Nueva pizarra', docId = seed && seed.id || null, campo = seed && seed.campo || null;
+    const tools = [['mover', 'Mover'], ['eq', '<span class="sw" style="background:var(--blue)"></span>Azul'], ['rv', '<span class="sw" style="background:var(--red)"></span>Rojo'], ['balon', '⚪ Balón'], ['pase', 'Pase'], ['conduccion', 'Conducción'], ['desmarque', 'Desmarque'], ['presion', 'Presión'], ['zona-a', 'Zona azul'], ['zona-b', 'Zona naranja'], ['zona-c', 'Zona amarilla'], ['borrar', 'Borrar']];
+    m.innerHTML = `${seed && seed.copia ? `<div class="note" id="copia"><strong>Copia de «${h(seed.copia)}».</strong> Lo que cambies aquí no modifica el original.${seed.volver ? ` <a href="${h(seed.volver)}">← Volver</a>` : ''}</div>` : ''}<h1>Pizarra táctica</h1><p class="muted">Coloca formaciones, mueve jugadores, dibuja pases y desmarques, y crea jugadas paso a paso. Atacamos hacia la derecha (hacia arriba en el teléfono). En el celular, con «Mover» la pantalla desliza al pasar el dedo por el césped; para mover una ficha, tóquela para seleccionarla y arrástrela (toque el césped para soltarla y volver a deslizar). El botón «12» cambia las fichas entre números y puestos.</p>
+      <div class="two"><div>
+        <div class="row" style="margin-bottom:8px"><input id="pt" value="${h(titulo)}" aria-label="Título de la pizarra" style="flex:1 1 220px"><button class="btn" id="sv">Guardar</button></div>
+        <div id="eb"></div>
+        <label for="tx" style="margin-top:8px">Texto de este paso</label><textarea id="tx" placeholder="Qué pasa en este paso…" style="min-height:60px"></textarea>
+        <div class="row" style="margin-top:8px"><button class="btn small" id="add">+ Añadir paso</button><button class="btn ghost small" id="del">Eliminar paso</button><button class="btn ghost small" id="clr">Vaciar</button><button class="btn ghost small" id="ia">Comentar con IA</button><button class="btn ghost small" id="cp">Copiar JSON</button></div>
+        <div class="row" style="margin-top:8px"><button class="btn ghost small" id="un" disabled title="Deshacer (Ctrl+Z)">↶ Deshacer</button><button class="btn ghost small" id="png">Descargar imagen (PNG)</button></div><div id="pngv"></div>
+        <p class="muted" id="msg"></p>
+      </div><div>
+        <h3>Herramienta</h3><div class="tools" id="tl">${tools.map(([k, n]) => `<button class="tool" data-t="${k}">${n}</button>`).join('')}</div>
+        <h3>Material</h3><div class="tools" id="mt">${Object.entries(window.HZMat).map(([k, n]) => `<button class="tool" data-t="${k}">${h(n)}</button>`).join('')}</div>
+        <div id="selBox" class="hidden"><label for="rn">Etiqueta del jugador seleccionado</label><input id="rn" maxlength="4"></div>
+        <h3>Formaciones</h3>
+        <div class="row"><div style="flex:1 1 140px"><label for="fo">Azul</label><select id="fo"><option value="">—</option>${FIDS.map(id => `<option value="${id}">${h(fName(id))}</option>`).join('')}</select></div><div style="flex:1 1 120px"><label for="fov">Vista</label><select id="fov">${Object.entries(VIEWN).map(([k, n]) => `<option value="${k}">${n}</option>`).join('')}</select></div></div>
+        <div class="row"><div style="flex:1 1 140px"><label for="fr">Rojo</label><select id="fr"><option value="">—</option>${FIDS.map(id => `<option value="${id}">${h(fName(id))}</option>`).join('')}</select></div><div style="flex:1 1 120px"><label for="frv">Vista</label><select id="frv">${Object.entries(VIEWN).map(([k, n]) => `<option value="${k}" ${k === 'defensa' ? 'selected' : ''}>${n}</option>`).join('')}</select></div></div>
+        <h3>Campo</h3><div class="row"><select id="cm" style="flex:1 1 140px"><option value="full">Campo completo 105×68</option><option value="half">Media cancha (campo rival)</option><option value="drill">Espacio de ejercicio</option></select><input id="cw" type="number" min="5" max="105" value="${campo ? campo.w : 40}" aria-label="Largo (m)" style="width:90px"><input id="ch" type="number" min="5" max="68" value="${campo ? campo.h : 30}" aria-label="Ancho (m)" style="width:90px"></div>
+        <h3>Pizarras del cuerpo técnico</h3><div id="ls"></div>
+      </div></div>`;
+    const B = new HZBoard($('#eb', m), { editable: true, campo });
+    B.load(seed && seed.frames && seed.frames.length ? seed.frames : [blank()], seed && seed.paso || 0);
+    if (window.HZPresent) $('#msg', m).before(HZPresent.buttons('pizarra', null, () => ({ titulo: $('#pt', m).value, campo, frames: B.frames })));
+    $('#cm', m).value = campo ? 'drill' : (seed && seed.vista === 'mitad' ? 'half' : 'full');
+    if (!campo && seed && seed.vista === 'mitad') { B.zoomMode = 'mitad'; B.draw(); }
+    B.onZoom = z => { if (!campo) $('#cm', m).value = z === 'mitad' ? 'half' : 'full'; };
+    B.onHist = can => { $('#un', m).disabled = !can; };
+    $('#un', m).onclick = () => { if (!B.undo()) msg('No hay nada que deshacer.'); };
+    const keyU = e => { if (!document.body.contains($('#un', m))) { document.removeEventListener('keydown', keyU); return; } const tag = (e.target && e.target.tagName) || ''; if ((e.ctrlKey || e.metaKey) && !e.shiftKey && (e.key === 'z' || e.key === 'Z') && !/INPUT|TEXTAREA|SELECT/.test(tag)) { e.preventDefault(); B.undo(); } };
+    document.addEventListener('keydown', keyU);
+    $('#png', m).onclick = async () => {
+      const t = $('#pt', m).value || 'Pizarra'; let blob;
+      try { blob = await B.png(t); } catch { blob = null; }
+      if (!blob) { msg('No se pudo crear la imagen en este navegador.'); return; }
+      const u = URL.createObjectURL(blob), name = (t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9 _-]+/g, '').trim().replace(/\s+/g, '-') || 'pizarra') + (B.frames.length > 1 ? '-paso-' + (B.i + 1) : '') + '.png';
+      try { const a = document.createElement('a'); a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove(); } catch { }
+      $('#pngv', m).innerHTML = `<div class="card" style="margin-top:8px"><p class="muted" style="margin-top:0">Imagen del paso ${B.i + 1}. Si no se descargó sola, mantenga presionada la imagen (o clic derecho) y elija «Guardar imagen».</p><img src="${u}" alt="Imagen de la pizarra: ${h(t)}" style="width:100%;border-radius:8px"><div class="row" style="margin-top:8px"><a class="btn small" href="${u}" download="${h(name)}">Descargar</a><button class="btn ghost small" id="pngx">Cerrar</button></div></div>`;
+      $('#pngx', m).onclick = () => { $('#pngv', m).innerHTML = ''; };
+    };
+    const tx = $('#tx', m), msg = t => { $('#msg', m).textContent = t; };
+    const sync = () => { tx.value = (B.cur && B.cur.texto) || ''; const s = B.selected(); $('#selBox', m).classList.toggle('hidden', !(s && s.item && (s.col === 'eq' || s.col === 'rv'))); if (s && s.item) $('#rn', m).value = String(s.item.r || ''); };
+    B.onStep = sync; B.onChange = sync; sync();
+    const setTool = t => { B.tool = t; $$('.tool', m).forEach(b => b.classList.toggle('on', b.dataset.t === t)); };
+    $$('.tool', m).forEach(b => b.onclick = () => setTool(b.dataset.t)); setTool('mover');
+    $('#rn', m).onchange = e => B.renameSel(e.target.value.trim().slice(0, 4));
+    tx.oninput = () => { B.cur.texto = tx.value; B.frames[B.i] = clone(B.cur); B.ui(); };
+    tx.onchange = () => B.commit();
+    const place = () => {
+      const fo = D.formaciones.find(f => f.id === $('#fo', m).value), fr = D.formaciones.find(f => f.id === $('#fr', m).value);
+      if (fo) B.cur.eq = clone(fo.posiciones[$('#fov', m).value] || fo.posiciones.nominal);
+      if (fr) B.cur.rv = mirror(fr.posiciones[$('#frv', m).value] || fr.posiciones.nominal);
+      B.changed();
+    };
+    ['#fo', '#fov', '#fr', '#frv'].forEach(s => $(s, m).onchange = place);
+    const setCampo = () => { const v = $('#cm', m).value, d = v === 'drill'; campo = d ? { w: Math.max(5, Math.min(105, +$('#cw', m).value || 40)), h: Math.max(5, Math.min(68, +$('#ch', m).value || 30)) } : null; B.o.campo = campo; if (!d) B.zoomMode = v === 'half' ? 'mitad' : 'auto'; B.draw(); };
+    ['#cm', '#cw', '#ch'].forEach(s => $(s, m).onchange = setCampo);
+    $('#add', m).onclick = () => { B.frames.splice(B.i + 1, 0, clone(B.cur)); B.frames[B.i + 1].flechas = []; B.frames[B.i + 1].texto = ''; B.go(B.i + 1, false); B.commit(); msg('Paso añadido: mueve los jugadores a su nueva posición; al reproducir se animará el movimiento.'); };
+    $('#del', m).onclick = () => { if (B.frames.length < 2) { B.frames = [blank()]; B.go(0); B.commit(); return; } B.frames.splice(B.i, 1); B.go(Math.max(0, B.i - 1)); B.commit(); };
+    $('#clr', m).onclick = () => { B.cur = blank(); B.changed(); };
+    $('#cp', m).onclick = async () => { try { await navigator.clipboard.writeText(JSON.stringify({ titulo: $('#pt', m).value, campo, frames: B.frames })); msg('JSON copiado.'); } catch { msg('No se pudo copiar en esta vista.'); } };
+    $('#ia', m).onclick = () => { S.chatSeed = `Comenta esta pizarra ("${$('#pt', m).value}"). Atacamos hacia x=105. Dime qué funciona, qué riesgos ves y dos alternativas:\n` + JSON.stringify({ campo, frames: B.frames }).slice(0, 6000); location.hash = 'asistente'; };
+    $('#sv', m).onclick = async () => {
+      if (!S.db || !S.uid) {
+        const l = lsGet('pizarras', []); const id = docId || ('p' + Date.now().toString(36)); docId = id;
+        const body = { id, titulo: $('#pt', m).value.slice(0, 120) || 'Pizarra', campo, vista: $('#cm', m).value === 'half' ? 'mitad' : '', frames: B.frames, t: Date.now() };
+        const i = l.findIndex(x => x.id === id); if (i >= 0) l.splice(i, 1); l.unshift(body); lsSet('pizarras', l.slice(0, 40)); localList(); msg('Guardada en este dispositivo.'); return;
+      }
+      const body = { titulo: $('#pt', m).value.slice(0, 120) || 'Pizarra', campo, vista: $('#cm', m).value === 'half' ? 'mitad' : '', frames: B.frames, autor: S.uid, t: Date.now() };
+      try { if (docId) await S.db.doc('pizarras/' + docId).set(body); else { const ref = await S.db.collection('pizarras').add(body); docId = ref.id; } msg('Guardada y compartida con el cuerpo técnico.'); }
+      catch (e) { msg(e && e.code === 'quota_exceeded' ? 'No hay espacio: borra pizarras antiguas.' : 'No se pudo guardar (puede que tu acceso sea solo de lectura).'); }
+    };
+    const ls = $('#ls', m);
+    if (S.db) listen(S.db.collection('pizarras').orderBy('t', 'desc').limit(60), async snap => {
+      const docs = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+      const nm = await names([...new Set(docs.map(d => d.autor).filter(Boolean))]);
+      ls.innerHTML = docs.length ? docs.map(d => `<div class="card" style="margin-bottom:8px"><strong>${h(d.titulo)}</strong><p class="muted">${h((nm[d.autor] || {}).name || 'Alguien del cuerpo técnico')} · ${h(fmtDate(d.t))} · ${(d.frames || []).length} pasos</p><div class="row"><button class="btn small" data-o="${h(d.id)}">Abrir</button>${d.autor === S.uid ? `<button class="btn ghost small" data-x="${h(d.id)}">Borrar</button>` : ''}</div></div>`).join('') : '<div class="empty">Aún no hay pizarras guardadas.</div>';
+      $$('[data-o]', ls).forEach(b => b.onclick = () => { const d = docs.find(x => x.id === b.dataset.o); S.boardSeed = { id: d.id, titulo: d.titulo, campo: d.campo, vista: d.vista, frames: d.frames }; V.pizarra(m); });
+      $$('[data-x]', ls).forEach(b => b.onclick = async () => { try { await S.db.doc('pizarras/' + b.dataset.x).delete(); } catch { } });
+    }, ls); else localList();
+    function localList() {
+      const docs = lsGet('pizarras', []);
+      ls.innerHTML = docs.length ? docs.map(d => `<div class="card" style="margin-bottom:8px"><strong>${h(d.titulo)}</strong><p class="muted">En este dispositivo · ${h(fmtDate(d.t))} · ${(d.frames || []).length} pasos</p><div class="row"><button class="btn small" data-o="${h(d.id)}">Abrir</button><button class="btn ghost small" data-x="${h(d.id)}">Borrar</button></div></div>`).join('') : '<div class="empty">Aún no hay pizarras guardadas en este dispositivo.</div>';
+      $$('[data-o]', ls).forEach(b => b.onclick = () => { const d = docs.find(x => x.id === b.dataset.o); S.boardSeed = { id: d.id, titulo: d.titulo, campo: d.campo, vista: d.vista, frames: d.frames }; V.pizarra(m); });
+      $$('[data-x]', ls).forEach(b => b.onclick = () => { lsSet('pizarras', lsGet('pizarras', []).filter(x => x.id !== b.dataset.x)); if (docId === b.dataset.x) docId = null; localList(); });
+    }
+  };
+
+  /* ---------- FORMACIONES ---------- */
   V.formaciones = (m) => {
     m.innerHTML = `<section class="band"><h1>Formaciones</h1><p class="lead">${D.formaciones.length} sistemas, cada uno en tres vistas (nominal, con balón y sin balón), con sus cruces, su transición defensiva y una jugada animada.</p></section>
       <div class="grid" id="fg">${D.formaciones.map(f => `<a class="tile of" href="#f-${h(f.id)}"><div class="thumb" data-fid="${h(f.id)}"></div><div class="tb">${f.jaguares ? '<span class="tag mod">Modelo Jaguares</span>' : ''}${f.propio ? '<span class="tag mod">Modelo propio</span>' : ''}<h3>${h(f.nombre)}</h3><p class="muted">${h(f.resumen)}</p></div></a>`).join('') || '<div class="empty">Cargando formaciones…</div>'}</div>
@@ -125,12 +231,12 @@
     const bqInfo = () => { $('#bqt', m).textContent = BTXT[bq] + ' Cifras aproximadas, por confirmar con el cuerpo técnico.'; };
     bqInfo();
     if (window.HZPresent) $('.band', m).appendChild(HZPresent.buttons('formacion', f.id, null, true));
-    const B = boardIn($('#fb', m), frames(), { auto: false });
+    const B = boardIn($('#fb', m), frames(), { auto: false, titulo: f.nombre });
     B.onStep = i => $$('#vw .chip', m).forEach(c => c.classList.toggle('on', +c.dataset.i === i));
     $$('#vw .chip', m).forEach(c => c.onclick = () => B.go(+c.dataset.i, true));
     $$('#bq .chip', m).forEach(c => c.onclick = () => { bq = c.dataset.b; lsSet('bq', bq); $$('#bq .chip', m).forEach(x => x.classList.toggle('on', x === c)); B.load(frames(), B.i); bqInfo(); });
     $('#vs', m).onchange = e => { vs = e.target.value; lsSet('vs:' + id, vs); const i = B.i; B.load(frames(), i); $$('tbody tr', m).forEach(tr => { }); V.formacion(m, id); };
-    if (f.jugada) boardIn($('#jb', m), f.jugada.frames || []);
+    if (f.jugada) boardIn($('#jb', m), f.jugada.frames || [], { titulo: f.jugada.titulo });
     if (window.HZX) HZX.cruces($('#xcru', m), f, fName);
     if (window.HZ.enfFormacion) window.HZ.enfFormacion($('#xenf', m), f.id, vs, fName);
     if (window.HZE) HZE.videos($('#xvid', m), { k: 'formacion', id: f.id });

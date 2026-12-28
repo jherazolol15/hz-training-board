@@ -23,7 +23,7 @@
   }
   const h = s => window.hzEsc(s);
   const url = u => (typeof u === 'string' && /^https:\/\//.test(u)) ? u : '';
-  function mini(el, frames, opts) { const b = new HZBoard(el, Object.assign({ controls: (frames || []).length > 1 }, opts || {})); b.load(frames || []); return b; }
+  function mini(el, frames, opts) { const b = new HZBoard(el, Object.assign({ controls: (frames || []).length > 1, abrir: true }, opts || {})); b.load(frames || []); return b; }
 
   /* lección: error contra corrección */
   function errores(el, L) {

@@ -47,7 +47,7 @@
     p.pizarras.forEach((z, i) => {
       const fr = z.enf ? (E && (E.cruces.find(c => c.id === z.enf) || {}).frames) : ((D.movimientos || []).find(x => x.id === z.mv) || {}).frames;
       const el = $('#pz' + i, m);
-      if (fr && fr.length && el) boardIn(el, fr); else if (el) el.innerHTML = '<p class="muted">Pizarra no disponible.</p>';
+      if (fr && fr.length && el) boardIn(el, fr, { titulo: z.t }); else if (el) el.innerHTML = '<p class="muted">Pizarra no disponible.</p>';
     });
     window.HZ.quiz($('#pq', m), p.preguntas.map(q => ({ ...q })), {});
     // pestañas: desplazan a la sección

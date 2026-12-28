@@ -3,6 +3,9 @@ Ejecutar desde la raíz del repo después de cualquier cambio:  python3 tools/bu
 import os, json, hashlib, re
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(root)
+js = ''.join(open(os.path.join('js', f)).read() for f in sorted(os.listdir('js')) if f.endswith('.js'))
+faltan = [v for v in re.findall(r'data-v="(\w+)"', open('index.html').read()) if not re.search(r'\bV\.' + v + r'\s*=', js)]
+if faltan: raise SystemExit('ERROR: secciones del menú sin vista en js/: ' + ', '.join(faltan))
 skip_dirs = ('.git', 'tools', 'lotes')
 files = []
 for d, ds, fs in os.walk('.'):

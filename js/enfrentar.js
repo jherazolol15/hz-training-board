@@ -30,7 +30,7 @@
         <div><h3>Si el rival lo juega</h3>${comoRival.length ? `<ul class="clean">${uniq(comoRival).map(c => `<li>Nosotros en ${h(c.propio)}: ${lnk(c)}</li>`).join('')}</ul>` : '<p class="muted">Sin respuesta en los apuntes.</p>'}</div>
       </div>`;
     const BQ = window.HZ.bloques, bq0 = BQ ? lsGet('bq', 'orig') : 'orig';
-    if (par) { const b = boardIn($('#xeb', el), BQ ? BQ.bloqueFrames(par.frames, bq0, 'defensa') : par.frames); setTimeout(() => { try { b.play(); } catch { } }, 400); }
+    if (par) { const b = boardIn($('#xeb', el), BQ ? BQ.bloqueFrames(par.frames, bq0, 'defensa') : par.frames, { titulo: par.titulo }); setTimeout(() => { try { b.play(); } catch { } }, 400); }
   };
   V.enfrentar = async (m) => {
     m.innerHTML = '<p class="muted">Cargando…</p>';
@@ -67,7 +67,7 @@
       $$('#ev .chip', ec).forEach(b => b.onclick = () => { cid = b.dataset.c; show(); });
       if (B && B.stop) try { B.stop(); } catch { }
       $$('#ebq .chip', ec).forEach(b => b.onclick = () => { lsSet('bq', b.dataset.b); show(); });
-      B = boardIn($('#eb', ec), window.HZ.bloques ? window.HZ.bloques.bloqueFrames(c.frames, lsGet('bq', 'orig'), 'defensa') : c.frames);
+      B = boardIn($('#eb', ec), window.HZ.bloques ? window.HZ.bloques.bloqueFrames(c.frames, lsGet('bq', 'orig'), 'defensa') : c.frames, { titulo: c.titulo });
       setTimeout(() => { try { B.play(); } catch { } }, 400);
       try { history.replaceState(null, '', '#enf/' + c.id); } catch { }
     };

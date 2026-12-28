@@ -108,6 +108,14 @@
   const NIVELES = ['Sin empezar', 'Reconoce', 'Explica', 'Aplica en situación nueva', 'Diagnostica y corrige', 'Diseña y transfiere'];
 
   /* ---------- componentes ---------- */
+  // abre una copia editable de cualquier pizarra del sitio
+  function abrirPizarra(b) {
+    let t = b.o.titulo || '', n = b.el;
+    while (!t && n && n.id !== 'main') { let p = n.previousElementSibling; while (p && !t) { const q = /^H[1-4]$/.test(p.tagName) ? p : [...p.querySelectorAll('h1,h2,h3,h4')].pop(); if (q) t = q.textContent; p = p.previousElementSibling; } n = n.parentElement; }
+    t = String(t || 'Pizarra').trim().slice(0, 110);
+    S.boardSeed = { titulo: t + ' (copia)', copia: t, volver: location.hash || '#inicio', campo: b.o.campo ? { ...b.o.campo } : null, paso: b.i, frames: JSON.parse(JSON.stringify(b.frames)) };
+    location.hash = 'pizarra';
+  }
   function boardIn(el, frames, opts = {}) { const b = new HZBoard(el, opts); b.load(frames || []); return b; }
   function drillCampo(ej) {
     const e = Array.isArray(ej && ej.espacio) ? ej.espacio : null; if (!e || !ej.frame) return null;
@@ -281,7 +289,7 @@
       ${L.problema ? `<section class="card" id="s-pb" style="margin:16px 0"><h2 style="margin-top:0">Antes de la teoría: ¿qué harías?</h2><div class="two pb"><div id="pbB"></div><div><p><strong>${h(L.problema.enunciado)}</strong></p><label for="pbT">Tu idea (se guarda en tu progreso)</label><textarea id="pbT">${h((S.P.notas || {})[L.id] || '')}</textarea></div></div></section>` : ''}
       <div class="two" id="s-pz"><div>
         <h2>En la pizarra${L.pizarra && L.pizarra.titulo ? ': ' + h(L.pizarra.titulo) : ''}</h2><div id="lb"></div>
-        <div class="row" style="margin-top:10px"><button class="btn ghost small" id="toEd">Editar en la pizarra</button><button class="btn ghost small" id="toIA">Preguntar al asistente</button></div>
+        <div class="row" style="margin-top:10px"><button class="btn ghost small" id="toIA">Preguntar al asistente</button></div>
       </div><div>
         <h2>El concepto</h2>${(L.concepto || []).map(t => `<p>${h(t)}</p>`).join('')}
         ${L.claves && L.claves.length ? `<h3>Claves</h3><ul class="clean">${L.claves.map(t => `<li>${h(t)}</li>`).join('')}</ul>` : ''}
@@ -322,15 +330,14 @@
     if (window.HZPresent) $('.band', m).appendChild(HZPresent.buttons('leccion', L.id, null, true));
     if (window.HZE) { HZE.videos($('#xvid', m), { k: 'leccion', id: L.id }); HZE.invRel($('#xinv', m), { k: 'leccion', id: L.id }); }
     if (window.HZX) { HZX.errores($('#xerr', m), L); $$('.xrol', m).forEach(el => HZX.rol(el, el.dataset.p)); }
-    if (L.problema && L.problema.frame) boardIn($('#pbB', m), [L.problema.frame], { controls: false });
+    if (L.problema && L.problema.frame) boardIn($('#pbB', m), [L.problema.frame], { controls: false, abrir: true, titulo: L.titulo + ': problema' });
     const t = $('#pbT', m); if (t) t.onchange = () => { S.P.notas = S.P.notas || {}; S.P.notas[L.id] = t.value.slice(0, 2000); saveP(); };
-    if (L.pizarra && L.pizarra.frames) boardIn($('#lb', m), L.pizarra.frames);
-    if (ej.frame) boardIn($('#eb', m), [ej.frame], { controls: false, campo: drillCampo(ej) });
+    if (L.pizarra && L.pizarra.frames) boardIn($('#lb', m), L.pizarra.frames, { titulo: L.titulo });
+    if (ej.frame) boardIn($('#eb', m), [ej.frame], { controls: false, abrir: true, titulo: ej.nombre || L.titulo, campo: drillCampo(ej) });
     quiz($('#qz', m), L.evaluacion || [], { lid: L.id });
     const tabs = $$('.subtabs a', m);
     tabs.forEach(a => a.onclick = e => { e.preventDefault(); const t = $('#' + a.dataset.sec, m); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) tabs.forEach(a => a.classList.toggle('on', a.dataset.sec === en.target.id)); }), { rootMargin: '-140px 0px -60% 0px' }); tabs.forEach(a => { const t = $('#' + a.dataset.sec, m); if (t) io.observe(t); }); }
-    $('#toEd', m).onclick = () => { S.boardSeed = { titulo: L.titulo, frames: (L.pizarra && L.pizarra.frames) || [] }; location.hash = 'pizarra'; };
     $('#toIA', m).onclick = () => { S.chatSeed = `Sobre la lección "${L.titulo}" (${catName(S.cat)}): `; location.hash = 'asistente'; };
     $('#toLab', m).onclick = () => { S.labSeed = { leccion: L.id, objetivo: L.titulo, ej }; };
   };
@@ -362,7 +369,7 @@
   V.videos = m => window.HZE ? HZE.viewVideos(m) : (m.innerHTML = '');
   V.investigacion = m => window.HZE ? HZE.viewInv(m) : (m.innerHTML = '');
   /* ---------- router ---------- */
-  window.HZ = { thumb, D, S, V, h, $, $$, url, lsGet, lsSet, boardIn, quiz, consejoCard, catName, lid2hash, MOM, MOM_ORDER, CATS, VUELTAS, saveP, lp, record, m2, semaforo, countPlayers, NIVELES, lvlBar };
+  window.HZ = { thumb, abrirPizarra, D, S, V, h, $, $$, url, lsGet, lsSet, boardIn, quiz, consejoCard, catName, lid2hash, MOM, MOM_ORDER, CATS, VUELTAS, saveP, lp, record, m2, semaforo, countPlayers, NIVELES, lvlBar };
   function route() {
     const hash = decodeURIComponent(location.hash.slice(1)) || 'inicio';
     const m = $('#main');
