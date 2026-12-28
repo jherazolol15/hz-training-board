@@ -1974,8 +1974,8 @@
   {
    "id": "7",
    "nombre": "Extremo derecho",
-   "estado": "borrador",
-   "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
+   "estado": "revisada",
+   "aviso": "Ficha revisada: el criterio de Juan manda. El resto reúne lo que el sitio ya dice del puesto y principios generales de juego.",
    "resumen": "El extremo derecho (7) da amplitud o entra al carril interior del lado derecho. Con balón fija a su lateral rival para que el 2 llegue; sin balón salta con carrera curva para cerrar el pase interior y baja a la línea de medios en bloque medio. Tras pérdida, vuelve a cerrar la espalda del 2.",
    "perfil": [
     {
@@ -1984,7 +1984,7 @@
     },
     {
      "t": "Técnico",
-     "v": "Conducción con el balón pegado, regate, centro raso o tenso, remate de media distancia y pase atrás."
+     "v": "Conducción con el balón pegado, regate, centro raso o tenso, remate de media distancia y pase atrás. A pierna cambiada para cerrarse y rematar, pero capaz de centrar con la menos hábil."
     },
     {
      "t": "Táctico",
@@ -2021,7 +2021,7 @@
       "Recibir a la espalda del volante rival.",
       "Remate de media distancia."
      ],
-     "error": "Entrar sin que el 2 suba."
+     "error": "Cerrarse sin mirar si el 2 puede dar la amplitud."
     },
     {
      "gesto": "Salto y repliegue",
@@ -2039,7 +2039,7 @@
      "titulo": "Organización ofensiva",
      "hace": [
       "Fija al lateral rival; con 3-2-5 se mete al carril interior.",
-      "Si el 2 sube, se mete por dentro; si no, da amplitud.",
+      "Lee el juego y decide: si se cierra, el 2 da la amplitud; si se queda abierto, el 2 va por dentro.",
       "Rotaciones con el 8 y el 2."
      ],
      "noHace": [
@@ -2064,7 +2064,8 @@
      "hace": [
       "Salta con carrera curva y tapa el pase interior; el 2 se queda con el volante rival.",
       "En 1-4-5-1, baja a la línea de medios.",
-      "Bascula con el medio."
+      "Bascula con el medio.",
+      "En el córner en contra, marca en zona."
      ],
      "noHace": [
       "Saltar sin que el 2 cubra."
@@ -2101,7 +2102,7 @@
     {
      "id": "Z3",
      "rango": "72–105 m (aprox.)",
-     "texto": "Llega al área; ED o EI según el pie, para el córner."
+     "texto": "Llega al área como un delantero más. En el córner a favor centra o entra a cabecear."
     }
    ],
    "sistemas": [
@@ -2241,13 +2242,7 @@
      "nivel": 1
     }
    ],
-   "porConfirmar": [
-    "Cuándo el 7 da amplitud y cuándo entra por dentro según el club.",
-    "Perfil de pie por lado.",
-    "Tarea en el córner (ED con zurda según el sitio).",
-    "Carga de carrera del 7 en Jaguares.",
-    "Quién cierra la espalda del lateral tras pérdida: el extremo o el 8."
-   ],
+   "porConfirmar": [],
    "propio": {
     "claves": [
      "Extremo rápido y creativo que se cierra al área como un delantero más.",
@@ -2258,7 +2253,29 @@
      "raumdeuter",
      "portero-extremo"
     ]
-   }
+   },
+   "criterio": [
+    {
+     "t": "Pie",
+     "v": "Preferiblemente a pierna cambiada: un zurdo por la derecha. Aun así, debe ser capaz de centrar con el perfil no hábil."
+    },
+    {
+     "t": "Abierto o por dentro",
+     "v": "Lo decide él según su lectura del juego. El lateral (2) se acomoda a lo que haga."
+    },
+    {
+     "t": "Al perder el balón",
+     "v": "Debe volver a ayudar por su banda."
+    },
+    {
+     "t": "Córner a favor",
+     "v": "Centra o entra al área a cabecear."
+    },
+    {
+     "t": "Córner en contra",
+     "v": "Marca en zona."
+    }
+   ]
   },
   {
    "id": "8",
@@ -2567,8 +2584,8 @@
   {
    "id": "9",
    "nombre": "Delantero centro",
-   "estado": "borrador",
-   "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
+   "estado": "revisada",
+   "aviso": "Ficha revisada: el criterio de Juan manda. El resto reúne lo que el sitio ya dice del puesto y principios generales de juego.",
    "resumen": "El delantero centro (9) fija a los centrales rivales, juega de espaldas para que lleguen los interiores y baja a arrastrar al 6 rival. Sin balón tapa el pase al portero o al pivote rival y orienta la presión. En el área ataca el primer palo y se pega al portero en el córner.",
    "perfil": [
     {
@@ -2633,7 +2650,8 @@
      "hace": [
       "Fija a los dos centrales (2 contra 2 con el 9b) y aguanta de espaldas.",
       "Baja a arrastrar al 6 rival para liberar al 10.",
-      "Con 3-2-5, atacar el segundo palo en el centro lateral."
+      "Con 3-2-5, atacar el segundo palo en el centro lateral.",
+      "Si no le llega el balón, baja a buscarlo y progresa."
      ],
      "noHace": [
       "Quedarse aislado contra tres centrales sin apoyo.",
@@ -2656,8 +2674,9 @@
      "titulo": "Organización defensiva",
      "hace": [
       "Tapa al pivote rival en bloque medio; unos 30–32 m con la defensa.",
-      "En presión alta, orienta con carrera curva.",
-      "Corta el pase de vuelta al portero."
+      "En presión alta aprieta primero a los centrales, con carrera curva y el portero como referencia.",
+      "Corta el pase de vuelta al portero.",
+      "En el córner en contra se queda arriba para la contra; baja solo al cierre, si el rival viene con todo."
      ],
      "noHace": [
       "Presionar solo sin que los demás suban."
@@ -2704,7 +2723,7 @@
     },
     {
      "s": "1-4-4-2 y 1-4-2-3-1",
-     "t": "Con 9b: uno baja a apoyar y el otro ataca la espalda."
+     "t": "Con dos delanteros, uno fija a los centrales y el otro se mueve: baja a apoyar o ataca la espalda."
     },
     {
      "s": "Línea de 3 rival",
@@ -2739,8 +2758,8 @@
      "c": "Moverse: bajar y subir según el pase."
     },
     {
-     "e": "Baja demasiado",
-     "c": "Mantener la amenaza a la espalda."
+     "e": "Baja cuando el balón ya le llega arriba",
+     "c": "Bajar solo si no le llega; si no, mantener la amenaza a la espalda."
     },
     {
      "e": "Presiona sin tapar el pase",
@@ -2834,13 +2853,7 @@
      "nivel": 1
     }
    ],
-   "porConfirmar": [
-    "Cuándo baja el 9 y cuándo ataca la espalda por categoría.",
-    "Tarea del 9 en presión alta.",
-    "Su tarea en el balón parado defensivo.",
-    "Carga y recorrido del 9 en Jaguares.",
-    "Relación con el 9b en los sistemas con dos puntas."
-   ],
+   "porConfirmar": [],
    "propio": {
     "claves": [
      "Centrodelantero imponente, fuerte en el 1 contra 1 y con olfato goleador.",
@@ -2851,7 +2864,25 @@
      "raumdeuter",
      "portero-extremo"
     ]
-   }
+   },
+   "criterio": [
+    {
+     "t": "Bajar o quedarse",
+     "v": "Si no le llega el balón, baja a buscarlo y progresa con él."
+    },
+    {
+     "t": "Presión",
+     "v": "Primero a los centrales, siempre con el portero rival como referencia."
+    },
+    {
+     "t": "Córner en contra",
+     "v": "Se queda arriba para la contra. Solo baja si es una jugada al cierre del partido y el rival viene con todo al ataque."
+    },
+    {
+     "t": "Con dos delanteros",
+     "v": "Uno fija a los centrales y el otro se mueve."
+    }
+   ]
   },
   {
    "id": "10",
@@ -3157,8 +3188,8 @@
   {
    "id": "11",
    "nombre": "Extremo izquierdo",
-   "estado": "borrador",
-   "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
+   "estado": "revisada",
+   "aviso": "Ficha revisada: el criterio de Juan manda. El resto reúne lo que el sitio ya dice del puesto y principios generales de juego.",
    "resumen": "El extremo izquierdo (11) da amplitud o entra al carril interior del lado izquierdo. Con balón fija a su lateral rival para que el 3 llegue; sin balón salta con carrera curva para cerrar el pase interior y baja a la línea de medios en bloque medio. Tras pérdida, vuelve a cerrar la espalda del 3.",
    "perfil": [
     {
@@ -3167,7 +3198,7 @@
     },
     {
      "t": "Técnico",
-     "v": "Conducción con el balón pegado, regate, centro raso o tenso, remate de media distancia y pase atrás."
+     "v": "Conducción con el balón pegado, regate, centro raso o tenso, remate de media distancia y pase atrás. A pierna cambiada para cerrarse y rematar, pero capaz de centrar con la menos hábil."
     },
     {
      "t": "Táctico",
@@ -3204,7 +3235,7 @@
       "Recibir a la espalda del volante rival.",
       "Remate de media distancia."
      ],
-     "error": "Entrar sin que el 3 suba."
+     "error": "Cerrarse sin mirar si el 3 puede dar la amplitud."
     },
     {
      "gesto": "Salto y repliegue",
@@ -3222,7 +3253,7 @@
      "titulo": "Organización ofensiva",
      "hace": [
       "Fija al lateral rival; con 3-2-5 se mete al carril interior.",
-      "Si el 3 sube, se mete por dentro; si no, da amplitud.",
+      "Lee el juego y decide: si se cierra, el 3 da la amplitud; si se queda abierto, el 3 va por dentro.",
       "Rotaciones con el 8 y el 3."
      ],
      "noHace": [
@@ -3247,7 +3278,8 @@
      "hace": [
       "Salta con carrera curva y tapa el pase interior; el 3 se queda con el volante rival.",
       "En 1-4-5-1, baja a la línea de medios.",
-      "Bascula con el medio."
+      "Bascula con el medio.",
+      "En el córner en contra, marca en zona."
      ],
      "noHace": [
       "Saltar sin que el 3 cubra."
@@ -3284,7 +3316,7 @@
     {
      "id": "Z3",
      "rango": "72–105 m (aprox.)",
-     "texto": "Llega al área; ED o EI según el pie, para el córner."
+     "texto": "Llega al área como un delantero más. En el córner a favor centra o entra a cabecear."
     }
    ],
    "sistemas": [
@@ -3424,13 +3456,7 @@
      "nivel": 1
     }
    ],
-   "porConfirmar": [
-    "Cuándo el 11 da amplitud y cuándo entra por dentro según el club.",
-    "Perfil de pie por lado.",
-    "Tarea en el córner (ED con zurda según el sitio).",
-    "Carga de carrera del 11 en Jaguares.",
-    "Quién cierra la espalda del lateral tras pérdida: el extremo o el 8."
-   ],
+   "porConfirmar": [],
    "propio": {
     "claves": [
      "Extremo rápido y creativo que se cierra al área como un delantero más.",
@@ -3441,7 +3467,29 @@
      "portero-extremo",
      "defender-sin-pelota"
     ]
-   }
+   },
+   "criterio": [
+    {
+     "t": "Pie",
+     "v": "Preferiblemente a pierna cambiada: un derecho por la izquierda. Aun así, debe ser capaz de centrar con el perfil no hábil."
+    },
+    {
+     "t": "Abierto o por dentro",
+     "v": "Lo decide él según su lectura del juego. El lateral (3) se acomoda a lo que haga."
+    },
+    {
+     "t": "Al perder el balón",
+     "v": "Debe volver a ayudar por su banda."
+    },
+    {
+     "t": "Córner a favor",
+     "v": "Centra o entra al área a cabecear."
+    },
+    {
+     "t": "Córner en contra",
+     "v": "Marca en zona."
+    }
+   ]
   }
  ]
 }

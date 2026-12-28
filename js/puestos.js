@@ -17,7 +17,7 @@
       const ok = hay.has(n);
       return `<${ok ? `a href="#puesto/${n}"` : 'div'} class="card" style="text-decoration:none;color:inherit${ok ? '' : ';opacity:.55'}"><h3 style="margin:0">${n} · ${h(nom(P, n))}</h3><p class="muted" style="margin:6px 0 0">${ok ? (P.puestos.find(p => String(p.id) === n).estado === 'revisada' ? '✓ Revisada por Juan' : 'En borrador') : 'Próximamente'}</p></${ok ? 'a' : 'div'}>`;
     }).join('')}</div>
-      <p class="muted">Las fichas en borrador todavía tienen puntos por confirmar: revísalas con el cuerpo técnico antes de usarlas en clase.</p>`;
+      <p class="muted">${P.puestos.some(p => p.estado !== 'revisada') ? 'Las fichas en borrador todavía tienen puntos por confirmar: revísalas con el cuerpo técnico antes de usarlas en clase.' : 'Las 11 fichas están revisadas por Juan. Cada una empieza con su criterio para el puesto.'}</p>`;
   }
 
   async function ficha(m, P, id) {
