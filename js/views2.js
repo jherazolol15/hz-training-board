@@ -24,7 +24,7 @@
   /* ---------- visor de movimiento ---------- */
   function showMov(el, m) {
     if (!m) { el.innerHTML = ''; return; }
-    el.innerHTML = `<div class="card"><div><span class="tag ${h(m.fase)}">${h(FASES[m.fase] || m.fase)}</span></div><h3>${h(m.nombre)}</h3><p>${h(m.descripcion)}</p>
+    el.innerHTML = `<div class="card"><div><span class="tag ${h(m.fase)}">${h(FASES[m.fase] || m.fase)}</span> ${m.modelo === 'propio' ? '<span class="tag mod">Modelo propio</span>' : ''}</div><h3>${h(m.nombre)}</h3><p>${h(m.descripcion)}</p>
       <div class="two"><div class="mvb"></div><div>${m.cuando && m.cuando.length ? `<p class="muted" style="margin:0">Cuándo usarlo</p>${list(m.cuando)}` : ''}${m.claves && m.claves.length ? `<p class="muted" style="margin:0">Claves</p>${list(m.claves)}` : ''}${m.errores && m.errores.length ? `<p class="muted" style="margin:0">Errores</p>${list(m.errores, 'clean dont')}` : ''}${m.categoria ? `<p class="muted">${h(m.categoria)}</p>` : ''}</div></div></div>`;
     const b = boardIn($('.mvb', el), m.frames || []);
     if (window.HZPresent) $('.card', el).appendChild(HZPresent.buttons('movimiento', m.id));
@@ -76,7 +76,7 @@
     $$('#zs .chip', m).forEach(c => c.onclick = () => { sis = c.dataset.s; lsSet('zS', sis); sync(); });
     const cat = () => {
       $$('#mf .chip', m).forEach(c => c.classList.toggle('on', c.dataset.m === mf));
-      $('#mc', m).innerHTML = D.movimientos.filter(x => mf === 'todas' || x.fase === mf).map(x => `<button class="card" style="text-align:left;cursor:pointer" data-mv="${h(x.id)}"><span class="tag ${h(x.fase)}">${h(FASES[x.fase] || '')}</span><h3>${h(x.nombre)}</h3><p class="muted">${h(x.descripcion)}</p></button>`).join('') || '<div class="empty">Catálogo en preparación.</div>';
+      $('#mc', m).innerHTML = D.movimientos.filter(x => mf === 'todas' || x.fase === mf).map(x => `<button class="card" style="text-align:left;cursor:pointer" data-mv="${h(x.id)}"><span class="tag ${h(x.fase)}">${h(FASES[x.fase] || '')}</span> ${x.modelo === 'propio' ? '<span class="tag mod">Modelo propio</span>' : ''}<h3>${h(x.nombre)}</h3><p class="muted">${h(x.descripcion)}</p></button>`).join('') || '<div class="empty">Catálogo en preparación.</div>';
       $$('#mc [data-mv]', m).forEach(b => b.onclick = () => { showMov($('#mv', m), mov(b.dataset.mv)); $('#mvh', m).scrollIntoView({ behavior: 'smooth' }); });
     };
     $$('#mf .chip', m).forEach(c => c.onclick = () => { mf = c.dataset.m; cat(); });
@@ -176,7 +176,7 @@
     def: 'Solidez defensiva y concentración máxima\nBloques medios y altos: defensas rápidos y decididos a neutralizar el ataque rival\nDefenderse soltando la pelota: si el equipo no da garantías con el balón, entregarlo y defender celosamente cada espacio',
     tda: 'Ataque directo del portero: si recupera en las manos, balón directo a los extremos para hacer daño en transición rápida',
     bp: '',
-    innegociables: 'Pase preciso: con la fuerza justa y con intención de progresar\nLa voz: cada pase con un impulso que motive, contagie al equipo y presione psicológicamente al rival\nCalidad técnica e inteligencia de juego'
+    innegociables: 'Pase preciso: con la fuerza justa y con intención de progresar\nLa voz: cada pase con un impulso que motive, contagie al equipo y presione psicológicamente al rival\nVoces del campo: ¡solo!, ¡de cara!, ¡te llegan!, ¡rompe!, ¡ya!, ¡salimos!\nCalidad técnica e inteligencia de juego'
   };
   // comparación del modelo Jaguares con el modelo propio: lo que coincide son principios que Juan trae trabajando desde hace años
   const DOS = {
@@ -190,6 +190,15 @@
     jaguares: ['Tener la pelota es obligación: posesión en posición. En Jaguares hay más calidad y más cantidad, también en los centrales.', 'Defensa zonal plegada y compacta, con tareas por zona (Z1 a Z3).', 'No pelotero, no especulador, no violento, no dependiente.'],
     propio: ['Defenderse sin la pelota cuando los centrales no son tan técnicos (así se trabajó en Los Calidosos): entregarla y defender cada espacio.', 'Alternar juego directo y tenencia.', 'La voz como herramienta en cada pase.', 'Creatividad con responsabilidad táctica.', 'El 10 creativo y el Raumdeuter.', 'El 6 que arma y construye.', 'El sistema según los perfiles: 1-3-4-3, 1-3-4-1-2 con un 10, o línea de 4.']
   };
+  // la voz como innegociable: el principio es de Juan; las frases son ejemplos para adaptar
+  const VOCES = [
+    ['Con balón', '«¡Solo!» · «¡De cara!» · «¡Voltea!»', 'Dice qué hacer antes de recibir: hay tiempo, hay que descargar o se puede girar.'],
+    ['Con balón, bajo presión', '«¡Te llegan!» · «¡Primera!»', 'Avisa la marca. El que pasa grita al soltar el balón, no después.'],
+    ['En ataque', '«¡Rompe!» · «¡Al área!» · «¡Segundo palo!»', 'Activa la carrera y reparte los espacios del área.'],
+    ['Al perder', '«¡Ya!» · «¡Encima!»', 'Una sola palabra: todos saltan al mismo tiempo.'],
+    ['Sin balón', '«¡Salimos!» · «¡Cierra!» · «¡Banda!»', 'La voz de atrás sube la línea, junta al equipo y orienta la presión.'],
+    ['Al recuperar', '«¡Arriba!» · «¡Pausa!»', 'Define entre ataque directo y conservar el balón.'],
+    ['Después de un error', '«¡Vamos, la próxima!» · «¡Seguimos!»', 'Levanta al compañero enseguida. La voz contagia, no regaña.']];
   window.HZ.dosClubes = el => {
     if (!el) return;
     el.innerHTML = `<h2>Modelo Jaguares y modelo propio</h2><p class="muted">El modelo propio es el trabajo de Juan, construido en Los Calidosos. Lo que coincide se trabaja en los dos: son principios que Juan trae trabajando desde hace años. Cada modelo tiene además lo suyo.</p>
@@ -197,7 +206,12 @@
       <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">
         <div><h3>Solo en el modelo Jaguares</h3><ul class="clean">${DOS.jaguares.map(t => `<li>${h(t)}</li>`).join('')}</ul></div>
         <div><h3>Solo en el modelo propio</h3><ul class="clean">${DOS.propio.map(t => `<li>${h(t)}</li>`).join('')}</ul></div>
-      </div>`;
+      </div>
+      <h2>La voz: innegociable del modelo propio</h2><p>Cada pase va acompañado de un impulso con la voz que motiva, contagia al equipo y presiona psicológicamente al rival. Estas voces son ejemplos: adáptalas a las palabras de tu equipo.</p>
+      <div class="tbl"><table class="stack"><thead><tr><th>Momento</th><th>Qué se grita</th><th>Para qué</th></tr></thead><tbody>${VOCES.map(([a, b, c]) => `<tr><td data-l="Momento"><strong>${h(a)}</strong></td><td data-l="Qué se grita">${h(b)}</td><td data-l="Para qué">${h(c)}</td></tr>`).join('')}</tbody></table></div>
+      <ul class="clean"><li>Voces cortas, de una o dos palabras, y las mismas para todos.</li><li>En las tareas: el pase sin voz no vale, o el punto vale doble si hubo voz antes del pase.</li><li>La presión al rival se hace con energía y volumen, nunca con insultos ni gritándole para distraerlo: eso se sanciona con amarilla.</li></ul>
+      <h2>Pizarras del modelo propio</h2><div class="grid" id="mpz"></div>`;
+    Promise.resolve(loadV2()).then(() => { const g = $('#mpz', el); if (g) g.innerHTML = (D.movimientos || []).filter(x => x.modelo === 'propio').map(x => `<a class="card" href="#mv/${h(x.id)}"><span class="tag ${h(x.fase)}">${h(FASES[x.fase] || '')}</span><h3>${h(x.nombre)}</h3><p class="muted">${h(x.descripcion)}</p></a>`).join(''); });
   };
 
   /* ---------- Modelo: base ADN Jaguares ---------- */

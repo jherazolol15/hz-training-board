@@ -291,7 +291,18 @@
     "Tarea del portero en el balón parado ofensivo y en el penal.",
     "Perfil de pierna para el pase.",
     "Rutina de reanudación en la Liga de Córdoba."
-   ]
+   ],
+   "propio": {
+    "claves": [
+     "Es el primer atacante: si recupera con las manos y el rival quedó volcado, busca de inmediato la carrera del 7 o del 11.",
+     "Con los centrales presionados se ofrece como apoyo, para que el 5 y el 4 no queden a la misma altura.",
+     "Su voz ordena a los tres centrales y anima cada acción."
+    ],
+    "mv": [
+     "portero-extremo",
+     "lateralizar-z1"
+    ]
+   }
   },
   {
    "id": "2",
@@ -601,7 +612,17 @@
     "Qué hace el 2 cuando baja el 6 como tercer central (línea de 5, 6 y 4).",
     "Su tarea en el balón parado ofensivo y defensivo.",
     "Distancias y carga de carrera del 2 en Jaguares: el sitio no tiene datos propios."
-   ]
+   ],
+   "propio": {
+    "claves": [
+     "En el 1-3-4-3 se cierra como central derecho: dominante, rápido y decidido a neutralizar el peligro.",
+     "Defiende hacia adelante, porque el equipo ataca con bloque medio y alto y deja espacio a la espalda.",
+     "Si no están los perfiles para el 1-3-4-3, vuelve a ser lateral en línea de 4."
+    ],
+    "mv": [
+     "defender-sin-pelota"
+    ]
+   }
   },
   {
    "id": "3",
@@ -886,7 +907,17 @@
     "Rol del 3 con laterales invertidos desde Sub-17.",
     "Su tarea en balón parado.",
     "Confirmar la estructura 3-2-4-1 de la tarjeta 1-4-1-4-1 (corregida a 2 como tercer central): quién da la amplitud por cada lado."
-   ]
+   ],
+   "propio": {
+    "claves": [
+     "Carrilero de ida y vuelta, con sacrificio físico por el equipo.",
+     "En ataque pisa el área o llega por el carril exterior para surtirla de balón aéreo.",
+     "En defensa vuelve hasta la línea de los centrales. Si no hay carrileros con ese motor, el equipo pasa a línea de 4 para exigirles menos."
+    ],
+    "mv": [
+     "defender-sin-pelota"
+    ]
+   }
   },
   {
    "id": "4",
@@ -1174,7 +1205,18 @@
     "Perfil de pierna por lado (derecho/izquierdo) que prefiere el club.",
     "Tarea del 4 en balón parado ofensivo y defensivo.",
     "Distancia entre la defensa y el 9 de referencia por sistema."
-   ]
+   ],
+   "propio": {
+    "claves": [
+     "Central dominante y rápido, decidido a neutralizar el peligro. En la línea de 3 ocupa el medio.",
+     "Pase preciso, con la fuerza justa y con intención de progresar.",
+     "No le pasa al 5 en la misma línea si hay marca cerca. Si no hay salida limpia, puede soltar la pelota lejos de nuestro arco."
+    ],
+    "mv": [
+     "lateralizar-z1",
+     "defender-sin-pelota"
+    ]
+   }
   },
   {
    "id": "5",
@@ -1462,7 +1504,17 @@
     "Tarea del 5 en balón parado.",
     "Cómo se reparte la conducción entre el 5 y el 4 en línea de 3.",
     "Datos de carga del 5 en Jaguares."
-   ]
+   ],
+   "propio": {
+    "claves": [
+     "Central dominante y rápido por la izquierda de la línea de 3.",
+     "Se escalona con el 4 para no quedar a la misma altura y busca al 10 o al 6 hacia adelante.",
+     "Sostiene la línea alta para que el equipo ataque con bloque medio y alto."
+    ],
+    "mv": [
+     "lateralizar-z1"
+    ]
+   }
   },
   {
    "id": "6",
@@ -1755,7 +1807,18 @@
     "Distancias de referencia entre el 6, los centrales y los interiores.",
     "Qué se pide al 6 en el balón parado.",
     "Datos de carga y recorrido del 6 en Jaguares."
-   ]
+   ],
+   "propio": {
+    "claves": [
+     "Es el volante de recuperación que además arma, construye y surte el ataque: no solo corta. Juan lo llama «el 5»; en la numeración del sitio es el 6.",
+     "Todoterreno: recuperación constante y entrega segura del balón.",
+     "Es la salida del tercer hombre: recibe de frente la descarga del 10 y lleva el balón a la zona sin rival."
+    ],
+    "mv": [
+     "lateralizar-z1",
+     "raumdeuter"
+    ]
+   }
   },
   {
    "id": "7",
@@ -2033,7 +2096,18 @@
     "Tarea en el córner (ED con zurda según el sitio).",
     "Carga de carrera del 7 en Jaguares.",
     "Quién cierra la espalda del lateral tras pérdida: el extremo o el 8."
-   ]
+   ],
+   "propio": {
+    "claves": [
+     "Extremo rápido y creativo que se cierra al área como un delantero más.",
+     "Es el destino del saque rápido del portero: arranca apenas el 1 atrapa el balón.",
+     "Puede hacer de Raumdeuter: esperar entre el lateral y el central, y atacar el hueco en el momento justo."
+    ],
+    "mv": [
+     "raumdeuter",
+     "portero-extremo"
+    ]
+   }
   },
   {
    "id": "8",
@@ -2321,7 +2395,18 @@
     "Tarea del 8 en el balón parado (rechace en el borde).",
     "Carga de carrera del 8 en Jaguares.",
     "Quién salta primero entre el 8 y el 10."
-   ]
+   ],
+   "propio": {
+    "claves": [
+     "Volante todoterreno: recupera, entrega seguro y llega.",
+     "En la pizarra del 1-3-4-3 va de carrilero derecho: ida y vuelta por todo el carril, con llegada al área o centro.",
+     "En el 1-3-4-1-2 juega por dentro junto al 6 y el carrilero derecho es el 7."
+    ],
+    "mv": [
+     "lateralizar-z1",
+     "defender-sin-pelota"
+    ]
+   }
   },
   {
    "id": "9",
@@ -2599,7 +2684,18 @@
     "Su tarea en el balón parado defensivo.",
     "Carga y recorrido del 9 en Jaguares.",
     "Relación con el 9b en los sistemas con dos puntas."
-   ]
+   ],
+   "propio": {
+    "claves": [
+     "Centrodelantero imponente, fuerte en el 1 contra 1 y con olfato goleador.",
+     "Está en el área leyendo el juego y se mueve buscando el momento preciso, no todo el tiempo.",
+     "Puede hacer de Raumdeuter, o arrastrar a un central para que otro ataque el hueco."
+    ],
+    "mv": [
+     "raumdeuter",
+     "portero-extremo"
+    ]
+   }
   },
   {
    "id": "10",
@@ -2876,7 +2972,18 @@
     "Quién lanza tiros libres y córners.",
     "Carga y recorrido del 10 en Jaguares.",
     "Perfil de pierna para el lanzamiento."
-   ]
+   ],
+   "propio": {
+    "claves": [
+     "El volante creativo es fundamental en este modelo: rompe esquemas, guiones y partidos trabados.",
+     "Creatividad con responsabilidad táctica: se atreve después de leer el juego y asume el riesgo.",
+     "Si hay un jugador con este perfil, el 1-3-4-3 pasa a 1-3-4-1-2 para darle libertad. Puede ser también el Raumdeuter que llega sin marca."
+    ],
+    "mv": [
+     "lateralizar-z1",
+     "raumdeuter"
+    ]
+   }
   },
   {
    "id": "11",
@@ -3154,7 +3261,18 @@
     "Tarea en el córner (ED con zurda según el sitio).",
     "Carga de carrera del 11 en Jaguares.",
     "Quién cierra la espalda del lateral tras pérdida: el extremo o el 8."
-   ]
+   ],
+   "propio": {
+    "claves": [
+     "Extremo rápido y creativo que se cierra al área como un delantero más.",
+     "Cuando el ataque va por el otro lado, llega al segundo palo.",
+     "Es el primero en saltar cuando el rival cae en la trampa de la banda, y arranca apenas el portero atrapa el balón."
+    ],
+    "mv": [
+     "portero-extremo",
+     "defender-sin-pelota"
+    ]
+   }
   }
  ]
 }
