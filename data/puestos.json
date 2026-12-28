@@ -18,7 +18,7 @@
    "id": "1",
    "nombre": "Portero",
    "estado": "revisada",
-   "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
+   "aviso": "Ficha revisada: el criterio de Juan manda. El resto reúne lo que el sitio ya dice del puesto y principios generales de juego.",
    "resumen": "El portero (1) es el jugador extra de la salida y el último defensor. Con balón es el +1 de la primera línea: fija a un presionador y suelta el pase. Sin balón comanda la defensa con la voz, se adelanta como líbero cuando la línea sube y se queda con el tiro lejano. Además tiene reglas propias de tiempo (8 s con las manos) que cambian su rutina.",
    "perfil": [
     {
