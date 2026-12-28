@@ -178,7 +178,7 @@
   },
   "ataqueTexto": "Con balón pasa a 3-2-5: el 6 se incrusta entre centrales (3+2 con los dos interiores delante), los laterales suben a dar amplitud y los extremos se meten a los carriles interiores (half-spaces); el 9 fija a los centrales. Variante 2+3 con laterales interiorizados desde Sub-15.",
   "defensaTexto": "Sin balón, bloque medio en 1-4-1-4-1 / 1-4-5-1: los extremos bajan a la línea de medios, el 6 protege por delante de los centrales y el 9 tapa al pivote rival. Unos 30–32 m entre la defensa y el 9. Para presión alta, un interior sube junto al 9 (1-4-4-2).",
-  "transicionDefensiva": "Defensa de vigilancia 3+2 mientras atacamos (DCI, 6, DCD + los dos interiores) o 2+3 si los laterales están altos. Tras pérdida, contrapresión de 5 s de los 3–4 más cercanos; si falla, repliegue y los extremos vuelven a cerrar la espalda de los laterales. Los dos laterales suben a la par solo si la jugada va por el centro y el 6 queda detrás del balón; si va por una banda, el contrario se guarda.",
+  "transicionDefensiva": "Defensa de vigilancia 3+2 mientras atacamos (DCI, 6, DCD + los dos interiores) o 2+3 si los laterales están altos. Tras pérdida, contrapresión de 5 s de los 3–4 más cercanos; si falla, repliegue y los extremos vuelven a cerrar la espalda de los laterales. Los dos laterales suben a la par solo si la jugada va por el centro y el 6 se queda armando la vigilancia en línea de 3 con los centrales; si va por una banda, el contrario se guarda.",
   "fortalezas": [
    "Triángulos naturales en todo el campo y tres medios para controlar el centro.",
    "Amplitud fija con los extremos: estira la defensa rival.",
@@ -3459,7 +3459,7 @@
     }
    ]
   },
-  "ataqueTexto": "Con balón forma un 3-2-5: la línea de 3 (5, 4 y 2) y el doble pivote atrás, carrileros muy altos dando amplitud y los dos de arriba (EI y ED) en los carriles interiores (half-spaces) junto al 9. Los centrales exteriores conducen para atraer y el POR suma superioridad contra presiones de uno o dos.",
+  "ataqueTexto": "Con balón forma un 3-2-5: la línea de 3 (5, 4 y 2) y el doble pivote atrás, carrileros muy altos dando amplitud y los dos de arriba (EI y ED) en los carriles interiores (half-spaces) junto al 9. Generalmente conduce más el central del medio, para atraer, y el POR suma superioridad contra presiones de uno o dos.",
   "defensaTexto": "Sin balón, bloque medio o bajo en 5-4-1: los carrileros bajan a la línea de defensa y los mediapuntas se colocan junto al doble pivote (unos 31 m de la defensa al 9). Presión alta en 5-2-3: el carrilero salta hacia delante con el pase a la banda y el central exterior le cubre la espalda.",
   "transicionDefensiva": "Clave en la línea de 3: la línea de 3 (5, 4 y 2) + el doble pivote forman la vigilancia 3+2 mientras atacamos. El punto débil es la banda a la espalda del carrilero: tras pérdida, el central exterior del lado sale a frenar (temporizar, no lanzarse) y el pivote del lado cubre su espacio; el carrilero contrario cierra hacia dentro y el lejano vuelve a la línea. Contrapresión inmediata de los tres de arriba para ganar tiempo.",
   "fortalezas": [
@@ -8298,7 +8298,7 @@
     }
    ]
   },
-  "ataqueTexto": "Con balón se transforma en 3-1-4-2: la línea de 3 (5, 4 y 2) sale (los exteriores abiertos y dispuestos a conducir), el 6 se queda de eje, los carrileros suben a dar toda la amplitud y los interiores (8 y 10) se ubican en los carriles interiores (half-spaces). De las dos puntas, una baja al apoyo y la otra ataca la espalda. Si el rival presiona con dos, sobra un central que conduce para atraer y fijar.",
+  "ataqueTexto": "Con balón se transforma en 3-1-4-2: la línea de 3 (5, 4 y 2) sale (los exteriores abiertos; generalmente conduce más el del medio), el 6 se queda de eje, los carrileros suben a dar toda la amplitud y los interiores (8 y 10) se ubican en los carriles interiores (half-spaces). De las dos puntas, una baja al apoyo y la otra ataca la espalda. Si el rival presiona con dos, sobra un central que conduce para atraer y fijar.",
   "defensaTexto": "Sin balón, bloque medio en 1-5-3-2 plegado al lado del balón (unos 27 m de la defensa a las puntas): las puntas tapan el pase al pivote rival y orientan a una banda; el interior del lado salta al lateral rival si recibe alto y el carrilero salta si recibe cerca de nuestra área, con el central exterior cubriendo. La línea de cinco bascula entera; el carrilero contrario cierra por dentro.",
   "transicionDefensiva": "Vigilancia 3+1 (línea de 3 + 6) mientras los carrileros atacan. Nunca suben los dos carrileros a la vez si el rival deja dos jugadores abiertos. Tras pérdida, los interiores y las puntas contrapresionan por dentro para obligar a jugar largo; el central exterior del lado frena por fuera y el 6 cierra el pasillo central. Si no se roba, repliegue rápido a la línea de cinco.",
   "fortalezas": [

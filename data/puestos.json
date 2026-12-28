@@ -529,7 +529,7 @@
    "errores": [
     {
      "e": "Suben los dos a fondo con el balón en una banda",
-     "c": "El del lado contrario se guarda. Solo suben a la par si la jugada va por el centro y el 6 y los centrales quedan detrás del balón."
+     "c": "El del lado contrario se guarda. Suben a la par solo si la jugada va por el centro y el 6 se queda armando la vigilancia en línea de 3 con los centrales."
     },
     {
      "e": "Recibe de espaldas y pegado a la línea",
@@ -651,7 +651,7 @@
    "criterio": [
     {
      "t": "Quién sube y quién se queda",
-     "v": "Si la jugada va por el carril central, el 2 y el 3 pueden progresar a la par. Si va por una banda, el de ese lado se suma totalmente y el contrario es un poco más conservador. En el 1-3-4-3, los dos se suman al ataque para formar una línea de 5."
+     "v": "Si la jugada va por el carril central, el 2 y el 3 pueden progresar a la par. Si va por una banda, el de ese lado se suma totalmente y el contrario es un poco más conservador. En el 1-3-4-3, los dos se suman al ataque para formar una línea de 5. Condición para que suban los dos: el 6 se queda armando la vigilancia en línea de 3 con los centrales."
     },
     {
      "t": "Por fuera o por dentro",
@@ -850,7 +850,7 @@
    "errores": [
     {
      "e": "Suben los dos a fondo con el balón en una banda",
-     "c": "El del lado contrario se guarda. Solo suben a la par si la jugada va por el centro y el 6 y los centrales quedan detrás del balón."
+     "c": "El del lado contrario se guarda. Suben a la par solo si la jugada va por el centro y el 6 se queda armando la vigilancia en línea de 3 con los centrales."
     },
     {
      "e": "Sale sin cobertura del 5",
@@ -963,7 +963,7 @@
    "criterio": [
     {
      "t": "Quién sube y quién se queda",
-     "v": "Si la jugada va por el carril central, el 3 y el 2 pueden progresar a la par. Si va por una banda, el de ese lado se suma totalmente y el contrario es un poco más conservador. En el 1-3-4-3, los dos se suman al ataque para formar una línea de 5."
+     "v": "Si la jugada va por el carril central, el 3 y el 2 pueden progresar a la par. Si va por una banda, el de ese lado se suma totalmente y el contrario es un poco más conservador. En el 1-3-4-3, los dos se suman al ataque para formar una línea de 5. Condición para que suban los dos: el 6 se queda armando la vigilancia en línea de 3 con los centrales."
     },
     {
      "t": "Por fuera o por dentro",
@@ -994,9 +994,9 @@
   {
    "id": "4",
    "nombre": "Central derecho",
-   "estado": "borrador",
-   "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
-   "resumen": "El central derecho (4) es el eje de la línea de defensa. Con línea de 4 juega junto al 5; con línea de 3 es el central del medio (5, 4 y 2): no debe abandonar el centro. Con balón conduce y juega hacia el 6 o el lateral; sin balón comanda la línea, cubre y decide cuándo achicar.",
+   "estado": "revisada",
+   "aviso": "Ficha revisada: el criterio de Juan manda. El resto reúne lo que el sitio ya dice del puesto y principios generales de juego.",
+   "resumen": "El central derecho (4) es el eje de la línea de defensa. Con línea de 4 juega junto al 5; con línea de 3 es el central del medio (5, 4 y 2): al defender no abandona el centro. Con balón conduce y juega hacia el 6 o el lateral; sin balón cubre y decide cuándo achicar.",
    "perfil": [
     {
      "t": "Físico",
@@ -1083,12 +1083,14 @@
      "id": "od",
      "titulo": "Organización defensiva",
      "hace": [
-      "Comanda la línea con la voz: altura, basculación y quién sale.",
-      "Contra dos puntas, un central marca y el otro cubre; contra un punta, uno cierra y el otro sobra.",
-      "Protege el área y el pocket junto al 6."
+      "Comanda la línea con la voz si es el que tiene mejor liderazgo; si no, lo hace el 5.",
+      "Contra dos puntas: marca personal al más fijo y zonal al que baja, con los centrales a distinta altura. Contra un punta, uno cierra y el otro sobra.",
+      "Protege el área y el pocket junto al 6.",
+      "Sigue al delantero que baja hasta una distancia razonable y lo entrega al volante, sin desentenderse."
      ],
      "noHace": [
-      "Salir sin cobertura detrás."
+      "Salir sin cobertura detrás.",
+      "Defender a la misma altura que el otro central."
      ]
     },
     {
@@ -1122,7 +1124,7 @@
     {
      "id": "Z3",
      "rango": "72–105 m (aprox.)",
-     "texto": "Defiende el balón parado ofensivo contrario y cubre el rechace; en ataque, su tarea la fija el plan del club."
+     "texto": "En los córners a favor sube uno de los dos centrales; si suben ambos, dos compañeros más bajos ocupan su lugar. El que se queda vigila el contraataque."
     }
    ],
    "sistemas": [
@@ -1136,7 +1138,7 @@
     },
     {
      "s": "1-3-4-3, 1-3-4-1-2 y 1-5-3-2",
-     "t": "Central del medio (5, 4 y 2): no abandona el centro; los centrales exteriores salen a frenar y el 4 cubre."
+     "t": "Central del medio (5, 4 y 2): al defender no abandona el centro; los exteriores salen a frenar y él cubre. Con balón es quien más conduce."
     },
     {
      "s": "1-4-1-2-1-2 (rombo)",
@@ -1181,7 +1183,7 @@
     },
     {
      "e": "Abandona el centro en la línea de 3",
-     "c": "Mantenerse como central del medio; los exteriores salen, él cubre."
+     "c": "Mantenerse como central del medio al defender. Con balón sí puede conducir, si el 6 o un exterior cubren su lugar."
     },
     {
      "e": "Despeja al centro",
@@ -1236,7 +1238,7 @@
    "preguntas": [
     {
      "tipo": "opcion",
-     "enunciado": "En línea de 3 (5, 4 y 2), ¿cuál es la tarea principal del 4?",
+     "enunciado": "Defendiendo en línea de 3 (5, 4 y 2), ¿cuál es la tarea principal del 4?",
      "opciones": [
       "Mantener el centro y cubrir a los exteriores",
       "Salir a la banda a frenar",
@@ -1271,13 +1273,7 @@
      "nivel": 1
     }
    ],
-   "porConfirmar": [
-    "Quién comanda la línea cuando 4 y 5 no coinciden en la decisión.",
-    "Criterio de conducción vs pase vertical por categoría.",
-    "Perfil de pierna por lado (derecho/izquierdo) que prefiere el club.",
-    "Tarea del 4 en balón parado ofensivo y defensivo.",
-    "Distancia entre la defensa y el 9 de referencia por sistema."
-   ],
+   "porConfirmar": [],
    "propio": {
     "claves": [
      "Central dominante y rápido, decidido a neutralizar el peligro. En la línea de 3 va a la derecha del 6; si el que se cierra es el 2, ocupa el medio.",
@@ -1288,14 +1284,44 @@
      "lateralizar-z1",
      "defender-sin-pelota"
     ]
-   }
+   },
+   "criterio": [
+    {
+     "t": "Quién manda la línea",
+     "v": "El central con mejor perfil de liderazgo y mejor manejo de la voz para instruir, sea el 4 o el 5."
+    },
+    {
+     "t": "Conducir o soltarla rápido",
+     "v": "Si el partido entra en una meseta de pasividad, es ideal tomar riesgos y salir conduciendo. Si el rival es muy efectivo en ataque, es mejor soltarla rápido. También influye cuánto presione."
+    },
+    {
+     "t": "En la línea de 3",
+     "v": "Generalmente conduce más el del medio."
+    },
+    {
+     "t": "Contra dos delanteros",
+     "v": "Marca personal sobre el delantero más fijo y marca zonal sobre el que pivotea o baja a recibir. Lo importante es no defender a la misma altura, para no perder la espalda."
+    },
+    {
+     "t": "El delantero que baja",
+     "v": "Lo sigue hasta una distancia razonable y lo entrega al volante. No se desentiende de la jugada, para evitar que el rival tenga siempre superioridad en la zona de volantes."
+    },
+    {
+     "t": "Córner a favor",
+     "v": "Generalmente sube uno. Si los dos tienen buena altura, suben ambos y dos compañeros más bajos se quedan en su lugar."
+    },
+    {
+     "t": "Córner en contra",
+     "v": "Marcaje mixto: unos cuidan una zona y otros marcan al hombre a los mejores cabeceadores."
+    }
+   ]
   },
   {
    "id": "5",
    "nombre": "Central izquierdo",
-   "estado": "borrador",
-   "aviso": "Borrador. Reúne lo que el sitio ya dice del puesto y principios generales de juego; lo que depende del criterio del club está en «por confirmar».",
-   "resumen": "El central izquierdo (5) es el segundo central de la línea de 4 y, con línea de 3, el central exterior izquierdo (5, 4 y 2). Tiene la salida por el lado izquierdo, filtra pases al 9 y, tras pérdida, sale a frenar por su banda.",
+   "estado": "revisada",
+   "aviso": "Ficha revisada: el criterio de Juan manda. El resto reúne lo que el sitio ya dice del puesto y principios generales de juego.",
+   "resumen": "El central izquierdo (5), zurdo, es el segundo central de la línea de 4 y, con línea de 3, el central exterior izquierdo (5, 4 y 2). Tiene la salida por el lado izquierdo, filtra pases al 9 y, tras pérdida, sale a frenar por su banda.",
    "perfil": [
     {
      "t": "Físico",
@@ -1303,7 +1329,7 @@
     },
     {
      "t": "Técnico",
-     "v": "Pase con las dos piernas, conducción hacia el costado y pase filtrado al 9."
+     "v": "Zurdo. Pase con las dos piernas, conducción hacia el costado y pase filtrado al 9."
     },
     {
      "t": "Táctico",
@@ -1382,12 +1408,14 @@
      "id": "od",
      "titulo": "Organización defensiva",
      "hace": [
-      "Basculación junto al 4; marca o cubre según el delantero.",
+      "Bascula junto al 4, a distinta altura: marca personal al delantero más fijo o zonal al que baja.",
       "Cierra el pase interior; deja que el 3 vaya al extremo.",
-      "En presión alta, cubre la espalda del 3 o del 6 que salta."
+      "En presión alta, cubre la espalda del 3 o del 6 que salta.",
+      "Sigue al delantero que baja hasta una distancia razonable y lo entrega al volante, sin desentenderse."
      ],
      "noHace": [
-      "Quedarse pegado al delantero mientras el balón está lejos."
+      "Quedarse pegado al delantero mientras el balón está lejos.",
+      "Defender a la misma altura que el otro central."
      ]
     },
     {
@@ -1421,7 +1449,7 @@
     {
      "id": "Z3",
      "rango": "72–105 m (aprox.)",
-     "texto": "Vigila el contraataque y cubre el lado izquierdo; en balón parado, su tarea la fija el plan del club."
+     "texto": "En los córners a favor sube uno de los dos centrales; si suben ambos, dos compañeros más bajos ocupan su lugar. El que se queda vigila el contraataque."
     }
    ],
    "sistemas": [
@@ -1435,7 +1463,7 @@
     },
     {
      "s": "1-3-4-3, 1-3-4-1-2 y 1-5-3-2",
-     "t": "Central exterior izquierdo (5, 4 y 2): conduce con balón y sale a frenar si el balón va por su banda."
+     "t": "Central exterior izquierdo (5, 4 y 2): sale a frenar si el balón va por su banda. También puede conducir, aunque generalmente lo hace más el del medio."
     },
     {
      "s": "1-4-1-2-1-2 (rombo)",
@@ -1570,13 +1598,7 @@
      "nivel": 1
     }
    ],
-   "porConfirmar": [
-    "Criterio de pierna (zurda/diestra) para el 5 en el club.",
-    "Quién decide la altura de la línea: 4 o 5.",
-    "Tarea del 5 en balón parado.",
-    "Cómo se reparte la conducción entre el 5 y el 4 en línea de 3.",
-    "Datos de carga del 5 en Jaguares."
-   ],
+   "porConfirmar": [],
    "propio": {
     "claves": [
      "Central dominante y rápido por la izquierda de la línea de 3.",
@@ -1586,7 +1608,41 @@
     "mv": [
      "lateralizar-z1"
     ]
-   }
+   },
+   "criterio": [
+    {
+     "t": "Pierna",
+     "v": "Un central zurdo es indispensable en este puesto."
+    },
+    {
+     "t": "Quién manda la línea",
+     "v": "El central con mejor perfil de liderazgo y mejor manejo de la voz para instruir, sea el 4 o el 5."
+    },
+    {
+     "t": "Conducir o soltarla rápido",
+     "v": "Si el partido entra en una meseta de pasividad, es ideal tomar riesgos y salir conduciendo. Si el rival es muy efectivo en ataque, es mejor soltarla rápido. También influye cuánto presione."
+    },
+    {
+     "t": "En la línea de 3",
+     "v": "Generalmente conduce más el del medio."
+    },
+    {
+     "t": "Contra dos delanteros",
+     "v": "Marca personal sobre el delantero más fijo y marca zonal sobre el que pivotea o baja a recibir. Lo importante es no defender a la misma altura, para no perder la espalda."
+    },
+    {
+     "t": "El delantero que baja",
+     "v": "Lo sigue hasta una distancia razonable y lo entrega al volante. No se desentiende de la jugada, para evitar que el rival tenga siempre superioridad en la zona de volantes."
+    },
+    {
+     "t": "Córner a favor",
+     "v": "Generalmente sube uno. Si los dos tienen buena altura, suben ambos y dos compañeros más bajos se quedan en su lugar."
+    },
+    {
+     "t": "Córner en contra",
+     "v": "Marcaje mixto: unos cuidan una zona y otros marcan al hombre a los mejores cabeceadores."
+    }
+   ]
   },
   {
    "id": "6",
