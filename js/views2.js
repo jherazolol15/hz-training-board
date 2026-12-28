@@ -169,14 +169,14 @@
 
   /* ---------- Modelo propio de Juan (construido en Los Calidosos; 24/12/2026) ---------- */
   window.HZ.MODELO_PROPIO = {
-    sistema: '1-3-4-3 (1-3-4-1-2 con un 10 creativo) · sin esos perfiles, línea de 4: 1-4-3-3 o 1-4-2-3-1',
+    sistema: '1-3-4-3 con el 6 entre los centrales y el 2 de carrilero (1-3-4-1-2 con un 10 creativo) · sin esos perfiles, línea de 4: 1-4-3-3 o 1-4-2-3-1',
     idea: 'Equipo sólido y concentrado que alterna el juego directo y vertiginoso con la tenencia, ataca con mucho volumen y presiona de forma asfixiante.',
     of: 'Alternancia: juego directo, vertical y vertiginoso, o tenencia, pase progresivo y juego más horizontal\nZona 1 – Evitar la lateralización: no pasar entre centrales a la misma altura si hay marca cerca\nTercer hombre: toco y paso por la espalda, pase al vacío, triangular al rival para llevar el balón a zonas sin rival\nVolumen de ataque alto: los extremos entran al área y el 9 lee el juego buscando el momento preciso\nCarrileros de ida y vuelta: pisan el área o los carriles exteriores para surtir el área de balón aéreo\nVolante creativo (10): rompe esquemas, guiones y partidos trabados\nVolante de recuperación (6): arma, construye y surte el ataque\nRaumdeuter: el jugador que interpreta y ataca los espacios\nCreatividad con responsabilidad táctica: atreverse a romper el esquema tras leer el juego; si no se arriesga no se llega al arco rival',
     tad: 'Presión asfixiante: hacer daño constantemente\nPreparación física para la máxima exigencia',
     def: 'Solidez defensiva y concentración máxima\nBloques medios y altos: defensas rápidos y decididos a neutralizar el ataque rival\nDefenderse soltando la pelota: si el equipo no da garantías con el balón, entregarlo y defender celosamente cada espacio',
     tda: 'Ataque directo del portero: si recupera en las manos, balón directo a los extremos para hacer daño en transición rápida',
     bp: '',
-    innegociables: 'Pase preciso: con la fuerza justa y con intención de progresar\nLa voz: cada pase con un impulso que motive, contagie al equipo y presione psicológicamente al rival\nVoces del campo: ¡solo!, ¡de cara!, ¡te llegan!, ¡rompe!, ¡ya!, ¡salimos!\nCalidad técnica e inteligencia de juego'
+    innegociables: 'Pase preciso: con la fuerza justa y con intención de progresar\nLa voz: cada pase con un impulso que motive, contagie al equipo y presione psicológicamente al rival\nVoces del campo: ¡te caen!, ¡ojo la espalda!, ¡dale la vuelta!, ¡reinicia!, ¡vas solo!, ¡propón duelo!, ¡busca arco!\nCalidad técnica e inteligencia de juego'
   };
   // comparación del modelo Jaguares con el modelo propio: lo que coincide son principios que Juan trae trabajando desde hace años
   const DOS = {
@@ -190,15 +190,19 @@
     jaguares: ['Tener la pelota es obligación: posesión en posición. En Jaguares hay más calidad y más cantidad, también en los centrales.', 'Defensa zonal plegada y compacta, con tareas por zona (Z1 a Z3).', 'No pelotero, no especulador, no violento, no dependiente.'],
     propio: ['Defenderse sin la pelota cuando los centrales no son tan técnicos (así se trabajó en Los Calidosos): entregarla y defender cada espacio.', 'Alternar juego directo y tenencia.', 'La voz como herramienta en cada pase.', 'Creatividad con responsabilidad táctica.', 'El 10 creativo y el Raumdeuter.', 'El 6 que arma y construye.', 'El sistema según los perfiles: 1-3-4-3, 1-3-4-1-2 con un 10, o línea de 4.']
   };
-  // la voz como innegociable: el principio es de Juan; las frases son ejemplos para adaptar
+  // comandos de voz que usan los jugadores de Juan (28/12/2026)
   const VOCES = [
-    ['Con balón', '«¡Solo!» · «¡De cara!» · «¡Voltea!»', 'Dice qué hacer antes de recibir: hay tiempo, hay que descargar o se puede girar.'],
-    ['Con balón, bajo presión', '«¡Te llegan!» · «¡Primera!»', 'Avisa la marca. El que pasa grita al soltar el balón, no después.'],
-    ['En ataque', '«¡Rompe!» · «¡Al área!» · «¡Segundo palo!»', 'Activa la carrera y reparte los espacios del área.'],
-    ['Al perder', '«¡Ya!» · «¡Encima!»', 'Una sola palabra: todos saltan al mismo tiempo.'],
-    ['Sin balón', '«¡Salimos!» · «¡Cierra!» · «¡Banda!»', 'La voz de atrás sube la línea, junta al equipo y orienta la presión.'],
-    ['Al recuperar', '«¡Arriba!» · «¡Pausa!»', 'Define entre ataque directo y conservar el balón.'],
-    ['Después de un error', '«¡Vamos, la próxima!» · «¡Seguimos!»', 'Levanta al compañero enseguida. La voz contagia, no regaña.']];
+    ['Alerta', '«¡Te caen!»', 'Le va a llegar una marca.'],
+    ['Alerta', '«¡Ojo la espalda!»', 'Hay un rival o un espacio detrás que no está viendo.'],
+    ['Alerta', '«¡Vas solo!»', 'No tiene marca: hay tiempo para controlar y avanzar.'],
+    ['Dirección de juego', '«¡Dale la vuelta!»', 'Darle salida al juego hacia el lado opuesto de la cancha.'],
+    ['Dirección de juego', '«¡Reinicia!»', 'No hay paso: volver atrás y empezar de nuevo la jugada.'],
+    ['Dirección de juego', '«¡Apóyate!»', 'Usar al compañero cercano que da seguridad.'],
+    ['Dirección de juego', '«¡Toca de una!» · «¡Toca de primera!»', 'Pasar sin controlar.'],
+    ['Dirección de juego', '«¡Toca y muévete!»', 'Pasar y ofrecerse de nuevo enseguida.'],
+    ['Dirección de juego', '«¡Aguanta la pelota!»', 'Protegerla mientras llegan los compañeros.'],
+    ['Motivación para atacar', '«¡Propón duelo!»', 'Encarar en el 1 contra 1.'],
+    ['Motivación para atacar', '«¡Busca arco!» · «¡Pega!»', 'Perfilarse y rematar.']];
   window.HZ.dosClubes = el => {
     if (!el) return;
     el.innerHTML = `<h2>Modelo Jaguares y modelo propio</h2><p class="muted">El modelo propio es el trabajo de Juan, construido en Los Calidosos. Lo que coincide se trabaja en los dos: son principios que Juan trae trabajando desde hace años. Cada modelo tiene además lo suyo.</p>
@@ -207,8 +211,8 @@
         <div><h3>Solo en el modelo Jaguares</h3><ul class="clean">${DOS.jaguares.map(t => `<li>${h(t)}</li>`).join('')}</ul></div>
         <div><h3>Solo en el modelo propio</h3><ul class="clean">${DOS.propio.map(t => `<li>${h(t)}</li>`).join('')}</ul></div>
       </div>
-      <h2>La voz: innegociable del modelo propio</h2><p>Cada pase va acompañado de un impulso con la voz que motiva, contagia al equipo y presiona psicológicamente al rival. Estas voces son ejemplos: adáptalas a las palabras de tu equipo.</p>
-      <div class="tbl"><table class="stack"><thead><tr><th>Momento</th><th>Qué se grita</th><th>Para qué</th></tr></thead><tbody>${VOCES.map(([a, b, c]) => `<tr><td data-l="Momento"><strong>${h(a)}</strong></td><td data-l="Qué se grita">${h(b)}</td><td data-l="Para qué">${h(c)}</td></tr>`).join('')}</tbody></table></div>
+      <h2>La voz: innegociable del modelo propio</h2><p>Cada pase va acompañado de un impulso con la voz que motiva, contagia al equipo y presiona psicológicamente al rival. Los jugadores usan voces de alerta, de dirección de juego, de motivación y de corrección. Estas son algunas:</p>
+      <div class="tbl"><table class="stack"><thead><tr><th>Tipo</th><th>Voz</th><th>Qué significa</th></tr></thead><tbody>${VOCES.map(([a, b, c]) => `<tr><td data-l="Tipo"><strong>${h(a)}</strong></td><td data-l="Voz">${h(b)}</td><td data-l="Qué significa">${h(c)}</td></tr>`).join('')}</tbody></table></div>
       <ul class="clean"><li>Voces cortas, de una o dos palabras, y las mismas para todos.</li><li>En las tareas: el pase sin voz no vale, o el punto vale doble si hubo voz antes del pase.</li><li>La presión al rival se hace con energía y volumen, nunca con insultos ni gritándole para distraerlo: eso se sanciona con amarilla.</li></ul>
       <h2>Pizarras del modelo propio</h2><div class="grid" id="mpz"></div>`;
     Promise.resolve(loadV2()).then(() => { const g = $('#mpz', el); if (g) g.innerHTML = (D.movimientos || []).filter(x => x.modelo === 'propio').map(x => `<a class="card" href="#mv/${h(x.id)}"><span class="tag ${h(x.fase)}">${h(FASES[x.fase] || '')}</span><h3>${h(x.nombre)}</h3><p class="muted">${h(x.descripcion)}</p></a>`).join(''); });

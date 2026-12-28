@@ -10585,7 +10585,7 @@
    "Pase con la fuerza justa y con intención de progresar.",
    "El 10 o el 6 vienen a recibir y descargan de primera.",
    "Triangular de un lado para salir por el otro.",
-   "Acompañar cada pase con la voz: «¡de cara!», «¡solo!», «¡te llegan!»."
+   "Acompañar cada pase con la voz: «¡te caen!», «¡vas solo!», «¡toca de una!»."
   ],
   "errores": [
    "Dos centrales a la misma altura con un rival entre ellos.",
@@ -13208,5 +13208,930 @@
    }
   ],
   "categoria": "Propuesta por validar: desde Sub-15, como recurso de partido. En formación, primero se enseña a salir jugando."
+ },
+ {
+  "id": "carrilero-2",
+  "nombre": "1-3-4-3 con el 6 atrás y el 2 de carrilero",
+  "fase": "of",
+  "modelo": "propio",
+  "descripcion": "La versión preferida del 1-3-4-3 propio. El volante de recuperación (6) baja entre el 5 y el 4, el lateral derecho (2) queda libre para ser carrilero de verdad y el volante mixto (8) juega por dentro. La alternativa es cerrar al 2 como central y abrir al 8 por la banda.",
+  "cuando": [
+   "Hay un lateral derecho con ida y vuelta para cubrir todo el carril.",
+   "El 6 sabe defender como central y salir jugando.",
+   "Si el 6 hace más falta en el medio, usar la alternativa: el 2 se cierra y el 8 va por la banda."
+  ],
+  "claves": [
+   "El 6 baja primero; el 2 y el 3 suben cuando la línea de 3 ya está armada.",
+   "El 5 y el 4 se abren para cubrir el ancho que dejan los laterales.",
+   "El 8 y el 10 se quedan por dentro: el carril es del 2 y del 3.",
+   "El 7 y el 11 se cierran al área y despejan el carril.",
+   "Al perder el balón, los carrileros vuelven a la línea de los centrales."
+  ],
+  "errores": [
+   "Que el 2 suba antes de que baje el 6 y quede un hueco atrás.",
+   "Que el 8 se vaya a la banda y le tape el camino al 2.",
+   "Que el 7 se quede abierto en el mismo carril del 2.",
+   "Que los dos carrileros se queden arriba tras la pérdida."
+  ],
+  "zonas": [
+   "Z1-C",
+   "Z2A-ED",
+   "Z2B-ED"
+  ],
+  "frames": [
+   {
+    "texto": "Partimos de la línea de 4: el 6 está por delante de los centrales y el 2 es lateral.",
+    "eq": [
+     {
+      "r": "1",
+      "x": 6,
+      "y": 34
+     },
+     {
+      "r": "5",
+      "x": 22,
+      "y": 26
+     },
+     {
+      "r": "4",
+      "x": 22,
+      "y": 42
+     },
+     {
+      "r": "2",
+      "x": 28,
+      "y": 60
+     },
+     {
+      "r": "3",
+      "x": 28,
+      "y": 8
+     },
+     {
+      "r": "6",
+      "x": 34,
+      "y": 34
+     },
+     {
+      "r": "10",
+      "x": 46,
+      "y": 24
+     },
+     {
+      "r": "8",
+      "x": 46,
+      "y": 45
+     },
+     {
+      "r": "11",
+      "x": 62,
+      "y": 10
+     },
+     {
+      "r": "9",
+      "x": 64,
+      "y": 34
+     },
+     {
+      "r": "7",
+      "x": 62,
+      "y": 58
+     }
+    ],
+    "rv": [
+     {
+      "r": "R1",
+      "x": 98,
+      "y": 34
+     },
+     {
+      "r": "R4",
+      "x": 74,
+      "y": 27
+     },
+     {
+      "r": "R5",
+      "x": 74,
+      "y": 41
+     },
+     {
+      "r": "R2",
+      "x": 72,
+      "y": 11
+     },
+     {
+      "r": "R3",
+      "x": 72,
+      "y": 57
+     },
+     {
+      "r": "R6",
+      "x": 58,
+      "y": 34
+     },
+     {
+      "r": "R8",
+      "x": 52,
+      "y": 20
+     },
+     {
+      "r": "R10",
+      "x": 52,
+      "y": 49
+     },
+     {
+      "r": "R7",
+      "x": 46,
+      "y": 8
+     },
+     {
+      "r": "R9",
+      "x": 40,
+      "y": 29
+     },
+     {
+      "r": "R11",
+      "x": 46,
+      "y": 60
+     }
+    ],
+    "balon": [
+     22,
+     42
+    ],
+    "flechas": [],
+    "zonas": []
+   },
+   {
+    "texto": "El 6 baja entre el 5 y el 4: línea de 3 con 5, 6 y 4. El 2 y el 3 quedan liberados y suben de carrileros; el 8 y el 10 juegan por dentro.",
+    "eq": [
+     {
+      "r": "1",
+      "x": 6,
+      "y": 34
+     },
+     {
+      "r": "5",
+      "x": 23,
+      "y": 20
+     },
+     {
+      "r": "4",
+      "x": 23,
+      "y": 48
+     },
+     {
+      "r": "2",
+      "x": 50,
+      "y": 63
+     },
+     {
+      "r": "3",
+      "x": 50,
+      "y": 4.5
+     },
+     {
+      "r": "6",
+      "x": 18,
+      "y": 34
+     },
+     {
+      "r": "10",
+      "x": 45,
+      "y": 26
+     },
+     {
+      "r": "8",
+      "x": 45,
+      "y": 42
+     },
+     {
+      "r": "11",
+      "x": 62,
+      "y": 10
+     },
+     {
+      "r": "9",
+      "x": 64,
+      "y": 34
+     },
+     {
+      "r": "7",
+      "x": 62,
+      "y": 58
+     }
+    ],
+    "rv": [
+     {
+      "r": "R1",
+      "x": 98,
+      "y": 34
+     },
+     {
+      "r": "R4",
+      "x": 74,
+      "y": 27
+     },
+     {
+      "r": "R5",
+      "x": 74,
+      "y": 41
+     },
+     {
+      "r": "R2",
+      "x": 72,
+      "y": 11
+     },
+     {
+      "r": "R3",
+      "x": 72,
+      "y": 57
+     },
+     {
+      "r": "R6",
+      "x": 58,
+      "y": 34
+     },
+     {
+      "r": "R8",
+      "x": 51,
+      "y": 22
+     },
+     {
+      "r": "R10",
+      "x": 51,
+      "y": 46
+     },
+     {
+      "r": "R7",
+      "x": 46,
+      "y": 8
+     },
+     {
+      "r": "R9",
+      "x": 36,
+      "y": 33
+     },
+     {
+      "r": "R11",
+      "x": 46,
+      "y": 60
+     }
+    ],
+    "balon": [
+     23,
+     48
+    ],
+    "flechas": [
+     {
+      "t": "desmarque",
+      "de": [
+       22,
+       26
+      ],
+      "a": [
+       23,
+       20
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       22,
+       42
+      ],
+      "a": [
+       23,
+       48
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       28,
+       60
+      ],
+      "a": [
+       50,
+       63
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       28,
+       8
+      ],
+      "a": [
+       50,
+       4.5
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       34,
+       34
+      ],
+      "a": [
+       18,
+       34
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       46,
+       45
+      ],
+      "a": [
+       45,
+       42
+      ]
+     }
+    ],
+    "zonas": []
+   },
+   {
+    "texto": "El R9 va a presionar al 6 y el 4 queda libre: busca al 8 por dentro.",
+    "eq": [
+     {
+      "r": "1",
+      "x": 6,
+      "y": 34
+     },
+     {
+      "r": "5",
+      "x": 23,
+      "y": 20
+     },
+     {
+      "r": "4",
+      "x": 23,
+      "y": 48
+     },
+     {
+      "r": "2",
+      "x": 50,
+      "y": 63
+     },
+     {
+      "r": "3",
+      "x": 50,
+      "y": 4.5
+     },
+     {
+      "r": "6",
+      "x": 18,
+      "y": 34
+     },
+     {
+      "r": "10",
+      "x": 45,
+      "y": 26
+     },
+     {
+      "r": "8",
+      "x": 45,
+      "y": 44
+     },
+     {
+      "r": "11",
+      "x": 62,
+      "y": 10
+     },
+     {
+      "r": "9",
+      "x": 64,
+      "y": 34
+     },
+     {
+      "r": "7",
+      "x": 66,
+      "y": 54
+     }
+    ],
+    "rv": [
+     {
+      "r": "R1",
+      "x": 98,
+      "y": 34
+     },
+     {
+      "r": "R4",
+      "x": 74,
+      "y": 27
+     },
+     {
+      "r": "R5",
+      "x": 74,
+      "y": 41
+     },
+     {
+      "r": "R2",
+      "x": 72,
+      "y": 11
+     },
+     {
+      "r": "R3",
+      "x": 72,
+      "y": 57
+     },
+     {
+      "r": "R6",
+      "x": 58,
+      "y": 34
+     },
+     {
+      "r": "R8",
+      "x": 51,
+      "y": 22
+     },
+     {
+      "r": "R10",
+      "x": 52,
+      "y": 47.5
+     },
+     {
+      "r": "R7",
+      "x": 46,
+      "y": 8
+     },
+     {
+      "r": "R9",
+      "x": 27,
+      "y": 29
+     },
+     {
+      "r": "R11",
+      "x": 42,
+      "y": 56
+     }
+    ],
+    "balon": [
+     45,
+     44
+    ],
+    "flechas": [
+     {
+      "t": "pase",
+      "de": [
+       23,
+       48
+      ],
+      "a": [
+       45,
+       44
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       62,
+       58
+      ],
+      "a": [
+       66,
+       54
+      ]
+     }
+    ],
+    "zonas": []
+   },
+   {
+    "texto": "El 8 abre a la carrera del 2, que ataca todo el carril. El 7 se cierra al área y se lleva al R3.",
+    "eq": [
+     {
+      "r": "1",
+      "x": 6,
+      "y": 34
+     },
+     {
+      "r": "5",
+      "x": 23,
+      "y": 20
+     },
+     {
+      "r": "4",
+      "x": 23,
+      "y": 48
+     },
+     {
+      "r": "2",
+      "x": 76,
+      "y": 62
+     },
+     {
+      "r": "3",
+      "x": 60,
+      "y": 6
+     },
+     {
+      "r": "6",
+      "x": 18,
+      "y": 34
+     },
+     {
+      "r": "10",
+      "x": 62,
+      "y": 30
+     },
+     {
+      "r": "8",
+      "x": 56,
+      "y": 45
+     },
+     {
+      "r": "11",
+      "x": 76,
+      "y": 18
+     },
+     {
+      "r": "9",
+      "x": 80,
+      "y": 33
+     },
+     {
+      "r": "7",
+      "x": 80,
+      "y": 47
+     }
+    ],
+    "rv": [
+     {
+      "r": "R1",
+      "x": 98,
+      "y": 34
+     },
+     {
+      "r": "R4",
+      "x": 84,
+      "y": 28
+     },
+     {
+      "r": "R5",
+      "x": 84,
+      "y": 40
+     },
+     {
+      "r": "R2",
+      "x": 80,
+      "y": 14
+     },
+     {
+      "r": "R3",
+      "x": 81,
+      "y": 52
+     },
+     {
+      "r": "R6",
+      "x": 66,
+      "y": 38
+     },
+     {
+      "r": "R8",
+      "x": 58,
+      "y": 25
+     },
+     {
+      "r": "R10",
+      "x": 60,
+      "y": 49
+     },
+     {
+      "r": "R7",
+      "x": 54,
+      "y": 10
+     },
+     {
+      "r": "R9",
+      "x": 27,
+      "y": 29
+     },
+     {
+      "r": "R11",
+      "x": 58,
+      "y": 57
+     }
+    ],
+    "balon": [
+     76,
+     62
+    ],
+    "flechas": [
+     {
+      "t": "pase",
+      "de": [
+       45,
+       44
+      ],
+      "a": [
+       76,
+       62
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       50,
+       63
+      ],
+      "a": [
+       76,
+       62
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       50,
+       4.5
+      ],
+      "a": [
+       60,
+       6
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       45,
+       26
+      ],
+      "a": [
+       62,
+       30
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       45,
+       44
+      ],
+      "a": [
+       56,
+       45
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       62,
+       10
+      ],
+      "a": [
+       76,
+       18
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       64,
+       34
+      ],
+      "a": [
+       80,
+       33
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       66,
+       54
+      ],
+      "a": [
+       80,
+       47
+      ]
+     }
+    ],
+    "zonas": [
+     {
+      "x": 52,
+      "y": 55,
+      "w": 38,
+      "h": 13,
+      "c": "a",
+      "txt": "carril del 2"
+     }
+    ]
+   },
+   {
+    "texto": "Al perder el balón, el 2 y el 3 vuelven: línea de 5 con el 5, el 6 y el 4 cerrados. Ese ida y vuelta es el sacrificio del carrilero.",
+    "eq": [
+     {
+      "r": "1",
+      "x": 6,
+      "y": 34
+     },
+     {
+      "r": "5",
+      "x": 23,
+      "y": 22
+     },
+     {
+      "r": "4",
+      "x": 23,
+      "y": 46
+     },
+     {
+      "r": "2",
+      "x": 27,
+      "y": 58
+     },
+     {
+      "r": "3",
+      "x": 27,
+      "y": 10
+     },
+     {
+      "r": "6",
+      "x": 21,
+      "y": 34
+     },
+     {
+      "r": "10",
+      "x": 36,
+      "y": 27
+     },
+     {
+      "r": "8",
+      "x": 36,
+      "y": 42
+     },
+     {
+      "r": "11",
+      "x": 42,
+      "y": 15
+     },
+     {
+      "r": "9",
+      "x": 52,
+      "y": 34
+     },
+     {
+      "r": "7",
+      "x": 42,
+      "y": 53
+     }
+    ],
+    "rv": [
+     {
+      "r": "R1",
+      "x": 90,
+      "y": 34
+     },
+     {
+      "r": "R4",
+      "x": 64,
+      "y": 27
+     },
+     {
+      "r": "R5",
+      "x": 64,
+      "y": 42
+     },
+     {
+      "r": "R2",
+      "x": 56,
+      "y": 8
+     },
+     {
+      "r": "R3",
+      "x": 56,
+      "y": 61
+     },
+     {
+      "r": "R6",
+      "x": 52,
+      "y": 29
+     },
+     {
+      "r": "R8",
+      "x": 44,
+      "y": 22
+     },
+     {
+      "r": "R10",
+      "x": 44,
+      "y": 46
+     },
+     {
+      "r": "R7",
+      "x": 34,
+      "y": 8
+     },
+     {
+      "r": "R9",
+      "x": 30,
+      "y": 31
+     },
+     {
+      "r": "R11",
+      "x": 34,
+      "y": 62
+     }
+    ],
+    "balon": [
+     52,
+     29
+    ],
+    "flechas": [
+     {
+      "t": "presion",
+      "de": [
+       76,
+       62
+      ],
+      "a": [
+       27,
+       58
+      ]
+     },
+     {
+      "t": "presion",
+      "de": [
+       60,
+       6
+      ],
+      "a": [
+       27,
+       10
+      ]
+     },
+     {
+      "t": "presion",
+      "de": [
+       18,
+       34
+      ],
+      "a": [
+       21,
+       34
+      ]
+     },
+     {
+      "t": "presion",
+      "de": [
+       62,
+       30
+      ],
+      "a": [
+       36,
+       27
+      ]
+     },
+     {
+      "t": "presion",
+      "de": [
+       56,
+       45
+      ],
+      "a": [
+       36,
+       42
+      ]
+     },
+     {
+      "t": "presion",
+      "de": [
+       76,
+       18
+      ],
+      "a": [
+       42,
+       15
+      ]
+     },
+     {
+      "t": "presion",
+      "de": [
+       80,
+       33
+      ],
+      "a": [
+       52,
+       34
+      ]
+     },
+     {
+      "t": "presion",
+      "de": [
+       80,
+       47
+      ],
+      "a": [
+       42,
+       53
+      ]
+     }
+    ],
+    "zonas": []
+   }
+  ],
+  "categoria": "Propuesta por validar: desde Sub-17, por la exigencia física del carrilero."
  }
 ]
