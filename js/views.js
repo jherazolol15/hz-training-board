@@ -12,7 +12,7 @@
   const BLOQUES = { orig: 'Original', alto: 'Alto', medio: 'Medio', bajo: 'Bajo' };
   const BLQ = {
     nominal: { dl: { alto: 38, medio: 28, bajo: 18 }, sp: { alto: 33, medio: 33, bajo: 30 } },
-    ataque: { dl: { alto: 49, medio: 35, bajo: 21 } },
+    ataque: { dl: { alto: 49, medio: 35, bajo: 21 }, sp: { alto: 33, medio: 33, bajo: 33 } },
     defensa: { dl: { alto: 44, medio: 32, bajo: 20 }, sp: { alto: 30, medio: 31, bajo: 28 } }
   };
   const BTXT = {
@@ -67,23 +67,43 @@
       return o;
     });
   };
+  // si una ficha rival queda encima de una nuestra, se corre a lo ancho hasta que las dos se vean
+  const separa = a => {
+    const rv = a.rv.map(q => ({ ...q }));
+    for (let n = 0; n < 8; n++) { let hubo = false; rv.forEach((r, i) => a.eq.concat(rv.filter((_, j) => j !== i)).forEach(q => { const dx = r.x - q.x, dy = r.y - q.y; if (Math.hypot(dx, dy) < 3.5) { hubo = true; const s = dy ? Math.sign(dy) : (r.y < 34 ? 1 : -1); r.y = +Math.max(2, Math.min(66, q.y + s * Math.sqrt(Math.max(0, 12.8 - dx * dx)))).toFixed(1); } })); if (!hubo) break; }
+    return { eq: a.eq, rv };
+  };
+  /* Compatibilidad para defender (criterio de Juan y de sus apuntes de Bielsa): atrás siempre uno más que los delanteros rivales. */
+  const DELANTEROS = { '433': 3, '4231': 3, '451': 3, '4141': 3, '343': 3, '442': 2, '3412': 2, '532': 2, '41212': 2 };
+  const ATRAS = { '433': 4, '4231': 4, '451': 4, '4141': 4, '442': 4, '41212': 4, '343': 3, '3412': 3, '532': 3 };
+  const RESPUESTA = { '433': ['4-2-1-3', '4231', '433-4213-mi'], '4231': ['4-3-3', '433', '4213-433'], '451': ['4-2-1-3', '4231', '433-4213-mi'], '4141': ['4-2-1-3', '4231', '433-4213-mi'], '343': ['4-2-4', '442', '343-424'], '442': ['3-2-2-3 en cuadrado', '', '4222-3223-seis'], '3412': ['3-3-2-2', '532', '3412-3322-seis'], '532': ['3-4-1-2', '3412', '3322-3412-seis'], '41212': ['3-3-1-3 en rombo', '', '4312-3313-seis'] };
+  const compat = (yo, riv) => {
+    const a = ATRAS[yo], d = DELANTEROS[riv]; if (!a || !d) return null;
+    if (a <= d) return { k: 'no', s: '✗', n: 'No recomendado', t: `${a} contra ${d} atrás: hay igualdad numérica y nadie sobra. Un duelo perdido deja al rival frente al portero.` };
+    if (a === d + 1) return { k: 'si', s: '✓', n: 'Recomendado', t: `${a} contra ${d} atrás: sobra uno para la cobertura.` };
+    return { k: 'pos', s: '~', n: 'Posible', t: `${a} contra ${d} atrás: es seguro, pero sobran dos y falta uno en el medio. Lo ideal es línea de 3.` };
+  };
+  const respuesta = riv => { const r = RESPUESTA[riv]; return r ? `El club responde con <a href="#enf/${r[2]}">${h(r[0])}</a>${r[1] ? ` (ficha <a href="#f-${r[1]}">${h(fName(r[1]))}</a>)` : ''}.` : ''; };
   const CRUCES = [['4-3-3', ['2v1 (+POR) / 3v3', '2v2 → bajar el 6 / 3v2', '2v1 / 3v3', '2v3 → bajar el 6 / 3v2+2', '2v2 / 3v3', '2v1 / 3v3']],
     ['4-4-2', ['2v3 / 2v3', '2v2 / 2v2', '2v1 / 2v3', '2v3 / 2v4', '2v2 / 2v3', '2v1 / 2v3']], ['3-4-3', ['3v3 (+POR) / 2v3', '3v2 / 2v2', '3v1 / 2v3', '3v3 / 2v2', '3v2 / 2v3', '3v1 / 2v3']],
     ['3-4-1-2', ['3v3 / 3v3', '3v2 / 3v2', '3v1 / 3v3', '3v3 / 3v2', '3v2 / 3v3', '3v1 / 3v3']], ['4-5-1 / 4-1-4-1', ['2v3 / 3v3', '2v2 / 3v2', '2v1 / 3v3', '2v3 / 3v2', '2v2 / 3v3', '2v1 / 3v3']]];
   V.formaciones = (m) => {
     m.innerHTML = `<section class="band"><h1>Formaciones</h1><p class="lead">${D.formaciones.length} sistemas, cada uno en tres vistas (nominal, con balón y sin balón), con sus cruces, su transición defensiva y una jugada animada.</p></section>
       <div class="grid" id="fg">${D.formaciones.map(f => `<a class="tile of" href="#f-${h(f.id)}"><div class="thumb" data-fid="${h(f.id)}"></div><div class="tb">${f.jaguares ? '<span class="tag mod">Modelo Jaguares</span>' : ''}${f.propio ? '<span class="tag mod">Modelo propio</span>' : ''}<h3>${h(f.nombre)}</h3><p class="muted">${h(f.resumen)}</p></div></a>`).join('') || '<div class="empty">Cargando formaciones…</div>'}</div>
+      <h2>Con qué sistema defender a cada rival</h2><p class="muted">Regla del club: atrás, uno más que los delanteros del rival. ✓ sobra uno · ~ sobran dos (seguro, pero falta gente en el medio) · ✗ igualdad numérica, no recomendado. En la línea de 3 se cuentan los tres centrales; si los dos carrileros bajan, se vuelve línea de 5 y sirve como plan de emergencia.</p>
+      <div class="tbl"><table id="mcomp"><thead><tr><th>Nosotros ↓ rival →</th>${FIDS.map(x => `<th>${h(fName(x).replace(/^1-/, '').replace(/^4-1-2-1-2.*/, 'Rombo'))}</th>`).join('')}</tr></thead><tbody>${FIDS.map(a => `<tr><th style="white-space:nowrap"><a href="#f-${a}">${h(fName(a).replace(/ \(.*/, ''))}</a></th>${FIDS.map(b => { const c = compat(a, b); return `<td style="text-align:center" title="${h(c.n + ': ' + c.t)}"><span class="tag ${{ si: 'risk-bajo', pos: 'risk-medio', no: 'risk-alto' }[c.k]}">${c.s} ${ATRAS[a]}v${DELANTEROS[b]}</span></td>`; }).join('')}</tr>`).join('')}</tbody></table></div>
       <h2>Quién gana cada zona</h2><p class="muted">Recuento teórico de superioridades: salida propia / centro del campo, desde el sistema de la fila contra el de la columna. Cambia según la presión sea zonal o al hombre.</p>
       <div class="tbl"><table><thead><tr><th>Sistema ↓ vs →</th>${['4-3-3', '4-4-2', '4-5-1', '3-4-3', '3-4-1-2', '4-1-4-1'].map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${CRUCES.map(([a, r]) => `<tr><th>${a}</th>${r.map(c => `<td style="white-space:nowrap">${h(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
     $$('[data-fid]', m).forEach(el => { const f = D.formaciones.find(x => x.id === el.dataset.fid); window.HZ.thumb(el, { eq: f.posiciones.nominal }); });
   };
   V.formacion = (m, id) => {
     const f = D.formaciones.find(x => x.id === id); if (!f) { V.formaciones(m); return; }
-    let vs = lsGet('vs:' + id, ''), bq = lsGet('bq', 'orig'); if (!BLOQUES[bq]) bq = 'orig';
+    let vs = lsGet('vs:' + id, ''), bq = lsGet('bq', 'medio'); if (!BLOQUES[bq] || bq === 'orig') bq = 'medio';
     m.innerHTML = `<section class="band"><p style="margin:0 0 10px"><a href="#formaciones" style="color:#9cc8ff">Formaciones</a></p><h1>${h(f.nombre)}</h1><p class="lead">${h(f.resumen)}</p></section>
       <div class="two"><div><div class="chips" id="vw">${Object.entries(VIEWN).map(([k, n], i) => `<button class="chip ${i ? '' : 'on'}" data-i="${i}">${n}</button>`).join('')}</div><div id="fb"></div>
-        <label style="margin-top:8px">Bloque</label><div class="chips" id="bq" style="margin:4px 0 0">${Object.entries(BLOQUES).map(([k, n]) => `<button class="chip ${k === bq ? 'on' : ''}" data-b="${k}">${n}</button>`).join('')}</div><p class="muted" id="bqt" style="margin:6px 0 0"></p>
-        <label for="vs" style="margin-top:8px">Ver contra</label><select id="vs"><option value="">Sin rival</option>${FIDS.map(x => `<option value="${x}" ${x === vs ? 'selected' : ''}>${h(fName(x))}</option>`).join('')}</select>
+        <label style="margin-top:8px">Bloque</label><div class="chips" id="bq" style="margin:4px 0 0">${Object.entries(BLOQUES).filter(([k]) => k !== 'orig').map(([k, n]) => `<button class="chip ${k === bq ? 'on' : ''}" data-b="${k}">${n}</button>`).join('')}</div><p class="muted" id="bqt" style="margin:6px 0 0"></p>
+        <label for="vs" style="margin-top:8px">Ver contra</label><select id="vs"><option value="">Sin rival</option>${[['si', 'Recomendado para defender'], ['pos', 'Posible'], ['no', 'No recomendado']].map(([k, n]) => { const o = FIDS.filter(x => (compat(id, x) || {}).k === k); return o.length ? `<optgroup label="${n}">${o.map(x => `<option value="${x}" ${x === vs ? 'selected' : ''}>${h(fName(x))}</option>`).join('')}</optgroup>` : ''; }).join('')}</select>
+        ${vs && compat(id, vs) ? `<div class="note" id="cpt"><strong>${compat(id, vs).s} ${compat(id, vs).n} para defender.</strong> ${h(compat(id, vs).t)} ${compat(id, vs).k === 'si' ? '' : respuesta(vs)}</div>` : ''}
       </div><div>
         <h3>Con balón</h3><p>${h(f.ataqueTexto)}</p><h3>Sin balón</h3><p>${h(f.defensaTexto)}</p>
         ${f.transicionDefensiva ? `<h3>Tras pérdida</h3><p>${h(f.transicionDefensiva)}</p>` : ''}
@@ -91,7 +111,7 @@
         ${f.propio ? `<div class="note"><strong>En el modelo propio:</strong> ${h(f.propio)}</div>` : ''}
         <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))"><div><h3>Fortalezas</h3><ul class="clean">${(f.fortalezas || []).map(t => `<li>${h(t)}</li>`).join('')}</ul></div><div><h3>Debilidades</h3><ul class="clean">${(f.debilidades || []).map(t => `<li>${h(t)}</li>`).join('')}</ul></div></div>
       </div></div>
-      <h2>Cruces</h2><div class="tbl"><table class="stack"><thead><tr><th>Contra</th><th>Cómo atacarla y defenderla</th></tr></thead><tbody>${Object.entries(f.cruces || {}).map(([k, t]) => `<tr class="${k === vs ? 'hl' : ''}"><td data-l="Contra"><strong>${h(fName(k))}</strong></td><td data-l="Claves">${h(t)}</td></tr>`).join('')}</tbody></table></div>
+      <h2>Cruces</h2><p class="muted">La etiqueta dice si conviene defender ese sistema con este: atrás debe sobrar uno frente a sus delanteros. Los recuentos por zona son teóricos y cambian si el rival presiona zonal o al hombre.</p><div class="tbl"><table class="stack"><thead><tr><th>Contra</th><th>Cómo atacarla y defenderla</th></tr></thead><tbody>${Object.entries(f.cruces || {}).map(([k, t]) => `<tr class="${k === vs ? 'hl' : ''}"><td data-l="Contra"><strong>${h(fName(k))}</strong>${compat(id, k) ? `<br><span class="tag ${{ si: 'risk-bajo', pos: 'risk-medio', no: 'risk-alto' }[compat(id, k).k]}">${compat(id, k).n}</span>` : ''}</td><td data-l="Claves">${h(t)}</td></tr>`).join('')}</tbody></table></div>
       <div id="xenf"></div>
       <div id="xcru"></div>
       <div id="xvid"></div>
@@ -101,8 +121,8 @@
       ${f.categorias ? `<div class="note"><strong>Por categoría:</strong> ${h(f.categorias)}</div>` : ''}
       <h2>Evalúate</h2><div id="qz"></div>
       ${f.recursos && f.recursos.length ? `<h2>Para profundizar</h2><ul class="clean">${f.recursos.map(r => `<li>${url(r.url) ? `<a href="${h(url(r.url))}" target="_blank" rel="noopener">${h(r.titulo)}</a>` : h(r.titulo)}</li>`).join('')}</ul>` : ''}`;
-    const frames = () => ['nominal', 'ataque', 'defensa'].map(k => { const r = D.formaciones.find(x => x.id === vs); const a = aplicaBloque(f.posiciones[k] || f.posiciones.nominal, r ? mirror(r.posiciones[OPP[k]] || r.posiciones.nominal) : [], bq, k); return { texto: `${f.nombre} · ${VIEWN[k]}${bq !== 'orig' ? ' · bloque ' + bq : ''}${r ? ' contra ' + r.nombre + ' (' + VIEWN[OPP[k]].toLowerCase() + ')' : ''}`, eq: a.eq, rv: a.rv }; });
-    const bqInfo = () => { $('#bqt', m).textContent = bq === 'orig' ? 'Posiciones originales de cada vista.' : BTXT[bq] + ' Cifras aproximadas, por confirmar con el cuerpo técnico.'; };
+    const frames = () => ['nominal', 'ataque', 'defensa'].map(k => { const r = D.formaciones.find(x => x.id === vs); const a = (r ? separa : x => x)(aplicaBloque(f.posiciones[k] || f.posiciones.nominal, r ? mirror(r.posiciones[OPP[k]] || r.posiciones.nominal) : [], bq, k)); return { texto: `${f.nombre} · ${VIEWN[k]}${' · bloque ' + bq}${r ? ' contra ' + r.nombre + ' (' + VIEWN[OPP[k]].toLowerCase() + ')' : ''}`, eq: a.eq, rv: a.rv }; });
+    const bqInfo = () => { $('#bqt', m).textContent = BTXT[bq] + ' Cifras aproximadas, por confirmar con el cuerpo técnico.'; };
     bqInfo();
     if (window.HZPresent) $('.band', m).appendChild(HZPresent.buttons('formacion', f.id, null, true));
     const B = boardIn($('#fb', m), frames(), { auto: false });
@@ -307,7 +327,7 @@
       { name: 'buscar_abp_movimientos', description: 'Busca jugadas de balón parado (ABP) y movimientos tácticos animados de la plataforma.', inputSchema: { type: 'object', properties: { q: { type: 'string' } }, required: ['q'] }, execute: async ({ q }) => { const get = async f => { try { return await (await fetch('data/' + f + '.json')).json(); } catch { return []; } }; if (!D.abp) D.abp = await get('abp'); if (!D.movimientos) D.movimientos = await get('movimientos'); const w = String(q || '').toLowerCase().split(/\s+/).filter(x => x.length > 2); const sc = t => w.reduce((a, x) => a + (String(t).toLowerCase().includes(x) ? 1 : 0), 0); return D.abp.map(a => [sc(a.nombre + ' ' + a.resumen + ' ' + a.clase), { tipo: 'abp', nombre: a.nombre, resumen: a.resumen, roles: a.roles, claves: a.claves }]).concat(D.movimientos.map(m => [sc(m.nombre + ' ' + m.descripcion), { tipo: 'movimiento', nombre: m.nombre, descripcion: m.descripcion, claves: m.claves, errores: m.errores }])).filter(x => x[0] > 0).sort((a, b) => b[0] - a[0]).slice(0, 6).map(x => x[1]); } },
       { name: 'leer_categoria', description: 'Prioridades, formato y carga orientativa de una categoría (bf, s13, s15, s17, s20, s23, pro).', inputSchema: { type: 'object', properties: { id: { type: 'string' } }, required: ['id'] }, execute: ({ id }) => D.categorias.find(c => c.id === id) || { error: 'no existe' } }
     ];
-    const sys = () => `Eres el asistente táctico de "HZ Training Board", para Juan Pablo Herazo (entrenador colombiano; entrena a diario la categoría 2011 de Jaguares de Córdoba, cuyo modelo de juego sigue este sitio; también es presidente y coordinador deportivo de la escuela Los Calidosos, en Montería, donde construyó su modelo propio: 1-3-4-3 según perfiles, alternancia de juego directo y tenencia, volumen de ataque y presión asfixiante; la sección Nuestro modelo lo compara con el ADN Jaguares) y su cuerpo técnico. Categoría activa: ${catName(S.cat)}.
+    const sys = () => `Eres el asistente táctico de "HZ Training Board", para Juan Pablo Herazo (entrenador colombiano; entrena a diario la categoría 2011 de Jaguares de Córdoba, cuyo modelo de juego sigue este sitio; también es presidente y coordinador deportivo de la escuela Los Calidosos, en Montería, donde construyó su modelo propio: 1-3-4-3 según perfiles, alternancia de juego directo y tenencia, volumen de ataque y presión asfixiante; la sección Nuestro modelo lo compara con el ADN Jaguares) y su cuerpo técnico. Regla del club para defender: atrás siempre uno más que los delanteros rivales (línea de 4 contra tres delanteros, línea de 3 contra dos); nunca recomiendes línea de 3 contra tres delanteros, como 1-3-4-3 contra 1-3-4-3, salvo con los carrileros bajados en línea de 5. Categoría activa: ${catName(S.cat)}.
 Reglas: responde en español, claro y práctico, de entrenador a entrenador, en texto plano sin markdown pesado (máx. ~250 palabras salvo que pidan más). Antes de afirmar algo táctico, usa las herramientas para buscar en el contenido de la plataforma y nombra la lección o fuente que usas. Si un dato está marcado como no verificado o "a confirmar", dilo. Propón siempre al menos dos alternativas y termina recordando que la decisión es del entrenador. Convención del campo: 105×68 m, atacamos hacia x=105, y=0 es nuestra banda izquierda; el modelo Jaguares divide la cancha en Zona 1 (inicio), 2A y 2B (elaboración) y 3 (finalización) por 5 carriles; no inventes coordenadas fuera de esa convención. Ten en cuenta el contexto: calor y humedad del Caribe, canchas sintéticas o irregulares, recursos limitados, jugadores en pico de crecimiento (Sub-15: cuidado con cabeceo y carga). No inventes estadísticas ni citas.`;
     $('#fm', m).onsubmit = async e => {
       e.preventDefault();

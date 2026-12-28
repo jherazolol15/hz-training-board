@@ -7,171 +7,171 @@
    "nominal": [
     {
      "r": "POR",
-     "x": 3,
+     "x": 5,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 28,
-     "y": 8
+     "x": 29.0,
+     "y": 9
     },
     {
      "r": "DCI",
-     "x": 25,
-     "y": 25
+     "x": 27.0,
+     "y": 26
     },
     {
      "r": "DCD",
-     "x": 25,
-     "y": 43
+     "x": 27.0,
+     "y": 42
     },
     {
      "r": "LD",
-     "x": 28,
-     "y": 60
+     "x": 29.0,
+     "y": 59
     },
     {
      "r": "6",
-     "x": 38,
+     "x": 39.0,
      "y": 34
     },
     {
      "r": "10",
-     "x": 46,
+     "x": 50.0,
      "y": 22
     },
     {
      "r": "8",
-     "x": 46,
+     "x": 50.0,
      "y": 46
     },
     {
      "r": "EI",
-     "x": 55,
-     "y": 8
+     "x": 60.0,
+     "y": 9
     },
     {
      "r": "ED",
-     "x": 55,
-     "y": 60
+     "x": 60.0,
+     "y": 59
     },
     {
      "r": "9",
-     "x": 60,
+     "x": 62.0,
      "y": 34
     }
    ],
    "ataque": [
     {
      "r": "POR",
-     "x": 6,
+     "x": 12,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 50,
+     "x": 65.0,
      "y": 5
     },
     {
      "r": "DCI",
-     "x": 24,
-     "y": 14
+     "x": 35.0,
+     "y": 15
     },
     {
      "r": "DCD",
-     "x": 24,
-     "y": 54
+     "x": 35.0,
+     "y": 53
     },
     {
      "r": "LD",
-     "x": 50,
+     "x": 65.0,
      "y": 63
     },
     {
      "r": "6",
-     "x": 21,
+     "x": 34.0,
      "y": 34
     },
     {
      "r": "10",
-     "x": 40,
-     "y": 26
+     "x": 51.5,
+     "y": 25
     },
     {
      "r": "8",
-     "x": 40,
-     "y": 42
+     "x": 51.5,
+     "y": 43
     },
     {
      "r": "EI",
-     "x": 66,
+     "x": 67.0,
      "y": 19
     },
     {
      "r": "ED",
-     "x": 66,
+     "x": 67.0,
      "y": 49
     },
     {
      "r": "9",
-     "x": 72,
+     "x": 68.0,
      "y": 34
     }
    ],
    "defensa": [
     {
      "r": "POR",
-     "x": 5,
+     "x": 7,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 24,
-     "y": 10
+     "x": 33.0,
+     "y": 11
     },
     {
      "r": "DCI",
-     "x": 23,
+     "x": 32.0,
      "y": 27
     },
     {
      "r": "DCD",
-     "x": 23,
+     "x": 32.0,
      "y": 41
     },
     {
      "r": "LD",
-     "x": 24,
-     "y": 58
+     "x": 33.0,
+     "y": 57
     },
     {
      "r": "6",
-     "x": 31,
+     "x": 42.3,
      "y": 34
     },
     {
      "r": "10",
-     "x": 39,
-     "y": 25
+     "x": 52.7,
+     "y": 26
     },
     {
      "r": "8",
-     "x": 39,
-     "y": 43
+     "x": 52.7,
+     "y": 42
     },
     {
      "r": "EI",
-     "x": 40,
+     "x": 52.7,
      "y": 9
     },
     {
      "r": "ED",
-     "x": 40,
+     "x": 52.7,
      "y": 59
     },
     {
      "r": "9",
-     "x": 55,
+     "x": 63.0,
      "y": 34
     }
    ]
@@ -191,15 +191,15 @@
    "Si los extremos no defienden, los laterales quedan en 1 contra 2."
   ],
   "cruces": {
-   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: todo es 1 contra 1 en el medio. Atacar: el 6 se incrusta para hacer 3 contra 2 frente a los extremos rivales que presionan y los interiores rotan para liberar el carril interior. Defender: interiores saltan sobre los interiores rivales y el 9 hace sombra al 6 rival; gana quien tenga mejor duelo y mejores tiempos.",
-   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 2 en el medio; si las dos puntas rivales presionan a los centrales, baja el 6 o se ofrece libre entre las puntas, y atacamos la espalda de sus volantes con los interiores. Defender: los interiores saltan sobre sus mediocentros y el 6 vigila al segundo delantero que baja; laterales atentos al 2 contra 1 de volante + lateral rival.",
-   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 3 en el medio, así que hay que ganar los carriles interiores con rotaciones (interior que sale, extremo que entra) y sobrecargar una banda para cambiar de orientación. Salida cómoda: 2 centrales contra 1 punta. Defender: el 9 hace sombra al pivote rival y los extremos vigilan las subidas de sus laterales.",
-   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: los extremos fijan a los carrileros y los interiores atacan el canal entre carrilero y central exterior; contra su presión 3-4-3 (2 contra 3 en salida) hay que bajar al 6 o usar al POR. Defender: 4 contra 3 atrás; nunca suben los dos laterales a la vez porque sus tres delanteros quedan 3 contra 3.",
-   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: la amplitud está libre (solo tienen carrileros), así que cambio de orientación rápido a la espalda del carrilero y 2 contra 1 de lateral + extremo. Defender: el 6 controla al 10 rival y los centrales a las dos puntas; el lateral del lado contrario cierra por dentro.",
-   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: igual que contra el 1-4-5-1; su 6 protege el pocket, así que el 9 debe bajar para arrastrarlo o los interiores reciben por fuera de él. Defender: el 9 tapa a su 6 y los interiores saltan sobre sus centrales cuando el balón va atrás.",
-   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su 10 se queda con nuestro 6, así que el 6 se incrusta entre centrales (3+2) o un interior baja para darle salida; nuestros interiores contra su doble pivote (2 contra 2). Los extremos fijan a sus laterales. Defender: el 6 controla a su 10, los interiores saltan sobre sus pivotes y el 9 hace sombra al pivote que baja; los extremos vigilan sus desdobles.",
-   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus tres centrales contra nuestro 9 (sobran dos), así que los extremos fijan a los carrileros y los laterales suben libres: 2 contra 1 en banda si su interior no llega. Cambio de orientación rápido a los costados de su medio de tres. Defender: sus dos puntas contra nuestros DC (2 contra 2): el 6 queda cerca y los laterales no suben a la vez.",
-   "41212": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su rombo carga el centro (4 contra 3), así que nuestros extremos se quedan altos contra sus laterales y el lateral sube: 2 contra 1 por fuera. Defender: el 6 vigila a su 10 y los interiores cierran por dentro; el centro está perdido en número, la clave es robar y salir por la banda."
+   "433": "Espejo: todo es 1 contra 1 en el medio. Atacar: el 6 se incrusta para hacer 3 contra 2 frente a los extremos rivales que presionan y los interiores rotan para liberar el carril interior. Defender: interiores saltan sobre los interiores rivales y el 9 hace sombra al 6 rival; gana quien tenga mejor duelo y mejores tiempos.",
+   "442": "Atacar: 3 contra 2 en el medio; si las dos puntas rivales presionan a los centrales, baja el 6 o se ofrece libre entre las puntas, y atacamos la espalda de sus volantes con los interiores. Defender: los interiores saltan sobre sus mediocentros y el 6 vigila al segundo delantero que baja; laterales atentos al 2 contra 1 de volante + lateral rival.",
+   "451": "Atacar: 3 contra 3 en el medio, así que hay que ganar los carriles interiores con rotaciones (interior que sale, extremo que entra) y sobrecargar una banda para cambiar de orientación. Salida cómoda: 2 centrales contra 1 punta. Defender: el 9 hace sombra al pivote rival y los extremos vigilan las subidas de sus laterales.",
+   "343": "Atacar: los extremos fijan a los carrileros y los interiores atacan el canal entre carrilero y central exterior; contra su presión 3-4-3 (2 contra 3 en salida) hay que bajar al 6 o usar al POR. Defender: 4 contra 3 atrás; nunca suben los dos laterales a la vez porque sus tres delanteros quedan 3 contra 3.",
+   "3412": "Atacar: la amplitud está libre (solo tienen carrileros), así que cambio de orientación rápido a la espalda del carrilero y 2 contra 1 de lateral + extremo. Defender: el 6 controla al 10 rival y los centrales a las dos puntas; el lateral del lado contrario cierra por dentro.",
+   "4141": "Atacar: igual que contra el 1-4-5-1; su 6 protege el pocket, así que el 9 debe bajar para arrastrarlo o los interiores reciben por fuera de él. Defender: el 9 tapa a su 6 y los interiores saltan sobre sus centrales cuando el balón va atrás.",
+   "4231": "Atacar: su 10 se queda con nuestro 6, así que el 6 se incrusta entre centrales (3+2) o un interior baja para darle salida; nuestros interiores contra su doble pivote (2 contra 2). Los extremos fijan a sus laterales. Defender: el 6 controla a su 10, los interiores saltan sobre sus pivotes y el 9 hace sombra al pivote que baja; los extremos vigilan sus desdobles.",
+   "532": "Atacar: sus tres centrales contra nuestro 9 (sobran dos), así que los extremos fijan a los carrileros y los laterales suben libres: 2 contra 1 en banda si su interior no llega. Cambio de orientación rápido a los costados de su medio de tres. Defender: sus dos puntas contra nuestros DC (2 contra 2): el 6 queda cerca y los laterales no suben a la vez.",
+   "41212": "Atacar: su rombo carga el centro (4 contra 3), así que nuestros extremos se quedan altos contra sus laterales y el lateral sube: 2 contra 1 por fuera. Defender: el 6 vigila a su 10 y los interiores cierran por dentro; el centro está perdido en número, la clave es robar y salir por la banda."
   },
   "referentes": [
    {
@@ -1155,172 +1155,172 @@
    "nominal": [
     {
      "r": "POR",
-     "x": 3,
+     "x": 5,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 25,
-     "y": 8
+     "x": 29.0,
+     "y": 9
     },
     {
      "r": "DCI",
-     "x": 24,
+     "x": 27.0,
      "y": 26
     },
     {
      "r": "DCD",
-     "x": 24,
+     "x": 27.0,
      "y": 42
     },
     {
      "r": "LD",
-     "x": 25,
-     "y": 60
+     "x": 29.0,
+     "y": 59
     },
     {
      "r": "MI",
-     "x": 40,
-     "y": 8
+     "x": 45.5,
+     "y": 9
     },
     {
      "r": "5",
-     "x": 38,
+     "x": 43.5,
      "y": 27
     },
     {
      "r": "6",
-     "x": 38,
+     "x": 43.5,
      "y": 41
     },
     {
      "r": "MD",
-     "x": 40,
-     "y": 60
+     "x": 45.5,
+     "y": 59
     },
     {
      "r": "9",
-     "x": 55,
+     "x": 61.0,
      "y": 28
     },
     {
      "r": "9b",
-     "x": 55,
+     "x": 61.0,
      "y": 40
     }
    ],
    "ataque": [
     {
      "r": "POR",
-     "x": 5,
+     "x": 12,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 46,
+     "x": 57.0,
      "y": 5
     },
     {
      "r": "DCI",
-     "x": 18,
+     "x": 35.0,
      "y": 22
     },
     {
      "r": "DCD",
-     "x": 18,
+     "x": 35.0,
      "y": 46
     },
     {
      "r": "LD",
-     "x": 46,
+     "x": 57.0,
      "y": 63
     },
     {
      "r": "MI",
-     "x": 56,
-     "y": 20
+     "x": 57.0,
+     "y": 19
     },
     {
      "r": "5",
-     "x": 32,
+     "x": 46.0,
      "y": 28
     },
     {
      "r": "6",
-     "x": 32,
+     "x": 46.0,
      "y": 40
     },
     {
      "r": "MD",
-     "x": 56,
-     "y": 48
+     "x": 57.0,
+     "y": 49
     },
     {
      "r": "9",
-     "x": 72,
-     "y": 30
+     "x": 68.0,
+     "y": 28
     },
     {
      "r": "9b",
-     "x": 62,
-     "y": 40
+     "x": 67.0,
+     "y": 41
     }
    ],
    "defensa": [
     {
      "r": "POR",
-     "x": 5,
+     "x": 7,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 24,
-     "y": 12
+     "x": 33.0,
+     "y": 13
     },
     {
      "r": "DCI",
-     "x": 23,
+     "x": 32.0,
      "y": 28
     },
     {
      "r": "DCD",
-     "x": 23,
+     "x": 32.0,
      "y": 40
     },
     {
      "r": "LD",
-     "x": 24,
-     "y": 56
+     "x": 33.0,
+     "y": 55
     },
     {
      "r": "MI",
-     "x": 36,
-     "y": 12
+     "x": 48.5,
+     "y": 13
     },
     {
      "r": "5",
-     "x": 35,
+     "x": 47.5,
      "y": 28
     },
     {
      "r": "6",
-     "x": 35,
+     "x": 47.5,
      "y": 40
     },
     {
      "r": "MD",
-     "x": 36,
-     "y": 56
+     "x": 48.5,
+     "y": 55
     },
     {
      "r": "9",
-     "x": 54,
-     "y": 30
+     "x": 63.0,
+     "y": 29
     },
     {
      "r": "9b",
-     "x": 54,
-     "y": 40
+     "x": 63.0,
+     "y": 39
     }
    ]
   },
@@ -1339,15 +1339,15 @@
    "Pocos ángulos de pase en posesión; el pivote rival queda libre entre las puntas."
   ],
   "cruces": {
-   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: 2 contra 2 en todas las zonas centrales. Atacar: un punta baja y el otro ataca la espalda; el mediocentro que llega de cara decide. Defender: compacidad y ganar la segunda jugada; quien gane los duelos aéreos y los rechaces manda.",
-   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: el 6 rival queda libre entre las puntas; un punta le hace sombra mientras el otro orienta hacia fuera, o un mediocentro salta y el otro cubre. Atacar: la espalda de sus laterales, que suben, y el 2 contra 2 arriba con descarga al mediocentro.",
-   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 2 contra 1 contra su única punta, salida cómoda; pero 2 contra 3 en el medio, así que hay que jugar por fuera (lateral + volante contra su volante) y buscar segundas jugadas. Defender: tapar a su pivote entre las puntas y presionar a los centrales 2 contra 2.",
-   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: los volantes deben seguir a los carrileros; si no, el lateral queda 1 contra 2. Dos puntas contra tres centrales: presionar orientando hacia el central exterior. Atacar: la espalda de los carrileros cuando suben y el canal entre central exterior y carrilero.",
-   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: su 10 se mete en el pocket entre nuestras dos líneas; un mediocentro lo vigila y la defensa adelanta para reducir el espacio. Atacar: sus carrileros son la única amplitud; volante + lateral hacen 2 contra 1 por fuera.",
-   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: su 6 queda libre a la espalda de nuestras puntas; hay que tapárselo con una de ellas. Atacar: buscar el 2 contra 2 arriba y jugar directo a las puntas con llegada de los volantes al rechace.",
-   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: su 10 vive entre nuestras dos líneas de cuatro; un MC lo toma o el 9b baja a taparlo, pero entonces su pivote queda libre. Atacar: nuestras dos puntas contra sus dos centrales (2 contra 2) y nuestros MC contra su doble pivote; volante + lateral contra su extremo + lateral.",
-   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: nuestras dos puntas contra sus tres centrales (inferioridad); la ventaja está en las bandas: volante + lateral contra carrilero (2 contra 1). Defender: sus tres medios contra nuestros dos MC: el volante del lado contrario cierra por dentro y una punta baja sobre su 6.",
-   "41212": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: volante + lateral contra su lateral (2 contra 1 por fuera); su interior tiene que salir y abre el centro. Defender: 2 contra 4 por dentro: los volantes se cierran y una punta tapa a su 6; dejar que reciba su lateral y saltar fuerte."
+   "442": "Espejo: 2 contra 2 en todas las zonas centrales. Atacar: un punta baja y el otro ataca la espalda; el mediocentro que llega de cara decide. Defender: compacidad y ganar la segunda jugada; quien gane los duelos aéreos y los rechaces manda.",
+   "433": "Defender: el 6 rival queda libre entre las puntas; un punta le hace sombra mientras el otro orienta hacia fuera, o un mediocentro salta y el otro cubre. Atacar: la espalda de sus laterales, que suben, y el 2 contra 2 arriba con descarga al mediocentro.",
+   "451": "Atacar: 2 contra 1 contra su única punta, salida cómoda; pero 2 contra 3 en el medio, así que hay que jugar por fuera (lateral + volante contra su volante) y buscar segundas jugadas. Defender: tapar a su pivote entre las puntas y presionar a los centrales 2 contra 2.",
+   "343": "Defender: los volantes deben seguir a los carrileros; si no, el lateral queda 1 contra 2. Dos puntas contra tres centrales: presionar orientando hacia el central exterior. Atacar: la espalda de los carrileros cuando suben y el canal entre central exterior y carrilero.",
+   "3412": "Defender: su 10 se mete en el pocket entre nuestras dos líneas; un mediocentro lo vigila y la defensa adelanta para reducir el espacio. Atacar: sus carrileros son la única amplitud; volante + lateral hacen 2 contra 1 por fuera.",
+   "4141": "Defender: su 6 queda libre a la espalda de nuestras puntas; hay que tapárselo con una de ellas. Atacar: buscar el 2 contra 2 arriba y jugar directo a las puntas con llegada de los volantes al rechace.",
+   "4231": "Defender: su 10 vive entre nuestras dos líneas de cuatro; un MC lo toma o el 9b baja a taparlo, pero entonces su pivote queda libre. Atacar: nuestras dos puntas contra sus dos centrales (2 contra 2) y nuestros MC contra su doble pivote; volante + lateral contra su extremo + lateral.",
+   "532": "Atacar: nuestras dos puntas contra sus tres centrales (inferioridad); la ventaja está en las bandas: volante + lateral contra carrilero (2 contra 1). Defender: sus tres medios contra nuestros dos MC: el volante del lado contrario cierra por dentro y una punta baja sobre su 6.",
+   "41212": "Atacar: volante + lateral contra su lateral (2 contra 1 por fuera); su interior tiene que salir y abre el centro. Defender: 2 contra 4 por dentro: los volantes se cierran y una punta tapa a su 6; dejar que reciba su lateral y saltar fuerte."
   },
   "referentes": [
    {
@@ -2231,171 +2231,171 @@
    "nominal": [
     {
      "r": "POR",
-     "x": 3,
+     "x": 5,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 24,
-     "y": 8
+     "x": 29.0,
+     "y": 9
     },
     {
      "r": "DCI",
-     "x": 22,
+     "x": 27.0,
      "y": 26
     },
     {
      "r": "DCD",
-     "x": 22,
+     "x": 27.0,
      "y": 42
     },
     {
      "r": "LD",
-     "x": 24,
-     "y": 60
+     "x": 29.0,
+     "y": 59
     },
     {
      "r": "MI",
-     "x": 36,
-     "y": 6
+     "x": 45.5,
+     "y": 8
     },
     {
      "r": "10",
-     "x": 35,
-     "y": 22
+     "x": 44.5,
+     "y": 23
     },
     {
      "r": "6",
-     "x": 34,
+     "x": 42.5,
      "y": 34
     },
     {
      "r": "8",
-     "x": 35,
-     "y": 46
+     "x": 44.5,
+     "y": 45
     },
     {
      "r": "MD",
-     "x": 36,
-     "y": 62
+     "x": 45.5,
+     "y": 60
     },
     {
      "r": "9",
-     "x": 50,
+     "x": 61.0,
      "y": 34
     }
    ],
    "ataque": [
     {
      "r": "POR",
-     "x": 5,
+     "x": 12,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 38,
-     "y": 6
+     "x": 37.0,
+     "y": 7
     },
     {
      "r": "DCI",
-     "x": 20,
-     "y": 22
+     "x": 35.0,
+     "y": 24
     },
     {
      "r": "DCD",
-     "x": 20,
-     "y": 46
+     "x": 35.0,
+     "y": 44
     },
     {
      "r": "LD",
-     "x": 38,
-     "y": 62
+     "x": 37.0,
+     "y": 61
     },
     {
      "r": "MI",
-     "x": 62,
+     "x": 67.0,
      "y": 8
     },
     {
      "r": "10",
-     "x": 48,
-     "y": 24
+     "x": 57.0,
+     "y": 23
     },
     {
      "r": "6",
-     "x": 32,
+     "x": 46.0,
      "y": 34
     },
     {
      "r": "8",
-     "x": 48,
-     "y": 44
+     "x": 57.0,
+     "y": 45
     },
     {
      "r": "MD",
-     "x": 62,
+     "x": 67.0,
      "y": 60
     },
     {
      "r": "9",
-     "x": 70,
+     "x": 68.0,
      "y": 34
     }
    ],
    "defensa": [
     {
      "r": "POR",
-     "x": 4,
+     "x": 7,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 20,
-     "y": 12
+     "x": 33.0,
+     "y": 13
     },
     {
      "r": "DCI",
-     "x": 19,
-     "y": 27
+     "x": 32.0,
+     "y": 28
     },
     {
      "r": "DCD",
-     "x": 19,
-     "y": 41
+     "x": 32.0,
+     "y": 40
     },
     {
      "r": "LD",
-     "x": 20,
-     "y": 56
+     "x": 33.0,
+     "y": 55
     },
     {
      "r": "MI",
-     "x": 31,
-     "y": 10
+     "x": 48.5,
+     "y": 12
     },
     {
      "r": "10",
-     "x": 32,
+     "x": 47.5,
      "y": 24
     },
     {
      "r": "6",
-     "x": 31,
+     "x": 45.5,
      "y": 34
     },
     {
      "r": "8",
-     "x": 32,
+     "x": 47.5,
      "y": 44
     },
     {
      "r": "MD",
-     "x": 31,
-     "y": 58
+     "x": 48.5,
+     "y": 56
     },
     {
      "r": "9",
-     "x": 50,
+     "x": 63.0,
      "y": 34
     }
    ]
@@ -2414,15 +2414,15 @@
    "Los volantes aportan poco en ataque si se quedan atrás; sin un 6 definido, menos protección por delante de la defensa."
   ],
   "cruces": {
-   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: 3 contra 3 en el medio y una punta contra dos centrales en cada lado. Atacar: los centrales conducen hasta atraer a un medio y se gana la banda con lateral + volante. Defender: paciencia y disparadores claros; suelen ser partidos cerrados donde pesan el balón parado y las transiciones.",
-   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: es la forma natural de defender a un 1-4-3-3 (3 contra 3 en el medio, volantes con los extremos). Atacar: los volantes salen rápido a la espalda de sus laterales tras el robo; el 9 necesita llegadas de los interiores.",
-   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 2 en el medio; robar y salir rápido por las bandas o encontrar al interior libre. Defender: los dos centrales contra sus dos puntas; el 6 vigila al punta que baja.",
-   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: los volantes de banda siguen a los carrileros y los medios centrales controlan a sus dos mediapuntas. Un 9 solo casi no puede presionar a tres centrales: defender en bloque medio. Atacar: contra la espalda de los carrileros.",
-   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: el 6 controla al 10 rival; los volantes, a los carrileros. Atacar: cambios de orientación rápidos a la espalda del carrilero que subió.",
-   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Casi espejo: el 6 rival protege el pocket. Atacar: interior que sale por fuera del 6 rival y volante que fija; el 9 baja a arrastrar al 6. Defender: el 9 tapa a su 6.",
-   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: salida 2 contra 1 frente a su 9; nuestros tres medios contra su doble pivote y su 10, así que el pivote propio vigila al 10 y los interiores fijan a sus pivotes. Defender: sus laterales y extremos contra nuestros volantes y laterales; cerrar por dentro y orientar hacia la banda.",
-   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: nuestra punta queda aislada contra tres centrales; hay que llegar con los volantes y los interiores desde segunda línea. Ventaja: cinco medios contra tres por dentro. Defender: sus dos puntas contra nuestros dos centrales: el pivote baja a ayudar y los volantes siguen a los carrileros.",
-   "41212": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: los volantes de banda atacan a sus laterales, que están solos. Defender: con los volantes cerrados, la línea de cinco medios iguala su rombo por dentro; la única punta presiona orientando a la banda, donde sus laterales suben."
+   "451": "Espejo: 3 contra 3 en el medio y una punta contra dos centrales en cada lado. Atacar: los centrales conducen hasta atraer a un medio y se gana la banda con lateral + volante. Defender: paciencia y disparadores claros; suelen ser partidos cerrados donde pesan el balón parado y las transiciones.",
+   "433": "Defender: es la forma natural de defender a un 1-4-3-3 (3 contra 3 en el medio, volantes con los extremos). Atacar: los volantes salen rápido a la espalda de sus laterales tras el robo; el 9 necesita llegadas de los interiores.",
+   "442": "Atacar: 3 contra 2 en el medio; robar y salir rápido por las bandas o encontrar al interior libre. Defender: los dos centrales contra sus dos puntas; el 6 vigila al punta que baja.",
+   "343": "Defender: los volantes de banda siguen a los carrileros y los medios centrales controlan a sus dos mediapuntas. Un 9 solo casi no puede presionar a tres centrales: defender en bloque medio. Atacar: contra la espalda de los carrileros.",
+   "3412": "Defender: el 6 controla al 10 rival; los volantes, a los carrileros. Atacar: cambios de orientación rápidos a la espalda del carrilero que subió.",
+   "4141": "Casi espejo: el 6 rival protege el pocket. Atacar: interior que sale por fuera del 6 rival y volante que fija; el 9 baja a arrastrar al 6. Defender: el 9 tapa a su 6.",
+   "4231": "Atacar: salida 2 contra 1 frente a su 9; nuestros tres medios contra su doble pivote y su 10, así que el pivote propio vigila al 10 y los interiores fijan a sus pivotes. Defender: sus laterales y extremos contra nuestros volantes y laterales; cerrar por dentro y orientar hacia la banda.",
+   "532": "Atacar: nuestra punta queda aislada contra tres centrales; hay que llegar con los volantes y los interiores desde segunda línea. Ventaja: cinco medios contra tres por dentro. Defender: sus dos puntas contra nuestros dos centrales: el pivote baja a ayudar y los volantes siguen a los carrileros.",
+   "41212": "Atacar: los volantes de banda atacan a sus laterales, que están solos. Defender: con los volantes cerrados, la línea de cinco medios iguala su rombo por dentro; la única punta presiona orientando a la banda, donde sus laterales suben."
   },
   "referentes": [
    {
@@ -3290,172 +3290,172 @@
    "nominal": [
     {
      "r": "POR",
-     "x": 3,
+     "x": 5,
      "y": 34
     },
     {
      "r": "DCI",
-     "x": 22,
+     "x": 28.0,
      "y": 18
     },
     {
      "r": "DC",
-     "x": 20,
+     "x": 27.0,
      "y": 34
     },
     {
      "r": "DCD",
-     "x": 22,
+     "x": 28.0,
      "y": 50
     },
     {
      "r": "CAI",
-     "x": 38,
-     "y": 5
+     "x": 45.5,
+     "y": 6
     },
     {
      "r": "5",
-     "x": 36,
-     "y": 28
+     "x": 44.5,
+     "y": 27
     },
     {
      "r": "6",
-     "x": 36,
-     "y": 40
+     "x": 44.5,
+     "y": 41
     },
     {
      "r": "CAD",
-     "x": 38,
-     "y": 63
+     "x": 45.5,
+     "y": 62
     },
     {
      "r": "EI",
-     "x": 56,
-     "y": 18
+     "x": 60.0,
+     "y": 16
     },
     {
      "r": "9",
-     "x": 60,
+     "x": 61.0,
      "y": 34
     },
     {
      "r": "ED",
-     "x": 56,
-     "y": 50
+     "x": 60.0,
+     "y": 52
     }
    ],
    "ataque": [
     {
      "r": "POR",
-     "x": 6,
+     "x": 12,
      "y": 34
     },
     {
      "r": "DCI",
-     "x": 26,
-     "y": 14
+     "x": 35.0,
+     "y": 15
     },
     {
      "r": "DC",
-     "x": 22,
+     "x": 34.0,
      "y": 34
     },
     {
      "r": "DCD",
-     "x": 26,
-     "y": 54
+     "x": 35.0,
+     "y": 53
     },
     {
      "r": "CAI",
-     "x": 62,
-     "y": 4
+     "x": 65.0,
+     "y": 5
     },
     {
      "r": "5",
-     "x": 38,
+     "x": 51.5,
      "y": 28
     },
     {
      "r": "6",
-     "x": 38,
+     "x": 51.5,
      "y": 40
     },
     {
      "r": "CAD",
-     "x": 62,
-     "y": 64
+     "x": 65.0,
+     "y": 63
     },
     {
      "r": "EI",
-     "x": 66,
-     "y": 22
+     "x": 67.0,
+     "y": 20
     },
     {
      "r": "9",
-     "x": 74,
+     "x": 68.0,
      "y": 34
     },
     {
      "r": "ED",
-     "x": 66,
-     "y": 46
+     "x": 67.0,
+     "y": 48
     }
    ],
    "defensa": [
     {
      "r": "POR",
-     "x": 4,
+     "x": 7,
      "y": 34
     },
     {
      "r": "DCI",
-     "x": 21,
-     "y": 20
+     "x": 32.0,
+     "y": 21
     },
     {
      "r": "DC",
-     "x": 20,
+     "x": 31.0,
      "y": 34
     },
     {
      "r": "DCD",
-     "x": 21,
-     "y": 48
+     "x": 32.0,
+     "y": 47
     },
     {
      "r": "CAI",
-     "x": 23,
-     "y": 6
+     "x": 33.0,
+     "y": 8
     },
     {
      "r": "5",
-     "x": 33,
+     "x": 47.5,
      "y": 28
     },
     {
      "r": "6",
-     "x": 33,
+     "x": 47.5,
      "y": 40
     },
     {
      "r": "CAD",
-     "x": 23,
-     "y": 62
+     "x": 33.0,
+     "y": 60
     },
     {
      "r": "EI",
-     "x": 35,
-     "y": 15
+     "x": 48.5,
+     "y": 14
     },
     {
      "r": "9",
-     "x": 52,
+     "x": 63.0,
      "y": 34
     },
     {
      "r": "ED",
-     "x": 35,
-     "y": 53
+     "x": 48.5,
+     "y": 54
     }
    ]
   },
@@ -3473,15 +3473,15 @@
    "Exigencia física muy alta para los carrileros."
   ],
   "cruces": {
-   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: todo emparejado (3 contra 3 arriba y atrás, 2 contra 2 en el medio). Deciden los duelos individuales; el POR da el jugador libre en salida. Defender: marca de referencia clara y vigilancia a los mediapuntas.",
-   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: tres centrales contra tres delanteros (4 contra 3 con el POR). Defender y medio: el doble pivote contra tres medios está en inferioridad, así que un mediapunta baja. Sus extremos atacan la espalda de los carrileros: el central exterior debe vigilar.",
-   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 2 en la salida, superioridad natural; el central exterior libre conduce. Los carrileros fijan a sus laterales y los mediapuntas atacan el canal entre lateral y central. Defender: sus volantes contra nuestros carrileros, atención al 2 contra 1 en banda.",
-   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su 9 está solo contra tres centrales; un central exterior puede conducir y sumarse al medio. Paciencia contra el bloque de cinco y cambios de orientación al carrilero lejano. Defender: atentos a la salida rápida de sus volantes a la espalda de los carrileros.",
-   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Casi espejo. Atacar: los carrileros contra los suyos, duelo a duelo; nuestro tercer delantero da superioridad contra sus tres centrales. Defender: ojo al 10 rival entre el doble pivote: un pivote lo toma y el DC lo vigila si baja.",
-   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus dos interiores contra nuestro doble pivote y su 6 contra nuestros dos mediapuntas (2 contra 1 sobre su 6). Su 9 solo contra tres centrales. Defender: el 5-4-1 cierra el centro; vigilar a sus volantes que suben.",
-   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus dos DC contra nuestros tres delanteros (3 contra 2), así que su lateral cierra o un pivote baja; nuestros carrileros contra su lateral + extremo (1 contra 2). Defender: tres centrales contra su 9 (sobra uno, que puede salir sobre el 10). Sin balón, pasar a 5-2-3 para no quedar en inferioridad en banda.",
-   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: nuestros tres delanteros contra sus tres centrales (3 contra 3) y carrilero contra carrilero; su medio de tres supera a nuestro doble pivote, así que un delantero baja a ayudar. Defender: sus dos puntas contra tres centrales (sobra uno).",
-   "41212": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: los carrileros y los extremos tienen las bandas para ellos: 2 contra 1 contra cada lateral rival. Defender: sus dos puntas contra tres centrales (sobra uno) y su rombo contra nuestro doble pivote: un central sale a su 10 si recibe entre líneas."
+   "343": "Atacar: ellos también quedan 3 contra 3 atrás, así que buscamos duelos arriba y cambios rápidos; en salida, el POR da el jugador libre. Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3).",
+   "433": "Atacar: tres centrales contra tres delanteros (4 contra 3 con el POR). Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3).",
+   "442": "Atacar: 3 contra 2 en la salida, superioridad natural; el central exterior libre conduce. Los carrileros fijan a sus laterales y los mediapuntas atacan el canal entre lateral y central. Defender: sus volantes contra nuestros carrileros, atención al 2 contra 1 en banda.",
+   "451": "Atacar: su 9 está solo contra tres centrales; un central exterior puede conducir y sumarse al medio. Paciencia contra el bloque de cinco y cambios de orientación al carrilero lejano. Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3).",
+   "3412": "Casi espejo. Atacar: los carrileros contra los suyos, duelo a duelo; nuestro tercer delantero da superioridad contra sus tres centrales. Defender: ojo al 10 rival entre el doble pivote: un pivote lo toma y el DC lo vigila si baja.",
+   "4141": "Atacar: nuestro doble pivote contra sus dos interiores y nuestros dos mediapuntas contra su 6 (2 contra 1). Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3).",
+   "4231": "Atacar: sus dos DC contra nuestros tres delanteros (3 contra 2), así que su lateral cierra o un pivote baja; nuestros carrileros contra su lateral + extremo (1 contra 2). Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3).",
+   "532": "Atacar: nuestros tres delanteros contra sus tres centrales (3 contra 3) y carrilero contra carrilero; su medio de tres supera a nuestro doble pivote, así que un delantero baja a ayudar. Defender: sus dos puntas contra tres centrales (sobra uno).",
+   "41212": "Atacar: los carrileros y los extremos tienen las bandas para ellos: 2 contra 1 contra cada lateral rival. Defender: sus dos puntas contra tres centrales (sobra uno) y su rombo contra nuestro doble pivote: un central sale a su 10 si recibe entre líneas."
   },
   "referentes": [
    {
@@ -4335,7 +4335,7 @@
     }
    ]
   },
-  "categorias": "Desde Sub-17: exige carrileros con gran capacidad física y centrales que sepan conducir. En Sub-15, solo como exposición (por ejemplo, el 6 que se incrusta para formar línea de 3). Supercopa Juvenil, Sub-23 y Pro: como sistema o ajuste por rival.",
+  "categorias": "Desde Sub-17: exige carrileros con gran capacidad física y centrales que sepan conducir. En Sub-15, solo como exposición (por ejemplo, el 6 que se incrusta para formar línea de 3). Supercopa Juvenil, Sub-23 y Pro: como sistema o ajuste por rival. En el modelo propio se trabaja desde Sub-15 con el 6 entre los centrales y el 2 de carrilero, con muy buen resultado.",
   "evaluacion": [
    {
     "tipo": "situacion",
@@ -4533,171 +4533,171 @@
    "nominal": [
     {
      "r": "POR",
-     "x": 3,
+     "x": 5,
      "y": 34
     },
     {
      "r": "DCI",
-     "x": 22,
+     "x": 28.0,
      "y": 18
     },
     {
      "r": "DC",
-     "x": 20,
+     "x": 27.0,
      "y": 34
     },
     {
      "r": "DCD",
-     "x": 22,
+     "x": 28.0,
      "y": 50
     },
     {
      "r": "CAI",
-     "x": 38,
-     "y": 5
+     "x": 40.0,
+     "y": 6
     },
     {
      "r": "5",
-     "x": 36,
-     "y": 28
+     "x": 39.0,
+     "y": 27
     },
     {
      "r": "6",
-     "x": 36,
-     "y": 40
+     "x": 39.0,
+     "y": 41
     },
     {
      "r": "CAD",
-     "x": 38,
-     "y": 63
+     "x": 40.0,
+     "y": 62
     },
     {
      "r": "10",
-     "x": 50,
+     "x": 50.0,
      "y": 34
     },
     {
      "r": "9",
-     "x": 62,
-     "y": 28
+     "x": 61.0,
+     "y": 27
     },
     {
      "r": "9b",
-     "x": 62,
-     "y": 40
+     "x": 61.0,
+     "y": 41
     }
    ],
    "ataque": [
     {
      "r": "POR",
-     "x": 6,
+     "x": 12,
      "y": 34
     },
     {
      "r": "DCI",
-     "x": 26,
+     "x": 35.0,
      "y": 16
     },
     {
      "r": "DC",
-     "x": 22,
+     "x": 34.0,
      "y": 34
     },
     {
      "r": "DCD",
-     "x": 26,
+     "x": 35.0,
      "y": 52
     },
     {
      "r": "CAI",
-     "x": 60,
+     "x": 58.0,
      "y": 5
     },
     {
      "r": "5",
-     "x": 38,
+     "x": 46.0,
      "y": 28
     },
     {
      "r": "6",
-     "x": 38,
+     "x": 46.0,
      "y": 40
     },
     {
      "r": "CAD",
-     "x": 60,
+     "x": 58.0,
      "y": 63
     },
     {
      "r": "10",
-     "x": 60,
+     "x": 56.0,
      "y": 34
     },
     {
      "r": "9",
-     "x": 76,
-     "y": 30
+     "x": 68.0,
+     "y": 27
     },
     {
      "r": "9b",
-     "x": 66,
+     "x": 67.0,
      "y": 42
     }
    ],
    "defensa": [
     {
      "r": "POR",
-     "x": 4,
+     "x": 7,
      "y": 34
     },
     {
      "r": "DCI",
-     "x": 20,
-     "y": 22
+     "x": 32.0,
+     "y": 21
     },
     {
      "r": "DC",
-     "x": 19,
+     "x": 31.0,
      "y": 34
     },
     {
      "r": "DCD",
-     "x": 20,
-     "y": 46
+     "x": 32.0,
+     "y": 47
     },
     {
      "r": "CAI",
-     "x": 22,
-     "y": 7
+     "x": 33.0,
+     "y": 8
     },
     {
      "r": "5",
-     "x": 32,
-     "y": 22
+     "x": 47.5,
+     "y": 21
     },
     {
      "r": "6",
-     "x": 32,
-     "y": 46
+     "x": 47.5,
+     "y": 47
     },
     {
      "r": "CAD",
-     "x": 22,
-     "y": 61
+     "x": 33.0,
+     "y": 60
     },
     {
      "r": "10",
-     "x": 33,
+     "x": 48.5,
      "y": 34
     },
     {
      "r": "9",
-     "x": 50,
+     "x": 63.0,
      "y": 28
     },
     {
      "r": "9b",
-     "x": 50,
+     "x": 63.0,
      "y": 40
     }
    ]
@@ -4716,15 +4716,15 @@
    "Depende mucho del 10: si lo anulan, el equipo no progresa."
   ],
   "cruces": {
-   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: 3 contra 2 en cada salida y 2+1 contra 2+1 en el medio. Atacar: el que mejor libere a su 10 gana; arrastrar al pivote rival con un punta que baja. Defender: un pivote toma al 10 rival y el DC ayuda si baja.",
-   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: las dos puntas contra sus dos centrales (2 contra 2) y el 10 sobre su 6. Defender: riesgo grande con sus extremos a la espalda de los carrileros; el central exterior sale y el pivote cubre.",
-   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Es el cruce ideal para el ajuste: tres centrales contra dos puntas, superioridad cómoda, y el 10 aprovecha el espacio entre sus dos líneas de cuatro. Defender: atención a sus volantes contra nuestros carrileros (2 contra 1 en banda).",
-   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: tres centrales contra una punta (sobra uno, que conduce); su línea de cinco tapa al 10, así que las puntas deben bajar o los carrileros fijar. Defender: sus volantes salen a la espalda de los carrileros.",
-   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: tres delanteros contra tres centrales (3 contra 3); hace falta que un mediocentro cubra o que un carrilero se quede. Atacar: sus carrileros contra los nuestros; el 10 decide entre sus dos pivotes.",
-   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su 6 vigila al 10, así que las puntas deben arrastrar a los centrales para liberarlo o el 10 baja a recibir por fuera del 6. Defender: sus volantes y laterales contra nuestros carrileros: 2 contra 1 en banda.",
-   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: las dos puntas contra sus dos centrales (2 contra 2) y el 10 contra su doble pivote (le harán 2 contra 1), así que el 10 debe moverse entre líneas o las puntas arrastrar. Defender: su lateral + extremo contra nuestro carrilero (2 contra 1): el central exterior sale y el pivote del lado cubre.",
-   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: las dos puntas contra tres centrales (inferioridad), así que el 10 llega desde segunda línea y los carrileros fijan alto. Su medio de tres contra nuestro doble pivote + 10: el 10 tapa a su 6. Defender: sus dos puntas contra tres centrales (sobra uno); carrileros 1 contra 1.",
-   "41212": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: los carrileros contra sus laterales, que no tienen ayuda si su interior no salta. Defender: su rombo contra nuestro doble pivote y el 10 (4 contra 3): el 10 baja a su 6 y sobra un central para sus puntas."
+   "3412": "Espejo: 3 contra 2 en cada salida y 2+1 contra 2+1 en el medio. Atacar: el que mejor libere a su 10 gana; arrastrar al pivote rival con un punta que baja. Defender: un pivote toma al 10 rival y el DC ayuda si baja.",
+   "433": "Atacar: las dos puntas contra sus dos centrales (2 contra 2) y el 10 sobre su 6. Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3); así lo muestra la pizarra de abajo.",
+   "442": "Es el cruce ideal para el ajuste: tres centrales contra dos puntas, superioridad cómoda, y el 10 aprovecha el espacio entre sus dos líneas de cuatro. Defender: atención a sus volantes contra nuestros carrileros (2 contra 1 en banda).",
+   "451": "Atacar: tres centrales contra una punta (sobra uno, que conduce); su línea de cinco tapa al 10, así que las puntas deben bajar o los carrileros fijar. Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3).",
+   "343": "Atacar: sus carrileros contra los nuestros; el 10 decide entre sus dos pivotes. Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3).",
+   "4141": "Atacar: su 6 vigila al 10, así que las puntas deben arrastrar a los centrales para liberarlo o el 10 baja a recibir por fuera del 6. Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3).",
+   "4231": "Atacar: las dos puntas contra sus dos centrales (2 contra 2) y el 10 contra su doble pivote (le harán 2 contra 1), así que el 10 debe moverse entre líneas o las puntas arrastrar. Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3).",
+   "532": "Atacar: las dos puntas contra tres centrales (inferioridad), así que el 10 llega desde segunda línea y los carrileros fijan alto. Su medio de tres contra nuestro doble pivote + 10: el 10 tapa a su 6. Defender: sus dos puntas contra tres centrales (sobra uno); carrileros 1 contra 1.",
+   "41212": "Atacar: los carrileros contra sus laterales, que no tienen ayuda si su interior no salta. Defender: su rombo contra nuestro doble pivote y el 10 (4 contra 3): el 10 baja a su 6 y sobra un central para sus puntas."
   },
   "referentes": [
    {
@@ -5650,171 +5650,171 @@
    "nominal": [
     {
      "r": "POR",
-     "x": 3,
+     "x": 5,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 24,
-     "y": 8
+     "x": 29.0,
+     "y": 9
     },
     {
      "r": "DCI",
-     "x": 22,
+     "x": 27.0,
      "y": 26
     },
     {
      "r": "DCD",
-     "x": 22,
+     "x": 27.0,
      "y": 42
     },
     {
      "r": "LD",
-     "x": 24,
-     "y": 60
+     "x": 29.0,
+     "y": 59
     },
     {
      "r": "6",
-     "x": 32,
+     "x": 39.0,
      "y": 34
     },
     {
      "r": "MI",
-     "x": 44,
-     "y": 7
+     "x": 50.0,
+     "y": 8
     },
     {
      "r": "10",
-     "x": 44,
-     "y": 26
+     "x": 50.0,
+     "y": 25
     },
     {
      "r": "8",
-     "x": 44,
-     "y": 42
+     "x": 50.0,
+     "y": 43
     },
     {
      "r": "MD",
-     "x": 44,
-     "y": 61
+     "x": 50.0,
+     "y": 60
     },
     {
      "r": "9",
-     "x": 60,
+     "x": 61.0,
      "y": 34
     }
    ],
    "ataque": [
     {
      "r": "POR",
-     "x": 6,
+     "x": 12,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 24,
-     "y": 12
+     "x": 65.0,
+     "y": 5
     },
     {
      "r": "DCI",
-     "x": 20,
-     "y": 30
+     "x": 35.0,
+     "y": 15
     },
     {
      "r": "DCD",
-     "x": 24,
-     "y": 50
+     "x": 34.0,
+     "y": 34
     },
     {
      "r": "LD",
-     "x": 58,
-     "y": 63
+     "x": 35.0,
+     "y": 53
     },
     {
      "r": "6",
-     "x": 36,
+     "x": 51.5,
      "y": 28
     },
     {
      "r": "MI",
-     "x": 62,
-     "y": 5
+     "x": 67.0,
+     "y": 20
     },
     {
      "r": "10",
-     "x": 64,
-     "y": 22
+     "x": 67.0,
+     "y": 47
     },
     {
      "r": "8",
-     "x": 38,
-     "y": 42
+     "x": 51.5,
+     "y": 41
     },
     {
      "r": "MD",
-     "x": 64,
-     "y": 46
+     "x": 65.0,
+     "y": 63
     },
     {
      "r": "9",
-     "x": 74,
+     "x": 68.0,
      "y": 34
     }
    ],
    "defensa": [
     {
      "r": "POR",
-     "x": 4,
+     "x": 7,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 22,
+     "x": 33.0,
      "y": 12
     },
     {
      "r": "DCI",
-     "x": 21,
+     "x": 32.0,
      "y": 28
     },
     {
      "r": "DCD",
-     "x": 21,
+     "x": 32.0,
      "y": 40
     },
     {
      "r": "LD",
-     "x": 22,
+     "x": 33.0,
      "y": 56
     },
     {
      "r": "6",
-     "x": 29,
+     "x": 42.3,
      "y": 34
     },
     {
      "r": "MI",
-     "x": 36,
-     "y": 10
+     "x": 52.7,
+     "y": 11
     },
     {
      "r": "10",
-     "x": 37,
+     "x": 52.7,
      "y": 26
     },
     {
      "r": "8",
-     "x": 37,
+     "x": 52.7,
      "y": 42
     },
     {
      "r": "MD",
-     "x": 36,
-     "y": 58
+     "x": 52.7,
+     "y": 57
     },
     {
      "r": "9",
-     "x": 52,
+     "x": 63.0,
      "y": 34
     }
    ]
@@ -5833,15 +5833,15 @@
    "Los volantes aportan menos en ataque porque tienen que replegar."
   ],
   "cruces": {
-   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: 6 contra 6 protegiendo pockets. Atacar: el 9 baja para arrastrar a su 6 y liberar a un interior. Defender: nuestros interiores saltan sobre sus interiores cuando reciben de espaldas.",
-   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo práctico: el 6 controla al interior más adelantado del rival y nuestros interiores saltan sobre su 6. Sus extremos contra nuestros laterales: los volantes ayudan.",
-   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: el 6 queda libre a la espalda de sus dos puntas: es el jugador clave de la salida. Defender: 3 contra 2 en el medio; el 6 vigila a la punta que baja.",
-   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 3 contra 3 por dentro; el 6 juega libre ante su única punta si nuestros centrales se abren. Rotaciones de interior y volante para ganar los carriles interiores. Defender: su 9 aislado contra dos centrales + 6.",
-   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: sus dos mediapuntas a los lados de nuestro 6 crean un 2 contra 1; los interiores deben bajar a ayudar y los volantes siguen a los carrileros. Atacar: la espalda de sus carrileros.",
-   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: el 6 sobre su 10, los centrales sobre las dos puntas y los laterales vigilan a los carrileros con ayuda de los volantes. Atacar: amplitud libre a la espalda de sus carrileros.",
-   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: salida 2 contra 1 frente a su 9; nuestros interiores contra su doble pivote y el 6 controla a su 10. Defender: el 6 vigila al 10 y los interiores saltan sobre sus pivotes cuando el balón va atrás; los volantes vigilan los desdobles de lateral y extremo.",
-   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: nuestra punta contra tres centrales, aislada; la ventaja está en los cinco medios contra sus tres. Los volantes fijan a sus carrileros para que los laterales lleguen. Defender: sus dos puntas contra nuestros dos centrales; el 6 baja para hacer 3 contra 2.",
-   "41212": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: los extremos contra sus laterales; su interior del lado sale y deja hueco. Defender: su 10 y sus dos puntas contra nuestro 6 y los dos centrales: el 6 se queda con el 10 y los interiores aprietan a sus interiores."
+   "4141": "Espejo: 6 contra 6 protegiendo pockets. Atacar: el 9 baja para arrastrar a su 6 y liberar a un interior. Defender: nuestros interiores saltan sobre sus interiores cuando reciben de espaldas.",
+   "433": "Espejo práctico: el 6 controla al interior más adelantado del rival y nuestros interiores saltan sobre su 6. Sus extremos contra nuestros laterales: los volantes ayudan.",
+   "442": "Atacar: el 6 queda libre a la espalda de sus dos puntas: es el jugador clave de la salida. Defender: 3 contra 2 en el medio; el 6 vigila a la punta que baja.",
+   "451": "Atacar: 3 contra 3 por dentro; el 6 juega libre ante su única punta si nuestros centrales se abren. Rotaciones de interior y volante para ganar los carriles interiores. Defender: su 9 aislado contra dos centrales + 6.",
+   "343": "Defender: sus dos mediapuntas a los lados de nuestro 6 crean un 2 contra 1; los interiores deben bajar a ayudar y los volantes siguen a los carrileros. Atacar: la espalda de sus carrileros.",
+   "3412": "Defender: el 6 sobre su 10, los centrales sobre las dos puntas y los laterales vigilan a los carrileros con ayuda de los volantes. Atacar: amplitud libre a la espalda de sus carrileros.",
+   "4231": "Atacar: salida 2 contra 1 frente a su 9; nuestros interiores contra su doble pivote y el 6 controla a su 10. Defender: el 6 vigila al 10 y los interiores saltan sobre sus pivotes cuando el balón va atrás; los volantes vigilan los desdobles de lateral y extremo.",
+   "532": "Atacar: nuestra punta contra tres centrales, aislada; la ventaja está en los cinco medios contra sus tres. Los volantes fijan a sus carrileros para que los laterales lleguen. Defender: sus dos puntas contra nuestros dos centrales; el 6 baja para hacer 3 contra 2.",
+   "41212": "Atacar: los extremos contra sus laterales; su interior del lado sale y deja hueco. Defender: su 10 y sus dos puntas contra nuestro 6 y los dos centrales: el 6 se queda con el 10 y los interiores aprietan a sus interiores."
   },
   "referentes": [
    {
@@ -6733,172 +6733,172 @@
    "nominal": [
     {
      "r": "POR",
-     "x": 3,
+     "x": 5,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 28,
-     "y": 8
+     "x": 29.0,
+     "y": 9
     },
     {
      "r": "DCI",
-     "x": 25,
-     "y": 25
+     "x": 27.0,
+     "y": 26
     },
     {
      "r": "DCD",
-     "x": 25,
-     "y": 43
+     "x": 27.0,
+     "y": 42
     },
     {
      "r": "LD",
-     "x": 28,
-     "y": 60
+     "x": 29.0,
+     "y": 59
     },
     {
      "r": "5",
-     "x": 38,
-     "y": 28
+     "x": 39.0,
+     "y": 27
     },
     {
      "r": "6",
-     "x": 38,
-     "y": 40
+     "x": 39.0,
+     "y": 41
     },
     {
      "r": "EI",
-     "x": 54,
+     "x": 50.0,
      "y": 9
     },
     {
      "r": "10",
-     "x": 52,
+     "x": 50.0,
      "y": 34
     },
     {
      "r": "ED",
-     "x": 54,
+     "x": 50.0,
      "y": 59
     },
     {
      "r": "9",
-     "x": 62,
+     "x": 61.0,
      "y": 34
     }
    ],
    "ataque": [
     {
      "r": "POR",
-     "x": 6,
+     "x": 12,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 56,
+     "x": 65.0,
      "y": 5
     },
     {
      "r": "DCI",
-     "x": 24,
-     "y": 18
+     "x": 35.0,
+     "y": 20
     },
     {
      "r": "DCD",
-     "x": 24,
-     "y": 50
+     "x": 35.0,
+     "y": 48
     },
     {
      "r": "LD",
-     "x": 56,
+     "x": 65.0,
      "y": 63
     },
     {
      "r": "5",
-     "x": 36,
+     "x": 50.5,
      "y": 29
     },
     {
      "r": "6",
-     "x": 40,
-     "y": 39
+     "x": 52.5,
+     "y": 40
     },
     {
      "r": "EI",
-     "x": 68,
-     "y": 18
+     "x": 67.0,
+     "y": 19
     },
     {
      "r": "10",
-     "x": 62,
+     "x": 64.0,
      "y": 34
     },
     {
      "r": "ED",
-     "x": 68,
-     "y": 50
+     "x": 67.0,
+     "y": 49
     },
     {
      "r": "9",
-     "x": 76,
+     "x": 68.0,
      "y": 34
     }
    ],
    "defensa": [
     {
      "r": "POR",
-     "x": 5,
+     "x": 7,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 24,
-     "y": 10
+     "x": 33.0,
+     "y": 11
     },
     {
      "r": "DCI",
-     "x": 23,
+     "x": 32.0,
      "y": 27
     },
     {
      "r": "DCD",
-     "x": 23,
+     "x": 32.0,
      "y": 41
     },
     {
      "r": "LD",
-     "x": 24,
-     "y": 58
+     "x": 33.0,
+     "y": 57
     },
     {
      "r": "5",
-     "x": 33,
+     "x": 47.5,
      "y": 28
     },
     {
      "r": "6",
-     "x": 33,
+     "x": 47.5,
      "y": 40
     },
     {
      "r": "EI",
-     "x": 36,
-     "y": 10
+     "x": 48.5,
+     "y": 11
     },
     {
      "r": "10",
-     "x": 46,
-     "y": 32
+     "x": 59.0,
+     "y": 30
     },
     {
      "r": "ED",
-     "x": 36,
-     "y": 58
+     "x": 48.5,
+     "y": 57
     },
     {
      "r": "9",
-     "x": 52,
-     "y": 36
+     "x": 63.0,
+     "y": 37
     }
    ]
   },
@@ -6918,15 +6918,15 @@
    "Exige extremos que defiendan; si no bajan, los laterales quedan en 1 contra 2."
   ],
   "cruces": {
-   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: pivote contra pivote y 10 contra 10. Atacar: el que libere a su 10 gana; un pivote baja para hacer 3 contra 2 a su 9 + 10 que presionan y el otro arrastra al 10 rival. Defender: un pivote toma al 10 rival y el 10 propio tapa a su pivote más avanzado; duelos de extremo contra lateral en las bandas.",
-   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su 9 y sus extremos presionan la salida, así que el POR se suma o un pivote baja (3+1). El 10 fija a su 6 y nuestros pivotes reciben contra sus interiores. Defender: su 6 queda libre si el 10 no le hace sombra; nuestros pivotes van a sus interiores y los extremos vigilan las subidas de sus laterales.",
-   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Cruce favorable: el 10 queda entre sus dos líneas de cuatro y sus MC no pueden cubrirlo sin dejar a nuestros pivotes. Atacar: contra sus dos puntas, un pivote baja (3 contra 2) o los laterales se abren bajos. Defender: sus dos puntas contra nuestros DC (2 contra 2); un pivote se queda cerca y el otro salta a su MC.",
-   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus tres medios (pivote + dos interiores) contra nuestro 5, 6 y 10: el 10 se mueve para sacar de sitio a su pivote. Salida cómoda: dos centrales contra una punta. Sobrecargar una banda con lateral, extremo y 10 y cambiar al opuesto. Defender: el 10 tapa a su pivote y los extremos vigilan a sus laterales.",
-   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus tres centrales contra nuestro 9 (sobra uno). Los extremos fijan a sus carrileros y los laterales quedan libres por fuera; el 10 ataca el canal entre carrilero y central exterior. Defender: sus tres delanteros contra nuestros dos DC (3 contra 2): un pivote baja o el lateral contrario cierra por dentro.",
-   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: tienen poca amplitud, así que lateral + extremo contra carrilero (2 contra 1) y cambio de orientación rápido. Defender: sus dos puntas contra nuestros dos DC y su 10 entre nuestros pivotes: un pivote se queda con el 10 y el otro equilibra.",
-   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su 6 vigila al 10, así que el 9 baja a arrastrarlo o el 10 sale del pocket hacia el carril interior. Dos centrales contra una punta: salida limpia. Defender: el 10 tapa a su 6 y nuestros pivotes saltan sobre sus interiores.",
-   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: sus tres centrales contra el 9 (sobra uno y hasta dos si un DC sale). Hay que mover el balón rápido de banda a banda antes de que la línea de cinco bascule: lateral + extremo contra carrilero en el lado débil. El 10 se ubica en el costado de su medio de tres. Defender: sus dos puntas contra nuestros DC (2 contra 2), así que un pivote baja; sus carrileros llegan contra nuestros laterales.",
-   "41212": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: extremos y laterales contra sus laterales, que no tienen ayuda por delante (su interior llega tarde). Defender: su rombo contra nuestro doble pivote y el 10 (3 contra 4): el 10 baja a tapar a su 6 y los extremos cierran por dentro sin perder la banda."
+   "4231": "Espejo: pivote contra pivote y 10 contra 10. Atacar: el que libere a su 10 gana; un pivote baja para hacer 3 contra 2 a su 9 + 10 que presionan y el otro arrastra al 10 rival. Defender: un pivote toma al 10 rival y el 10 propio tapa a su pivote más avanzado; duelos de extremo contra lateral en las bandas.",
+   "433": "Atacar: su 9 y sus extremos presionan la salida, así que el POR se suma o un pivote baja (3+1). El 10 fija a su 6 y nuestros pivotes reciben contra sus interiores. Defender: su 6 queda libre si el 10 no le hace sombra; nuestros pivotes van a sus interiores y los extremos vigilan las subidas de sus laterales.",
+   "442": "Cruce favorable: el 10 queda entre sus dos líneas de cuatro y sus MC no pueden cubrirlo sin dejar a nuestros pivotes. Atacar: contra sus dos puntas, un pivote baja (3 contra 2) o los laterales se abren bajos. Defender: sus dos puntas contra nuestros DC (2 contra 2); un pivote se queda cerca y el otro salta a su MC.",
+   "451": "Atacar: sus tres medios (pivote + dos interiores) contra nuestro 5, 6 y 10: el 10 se mueve para sacar de sitio a su pivote. Salida cómoda: dos centrales contra una punta. Sobrecargar una banda con lateral, extremo y 10 y cambiar al opuesto. Defender: el 10 tapa a su pivote y los extremos vigilan a sus laterales.",
+   "343": "Atacar: sus tres centrales contra nuestro 9 (sobra uno). Los extremos fijan a sus carrileros y los laterales quedan libres por fuera; el 10 ataca el canal entre carrilero y central exterior. Defender: sus tres delanteros contra nuestros dos DC (3 contra 2): un pivote baja o el lateral contrario cierra por dentro.",
+   "3412": "Atacar: tienen poca amplitud, así que lateral + extremo contra carrilero (2 contra 1) y cambio de orientación rápido. Defender: sus dos puntas contra nuestros dos DC y su 10 entre nuestros pivotes: un pivote se queda con el 10 y el otro equilibra.",
+   "4141": "Atacar: su 6 vigila al 10, así que el 9 baja a arrastrarlo o el 10 sale del pocket hacia el carril interior. Dos centrales contra una punta: salida limpia. Defender: el 10 tapa a su 6 y nuestros pivotes saltan sobre sus interiores.",
+   "532": "Atacar: sus tres centrales contra el 9 (sobra uno y hasta dos si un DC sale). Hay que mover el balón rápido de banda a banda antes de que la línea de cinco bascule: lateral + extremo contra carrilero en el lado débil. El 10 se ubica en el costado de su medio de tres. Defender: sus dos puntas contra nuestros DC (2 contra 2), así que un pivote baja; sus carrileros llegan contra nuestros laterales.",
+   "41212": "Atacar: extremos y laterales contra sus laterales, que no tienen ayuda por delante (su interior llega tarde). Defender: su rombo contra nuestro doble pivote y el 10 (3 contra 4): el 10 baja a tapar a su 6 y los extremos cierran por dentro sin perder la banda."
   },
   "referentes": [
    {
@@ -8129,171 +8129,171 @@
    "nominal": [
     {
      "r": "POR",
-     "x": 3,
+     "x": 5,
      "y": 34
     },
     {
      "r": "DCI",
-     "x": 22,
+     "x": 28.0,
      "y": 20
     },
     {
      "r": "DC",
-     "x": 20,
+     "x": 27.0,
      "y": 34
     },
     {
      "r": "DCD",
-     "x": 22,
+     "x": 28.0,
      "y": 48
     },
     {
      "r": "CAI",
-     "x": 30,
-     "y": 5
+     "x": 31.0,
+     "y": 6
     },
     {
      "r": "CAD",
-     "x": 30,
-     "y": 63
+     "x": 31.0,
+     "y": 62
     },
     {
      "r": "6",
-     "x": 36,
+     "x": 39.0,
      "y": 34
     },
     {
      "r": "10",
-     "x": 46,
+     "x": 50.0,
      "y": 23
     },
     {
      "r": "8",
-     "x": 46,
+     "x": 50.0,
      "y": 45
     },
     {
      "r": "9",
-     "x": 60,
+     "x": 61.0,
      "y": 29
     },
     {
      "r": "9b",
-     "x": 60,
+     "x": 61.0,
      "y": 39
     }
    ],
    "ataque": [
     {
      "r": "POR",
-     "x": 6,
+     "x": 12,
      "y": 34
     },
     {
      "r": "DCI",
-     "x": 26,
+     "x": 35.0,
      "y": 15
     },
     {
      "r": "DC",
-     "x": 22,
+     "x": 34.0,
      "y": 34
     },
     {
      "r": "DCD",
-     "x": 26,
+     "x": 35.0,
      "y": 53
     },
     {
      "r": "CAI",
-     "x": 64,
+     "x": 59.0,
      "y": 5
     },
     {
      "r": "CAD",
-     "x": 64,
+     "x": 59.0,
      "y": 63
     },
     {
      "r": "6",
-     "x": 38,
+     "x": 46.0,
      "y": 34
     },
     {
      "r": "10",
-     "x": 54,
+     "x": 57.0,
      "y": 24
     },
     {
      "r": "8",
-     "x": 54,
+     "x": 57.0,
      "y": 44
     },
     {
      "r": "9",
-     "x": 76,
-     "y": 30
+     "x": 68.0,
+     "y": 29
     },
     {
      "r": "9b",
-     "x": 68,
-     "y": 40
+     "x": 67.0,
+     "y": 41
     }
    ],
    "defensa": [
     {
      "r": "POR",
-     "x": 4,
+     "x": 7,
      "y": 34
     },
     {
      "r": "DCI",
-     "x": 20,
+     "x": 32.0,
      "y": 21
     },
     {
      "r": "DC",
-     "x": 19,
+     "x": 31.0,
      "y": 34
     },
     {
      "r": "DCD",
-     "x": 20,
+     "x": 32.0,
      "y": 47
     },
     {
      "r": "CAI",
-     "x": 21,
-     "y": 7
+     "x": 33.0,
+     "y": 8
     },
     {
      "r": "CAD",
-     "x": 21,
-     "y": 61
+     "x": 33.0,
+     "y": 60
     },
     {
      "r": "6",
-     "x": 31,
+     "x": 46.5,
      "y": 34
     },
     {
      "r": "10",
-     "x": 32,
+     "x": 47.5,
      "y": 22
     },
     {
      "r": "8",
-     "x": 32,
+     "x": 47.5,
      "y": 46
     },
     {
      "r": "9",
-     "x": 46,
+     "x": 63.0,
      "y": 29
     },
     {
      "r": "9b",
-     "x": 46,
+     "x": 63.0,
      "y": 39
     }
    ]
@@ -8314,15 +8314,15 @@
    "Espalda de los carrileros vulnerable en transición."
   ],
   "cruces": {
-   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: 3 contra 2 en cada salida y 1 contra 1 en el medio y en las bandas. Atacar: el central sobrante conduce para romper la primera línea y obligar a un interior rival a salir. Defender: las puntas tapan a su 6 y los interiores saltan cuando el balón va al central exterior.",
-   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: dos puntas contra sus dos centrales (2 contra 2) con el 6 rival entre ellas; los interiores atacan los carriles interiores y los carrileros fijan a sus laterales. Defender: su 9 contra tres centrales (sobra uno), pero sus extremos van a la espalda de los carrileros y sus laterales quedan libres: el interior del lado salta al lateral y el carrilero se queda con el extremo.",
-   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Cruce favorable: tres centrales contra dos puntas (sobra uno) y tres medios contra dos (superioridad por dentro). Defender: atención a sus volantes y laterales contra nuestros carrileros (2 contra 1 en banda): el interior del lado bascula a ayudar.",
-   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: tres centrales contra una punta, así que un central exterior conduce hasta el medio. Su línea de cinco medios tapa a los interiores: las puntas deben bajar a recibir o los carrileros fijar muy alto. Defender: sus volantes llegan a la espalda de los carrileros; los centrales exteriores salen a la banda con cobertura del 6.",
-   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Defender: sus tres delanteros contra nuestros tres centrales (3 contra 3): el 6 se queda cerca o un carrilero no sube. Atacar: nuestro medio de tres contra su doble pivote (superioridad); carrilero contra carrilero en las bandas y dos puntas contra tres centrales.",
-   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: nuestras dos puntas contra sus tres centrales (inferioridad), así que los interiores llegan desde segunda línea; carrileros 1 contra 1. Defender: sus dos puntas contra tres centrales (sobra uno) y el 6 controla a su 10; los interiores saltan sobre su doble pivote.",
-   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: dos puntas contra sus dos centrales con su 6 vigilando; una punta baja para arrastrarlo y el interior ocupa ese espacio. Defender: su punta contra tres centrales (sobra uno, que puede subir al medio); sus cinco medios contra nuestros tres más los carrileros, que deben llegar a la línea del balón.",
-   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: dos puntas contra sus dos centrales (2 contra 2) y nuestro medio de tres contra su doble pivote + 10. Su doble amplitud por banda (lateral + extremo) castiga al carrilero: cambiar rápido de orientación para que no se cierren. Defender: su 9 contra tres centrales (sobra uno); el 6 toma a su 10 y los interiores saltan a sus pivotes; el carrilero se queda con el extremo y el central exterior ayuda.",
-   "41212": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: los carrileros suben contra sus laterales y el central exterior conduce si su interior no sale. Defender: el medio de tres contra su rombo (3 contra 4): el 6 toma a su 10, sobra un central contra sus dos puntas y los carrileros saltan a sus laterales."
+   "532": "Espejo: 3 contra 2 en cada salida y 1 contra 1 en el medio y en las bandas. Atacar: el central sobrante conduce para romper la primera línea y obligar a un interior rival a salir. Defender: las puntas tapan a su 6 y los interiores saltan cuando el balón va al central exterior.",
+   "433": "Atacar: dos puntas contra sus dos centrales (2 contra 2) con el 6 rival entre ellas; los interiores atacan los carriles interiores y los carrileros fijan a sus laterales. Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3); así lo muestra la pizarra de abajo.",
+   "442": "Cruce favorable: tres centrales contra dos puntas (sobra uno) y tres medios contra dos (superioridad por dentro). Defender: atención a sus volantes y laterales contra nuestros carrileros (2 contra 1 en banda): el interior del lado bascula a ayudar.",
+   "451": "Atacar: tres centrales contra una punta, así que un central exterior conduce hasta el medio. Su línea de cinco medios tapa a los interiores: las puntas deben bajar a recibir o los carrileros fijar muy alto. Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3).",
+   "343": "Atacar: nuestro medio de tres contra su doble pivote (superioridad); carrilero contra carrilero en las bandas y dos puntas contra tres centrales. Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3).",
+   "3412": "Atacar: nuestras dos puntas contra sus tres centrales (inferioridad), así que los interiores llegan desde segunda línea; carrileros 1 contra 1. Defender: sus dos puntas contra tres centrales (sobra uno) y el 6 controla a su 10; los interiores saltan sobre su doble pivote.",
+   "4141": "Atacar: dos puntas contra sus dos centrales con su 6 vigilando; una punta baja para arrastrarlo y el interior ocupa ese espacio. Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3).",
+   "4231": "Atacar: dos puntas contra sus dos centrales (2 contra 2) y nuestro medio de tres contra su doble pivote + 10. Su doble amplitud por banda (lateral + extremo) castiga al carrilero: cambiar rápido de orientación para que no se cierren. Defender: no es recomendable. Con línea de 3 quedamos 3 contra 3 atrás, sin nadie que sobre: un duelo perdido deja al rival frente al portero. Mejor línea de 4, para ser 4 contra 3. Si el partido nos sorprende en este sistema, los carrileros bajan enseguida y defendemos con línea de 5 (5 contra 3); así lo muestra la pizarra de abajo.",
+   "41212": "Atacar: los carrileros suben contra sus laterales y el central exterior conduce si su interior no sale. Defender: el medio de tres contra su rombo (3 contra 4): el 6 toma a su 10, sobra un central contra sus dos puntas y los carrileros saltan a sus laterales."
   },
   "referentes": [
    {
@@ -9355,172 +9355,172 @@
    "nominal": [
     {
      "r": "POR",
-     "x": 3,
+     "x": 5,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 26,
-     "y": 8
+     "x": 29.0,
+     "y": 9
     },
     {
      "r": "DCI",
-     "x": 24,
+     "x": 27.0,
      "y": 26
     },
     {
      "r": "DCD",
-     "x": 24,
+     "x": 27.0,
      "y": 42
     },
     {
      "r": "LD",
-     "x": 26,
-     "y": 60
+     "x": 29.0,
+     "y": 59
     },
     {
      "r": "6",
-     "x": 35,
+     "x": 36.2,
      "y": 34
     },
     {
      "r": "8b",
-     "x": 44,
-     "y": 20
+     "x": 44.5,
+     "y": 21
     },
     {
      "r": "8",
-     "x": 44,
-     "y": 48
+     "x": 44.5,
+     "y": 47
     },
     {
      "r": "10",
-     "x": 53,
+     "x": 52.8,
      "y": 34
     },
     {
      "r": "9",
-     "x": 62,
+     "x": 61.0,
      "y": 28
     },
     {
      "r": "9b",
-     "x": 62,
+     "x": 61.0,
      "y": 40
     }
    ],
    "ataque": [
     {
      "r": "POR",
-     "x": 6,
+     "x": 12,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 52,
+     "x": 57.0,
      "y": 5
     },
     {
      "r": "DCI",
-     "x": 20,
-     "y": 18
+     "x": 35.0,
+     "y": 17
     },
     {
      "r": "DCD",
-     "x": 20,
-     "y": 50
+     "x": 35.0,
+     "y": 51
     },
     {
      "r": "LD",
-     "x": 52,
+     "x": 57.0,
      "y": 63
     },
     {
      "r": "6",
-     "x": 18,
+     "x": 34.0,
      "y": 34
     },
     {
      "r": "8b",
-     "x": 44,
+     "x": 46.0,
      "y": 24
     },
     {
      "r": "8",
-     "x": 44,
+     "x": 46.0,
      "y": 44
     },
     {
      "r": "10",
-     "x": 62,
+     "x": 57.0,
      "y": 34
     },
     {
      "r": "9",
-     "x": 76,
+     "x": 68.0,
      "y": 28
     },
     {
      "r": "9b",
-     "x": 74,
-     "y": 46
+     "x": 67.0,
+     "y": 43
     }
    ],
    "defensa": [
     {
      "r": "POR",
-     "x": 5,
+     "x": 7,
      "y": 34
     },
     {
      "r": "LI",
-     "x": 23,
-     "y": 12
+     "x": 33.0,
+     "y": 13
     },
     {
      "r": "DCI",
-     "x": 22,
+     "x": 32.0,
      "y": 28
     },
     {
      "r": "DCD",
-     "x": 22,
+     "x": 32.0,
      "y": 40
     },
     {
      "r": "LD",
-     "x": 23,
-     "y": 56
+     "x": 33.0,
+     "y": 55
     },
     {
      "r": "6",
-     "x": 30,
+     "x": 39.8,
      "y": 34
     },
     {
      "r": "8b",
-     "x": 37,
-     "y": 22
+     "x": 47.5,
+     "y": 23
     },
     {
      "r": "8",
-     "x": 37,
-     "y": 46
+     "x": 47.5,
+     "y": 45
     },
     {
      "r": "10",
-     "x": 45,
+     "x": 55.2,
      "y": 34
     },
     {
      "r": "9",
-     "x": 54,
-     "y": 27
+     "x": 63.0,
+     "y": 28
     },
     {
      "r": "9b",
-     "x": 54,
-     "y": 41
+     "x": 63.0,
+     "y": 40
     }
    ]
   },
@@ -9540,15 +9540,15 @@
    "El propio rombo puede tapar las líneas de pase a las puntas y obligar al pase largo."
   ],
   "cruces": {
-   "433": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: por dentro 4 contra 3 (6, interiores y 10 contra su 6 y sus dos interiores) y dos puntas contra dos centrales; el 10 recibe a la espalda de su 6. Defender: sus extremos se quedan contra nuestros laterales y su lateral sube: 2 contra 1 por fuera. El interior del lado tiene que saltar al lateral rival y el rombo se desplaza entero hacia la banda.",
-   "4231": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: rombo contra su doble pivote y su 10 (4 contra 3); el 10 vive entre su doble pivote y la defensa y las dos puntas fijan a sus dos centrales. Defender: su 10 se mete entre nuestro 6 y los interiores (el 6 lo vigila) y sus extremos atacan a nuestros laterales, que necesitan el salto del interior.",
-   "442": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: 4 contra 2 por dentro; el 6 y el 10 quedan libres entre sus líneas y, si sus volantes se cierran, nuestros laterales suben solos. Defender: volante + lateral contra nuestro lateral (2 contra 1 por fuera): el interior del lado sale, el rombo bascula y las puntas tapan su doble pivote.",
-   "451": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su línea de cinco cierra el centro; hay que fijar por dentro con el rombo y atacar por fuera con los laterales o abriendo una punta al canal. Dos puntas contra dos centrales. Defender: su única punta contra dos centrales y el 6 (superioridad atrás); el peligro son sus volantes de banda contra nuestros laterales.",
-   "4141": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: su 6 está solo contra nuestro 10; si se ocupa de él, el interior que llega desde atrás queda libre. Defender: si el 10 sale a un central, su 6 queda libre; los interiores toman a sus interiores y las bandas son de los laterales con el salto del interior del lado.",
-   "343": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: dos puntas contra tres centrales (inferioridad arriba), pero 4 contra 2 por dentro contra su doble pivote; la espalda de los carrileros es el espacio para los laterales y para la punta que se abre. Defender: carrilero + extremo contra nuestro lateral en cada banda es el cruce más difícil: los interiores tienen que salir siempre a la banda o el rombo se aplana.",
-   "3412": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: rombo contra su doble pivote y su 10 (4 contra 3) y dos puntas contra tres centrales; los laterales dan la amplitud contra sus carrileros. Defender: su 10 contra nuestro 6. Sus carrileros son su única amplitud: el interior del lado salta al carrilero y el lateral cierra la espalda.",
-   "532": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Atacar: dos puntas contra tres centrales y su línea de cinco tapa las bandas; las puntas se abren a los canales y el 10 busca recibir entre su medio de tres y la defensa. Defender: sus carrileros suben contra nuestros laterales; el interior del lado salta al carrilero y el 6 vigila a su 10 o a la punta que baja.",
-   "41212": "Recuento teórico de jugadores por zona: cambia si el rival presiona zonal o al hombre. Espejo: rombo contra rombo, 4 contra 4 por dentro y las bandas libres para los laterales. Atacar: gana quien abra primero el campo con los laterales y saque al interior rival de su carril. Defender: los interiores saltan a los laterales rivales y el 6 vigila a su 10."
+   "433": "Atacar: por dentro 4 contra 3 (6, interiores y 10 contra su 6 y sus dos interiores) y dos puntas contra dos centrales; el 10 recibe a la espalda de su 6. Defender: sus extremos se quedan contra nuestros laterales y su lateral sube: 2 contra 1 por fuera. El interior del lado tiene que saltar al lateral rival y el rombo se desplaza entero hacia la banda.",
+   "4231": "Atacar: rombo contra su doble pivote y su 10 (4 contra 3); el 10 vive entre su doble pivote y la defensa y las dos puntas fijan a sus dos centrales. Defender: su 10 se mete entre nuestro 6 y los interiores (el 6 lo vigila) y sus extremos atacan a nuestros laterales, que necesitan el salto del interior.",
+   "442": "Atacar: 4 contra 2 por dentro; el 6 y el 10 quedan libres entre sus líneas y, si sus volantes se cierran, nuestros laterales suben solos. Defender: volante + lateral contra nuestro lateral (2 contra 1 por fuera): el interior del lado sale, el rombo bascula y las puntas tapan su doble pivote.",
+   "451": "Atacar: su línea de cinco cierra el centro; hay que fijar por dentro con el rombo y atacar por fuera con los laterales o abriendo una punta al canal. Dos puntas contra dos centrales. Defender: su única punta contra dos centrales y el 6 (superioridad atrás); el peligro son sus volantes de banda contra nuestros laterales.",
+   "4141": "Atacar: su 6 está solo contra nuestro 10; si se ocupa de él, el interior que llega desde atrás queda libre. Defender: si el 10 sale a un central, su 6 queda libre; los interiores toman a sus interiores y las bandas son de los laterales con el salto del interior del lado.",
+   "343": "Atacar: dos puntas contra tres centrales (inferioridad arriba), pero 4 contra 2 por dentro contra su doble pivote; la espalda de los carrileros es el espacio para los laterales y para la punta que se abre. Defender: carrilero + extremo contra nuestro lateral en cada banda es el cruce más difícil: los interiores tienen que salir siempre a la banda o el rombo se aplana.",
+   "3412": "Atacar: rombo contra su doble pivote y su 10 (4 contra 3) y dos puntas contra tres centrales; los laterales dan la amplitud contra sus carrileros. Defender: su 10 contra nuestro 6. Sus carrileros son su única amplitud: el interior del lado salta al carrilero y el lateral cierra la espalda.",
+   "532": "Atacar: dos puntas contra tres centrales y su línea de cinco tapa las bandas; las puntas se abren a los canales y el 10 busca recibir entre su medio de tres y la defensa. Defender: sus carrileros suben contra nuestros laterales; el interior del lado salta al carrilero y el 6 vigila a su 10 o a la punta que baja.",
+   "41212": "Espejo: rombo contra rombo, 4 contra 4 por dentro y las bandas libres para los laterales. Atacar: gana quien abra primero el campo con los laterales y saque al interior rival de su carril. Defender: los interiores saltan a los laterales rivales y el 6 vigila a su 10."
   },
   "referentes": [
    {
