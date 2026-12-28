@@ -1964,6 +1964,10 @@
     {
      "t": "Córner a favor",
      "v": "Vigila y corta cualquier contra. Si recupera la pelota, la reparte hacia afuera para lanzar de nuevo."
+    },
+    {
+     "t": "Córner en contra",
+     "v": "Marca en zona, dentro del marcaje mixto del equipo."
     }
    ]
   },
