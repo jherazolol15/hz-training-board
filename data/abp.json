@@ -2928,6 +2928,1585 @@
   }
  },
  {
+  "id": "cor-of-5",
+  "tipo": "of",
+  "clase": "corner",
+  "nombre": "Córner abierto a la zona vacía",
+  "resumen": "El 7 y el 10 se quedan en el borde del área chica y fijan a los zonales; el 9 arrastra a su marca al primer palo. El 4 y el 8 arrancan desde el borde del área y atacan el punto penal, que queda vacío. Balón abriéndose.",
+  "senal": "Lanzador con el brazo derecho en alto",
+  "roles": [
+   {
+    "r": "EI",
+    "rol": "lanzador",
+    "tarea": "Diestro desde la derecha: balón tenso que se abre y cae entre el punto penal y el área chica, lejos del portero."
+   },
+   {
+    "r": "ED",
+    "rol": "arrastre",
+    "tarea": "Llega antes que el balón y se queda quieto delante de un zonal, con los brazos abajo. No empuja ni se mueve para cortarle el paso."
+   },
+   {
+    "r": "10",
+    "rol": "arrastre",
+    "tarea": "Lo mismo ante el zonal del centro del área chica. Si el balón cae corto, ataca el rechace."
+   },
+   {
+    "r": "9",
+    "rol": "arrastre",
+    "tarea": "Carrera fuerte al primer palo para llevarse a su marcador y al primer zonal."
+   },
+   {
+    "r": "DCD",
+    "rol": "rematador",
+    "tarea": "Primer rematador: arranca desde el borde cuando el 9 ya salió y ataca el balón de frente."
+   },
+   {
+    "r": "8",
+    "rol": "rematador",
+    "tarea": "Segundo rematador: llega desde segunda línea, un paso después del 4 y más cerca del primer palo."
+   },
+   {
+    "r": "6",
+    "rol": "rechace",
+    "tarea": "Se queda afuera, cerca del área: recoge el rechace, corta la contra y reparte hacia afuera."
+   },
+   {
+    "r": "LD",
+    "rol": "vigilancia",
+    "tarea": "Vigila al R9 con el 5: uno lo marca y el otro cubre."
+   },
+   {
+    "r": "DCI",
+    "rol": "vigilancia",
+    "tarea": "Queda atrás de la vigilancia y manda con la voz."
+   },
+   {
+    "r": "LI",
+    "rol": "vigilancia",
+    "tarea": "Cierra por dentro para completar la línea de 3."
+   },
+   {
+    "r": "POR",
+    "rol": "vigilancia",
+    "tarea": "Adelantado para barrer."
+   }
+  ],
+  "claves": [
+   "La zona se vacía antes de que llegue el balón: primero sale el 9, después arrancan el 4 y el 8.",
+   "El rematador llega en carrera y de frente; el defensor zonal salta casi parado.",
+   "La pantalla es quieta: llegar antes, pies firmes y brazos abajo.",
+   "Quedan tres atrás más el portero contra un rival: superioridad para la contra.",
+   "El lanzador apunta a la zona, no a un compañero."
+  ],
+  "errores": [
+   "El 4 y el 8 arrancan antes de tiempo → llegan parados y marcados; esperar la salida del 9.",
+   "Balón muy cerrado o muy largo → lo toma el portero; debe abrirse y caer en el punto penal.",
+   "El 7 o el 10 se mueven para tapar al rival → es falta; quedarse quietos.",
+   "El 6 entra al área → nadie para el rechace ni la contra."
+  ],
+  "frames": [
+   {
+    "texto": "El 7 y el 10 fijan a los zonales en el área chica. El 4 y el 8 esperan en el borde del área; el 9, en el centro. El 6 queda afuera y el 2, el 5 y el 3 vigilan.",
+    "eq": [
+     {
+      "r": "EI",
+      "x": 104.6,
+      "y": 67.4
+     },
+     {
+      "r": "ED",
+      "x": 99.6,
+      "y": 29.6
+     },
+     {
+      "r": "10",
+      "x": 99.6,
+      "y": 35.4
+     },
+     {
+      "r": "9",
+      "x": 95.5,
+      "y": 37.5
+     },
+     {
+      "r": "DCD",
+      "x": 87.4,
+      "y": 29.5
+     },
+     {
+      "r": "8",
+      "x": 86.6,
+      "y": 37.5
+     },
+     {
+      "r": "6",
+      "x": 84,
+      "y": 45
+     },
+     {
+      "r": "LD",
+      "x": 63,
+      "y": 43
+     },
+     {
+      "r": "LI",
+      "x": 62,
+      "y": 26
+     },
+     {
+      "r": "DCI",
+      "x": 57,
+      "y": 34
+     },
+     {
+      "r": "POR",
+      "x": 38,
+      "y": 34
+     }
+    ],
+    "rv": [
+     {
+      "r": "RPOR",
+      "x": 103.8,
+      "y": 34.6
+     },
+     {
+      "r": "RED",
+      "x": 103.4,
+      "y": 38.6
+     },
+     {
+      "r": "RDCI",
+      "x": 100.8,
+      "y": 40.2
+     },
+     {
+      "r": "RDCD",
+      "x": 100.8,
+      "y": 34.2
+     },
+     {
+      "r": "RLI",
+      "x": 100.8,
+      "y": 28.4
+     },
+     {
+      "r": "R6",
+      "x": 98,
+      "y": 43.6
+     },
+     {
+      "r": "R9",
+      "x": 66,
+      "y": 34
+     },
+     {
+      "r": "R8",
+      "x": 97,
+      "y": 36.6
+     },
+     {
+      "r": "RLD",
+      "x": 90,
+      "y": 30.4
+     },
+     {
+      "r": "REI",
+      "x": 89.4,
+      "y": 37.4
+     },
+     {
+      "r": "R10",
+      "x": 88.5,
+      "y": 44
+     }
+    ],
+    "balon": [
+     104.6,
+     67.4
+    ],
+    "flechas": [
+     {
+      "t": "desmarque",
+      "de": [
+       95.5,
+       37.5
+      ],
+      "a": [
+       100.4,
+       44.6
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       87.4,
+       29.5
+      ],
+      "a": [
+       90.6,
+       31
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       86.6,
+       37.5
+      ],
+      "a": [
+       89.6,
+       38
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       97,
+       36.6
+      ],
+      "a": [
+       100,
+       43.2
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       90,
+       30.4
+      ],
+      "a": [
+       92,
+       30.2
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       89.4,
+       37.4
+      ],
+      "a": [
+       91.6,
+       39.2
+      ]
+     }
+    ],
+    "zonas": [
+     {
+      "x": 99.5,
+      "y": 24.84,
+      "w": 5.5,
+      "h": 18.32,
+      "c": "a",
+      "txt": "área chica"
+     },
+     {
+      "x": 88.5,
+      "y": 13.84,
+      "w": 11,
+      "h": 40.32,
+      "c": "c",
+      "txt": "área grande"
+     },
+     {
+      "x": 92,
+      "y": 30,
+      "w": 5,
+      "h": 10,
+      "c": "a",
+      "txt": "zona vacía"
+     }
+    ],
+    "material": []
+   },
+   {
+    "texto": "Señal: el 9 corre al primer palo y se lleva a su marca. El 4 y el 8 arrancan hacia la zona vacía mientras el 7 y el 10 siguen quietos.",
+    "eq": [
+     {
+      "r": "EI",
+      "x": 104.6,
+      "y": 67.4
+     },
+     {
+      "r": "ED",
+      "x": 99.6,
+      "y": 29.6
+     },
+     {
+      "r": "10",
+      "x": 99.6,
+      "y": 35.4
+     },
+     {
+      "r": "9",
+      "x": 100.4,
+      "y": 44.6
+     },
+     {
+      "r": "DCD",
+      "x": 90.6,
+      "y": 31
+     },
+     {
+      "r": "8",
+      "x": 89.6,
+      "y": 38
+     },
+     {
+      "r": "6",
+      "x": 84,
+      "y": 45
+     },
+     {
+      "r": "LD",
+      "x": 63,
+      "y": 43
+     },
+     {
+      "r": "LI",
+      "x": 62,
+      "y": 26
+     },
+     {
+      "r": "DCI",
+      "x": 57,
+      "y": 34
+     },
+     {
+      "r": "POR",
+      "x": 38,
+      "y": 34
+     }
+    ],
+    "rv": [
+     {
+      "r": "RPOR",
+      "x": 103.8,
+      "y": 34.6
+     },
+     {
+      "r": "RED",
+      "x": 103.4,
+      "y": 38.6
+     },
+     {
+      "r": "RDCI",
+      "x": 100.8,
+      "y": 40.2
+     },
+     {
+      "r": "RDCD",
+      "x": 100.8,
+      "y": 34.2
+     },
+     {
+      "r": "RLI",
+      "x": 100.8,
+      "y": 28.4
+     },
+     {
+      "r": "R6",
+      "x": 98,
+      "y": 43.6
+     },
+     {
+      "r": "R9",
+      "x": 66,
+      "y": 34
+     },
+     {
+      "r": "R8",
+      "x": 100,
+      "y": 43.2
+     },
+     {
+      "r": "RLD",
+      "x": 92,
+      "y": 30.2
+     },
+     {
+      "r": "REI",
+      "x": 91.6,
+      "y": 39.2
+     },
+     {
+      "r": "R10",
+      "x": 88.5,
+      "y": 44
+     }
+    ],
+    "balon": [
+     104.6,
+     67.4
+    ],
+    "flechas": [
+     {
+      "t": "pase",
+      "de": [
+       104.6,
+       67.4
+      ],
+      "a": [
+       94.8,
+       33.8
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       90.6,
+       31
+      ],
+      "a": [
+       94.4,
+       33.6
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       89.6,
+       38
+      ],
+      "a": [
+       94,
+       38.4
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       84,
+       45
+      ],
+      "a": [
+       85.5,
+       42
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       103.8,
+       34.6
+      ],
+      "a": [
+       103.6,
+       33.6
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       100.8,
+       34.2
+      ],
+      "a": [
+       98.6,
+       34
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       92,
+       30.2
+      ],
+      "a": [
+       93.6,
+       31.6
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       91.6,
+       39.2
+      ],
+      "a": [
+       93,
+       40
+      ]
+     }
+    ],
+    "zonas": [
+     {
+      "x": 99.5,
+      "y": 24.84,
+      "w": 5.5,
+      "h": 18.32,
+      "c": "a",
+      "txt": "área chica"
+     },
+     {
+      "x": 88.5,
+      "y": 13.84,
+      "w": 11,
+      "h": 40.32,
+      "c": "c",
+      "txt": "área grande"
+     },
+     {
+      "x": 92,
+      "y": 30,
+      "w": 5,
+      "h": 10,
+      "c": "a",
+      "txt": "zona vacía"
+     }
+    ],
+    "material": []
+   },
+   {
+    "texto": "El balón se abre y cae en el punto penal: el 4 remata de frente. El 8 llega por detrás y el 6 espera el rechace.",
+    "eq": [
+     {
+      "r": "EI",
+      "x": 104.6,
+      "y": 67.4
+     },
+     {
+      "r": "ED",
+      "x": 99.6,
+      "y": 29.6
+     },
+     {
+      "r": "10",
+      "x": 99.6,
+      "y": 35.4
+     },
+     {
+      "r": "9",
+      "x": 100.4,
+      "y": 44.6
+     },
+     {
+      "r": "DCD",
+      "x": 94.4,
+      "y": 33.6
+     },
+     {
+      "r": "8",
+      "x": 94,
+      "y": 38.4
+     },
+     {
+      "r": "6",
+      "x": 85.5,
+      "y": 42
+     },
+     {
+      "r": "LD",
+      "x": 63,
+      "y": 43
+     },
+     {
+      "r": "LI",
+      "x": 62,
+      "y": 26
+     },
+     {
+      "r": "DCI",
+      "x": 57,
+      "y": 34
+     },
+     {
+      "r": "POR",
+      "x": 38,
+      "y": 34
+     }
+    ],
+    "rv": [
+     {
+      "r": "RPOR",
+      "x": 103.6,
+      "y": 33.6
+     },
+     {
+      "r": "RED",
+      "x": 103.4,
+      "y": 38.6
+     },
+     {
+      "r": "RDCI",
+      "x": 100.8,
+      "y": 40.2
+     },
+     {
+      "r": "RDCD",
+      "x": 98.6,
+      "y": 34
+     },
+     {
+      "r": "RLI",
+      "x": 100.8,
+      "y": 28.4
+     },
+     {
+      "r": "R6",
+      "x": 98,
+      "y": 43.6
+     },
+     {
+      "r": "R9",
+      "x": 66,
+      "y": 34
+     },
+     {
+      "r": "R8",
+      "x": 100,
+      "y": 43.2
+     },
+     {
+      "r": "RLD",
+      "x": 93.6,
+      "y": 31.6
+     },
+     {
+      "r": "REI",
+      "x": 93,
+      "y": 40
+     },
+     {
+      "r": "R10",
+      "x": 88.5,
+      "y": 44
+     }
+    ],
+    "balon": [
+     94.8,
+     33.8
+    ],
+    "flechas": [
+     {
+      "t": "pase",
+      "de": [
+       94.8,
+       33.8
+      ],
+      "a": [
+       104.9,
+       31.2
+      ]
+     }
+    ],
+    "zonas": [
+     {
+      "x": 99.5,
+      "y": 24.84,
+      "w": 5.5,
+      "h": 18.32,
+      "c": "a",
+      "txt": "área chica"
+     },
+     {
+      "x": 88.5,
+      "y": 13.84,
+      "w": 11,
+      "h": 40.32,
+      "c": "c",
+      "txt": "área grande"
+     }
+    ],
+    "material": []
+   }
+  ],
+  "variantes": [
+   "Desde la izquierda cobra el 7, zurdo, y el 11 ocupa su lugar en el área chica.",
+   "Si el rival marca todo al hombre, el 7 y el 10 también arrastran: salen del área chica hacia los palos.",
+   "Sirve igual para el tiro libre lateral, saliendo en línea con el último defensor.",
+   "Si suben los dos centrales, el 5 ataca el segundo palo y se quedan atrás el 2 y el 3 con el 6."
+  ],
+  "categorias": "Propuesta sin validar en campo. Sub-12 (bf): no aplica. Sub-13: carreras y tiempos, remate de pie. Sub-15: jugada completa con cabeceo dosificado. Sub-17 en adelante: completa.",
+  "avisoCabeceo": "Cabeceo repetido (Marco UEFA de cabeceo juvenil, nov. 2026): hasta Sub-9 no se entrena; de Sub-10 a Sub-13, ejercicios cortos y sin oposición con balón ligero y tantos cabeceos por semana como años; Sub-14/15 (pico de crecimiento), situaciones más reales con presión pasiva y repeticiones limitadas, sin tope numérico; Sub-16+, integrado con control del volumen. En las categorías menores ensaya la jugada con remate de pie o balón raso.",
+  "fuente": {
+   "titulo": "Adaptada de un córner de Alemania contra Italia, 2025 (Mads Buttgereit), según el análisis de Total Football Analysis",
+   "url": "https://totalfootballanalysis.com/set-piece-analysis/nations-league-202425-italy-germany-set-piece-analysis-tactics"
+  }
+ },
+ {
+  "id": "cor-of-6",
+  "tipo": "of",
+  "clase": "corner",
+  "nombre": "Córner con dos cobradores: se abre o se cierra",
+  "resumen": "El 7 y el 11 se paran junto al balón y uno se va. Si cobra el 11, el balón se abre al punto penal; si cobra el 7, se cierra al primer palo. El rival no sabe cuál viene hasta el golpeo.",
+  "senal": "La da el que se va: si sale el 7, balón abierto; si sale el 11, balón cerrado",
+  "roles": [
+   {
+    "r": "EI",
+    "rol": "lanzador",
+    "tarea": "Diestro desde la derecha: si se queda, balón abriéndose al punto penal. Si se va, corre en corto y pide el balón de verdad."
+   },
+   {
+    "r": "ED",
+    "rol": "lanzador",
+    "tarea": "Zurdo desde la derecha: si se queda, balón cerrándose y tenso al primer palo. Si se va, corre en corto y pide el balón de verdad."
+   },
+   {
+    "r": "9",
+    "rol": "rematador",
+    "tarea": "Corre siempre al primer palo: con balón abierto arrastra; con balón cerrado remata o peina."
+   },
+   {
+    "r": "DCD",
+    "rol": "rematador",
+    "tarea": "Con balón abierto remata en el punto penal; con balón cerrado sigue hacia el área chica por la peinada."
+   },
+   {
+    "r": "8",
+    "rol": "rematador",
+    "tarea": "Llega desde segunda línea, un paso después del 4."
+   },
+   {
+    "r": "10",
+    "rol": "arrastre",
+    "tarea": "Quieto en el borde del área chica, delante del zonal del centro."
+   },
+   {
+    "r": "6",
+    "rol": "rechace",
+    "tarea": "Se queda afuera, cerca del área: rechace y corte de la contra."
+   },
+   {
+    "r": "LD",
+    "rol": "vigilancia",
+    "tarea": "Vigila al R9 con el 5."
+   },
+   {
+    "r": "DCI",
+    "rol": "vigilancia",
+    "tarea": "Queda atrás de la vigilancia y manda con la voz."
+   },
+   {
+    "r": "LI",
+    "rol": "vigilancia",
+    "tarea": "Cierra por dentro para completar la línea de 3."
+   },
+   {
+    "r": "POR",
+    "rol": "vigilancia",
+    "tarea": "Adelantado para barrer."
+   }
+  ],
+  "claves": [
+   "Las carreras del área son las mismas en las dos salidas: solo cambia el golpeo.",
+   "El que se va debe ser creíble: si nadie lo sigue, se juega corto en 2 contra 1.",
+   "Los rematadores miran quién se va, no el balón.",
+   "Aprovecha que los extremos juegan a pierna cambiada: los dos golpeos salen de la misma esquina."
+  ],
+  "errores": [
+   "Los dos dudan frente al balón → decidir quién cobra antes de acercarse.",
+   "El que se va camina → nadie lo sigue ni duda; salir en carrera.",
+   "Balón cerrado muy alto → lo toma el portero; debe ir tenso al primer palo.",
+   "Los rematadores arrancan antes de la señal → llegan parados."
+  ],
+  "frames": [
+   {
+    "texto": "El 7 y el 11 están junto al balón. El 9, el 4 y el 8 esperan la señal: quién de los dos se va.",
+    "eq": [
+     {
+      "r": "EI",
+      "x": 104.6,
+      "y": 67.4
+     },
+     {
+      "r": "ED",
+      "x": 102.6,
+      "y": 66.4
+     },
+     {
+      "r": "10",
+      "x": 99.6,
+      "y": 35.4
+     },
+     {
+      "r": "9",
+      "x": 95.5,
+      "y": 37.5
+     },
+     {
+      "r": "DCD",
+      "x": 87.4,
+      "y": 29.5
+     },
+     {
+      "r": "8",
+      "x": 86.6,
+      "y": 37.5
+     },
+     {
+      "r": "6",
+      "x": 84,
+      "y": 45
+     },
+     {
+      "r": "LD",
+      "x": 63,
+      "y": 43
+     },
+     {
+      "r": "LI",
+      "x": 62,
+      "y": 26
+     },
+     {
+      "r": "DCI",
+      "x": 57,
+      "y": 34
+     },
+     {
+      "r": "POR",
+      "x": 38,
+      "y": 34
+     }
+    ],
+    "rv": [
+     {
+      "r": "RPOR",
+      "x": 103.8,
+      "y": 34.6
+     },
+     {
+      "r": "RED",
+      "x": 103.4,
+      "y": 38.6
+     },
+     {
+      "r": "RDCI",
+      "x": 100.8,
+      "y": 40.2
+     },
+     {
+      "r": "RDCD",
+      "x": 100.8,
+      "y": 34.2
+     },
+     {
+      "r": "RLI",
+      "x": 100.8,
+      "y": 28.4
+     },
+     {
+      "r": "R6",
+      "x": 98,
+      "y": 43.6
+     },
+     {
+      "r": "R9",
+      "x": 66,
+      "y": 34
+     },
+     {
+      "r": "R8",
+      "x": 97,
+      "y": 36.6
+     },
+     {
+      "r": "RLD",
+      "x": 90,
+      "y": 30.4
+     },
+     {
+      "r": "REI",
+      "x": 89.4,
+      "y": 37.4
+     },
+     {
+      "r": "R10",
+      "x": 93,
+      "y": 52
+     }
+    ],
+    "balon": [
+     104.6,
+     67.4
+    ],
+    "flechas": [
+     {
+      "t": "desmarque",
+      "de": [
+       102.6,
+       66.4
+      ],
+      "a": [
+       95,
+       60
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       95.5,
+       37.5
+      ],
+      "a": [
+       100.4,
+       44.6
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       87.4,
+       29.5
+      ],
+      "a": [
+       90.6,
+       31
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       86.6,
+       37.5
+      ],
+      "a": [
+       89.6,
+       38
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       97,
+       36.6
+      ],
+      "a": [
+       100,
+       43.2
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       90,
+       30.4
+      ],
+      "a": [
+       92,
+       30.2
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       89.4,
+       37.4
+      ],
+      "a": [
+       91.6,
+       39.2
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       93,
+       52
+      ],
+      "a": [
+       94.4,
+       56.6
+      ]
+     }
+    ],
+    "zonas": [
+     {
+      "x": 99.5,
+      "y": 24.84,
+      "w": 5.5,
+      "h": 18.32,
+      "c": "a",
+      "txt": "área chica"
+     },
+     {
+      "x": 88.5,
+      "y": 13.84,
+      "w": 11,
+      "h": 40.32,
+      "c": "c",
+      "txt": "área grande"
+     },
+     {
+      "x": 92,
+      "y": 30,
+      "w": 5,
+      "h": 10,
+      "c": "a",
+      "txt": "zona vacía"
+     }
+    ],
+    "material": []
+   },
+   {
+    "texto": "Salida 1, balón abierto: se va el 7 en corto y se lleva a un rival. Cobra el 11 y el balón se abre hacia el punto penal.",
+    "eq": [
+     {
+      "r": "EI",
+      "x": 104.6,
+      "y": 67.4
+     },
+     {
+      "r": "ED",
+      "x": 95,
+      "y": 60
+     },
+     {
+      "r": "10",
+      "x": 99.6,
+      "y": 35.4
+     },
+     {
+      "r": "9",
+      "x": 100.4,
+      "y": 44.6
+     },
+     {
+      "r": "DCD",
+      "x": 90.6,
+      "y": 31
+     },
+     {
+      "r": "8",
+      "x": 89.6,
+      "y": 38
+     },
+     {
+      "r": "6",
+      "x": 84,
+      "y": 45
+     },
+     {
+      "r": "LD",
+      "x": 63,
+      "y": 43
+     },
+     {
+      "r": "LI",
+      "x": 62,
+      "y": 26
+     },
+     {
+      "r": "DCI",
+      "x": 57,
+      "y": 34
+     },
+     {
+      "r": "POR",
+      "x": 38,
+      "y": 34
+     }
+    ],
+    "rv": [
+     {
+      "r": "RPOR",
+      "x": 103.8,
+      "y": 34.6
+     },
+     {
+      "r": "RED",
+      "x": 103.4,
+      "y": 38.6
+     },
+     {
+      "r": "RDCI",
+      "x": 100.8,
+      "y": 40.2
+     },
+     {
+      "r": "RDCD",
+      "x": 100.8,
+      "y": 34.2
+     },
+     {
+      "r": "RLI",
+      "x": 100.8,
+      "y": 28.4
+     },
+     {
+      "r": "R6",
+      "x": 98,
+      "y": 43.6
+     },
+     {
+      "r": "R9",
+      "x": 66,
+      "y": 34
+     },
+     {
+      "r": "R8",
+      "x": 100,
+      "y": 43.2
+     },
+     {
+      "r": "RLD",
+      "x": 92,
+      "y": 30.2
+     },
+     {
+      "r": "REI",
+      "x": 91.6,
+      "y": 39.2
+     },
+     {
+      "r": "R10",
+      "x": 94.4,
+      "y": 56.6
+     }
+    ],
+    "balon": [
+     104.6,
+     67.4
+    ],
+    "flechas": [
+     {
+      "t": "pase",
+      "de": [
+       104.6,
+       67.4
+      ],
+      "a": [
+       94.8,
+       33.8
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       90.6,
+       31
+      ],
+      "a": [
+       94.4,
+       33.6
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       89.6,
+       38
+      ],
+      "a": [
+       94,
+       38.4
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       100.8,
+       34.2
+      ],
+      "a": [
+       98.6,
+       34
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       92,
+       30.2
+      ],
+      "a": [
+       93.6,
+       31.6
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       91.6,
+       39.2
+      ],
+      "a": [
+       93,
+       40
+      ]
+     }
+    ],
+    "zonas": [
+     {
+      "x": 99.5,
+      "y": 24.84,
+      "w": 5.5,
+      "h": 18.32,
+      "c": "a",
+      "txt": "área chica"
+     },
+     {
+      "x": 88.5,
+      "y": 13.84,
+      "w": 11,
+      "h": 40.32,
+      "c": "c",
+      "txt": "área grande"
+     },
+     {
+      "x": 92,
+      "y": 30,
+      "w": 5,
+      "h": 10,
+      "c": "a",
+      "txt": "zona vacía"
+     }
+    ],
+    "material": []
+   },
+   {
+    "texto": "El 9 arrastró al primer palo y el 4 remata de frente en el punto penal. El 8 llega por detrás y el 6 espera afuera.",
+    "eq": [
+     {
+      "r": "EI",
+      "x": 104.6,
+      "y": 67.4
+     },
+     {
+      "r": "ED",
+      "x": 95,
+      "y": 60
+     },
+     {
+      "r": "10",
+      "x": 99.6,
+      "y": 35.4
+     },
+     {
+      "r": "9",
+      "x": 100.4,
+      "y": 44.6
+     },
+     {
+      "r": "DCD",
+      "x": 94.4,
+      "y": 33.6
+     },
+     {
+      "r": "8",
+      "x": 94,
+      "y": 38.4
+     },
+     {
+      "r": "6",
+      "x": 84,
+      "y": 45
+     },
+     {
+      "r": "LD",
+      "x": 63,
+      "y": 43
+     },
+     {
+      "r": "LI",
+      "x": 62,
+      "y": 26
+     },
+     {
+      "r": "DCI",
+      "x": 57,
+      "y": 34
+     },
+     {
+      "r": "POR",
+      "x": 38,
+      "y": 34
+     }
+    ],
+    "rv": [
+     {
+      "r": "RPOR",
+      "x": 103.8,
+      "y": 34.6
+     },
+     {
+      "r": "RED",
+      "x": 103.4,
+      "y": 38.6
+     },
+     {
+      "r": "RDCI",
+      "x": 100.8,
+      "y": 40.2
+     },
+     {
+      "r": "RDCD",
+      "x": 98.6,
+      "y": 34
+     },
+     {
+      "r": "RLI",
+      "x": 100.8,
+      "y": 28.4
+     },
+     {
+      "r": "R6",
+      "x": 98,
+      "y": 43.6
+     },
+     {
+      "r": "R9",
+      "x": 66,
+      "y": 34
+     },
+     {
+      "r": "R8",
+      "x": 100,
+      "y": 43.2
+     },
+     {
+      "r": "RLD",
+      "x": 93.6,
+      "y": 31.6
+     },
+     {
+      "r": "REI",
+      "x": 93,
+      "y": 40
+     },
+     {
+      "r": "R10",
+      "x": 94.4,
+      "y": 56.6
+     }
+    ],
+    "balon": [
+     94.8,
+     33.8
+    ],
+    "flechas": [
+     {
+      "t": "pase",
+      "de": [
+       94.8,
+       33.8
+      ],
+      "a": [
+       104.9,
+       31.2
+      ]
+     }
+    ],
+    "zonas": [
+     {
+      "x": 99.5,
+      "y": 24.84,
+      "w": 5.5,
+      "h": 18.32,
+      "c": "a",
+      "txt": "área chica"
+     },
+     {
+      "x": 88.5,
+      "y": 13.84,
+      "w": 11,
+      "h": 40.32,
+      "c": "c",
+      "txt": "área grande"
+     }
+    ],
+    "material": []
+   },
+   {
+    "texto": "Salida 2, balón cerrado: se va el 11 y cobra el 7. El balón se cierra al primer palo y el 9 se anticipa; el 4 y el 8 siguen hacia el área chica.",
+    "eq": [
+     {
+      "r": "EI",
+      "x": 95,
+      "y": 60
+     },
+     {
+      "r": "ED",
+      "x": 104.6,
+      "y": 67.4
+     },
+     {
+      "r": "10",
+      "x": 99.6,
+      "y": 35.4
+     },
+     {
+      "r": "9",
+      "x": 101.6,
+      "y": 42.4
+     },
+     {
+      "r": "DCD",
+      "x": 97,
+      "y": 35.5
+     },
+     {
+      "r": "8",
+      "x": 95.5,
+      "y": 40
+     },
+     {
+      "r": "6",
+      "x": 84,
+      "y": 45
+     },
+     {
+      "r": "LD",
+      "x": 63,
+      "y": 43
+     },
+     {
+      "r": "LI",
+      "x": 62,
+      "y": 26
+     },
+     {
+      "r": "DCI",
+      "x": 57,
+      "y": 34
+     },
+     {
+      "r": "POR",
+      "x": 38,
+      "y": 34
+     }
+    ],
+    "rv": [
+     {
+      "r": "RPOR",
+      "x": 103.8,
+      "y": 34.6
+     },
+     {
+      "r": "RED",
+      "x": 103.4,
+      "y": 38.6
+     },
+     {
+      "r": "RDCI",
+      "x": 100.8,
+      "y": 40.2
+     },
+     {
+      "r": "RDCD",
+      "x": 100.8,
+      "y": 34.2
+     },
+     {
+      "r": "RLI",
+      "x": 100.8,
+      "y": 28.4
+     },
+     {
+      "r": "R6",
+      "x": 98,
+      "y": 43.6
+     },
+     {
+      "r": "R9",
+      "x": 66,
+      "y": 34
+     },
+     {
+      "r": "R8",
+      "x": 100.2,
+      "y": 43.6
+     },
+     {
+      "r": "RLD",
+      "x": 95.8,
+      "y": 33.6
+     },
+     {
+      "r": "REI",
+      "x": 94.2,
+      "y": 41.6
+     },
+     {
+      "r": "R10",
+      "x": 94.4,
+      "y": 56.6
+     }
+    ],
+    "balon": [
+     101.9,
+     42.6
+    ],
+    "flechas": [
+     {
+      "t": "pase",
+      "de": [
+       101.9,
+       42.6
+      ],
+      "a": [
+       104.9,
+       36.6
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       97,
+       35.5
+      ],
+      "a": [
+       100.6,
+       35.6
+      ]
+     },
+     {
+      "t": "desmarque",
+      "de": [
+       95.5,
+       40
+      ],
+      "a": [
+       100,
+       38.6
+      ]
+     }
+    ],
+    "zonas": [
+     {
+      "x": 99.5,
+      "y": 24.84,
+      "w": 5.5,
+      "h": 18.32,
+      "c": "a",
+      "txt": "área chica"
+     },
+     {
+      "x": 88.5,
+      "y": 13.84,
+      "w": 11,
+      "h": 40.32,
+      "c": "c",
+      "txt": "área grande"
+     },
+     {
+      "x": 99.5,
+      "y": 39.5,
+      "w": 5,
+      "h": 6,
+      "c": "a",
+      "txt": "1.er palo"
+     }
+    ],
+    "material": []
+   }
+  ],
+  "variantes": [
+   "Tercera salida: si nadie sigue al que se va, corto en 2 contra 1.",
+   "Desde la izquierda se invierte: el 7 la abre y el 11 la cierra.",
+   "Usarla después de cobrar dos o tres córners abiertos, cuando el rival ya espera ese balón."
+  ],
+  "categorias": "Propuesta sin validar en campo. Sub-12 (bf): no aplica. Sub-13: solo la salida en corto. Sub-15: las dos salidas con cabeceo dosificado. Sub-17 en adelante: completa.",
+  "avisoCabeceo": "Cabeceo repetido (Marco UEFA de cabeceo juvenil, nov. 2026): hasta Sub-9 no se entrena; de Sub-10 a Sub-13, ejercicios cortos y sin oposición con balón ligero y tantos cabeceos por semana como años; Sub-14/15 (pico de crecimiento), situaciones más reales con presión pasiva y repeticiones limitadas, sin tope numérico; Sub-16+, integrado con control del volumen. En las categorías menores ensaya la jugada con remate de pie o balón raso.",
+  "fuente": {
+   "titulo": "Adaptada de Italia contra Turquía, Eurocopa 2020 (Gianni Vio), según el análisis de Total Football Analysis; la salida cerrada es un añadido de HZ Training Board",
+   "url": "https://totalfootballanalysis.com/article/set-piece-analysis-the-10-most-interesting-set-piece-routines-from-euro-2020-tactical-analysis-tactics"
+  }
+ },
+ {
   "id": "tl-lat-of-1",
   "tipo": "of",
   "clase": "tl-lateral",
@@ -10674,6 +12253,7 @@
    }
   ],
   "claves": [
+   "Regla del club: contar cuántos atacantes suben y tener siempre superioridad numérica, o al menos igualdad. Por eso no hay un número fijo de marcadores: si suben más, bajan más.",
    "Los zonales atacan el balón en su zona: no lo esperan.",
    "Cada zona tiene un dueño; el grito del portero manda sobre todos.",
    "Despeje fuera y alto, hacia la banda, nunca al centro.",
@@ -11341,6 +12921,7 @@
    }
   ],
   "claves": [
+   "Regla del club: contar cuántos atacantes suben y tener siempre superioridad numérica, o al menos igualdad. Por eso no hay un número fijo de marcadores: si suben más, bajan más.",
    "Elegir el sistema según el rival: los zonales protegen el espacio y las marcas, a los cabeceadores.",
    "Los marcadores están del lado de la portería, con el cuerpo abierto: balón y hombre a la vez.",
    "Los zonales atacan el balón; los marcadores no dejan rematar a su hombre.",
@@ -12041,6 +13622,7 @@
    }
   ],
   "claves": [
+   "Regla del club: contar cuántos atacantes suben y tener siempre superioridad numérica, o al menos igualdad. Por eso no hay un número fijo de marcadores: si suben más, bajan más.",
    "Cada marcador sabe a quién marca antes del saque y lo toca.",
    "Posición: entre el rival y la portería, un poco por dentro, viendo balón y hombre.",
    "Seguir al rival en el cruce; si hay bloqueo, cambio de marca avisado (\"¡cambio!\").",

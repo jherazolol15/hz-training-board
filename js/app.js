@@ -200,7 +200,7 @@
     const pr = cat.prioridades || {};
     const f433 = D.formaciones.find(x => x.id === '433');
     const slides = [];
-    if (f433 && f433.jugada) slides.push({ t: 'Jugada tipo del 1-4-3-3: ' + f433.jugada.titulo, d: 'Formaciones · ocho sistemas en tres vistas', href: '#f-433', frames: f433.jugada.frames });
+    if (f433 && f433.jugada) slides.push({ t: 'Jugada tipo del 1-4-3-3: ' + f433.jugada.titulo, d: 'Formaciones · nueve sistemas en tres vistas', href: '#f-433', frames: f433.jugada.frames });
     const ab = (D.abp || []).find(a => a.id === 'cor-of-2') || (D.abp || [])[0];
     if (ab) slides.push({ t: ab.nombre, d: 'Balón parado · ' + (D.abp || []).length + ' jugadas con roles y señales', href: '#abp', frames: ab.frames, zoom: 'area' });
     const mv = (D.movimientos || []).find(x => x.id === 'tercer-hombre');
@@ -406,6 +406,7 @@
     const names = {}; $$('#nav a').forEach(a => names[a.dataset.v] = a.textContent);
     const dr = $('#drawer'), bg = $('#burger');
     dr.innerHTML = `<div class="dh"><span class="brand">${$('.brand svg') ? $('.brand svg').outerHTML : ''}HZ Training Board</span><button class="x" aria-label="Cerrar menú">×</button></div>` + GROUPS.map(([g, vs]) => `<h4>${g}</h4>` + vs.map(v => `<a href="#${v}" data-v="${v}">${h(names[v] || v)}</a>`).join('')).join('');
+    if (window.HZI) $('.dh', dr).insertBefore(HZI.boton(), $('.x', dr));
     const close = () => { dr.classList.add('hidden'); bg.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; };
     bg.onclick = () => { dr.classList.remove('hidden'); bg.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; const v = (location.hash.slice(1) || 'inicio'); $$('a', dr).forEach(a => a.classList.toggle('on', a.dataset.v === v)); $('.x', dr).focus(); };
     $('.x', dr).onclick = close; $$('a', dr).forEach(a => a.addEventListener('click', close));
