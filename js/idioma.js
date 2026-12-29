@@ -15,7 +15,7 @@
     const ui = trae('ui.json'), datos = trae('datos.json');
     // contenido: se traduce al cargar cada archivo de data/
     const TEC = new Set(['id', 'k', 'r', 't', 'c', 'url', 'yt', 'tipo', 'clase', 'rol', 'estado', 'momento', 'modelo', 'carga', 'solidez', 'area', 'color']);
-    const pasa = (v, d, k) => typeof v === 'string' ? (TEC.has(k) ? v : (Object.hasOwn(d, v) ? d[v] : v)) : Array.isArray(v) ? v.map(x => pasa(x, d, k)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([a, b]) => [a, pasa(b, d, a)])) : v;
+    const pasa = (v, d, k) => typeof v === 'string' ? (TEC.has(k) && !(k === 't' && /^[A-ZÁÉÍÓÚÑ¿]/.test(v)) ? v : (Object.hasOwn(d, v) ? d[v] : v)) : Array.isArray(v) ? v.map(x => pasa(x, d, k)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([a, b]) => [a, pasa(b, d, a)])) : v;
     window.fetch = async (u, o) => { const r = await fetch0(u, o); if (typeof u !== 'string' || !/^data\/.*\.json$/.test(u) || !r.ok) return r; const [j, d] = await Promise.all([r.json(), datos]); return new Response(JSON.stringify(pasa(j, d, '')), { headers: { 'Content-Type': 'application/json' } }); };
     // fechas
     const f0 = Date.prototype.toLocaleDateString; Date.prototype.toLocaleDateString = function (l, o) { return f0.call(this, l === 'es-CO' ? 'en-GB' : l, o); };

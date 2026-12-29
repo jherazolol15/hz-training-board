@@ -9,7 +9,7 @@ def saca(o,k='',out=None):
         for a,b in o.items(): saca(b,a,out)
     elif isinstance(o,list):
         for b in o: saca(b,k,out)
-    elif isinstance(o,str) and k not in TEC and not o.startswith('http') and re.search(r'[a-záéíóúñ]{3}',o): out[o]=1
+    elif isinstance(o,str) and (k not in TEC or (k=='t' and re.match('[A-ZÁÉÍÓÚÑ¿]',o))) and not o.startswith('http') and re.search(r'[a-záéíóúñ]{3}',o): out[o]=1
     return out
 fs=sys.argv[1:] or sorted(glob.glob('data/**/*.json',recursive=True)); T=H=0; vivos=set()
 for f in fs:

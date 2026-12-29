@@ -324,29 +324,29 @@
  "Voz": "Call",
  "Qué significa": "What it means",
  "Alerta": "Warning",
- "«¡Te caen!»": "“¡Te caen!” (man on!)",
+ "«¡Te caen!»": "“Man on!” (¡Te caen!)",
  "Le va a llegar una marca.": "An opponent is about to close him down.",
- "«¡Ojo la espalda!»": "“¡Ojo la espalda!” (watch your back!)",
+ "«¡Ojo la espalda!»": "“Watch your back!” (¡Ojo la espalda!)",
  "Hay un rival o un espacio detrás que no está viendo.": "There is an opponent or a space behind him that he can't see.",
- "«¡Vas solo!»": "“¡Vas solo!” (time!)",
+ "«¡Vas solo!»": "“Time!” (¡Vas solo!)",
  "No tiene marca: hay tiempo para controlar y avanzar.": "He is unmarked: there is time to control and move forward.",
  "Dirección de juego": "Directing play",
- "«¡Dale la vuelta!»": "“¡Dale la vuelta!” (switch it!)",
+ "«¡Dale la vuelta!»": "“Switch it!” (¡Dale la vuelta!)",
  "Darle salida al juego hacia el lado opuesto de la cancha.": "Move the play to the opposite side of the pitch.",
- "«¡Reinicia!»": "“¡Reinicia!” (reset!)",
+ "«¡Reinicia!»": "“Reset!” (¡Reinicia!)",
  "No hay paso: volver atrás y empezar de nuevo la jugada.": "No way through: go back and start the move again.",
- "«¡Apóyate!»": "“¡Apóyate!” (use the support!)",
+ "«¡Apóyate!»": "“Use the support!” (¡Apóyate!)",
  "Usar al compañero cercano que da seguridad.": "Use the nearby team-mate who offers security.",
- "«¡Toca de una!» · «¡Toca de primera!»": "“¡Toca de una!” · “¡Toca de primera!” (one touch!)",
+ "«¡Toca de una!» · «¡Toca de primera!»": "“One touch!” (¡Toca de una! · ¡Toca de primera!)",
  "Pasar sin controlar.": "Pass without controlling.",
- "«¡Toca y muévete!»": "“¡Toca y muévete!” (pass and move!)",
+ "«¡Toca y muévete!»": "“Pass and move!” (¡Toca y muévete!)",
  "Pasar y ofrecerse de nuevo enseguida.": "Pass and offer yourself again straight away.",
- "«¡Aguanta la pelota!»": "“¡Aguanta la pelota!” (hold it up!)",
+ "«¡Aguanta la pelota!»": "“Hold it up!” (¡Aguanta la pelota!)",
  "Protegerla mientras llegan los compañeros.": "Shield it while team-mates arrive.",
  "Motivación para atacar": "Motivation to attack",
- "«¡Propón duelo!»": "“¡Propón duelo!” (take him on!)",
+ "«¡Propón duelo!»": "“Take him on!” (¡Propón duelo!)",
  "Encarar en el # contra #.": "Attack the # against #.",
- "«¡Busca arco!» · «¡Pega!»": "“¡Busca arco!” · “¡Pega!” (go for goal! shoot!)",
+ "«¡Busca arco!» · «¡Pega!»": "“Go for goal! shoot!” (¡Busca arco! · ¡Pega!)",
  "Perfilarse y rematar.": "Open up and shoot.",
  "Voces cortas, de una o dos palabras, y las mismas para todos.": "Short calls of one or two words, the same for everyone.",
  "En las tareas: el pase sin voz no vale, o el punto vale doble si hubo voz antes del pase.": "In exercises: a pass without a call doesn't count, or the point is worth double if there was a call before the pass.",
@@ -845,7 +845,54 @@
  "Sub-# (referencia)": "U-# (reference)",
  "Profesional": "Professional",
  "Formaciones · nueve sistemas en tres vistas": "Formations · nine systems in three views",
+ "Jugada tipo del #-#-#-#: Salida #+# contra #-#-#-# y tercer hombre al lateral": "Typical move of the #-#-#-#: #+# build-up against #-#-#-# and third man to the full-back",
+ "Jugada tipo del #-#-#-#: #+# build-up against #-#-#-# and third man to the full-back": "Typical move of the #-#-#-#: #+# build-up against #-#-#-# and third man to the full-back",
+ "Sin referentes confirmados.": "No confirmed examples.",
  "_reglas": [
+  [
+   "^campo de ([\\d.,]+ × [\\d.,]+ m)$",
+   "pitch of $1"
+  ],
+  [
+   "^En los apuntes del club este sistema es el ([\\d-]+)\\. Uno más atrás.*$",
+   "In the club's notes this system is the $1. One more at the back than their forwards, man-to-man in midfield and one fewer up front."
+  ],
+  [
+   "^En los apuntes del club este sistema se trata como un ([\\d-]+) \\(doble pivote y dos volantes de banda\\).*$",
+   "In the club's notes this system is treated as a $1 (double pivot and two wide midfielders). One more at the back than their forwards, man-to-man in midfield and one fewer up front."
+  ],
+  [
+   "^En los apuntes del club este sistema se trata como un ([\\d-]+) con los extremos bajando.*$",
+   "In the club's notes this system is treated as a $1 with the wingers dropping back. One more at the back than their forwards, man-to-man in midfield and one fewer up front."
+  ],
+  [
+   "^En los apuntes del club este sistema se trata como un ([\\d-]+) con el pivote fijo.*$",
+   "In the club's notes this system is treated as a $1 with a fixed pivot. One more at the back than their forwards, man-to-man in midfield and one fewer up front."
+  ],
+  [
+   "^Rival en ([\\d-]+) \\(cuadrado\\):$",
+   "Opponent in $1 (box):"
+  ],
+  [
+   "^Nosotros en ([\\d-]+) \\(cuadrado\\):$",
+   "Us in $1 (box):"
+  ],
+  [
+   "^Rival en ([\\d-]+) \\(rombo\\):$",
+   "Opponent in $1 (diamond):"
+  ],
+  [
+   "^Nosotros en ([\\d-]+) \\(rombo\\):$",
+   "Us in $1 (diamond):"
+  ],
+  [
+   "^Rival en ([\\d-]+):$",
+   "Opponent in $1:"
+  ],
+  [
+   "^Nosotros en ([\\d-]+):$",
+   "Us in $1:"
+  ],
   [
    "^Semana del (.+) al (.+)$",
    "Week of $1 to $2"

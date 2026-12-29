@@ -447,7 +447,7 @@
       Object.entries(nm.rv).forEach(([l, n]) => { if (String(n) !== l) rep.push(['R' + l, 'R' + n]); });
       Object.entries(nm.eq).forEach(([l, n]) => { if (String(n) !== l && !/^\d+$/.test(l)) rep.push([l, String(n)]); });
       // el pivote «5» renumerado: solo se cambia cuando el texto habla del jugador (el 5, al 5, 5 y 6…), no de cifras (5 s, 5 m…)
-      if (nm.eq['5'] && nm.eq['5'] !== 5) t = String(t).replace(/(\b(?:el|al|del|su|nuestro|y)\s)5(?![\d,.]?\d)(?!\s*(?:s\b|m\b|seg|metros|min|contra|jugador|paso|vece|%|°|x))/g, '$1' + nm.eq['5']).replace(/\b5 y (el )?6\b/g, nm.eq['5'] + ' y $16');
+      if (nm.eq['5'] && nm.eq['5'] !== 5) t = String(t).replace(/(\b(?:el|al|del|su|nuestro|y|the|our|and|The|El)\s)5(?![\d,.]?\d)(?!\s*(?:s\b|m\b|seg|metros|min|contra|jugador|metres|against|players|v\d|paso|vece|%|°|x))/g, '$1' + nm.eq['5']).replace(/\b5 y (el )?6\b/g, nm.eq['5'] + ' y $16').replace(/\b5 and (the )?6\b/g, nm.eq['5'] + ' and $16');
       if (!rep.length) return t;
       rep.sort((a, b) => b[0].length - a[0].length);
       const re = new RegExp('(^|[^A-Za-zÁÉÍÓÚÑáéíóúñ0-9])(' + rep.map(r => r[0].replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![A-Za-zÁÉÍÓÚÑáéíóúñ0-9])', 'g');
