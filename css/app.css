@@ -365,3 +365,4 @@ body.imprime #hoja{display:block;color-scheme:light;color:#111;font-size:10.5pt;
 #hoja .hj-n{font-weight:600}#hoja .hj-l{border-bottom:.75pt solid #999;height:18pt}
 }
 .ses-mv.uno .up,.ses-mv.uno .dn{display:none}
+.ses-match a{color:var(--yellow)}

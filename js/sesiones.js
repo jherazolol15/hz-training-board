@@ -23,21 +23,34 @@
     ten: { n: 'Tensión', carga: 'alta', est: 'ssg', t: 'Espacios reducidos, duelos, frenadas y cambios de dirección. Series cortas con buena pausa.', tam: ['R'], cg: ['alta', 'media'] },
     dur: { n: 'Duración', carga: 'alta', est: 'gag', t: 'Espacios amplios y muchos jugadores: los principios del equipo completo.', tam: ['A', 'S'], cg: ['alta', 'media'] },
     vel: { n: 'Velocidad', carga: 'media', est: 'gag', t: 'Acciones cortas a máxima velocidad con pausas completas, finalización y balón parado.', tam: ['R', 'S'], cg: ['media', 'baja'] },
-    act: { n: 'Activación', carga: 'baja', est: 'ag', t: 'Poco volumen: reacción, balón parado y repaso del plan de partido. Que terminen frescos.', tam: ['B', 'S'], cg: ['baja', 'media'] }
+    act: { n: 'Activación', carga: 'baja', est: 'ag', t: 'Poco volumen: reacción, balón parado y repaso del plan de partido. Que terminen frescos.', tam: ['B', 'S'], cg: ['baja', 'media'] },
+    par: { n: 'Partido', carga: 'alta', est: 'ag', t: 'Hoy se juega. La carga del día es el partido.', tam: ['B'], cg: ['baja', 'media'] }
   };
   const SEMANA = { sab: ['rec', 'ten', 'dur', 'vel', 'act'], dom: ['rec', 'sub', 'ten', 'dur', 'vel'], no: ['sub', 'ten', 'dur', 'vel', 'sub'] };
   const PART = { sab: 'Sábado', dom: 'Domingo', no: 'Sin partido' };
   const CARGA = { alta: 'Carga alta', media: 'Carga media', baja: 'Carga baja' };
-  const faltan = (fecha, partido) => partido === 'no' ? null : (partido === 'sab' ? 6 : 7) - ((deIso(fecha).getDay() + 6) % 7) - 1;
-  const faltaTxt = n => n == null ? 'Semana sin partido' : n <= 0 ? 'Día de partido' : n === 1 ? 'Falta 1 día para el partido' : `Faltan ${n} días para el partido`;
-  const tipoDia = (fecha, partido) => { const i = (deIso(fecha).getDay() + 6) % 7; return (SEMANA[partido] || SEMANA.sab)[i] || 'act'; };
+  const ENTRE = { 0: 'No', 1: 'Martes', 2: 'Miércoles', 3: 'Jueves' }; // partido entre semana (índice del día; 0 = no hay)
+  const entreOk = x => ENTRE[x] ? +x : 0, dia = f => (deIso(f).getDay() + 6) % 7, finde = p => p === 'sab' ? 5 : p === 'dom' ? 6 : null;
+  const faltan = (fecha, partido, entre) => { const i = dia(fecha), e = finde(partido); return entre && i <= entre ? entre - i : e == null ? null : e - i; };
+  const faltaTxt = n => n == null ? 'Sin más partidos esta semana' : n <= 0 ? 'Día de partido' : n === 1 ? 'Falta 1 día para el partido' : `Faltan ${n} días para el partido`;
+  // con dos partidos la semana se vuelve recuperar y preparar: no hay días de tensión ni de duración antes del segundo
+  const tipoDia = (fecha, partido, entre) => {
+    const i = dia(fecha), e = finde(partido);
+    if (!entre || i > 4) return (SEMANA[partido] || SEMANA.sab)[i] || 'act';
+    if (i === entre) return 'par';
+    if (i === 0 || i === entre + 1) return 'rec';
+    if (i === entre - 1) return 'act';
+    if (i < entre) return 'sub';
+    if (e == null) return i === entre + 2 ? 'ten' : 'dur';
+    return e - i === 1 ? 'act' : e - i === 2 ? 'vel' : 'sub';
+  };
 
   /* ---------- partes de la sesión (estructura de Juan) ---------- */
   const PARTES = { cal: 'Entrada en calor', pri: 'Trabajo principal', lib: 'Juego libre', cie: 'Cierre' };
   const EST = {
-    gag: { n: 'Global – analítico – global', b: [['Global', 15], ['Analítico', 15], ['Global', 25]] },
-    ag: { n: 'Analítico – global', b: [['Analítico', 20], ['Global', 35]] },
-    ssg: { n: 'Juegos reducidos (small sided games)', b: [['Juego reducido', 25], ['Juego reducido', 30]] }
+    gag: { n: 'Global – analítico – global', b: [['Global', 10], ['Analítico', 10], ['Global', 20]] },
+    ag: { n: 'Analítico – global', b: [['Analítico', 15], ['Global', 25]] },
+    ssg: { n: 'Juegos reducidos (small sided games)', b: [['Juego reducido', 20], ['Juego reducido', 20]] }
   };
   const TIPOS = ['Global', 'Analítico', 'Juego reducido'];
   const TIPOT = { 'Global': 'el juego completo o casi completo', 'Analítico': 'una parte del juego, aislada', 'Juego reducido': 'pocos jugadores en poco espacio' };
@@ -47,10 +60,10 @@
     cie: ['Vuelta a la calma y movilidad suave', 'Charla corta: qué salió bien y qué mejoramos', 'Dos preguntas al grupo sobre el tema del día', 'Penales y despedida', 'Recoger el material entre todos']
   };
   const estructura = e => EST[e].b.map(([t, min]) => ({ p: 'pri', tipo: t, min, nombre: '', nota: '', ref: null }));
-  const nuevaSesion = (fecha, cat, partido) => {
-    const e = DIA[tipoDia(fecha, partido)].est;
-    return { id: fecha + '_' + cat, fecha, cat, partido, hora: lsGet('sesHora', ''), jug: lsGet('sesJug', 25), total: 90, objetivo: '', est: e, extra: '', notas: '',
-      bloques: [{ p: 'cal', min: 15, nombre: '', nota: '', ref: null }, ...estructura(e), { p: 'lib', min: 10, nombre: '', nota: '', ref: null }, { p: 'cie', min: 10, nombre: '', nota: '', ref: null }], reg: {} };
+  const nuevaSesion = (fecha, cat, partido, entre) => {
+    const e = DIA[tipoDia(fecha, partido, entre)].est;
+    return { id: fecha + '_' + cat, fecha, cat, partido, entre, hora: lsGet('sesHora', ''), jug: lsGet('sesJug', 25), total: 90, objetivo: '', est: e, extra: '', notas: '',
+      bloques: [{ p: 'cal', min: 15, nombre: '', nota: '', ref: null }, ...estructura(e), { p: 'lib', min: 25, nombre: '', nota: '', ref: null }, { p: 'cie', min: 10, nombre: '', nota: '', ref: null }], reg: {} };
   };
   // orden fijo de las partes; dentro de cada una se respeta el orden del entrenador
   const nombrePrincipal = b => b.p === 'pri' ? b.tipo || 'Trabajo principal' : PARTES[b.p];
@@ -109,7 +122,7 @@
   function revisa(o) {
     if (!o || !esIso(o.fecha) || !Array.isArray(o.bloques)) return null;
     const cat = (D.categorias.find(c => c.id === o.cat) || {}).id || S.cat, L = a => (Array.isArray(a) ? a : []).slice(0, 30).map(x => txt(x, 500)).filter(Boolean);
-    return { id: o.fecha + '_' + cat, fecha: o.fecha, cat, partido: PART[o.partido] ? o.partido : 'sab', hora: /^\d{1,2}:\d{2}$/.test(o.hora) ? o.hora : '', jug: Math.max(0, Math.min(99, +o.jug || 25)), total: Math.max(10, Math.min(240, +o.total || 90)), objetivo: txt(o.objetivo, 500), est: EST[o.est] ? o.est : 'gag', extra: txt(o.extra, 500), notas: txt(o.notas, 2000), reg: {},
+    return { id: o.fecha + '_' + cat, fecha: o.fecha, cat, partido: PART[o.partido] ? o.partido : 'sab', entre: entreOk(o.entre), hora: /^\d{1,2}:\d{2}$/.test(o.hora) ? o.hora : '', jug: Math.max(0, Math.min(99, +o.jug || 25)), total: Math.max(10, Math.min(240, +o.total || 90)), objetivo: txt(o.objetivo, 500), est: EST[o.est] ? o.est : 'gag', extra: txt(o.extra, 500), notas: txt(o.notas, 2000), reg: {},
       bloques: o.bloques.slice(0, 20).map(b => { b = b || {}; const r = b.ref, c = r && r.copia; return { p: PARTES[b.p] ? b.p : 'pri', tipo: TIPOS.includes(b.tipo) ? b.tipo : b.p === 'pri' ? 'Global' : undefined, min: Math.max(0, Math.min(180, +b.min || 0)), nombre: txt(b.nombre, 200), nota: txt(b.nota, 1500), ref: r && /^[lpatz]$/.test(r.k) ? { k: r.k, id: txt(String(r.id), 60), ...(c ? { copia: { nombre: txt(c.nombre, 200), objetivo: txt(c.objetivo, 500), jugadores: txt(String(c.jugadores || ''), 80), espacio: txt(c.espacio, 40), duracion: txt(c.duracion, 60), reglas: L(c.reglas), puntuacion: txt(c.puntuacion, 500), progresiones: L(c.progresiones), regresiones: L(c.regresiones), material: L(c.material), tema: txt(c.tema, 60) } } : {}) } : null }; }) };
   }
 
@@ -129,7 +142,7 @@
     const sid = lunes + '_' + cat;
     const [sm, ...ss] = await Promise.all([leer('semanas', sid), ...[0, 1, 2, 3, 4].map(i => leer('sesiones', mas(lunes, i) + '_' + cat))]);
     if (m._tk !== tk || !m.isConnected) return;
-    const W = Object.assign({ id: sid, lunes, cat, partido: lsGet('sesPartido', 'sab'), rival: '' }, sm || {});
+    const W = Object.assign({ id: sid, lunes, cat, partido: lsGet('sesPartido', 'sab'), rival: '', entre: 0, rival2: '' }, sm || {}); W.entre = entreOk(W.entre);
     if (!PART[W.partido]) W.partido = 'sab';
     const esta = lunes === lunesDe(iso(new Date())), hoy = iso(new Date());
     const min = ss.reduce((a, s) => a + (s ? suma(s) : 0), 0), n = ss.filter(Boolean).length;
@@ -137,15 +150,18 @@
     m.innerHTML = `<section class="band"><h1>Sesiones de entrenamiento</h1><p class="lead">La semana de lunes a viernes, pensada desde el día del partido. Arma cada sesión, imprímela o llévala en el celular a la cancha.</p></section>
       <div class="ses-nav"><button class="btn ghost small" id="ant" aria-label="Semana anterior">←</button><div><h2>Semana del ${h(corto(lunes))} al ${h(corto(mas(lunes, 4)))}</h2><p class="muted">${h(catName(cat))}${esta ? ' · esta semana' : ''}</p></div><button class="btn ghost small" id="sig" aria-label="Semana siguiente">→</button></div>
       <div class="ses-par"><div><label>Partido</label><div class="chips" id="pa" style="margin:0">${Object.entries(PART).map(([k, t]) => `<button class="chip${k === W.partido ? ' on' : ''}" data-k="${k}" aria-pressed="${k === W.partido}">${t}</button>`).join('')}</div></div><div style="flex:1 1 220px"><label for="rv">Rival (opcional)</label><input id="rv" maxlength="80" value="${h(W.rival)}"></div></div>
-      <div class="ses-sem">${[0, 1, 2, 3, 4].map(i => { const f = mas(lunes, i), s = ss[i], t = DIA[tipoDia(f, W.partido)]; return `<a class="ses-dia ${t.carga}${f === hoy ? ' hoy' : ''}" href="#sesiones/${f}"><span class="ses-f">${h(cap(DIAS[deIso(f).getDay()]))} ${deIso(f).getDate()}</span><h3>${h(t.n)}</h3><span class="ses-c"><i></i>${CARGA[t.carga]}</span>${s ? `<p class="ses-o">${h(s.objetivo || 'Sin objetivo escrito')}</p><ol>${s.bloques.filter(b => b.p === 'pri').map(b => `<li>${h(titulo(b, resolver(b.ref)) || b.tipo || 'Por definir')}</li>`).join('')}</ol><span class="ses-x">${suma(s)} min${s.reg && s.reg.rpe ? ` · esfuerzo ${h(s.reg.rpe)}/10` : ''}</span>` : `<p class="muted">${h(t.t)}</p><span class="ses-x">+ Planear</span>`}</a>`; }).join('')}
-      <div class="ses-dia ses-match"><span class="ses-f">${W.partido === 'no' ? 'Fin de semana' : PART[W.partido] + ' ' + deIso(mas(lunes, W.partido === 'sab' ? 5 : 6)).getDate()}</span><h3>${W.partido === 'no' ? 'Sin partido' : 'Partido'}</h3>${W.rival ? `<p>${h(W.rival)}</p>` : ''}</div></div>
-      <p class="muted">${n ? `${n} de 5 sesiones planeadas, ${min} minutos en total. ` : ''}${ua ? `Carga registrada: ${ua} (esfuerzo del 1 al 10 por los minutos de cada sesión, en ${reg.length} ${reg.length === 1 ? 'sesión' : 'sesiones'}). ` : ''}El tipo de día es una guía y no obliga: sigue el orden recuperación, tensión, duración, velocidad y activación. Ajústalo al calor y a cómo llega el grupo.</p>
+      <div class="ses-par"><div><label>Partido entre semana</label><div class="chips" id="en" style="margin:0">${Object.entries(ENTRE).map(([k, t]) => `<button class="chip${+k === W.entre ? ' on' : ''}" data-k="${k}" aria-pressed="${+k === W.entre}">${t}</button>`).join('')}</div></div>${W.entre ? `<div style="flex:1 1 220px"><label for="rv2">Rival entre semana (opcional)</label><input id="rv2" maxlength="80" value="${h(W.rival2)}"></div>` : ''}</div>
+      <div class="ses-sem">${[0, 1, 2, 3, 4].map(i => { const f = mas(lunes, i), s = ss[i], t = DIA[tipoDia(f, W.partido, W.entre)]; if (i === W.entre && W.entre) return `<div class="ses-dia ses-match${f === hoy ? ' hoy' : ''}" data-m="2"><span class="ses-f">${ENTRE[i]} ${deIso(f).getDate()}</span><h3>Partido</h3><p class="ses-rv">${h(W.rival2)}</p>${s ? `<a class="ses-x" href="#sesiones/${f}">Ver la sesión guardada</a>` : ''}</div>`; return `<a class="ses-dia ${t.carga}${f === hoy ? ' hoy' : ''}" href="#sesiones/${f}"><span class="ses-f">${h(cap(DIAS[deIso(f).getDay()]))} ${deIso(f).getDate()}</span><h3>${h(t.n)}</h3><span class="ses-c"><i></i>${CARGA[t.carga]}</span>${s ? `<p class="ses-o">${h(s.objetivo || 'Sin objetivo escrito')}</p><ol>${s.bloques.filter(b => b.p === 'pri').map(b => `<li>${h(titulo(b, resolver(b.ref)) || b.tipo || 'Por definir')}</li>`).join('')}</ol><span class="ses-x">${suma(s)} min${s.reg && s.reg.rpe ? ` · esfuerzo ${h(s.reg.rpe)}/10` : ''}</span>` : `<p class="muted">${h(t.t)}</p><span class="ses-x">+ Planear</span>`}</a>`; }).join('')}
+      <div class="ses-dia ses-match" data-m="1"><span class="ses-f">${W.partido === 'no' ? 'Fin de semana' : PART[W.partido] + ' ' + deIso(mas(lunes, W.partido === 'sab' ? 5 : 6)).getDate()}</span><h3>${W.partido === 'no' ? 'Sin partido' : 'Partido'}</h3><p class="ses-rv">${W.partido === 'no' ? '' : h(W.rival)}</p></div></div>
+      <p class="muted">${n ? `${n} ${n === 1 ? 'sesión planeada' : 'sesiones planeadas'}, ${min} minutos en total. ` : ''}${ua ? `Carga registrada: ${ua} (esfuerzo del 1 al 10 por los minutos de cada sesión, en ${reg.length} ${reg.length === 1 ? 'sesión' : 'sesiones'}). ` : ''}El tipo de día es una guía y no obliga: ${W.entre && W.partido !== 'no' ? 'con dos partidos, la semana es para recuperar y llegar fresco, sin días de carga alta entre ellos' : 'sigue el orden recuperación, tensión, duración, velocidad y activación'}. Ajústalo al calor y a cómo llega el grupo.</p>
       <h2>Otras sesiones guardadas</h2><div id="hi"><p class="muted">Buscando…</p></div>`;
     $('#ant', m).onclick = () => { location.hash = 'sesiones/semana/' + mas(lunes, -7); };
     $('#sig', m).onclick = () => { location.hash = 'sesiones/semana/' + mas(lunes, 7); };
     const guardaW = () => escribir('semanas', sid, { ...W, t: Date.now() });
-    $$('#pa .chip', m).forEach(b => b.onclick = async () => { W.partido = b.dataset.k; W.rival = $('#rv', m).value.trim(); lsSet('sesPartido', W.partido); await guardaW(); semana(m, lunes); });
-    $('#rv', m).onchange = e => { W.rival = e.target.value.trim(); guardaW(); const c = $('.ses-match', m); let p = $('p', c); if (!p) { p = document.createElement('p'); c.appendChild(p); } p.textContent = W.rival; };
+    const toma = () => { W.rival = $('#rv', m).value.trim(); const x = $('#rv2', m); if (x) W.rival2 = x.value.trim(); };
+    $$('#pa .chip', m).forEach(b => b.onclick = async () => { toma(); W.partido = b.dataset.k; lsSet('sesPartido', W.partido); await guardaW(); semana(m, lunes); });
+    $$('#en .chip', m).forEach(b => b.onclick = async () => { toma(); W.entre = entreOk(b.dataset.k); await guardaW(); semana(m, lunes); });
+[['#rv', '1'], ['#rv2', '2']].forEach(([q, k]) => { const x = $(q, m); if (x) x.onchange = () => { toma(); guardaW(); const p = $(`[data-m="${k}"] .ses-rv`, m); if (p) p.textContent = x.value.trim(); }; });
     const otras = (await todas()).filter(s => s && esIso(s.fecha) && !(s.cat === cat && lunesDe(s.fecha) === lunes));
     if (m._tk !== tk || !$('#hi', m)) return;
     $('#hi', m).innerHTML = otras.length ? `<ul class="ses-l">${otras.slice(0, 40).map(s => `<li><a href="#sesiones/${h(s.fecha)}" data-c="${h(s.cat)}"><strong>${h(largo(s.fecha))}</strong><span>${h(s.objetivo || 'Sin objetivo escrito')}</span><small>${h(catName(s.cat))} · ${suma(s)} min</small></a></li>`).join('')}</ul>` : '<p class="muted">Aquí aparecerán las sesiones de otras semanas y categorías.</p>';
@@ -159,11 +175,11 @@
     const [sm, g] = await Promise.all([leer('semanas', lunes + '_' + cat), leer('sesiones', id), cargaMias()]);
     if (m._tk !== tk || !m.isConnected) return;
     if (g === undefined) { m.innerHTML = `<div class="empty">No se pudo leer esta sesión. Revisa la conexión y vuelve a intentarlo.</div>`; return; }
-    const partido = (sm && PART[sm.partido] && sm.partido) || lsGet('sesPartido', 'sab');
-    let s = g || nuevaSesion(fecha, cat, partido), existe = !!g; s.partido = partido; s.reg = s.reg || {};
-    const T = DIA[tipoDia(fecha, partido)], fin = deIso(fecha).getDay() % 6 === 0;
+    const partido = (sm && PART[sm.partido] && sm.partido) || lsGet('sesPartido', 'sab'), entre = entreOk(sm && sm.entre);
+    let s = g || nuevaSesion(fecha, cat, partido, entre), existe = !!g; s.partido = partido; s.entre = entre; s.reg = s.reg || {};
+    const T = DIA[tipoDia(fecha, partido, entre)], fin = deIso(fecha).getDay() % 6 === 0;
     m.innerHTML = `<p style="margin:0 0 6px"><a href="#sesiones/semana/${lunes}">← Semana</a></p><h1 class="ses-h1">${h(largo(fecha))}</h1>
-      <p class="ses-sub"><span class="ses-c ${T.carga}"><i></i>${fin ? '' : h(T.n) + ' · '}${CARGA[T.carga]}</span><span>${h(faltaTxt(faltan(fecha, partido)))}</span><span>${h(catName(cat))}</span></p>
+      <p class="ses-sub"><span class="ses-c ${T.carga}"><i></i>${fin ? '' : h(T.n) + ' · '}${CARGA[T.carga]}</span><span>${h(faltaTxt(faltan(fecha, partido, entre)))}</span><span>${h(catName(cat))}</span></p>
       <p class="muted">${h(T.t)}</p>
       <div class="ses-cab"><div class="ses-obj"><label for="ob">Objetivo de la sesión</label><input id="ob" maxlength="300" value="${h(s.objetivo)}" placeholder="Qué queremos que aprendan hoy"></div><div><label for="ju">Jugadores</label><input id="ju" type="number" min="1" max="99" value="${h(s.jug)}"></div><div><label for="to">Minutos</label><input id="to" type="number" min="10" max="240" step="5" value="${h(s.total)}"></div><div><label for="ho">Hora de inicio</label><input id="ho" type="time" value="${h(s.hora ? s.hora.padStart(5, '0') : '')}"></div></div>
       <div class="ses-bar"><a class="btn" id="cancha" href="#sesiones/${fecha}/cancha">Llevar a la cancha</a><button class="btn ghost" id="imp">Imprimir o PDF</button><button class="btn ghost" id="env">Enviar</button><span class="muted" id="st" role="status">${existe ? 'Guardada' : 'Se guarda sola cuando empieces a escribir'}</span></div><div id="envb"></div>
@@ -234,7 +250,7 @@
     $('#cancha', m).onclick = async e => { if (!existe || pend) { e.preventDefault(); if (pend) { clearTimeout(pend.t); pend = null; } if (await guarda()) location.hash = `sesiones/${fecha}/cancha`; } };
     $('#imp', m).onclick = () => imprimir(s);
     $('#env', m).onclick = () => { const c = $('#envb', m); if (c.innerHTML) { c.innerHTML = ''; return; } envio(c, s); };
-    $('#ia', m).onclick = () => { S.chatSeed = `Ayúdame con esta sesión de ${catName(cat)}. Día: ${T.n} (${CARGA[T.carga].toLowerCase()}), ${faltaTxt(faltan(fecha, partido)).toLowerCase()}. Jugadores: ${s.jug}. Dime si los ejercicios sirven al objetivo y propón un cambio por parte si hace falta:\n` + textoPlano(s); location.hash = 'asistente'; };
+    $('#ia', m).onclick = () => { S.chatSeed = `Ayúdame con esta sesión de ${catName(cat)}. Día: ${T.n} (${CARGA[T.carga].toLowerCase()}), ${faltaTxt(faltan(fecha, partido, entre)).toLowerCase()}. Jugadores: ${s.jug}. Dime si los ejercicios sirven al objetivo y propón un cambio por parte si hace falta:\n` + textoPlano(s); location.hash = 'asistente'; };
     $('#bo', m).onclick = () => pide('Se borrará esta sesión con sus notas. ¿Borrarla?', async () => { if (pend) { clearTimeout(pend.t); pend = null; } if (await borrar('sesiones', id)) location.hash = 'sesiones/semana/' + lunes; else st('No se pudo borrar.'); });
     $('#du', m).onclick = () => { const c = $('#mas', m); c.innerHTML = `<div class="note"><label for="fd">¿A qué día la copio?</label><div class="row"><input id="fd" type="date" value="${mas(fecha, 7)}" style="width:auto"><button class="btn small" id="cd">Copiar</button></div><p class="muted" id="cm2"></p></div>`; let seguro = '';
       $('#cd', c).onclick = async () => { const f = $('#fd', c).value; if (!esIso(f) || f === fecha) { $('#cm2', c).textContent = 'Elige otra fecha.'; return; } const ya = await leer('sesiones', f + '_' + cat); if (ya === undefined) { $('#cm2', c).textContent = 'No se pudo revisar ese día. Intenta de nuevo.'; return; } if (ya && seguro !== f) { seguro = f; $('#cm2', c).textContent = 'Ese día ya tiene una sesión. Toca «Copiar» otra vez para reemplazarla.'; return; } const n = { ...limpio(s), id: f + '_' + cat, fecha: f, notas: '', reg: {}, t: Date.now() }; if (S.uid) n.autor = S.uid; if (await escribir('sesiones', n.id, n)) location.hash = 'sesiones/' + f; else $('#cm2', c).textContent = 'No se pudo copiar.'; }; };
@@ -274,7 +290,7 @@
   }
   function imprimir(s) {
     const old = $('#hoja'); if (old) old.remove();
-    const H = horario(s), mt = materialDe(s), n = faltan(s.fecha, s.partido), T = DIA[tipoDia(s.fecha, s.partido)];
+    const H = horario(s), mt = materialDe(s), n = faltan(s.fecha, s.partido, entreOk(s.entre)), T = DIA[tipoDia(s.fecha, s.partido, entreOk(s.entre))];
     const el = document.createElement('div'); el.id = 'hoja';
     el.innerHTML = `<header><div><h1>${h(largo(s.fecha))}</h1><p>${[catName(s.cat), s.jug + ' jugadores', suma(s) + ' min', T.n + ' (' + CARGA[T.carga].toLowerCase() + ')', faltaTxt(n)].map(h).join(' · ')}</p></div><img src="img/hz-logo.svg" alt=""></header>${s.objetivo ? `<p class="hj-o"><strong>Objetivo:</strong> ${h(s.objetivo)}</p>` : ''}${s.bloques.map((b, i) => { const e = resolver(b.ref), hay = e && e.frames.length; return `<section class="${b.p}${hay ? ' con' : ''}"><div class="hj-t"><strong>${h(H[i])}</strong><span>${h(b.min)} min</span></div><div><h2><small>${h(nombrePrincipal(b))}</small>${h(titulo(b, e) || ' ')}</h2>${e ? ficha(e, s.jug, false) : ''}${b.nota ? `<p class="hj-n">${h(b.nota).replace(/\n/g, '<br>')}</p>` : ''}${!e && !b.nota ? '<div class="hj-l"></div>' : ''}</div>${hay ? `<div class="hj-b" data-i="${i}"></div>` : ''}</section>`; }).join('')}${mt.length ? `<p><strong>Material:</strong> ${mt.map(h).join(' · ')}</p>` : ''}<p><strong>Notas:</strong></p><div class="hj-l"></div><div class="hj-l"></div>`;
     document.body.appendChild(el);
@@ -336,7 +352,7 @@
     $$('.ses-bd', m).forEach(x => pinta(x, resolver(s.bloques[+x.dataset.i].ref)));
     $('#im', m).onclick = () => imprimir(s);
     let seguro = false;
-    $('#gu', m).onclick = async () => { const ya = await leer('sesiones', s.id); if (ya && !seguro) { seguro = true; $('#gs', m).textContent = 'Ese día ya tienes una sesión. Toca otra vez para reemplazarla.'; return; } cambiaCat(s.cat); const sw = lunesDe(s.fecha) + '_' + s.cat; if (!(await leer('semanas', sw))) await escribir('semanas', sw, { id: sw, lunes: lunesDe(s.fecha), cat: s.cat, partido: s.partido, rival: '', t: Date.now() }); if (await escribir('sesiones', s.id, { ...s, t: Date.now() })) location.hash = 'sesiones/' + s.fecha; else $('#gs', m).textContent = 'No se pudo guardar.'; };
+    $('#gu', m).onclick = async () => { const ya = await leer('sesiones', s.id); if (ya && !seguro) { seguro = true; $('#gs', m).textContent = 'Ese día ya tienes una sesión. Toca otra vez para reemplazarla.'; return; } cambiaCat(s.cat); const sw = lunesDe(s.fecha) + '_' + s.cat; if (!(await leer('semanas', sw))) await escribir('semanas', sw, { id: sw, lunes: lunesDe(s.fecha), cat: s.cat, partido: s.partido, entre: s.entre, rival: '', rival2: '', t: Date.now() }); if (await escribir('sesiones', s.id, { ...s, t: Date.now() })) location.hash = 'sesiones/' + s.fecha; else $('#gs', m).textContent = 'No se pudo guardar.'; };
   }
 
   V.sesiones = async (m) => {
