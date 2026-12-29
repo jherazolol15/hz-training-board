@@ -848,6 +848,11 @@
  "Jugada tipo del #-#-#-#: Salida #+# contra #-#-#-# y tercer hombre al lateral": "Typical move of the #-#-#-#: #+# build-up against #-#-#-# and third man to the full-back",
  "Jugada tipo del #-#-#-#: #+# build-up against #-#-#-# and third man to the full-back": "Typical move of the #-#-#-#: #+# build-up against #-#-#-# and third man to the full-back",
  "Sin referentes confirmados.": "No confirmed examples.",
+ "ADN Jaguares en esta zona": "Jaguares DNA in this zone",
+ "Videos de este movimiento": "Videos of this movement",
+ "Zona #": "Zone #",
+ "Zona #A": "Zone #A",
+ "Zona #B": "Zone #B",
  "_reglas": [
   [
    "^campo de ([\\d.,]+ × [\\d.,]+ m)$",

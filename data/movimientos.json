@@ -378,7 +378,7 @@
     ]
    }
   ],
-  "categoria": "Desde bf (Baby Fútbol): rondos 3v1 y 4v2 con la consigna 'muéstrate'. Desde s13 se añade el perfil y la recepción orientada."
+  "categoria": "Desde Baby Fútbol (Baby Fútbol): rondos 3v1 y 4v2 con la consigna 'muéstrate'. Desde Sub-13 se añade el perfil y la recepción orientada."
  },
  {
   "id": "desmarque-ruptura",
@@ -771,7 +771,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 con fuera de juego simplificado (líneas marcadas). En bf se juega 'pasa y vete al espacio' sin fuera de juego. Desde s15 se coordina con el pasador y el contramovimiento."
+  "categoria": "Desde Sub-13 con fuera de juego simplificado (líneas marcadas). En Baby Fútbol se juega 'pasa y vete al espacio' sin fuera de juego. Desde Sub-15 se coordina con el pasador y el contramovimiento."
  },
  {
   "id": "tercer-hombre",
@@ -1175,7 +1175,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 en rondos con zonas (A→B→C). En bf solo pared y apoyo. Desde s15 como patrón de salida y de entrada a Z2B."
+  "categoria": "Desde Sub-13 en rondos con zonas (A→B→C). En Baby Fútbol solo pared y apoyo. Desde Sub-15 como patrón de salida y de entrada a Z2B."
  },
  {
   "id": "pared",
@@ -1465,7 +1465,7 @@
     ]
    }
   ],
-  "categoria": "Desde bf (con apoyo fijo o pared de rebote). Desde s13 con oposición real y decisión (pared o conducir)."
+  "categoria": "Desde Baby Fútbol (con apoyo fijo o pared de rebote). Desde Sub-13 con oposición real y decisión (pared o conducir)."
  },
  {
   "id": "desdoble",
@@ -1773,7 +1773,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 (2v1 en banda). Desde s15 integrado con el centro y la ocupación del área."
+  "categoria": "Desde Sub-13 (2v1 en banda). Desde Sub-15 integrado con el centro y la ocupación del área."
  },
  {
   "id": "solapamiento-interior",
@@ -2070,7 +2070,7 @@
     ]
    }
   ],
-  "categoria": "Desde s15. En s13 se introduce con 3v2 en banda (exterior, interior, apoyo)."
+  "categoria": "Desde Sub-15. En Sub-13 se introduce con 3v2 en banda (exterior, interior, apoyo)."
  },
  {
   "id": "permuta-ofensiva",
@@ -2440,7 +2440,7 @@
     ]
    }
   ],
-  "categoria": "Desde s15. En s13 se trabaja como 'si tu compañero sale, ocupa su sitio' en juegos de posición sencillos."
+  "categoria": "Desde Sub-15. En Sub-13 se trabaja como 'si tu compañero sale, ocupa su sitio' en juegos de posición sencillos."
  },
  {
   "id": "arrastre",
@@ -2765,7 +2765,7 @@
     "flechas": []
    }
   ],
-  "categoria": "Desde s15. En s13 se explica con juegos 2v2 + llegada (uno arrastra, otro llega)."
+  "categoria": "Desde Sub-15. En Sub-13 se explica con juegos 2v2 + llegada (uno arrastra, otro llega)."
  },
  {
   "id": "diagonal-9",
@@ -3133,7 +3133,7 @@
     ]
    }
   ],
-  "categoria": "Desde s15 (necesita lectura de fuera de juego y del pasador). En s13, 'cruces' sencillos de delanteros."
+  "categoria": "Desde Sub-15 (necesita lectura de fuera de juego y del pasador). En Sub-13, 'cruces' sencillos de delanteros."
  },
  {
   "id": "pivot-9",
@@ -3492,7 +3492,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 (protección y descarga). En bf, juegos de espaldas 1v1 con apoyo. Desde s15 integrado con tercer hombre y rupturas."
+  "categoria": "Desde Sub-13 (protección y descarga). En Baby Fútbol, juegos de espaldas 1v1 con apoyo. Desde Sub-15 integrado con tercer hombre y rupturas."
  },
  {
   "id": "buscar-opuesto",
@@ -3871,7 +3871,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 (cambio en 2 o 3 pases). Desde s15 el cambio directo con pase largo y la lectura del lado débil."
+  "categoria": "Desde Sub-13 (cambio en 2 o 3 pases). Desde Sub-15 el cambio directo con pase largo y la lectura del lado débil."
  },
  {
   "id": "conducir-fijar",
@@ -4200,7 +4200,7 @@
     ]
    }
   ],
-  "categoria": "Desde bf (2v1 conduce-pasa). Desde s13 con decisión real y tiempos de pase."
+  "categoria": "Desde Baby Fútbol (2v1 conduce-pasa). Desde Sub-13 con decisión real y tiempos de pase."
  },
  {
   "id": "incrustacion-6",
@@ -4631,7 +4631,7 @@
     ]
    }
   ],
-  "categoria": "Desde s15 (exige lectura de la presión rival). En s13 se trabaja la salida 3v2 sin nombres de sistema."
+  "categoria": "Desde Sub-15 (exige lectura de la presión rival). En Sub-13 se trabaja la salida 3v2 sin nombres de sistema."
  },
  {
   "id": "llegada-segunda-linea",
@@ -5009,7 +5009,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 (llegadas al pase atrás). Desde s15 coordinado con las 5 posiciones de remate."
+  "categoria": "Desde Sub-13 (llegadas al pase atrás). Desde Sub-15 coordinado con las 5 posiciones de remate."
  },
  {
   "id": "ocupacion-area",
@@ -5366,7 +5366,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 con 3 zonas (primer palo, segundo palo, pase atrás). Desde s15 las 5 posiciones. Ver aviso de cabeceo para Sub-15 en tareas de centros repetidos."
+  "categoria": "Desde Sub-13 con 3 zonas (primer palo, segundo palo, pase atrás). Desde Sub-15 las 5 posiciones. Ver aviso de cabeceo para Sub-15 en tareas de centros repetidos."
  },
  {
   "id": "centro-pase-atras",
@@ -5756,7 +5756,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 (pase atrás raso). En bf se finaliza con pase atrás y tiro, sin centros aéreos. Desde s15 centros tensos; limitar repeticiones de cabeceo en s15."
+  "categoria": "Desde Sub-13 (pase atrás raso). En Baby Fútbol se finaliza con pase atrás y tiro, sin centros aéreos. Desde Sub-15 centros tensos; limitar repeticiones de cabeceo en Sub-15."
  },
  {
   "id": "basculacion",
@@ -6146,7 +6146,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 con cuerdas o petos (líneas de 4). Desde s15 con dos líneas y lado débil. En bf, 'nos movemos con el balón' en juegos reducidos."
+  "categoria": "Desde Sub-13 con cuerdas o petos (líneas de 4). Desde Sub-15 con dos líneas y lado débil. En Baby Fútbol, 'nos movemos con el balón' en juegos reducidos."
  },
  {
   "id": "cobertura-permuta",
@@ -6506,7 +6506,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 (2v2 con cobertura). Desde s15 con permutas en línea de 4. En bf, 'ayuda a tu compañero' en 2v2."
+  "categoria": "Desde Sub-13 (2v2 con cobertura). Desde Sub-15 con permutas en línea de 4. En Baby Fútbol, 'ayuda a tu compañero' en 2v2."
  },
  {
   "id": "presion-orientada",
@@ -6908,7 +6908,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 (presión 1v1 con perfil). Desde s15 presión colectiva con señales. En bf, juegos de 'robar y no dejar pasar' en 1v1."
+  "categoria": "Desde Sub-13 (presión 1v1 con perfil). Desde Sub-15 presión colectiva con señales. En Baby Fútbol, juegos de 'robar y no dejar pasar' en 1v1."
  },
  {
   "id": "salto-presion",
@@ -7237,7 +7237,7 @@
     ]
    }
   ],
-  "categoria": "Desde s15 (exige lectura colectiva de señales). En s13, 'cuando el balón va a la banda, saltamos' en juegos 4v4+2."
+  "categoria": "Desde Sub-15 (exige lectura colectiva de señales). En Sub-13, 'cuando el balón va a la banda, saltamos' en juegos 4v4+2."
  },
  {
   "id": "achique",
@@ -7559,7 +7559,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 (línea de 3–4 con voz de mando). Desde s15 integrado con fuera de juego y presión al receptor."
+  "categoria": "Desde Sub-13 (línea de 3–4 con voz de mando). Desde Sub-15 integrado con fuera de juego y presión al receptor."
  },
  {
   "id": "temporizacion",
@@ -7880,7 +7880,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 (1v1 y 2v1 defensivo). En bf, 'no te tires, acompaña'. Desde s15 integrado con repliegue."
+  "categoria": "Desde Sub-13 (1v1 y 2v1 defensivo). En Baby Fútbol, 'no te tires, acompaña'. Desde Sub-15 integrado con repliegue."
  },
  {
   "id": "vigilancia",
@@ -8206,7 +8206,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 ('siempre quedan dos atrás'). Desde s15 con superioridad +1 y rol del 6. Desde s17, estructuras asimétricas."
+  "categoria": "Desde Sub-13 ('siempre quedan dos atrás'). Desde Sub-15 con superioridad +1 y rol del 6. Desde Sub-17, estructuras asimétricas."
  },
  {
   "id": "contrapresion",
@@ -8642,7 +8642,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 (regla de los 5 segundos en rondos). Desde s15 con roles: presionar, cerrar línea, cubrir. En bf, 'si la pierdes, la recuperas'."
+  "categoria": "Desde Sub-13 (regla de los 5 segundos en rondos). Desde Sub-15 con roles: presionar, cerrar línea, cubrir. En Baby Fútbol, 'si la pierdes, la recuperas'."
  },
  {
   "id": "repliegue-intensivo",
@@ -9102,7 +9102,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 ('todos detrás del balón'). Desde s15 coordinado con contrapresión y temporización."
+  "categoria": "Desde Sub-13 ('todos detrás del balón'). Desde Sub-15 coordinado con contrapresión y temporización."
  },
  {
   "id": "salida-tras-robo",
@@ -9524,7 +9524,7 @@
     ]
    }
   ],
-  "categoria": "Desde s13 (juegos de transición 4v3 con puertas). En bf, 'robas y vas al arco'. Desde s15 decisión contraataque/seguridad y rol de descolgados."
+  "categoria": "Desde Sub-13 (juegos de transición 4v3 con puertas). En Baby Fútbol, 'robas y vas al arco'. Desde Sub-15 decisión contraataque/seguridad y rol de descolgados."
  },
  {
   "id": "portero-extremo",
