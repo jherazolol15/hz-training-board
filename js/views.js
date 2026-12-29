@@ -264,7 +264,7 @@
         <label for="t-material" style="margin-top:8px">Material</label><input id="t-material" value="${h(t0.material)}">
         <div class="row" style="margin-top:12px"><button class="btn" id="sv">Guardar tarea</button><button class="btn ghost" id="ia">Pedir variante a la IA</button></div><p class="muted" id="msg"></p>
       </div></div>
-      <h2>Microciclo</h2><div class="row"><label for="dias" style="margin:0">Sesiones por semana</label><select id="dias" style="width:auto">${[2, 3, 4, 5].map(n => `<option ${n === lsGet('dias', 3) ? 'selected' : ''}>${n}</option>`).join('')}</select></div><div id="mc" class="grid" style="margin-top:10px"></div>
+      <h2>Microciclo</h2><p>Para armar la semana y cada sesión con estas tareas, usa <a href="#sesiones">Sesiones</a>.</p><div class="row"><label for="dias" style="margin:0">Sesiones por semana</label><select id="dias" style="width:auto">${[2, 3, 4, 5].map(n => `<option ${n === lsGet('dias', 3) ? 'selected' : ''}>${n}</option>`).join('')}</select></div><div id="mc" class="grid" style="margin-top:10px"></div>
       <h2>Tareas del cuerpo técnico</h2><div id="ls"></div>`;
     const get = k => $('#t-' + k, m).value;
     const B = new HZBoard($('#db', m), { controls: false, campo: { w: 40, h: 30 } });
@@ -470,7 +470,7 @@ Reglas: responde en español, claro y práctico, de entrenador a entrenador, en 
         <p class="muted">En la app tu progreso, tus pizarras, tareas, rivales y ABP se guardan en este celular o computador. Exporta una copia para pasarla a otro dispositivo o para no perderla si borras los datos del navegador.</p>
         <div class="row"><button class="btn" id="exp">Exportar mi progreso</button><label class="btn ghost" for="imp" style="cursor:pointer">Importar copia</label><input type="file" id="imp" accept="application/json,.json" hidden></div><p class="muted" id="pm"></p></div>
         <div class="note">El tablero compartido del cuerpo técnico funciona en la ${linkClaude('versión en Claude')}.</div>`;
-      const KEYS = ['P', 'pizarras', 'tareas', 'rivales', 'abpMias', 'cat', 'year'];
+      const KEYS = ['P', 'pizarras', 'tareas', 'rivales', 'abpMias', 'sesiones', 'semanas', 'cat', 'year'];
       $('#exp', tb).onclick = () => { const o = { app: 'hz-training-board', v: 1, t: Date.now(), datos: {} }; KEYS.forEach(k => { const v = lsGet(k, null); if (v != null) o.datos[k] = v; }); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(o)], { type: 'application/json' })); a.download = 'hz-progreso-' + new Date().toISOString().slice(0, 10) + '.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); $('#pm', tb).textContent = 'Copia descargada.'; };
       $('#imp', tb).onchange = async e => { const f = e.target.files[0]; if (!f) return; try { const o = JSON.parse(await f.text()); if (!o || o.app !== 'hz-training-board' || typeof o.datos !== 'object') throw 0; if (!confirm('Esto reemplaza los datos guardados en este dispositivo. ¿Continuar?')) return; KEYS.forEach(k => { if (k in o.datos) lsSet(k, o.datos[k]); }); location.reload(); } catch { $('#pm', tb).textContent = 'Ese archivo no es una copia de HZ Training Board.'; } };
       return;

@@ -372,7 +372,7 @@
   window.HZ = { thumb, abrirPizarra, D, S, V, h, $, $$, url, lsGet, lsSet, boardIn, quiz, consejoCard, catName, lid2hash, MOM, MOM_ORDER, CATS, VUELTAS, saveP, lp, record, m2, semaforo, countPlayers, NIVELES, lvlBar };
   function route() {
     const hash = decodeURIComponent(location.hash.slice(1)) || 'inicio';
-    const m = $('#main');
+    const m = $('#main'); m._tk = null;
     let view = hash, L = null;
     if (hash.startsWith('l-')) { L = findL(hash); view = 'academia'; }
     if (hash.startsWith('f-')) view = 'formaciones';
@@ -381,6 +381,7 @@
     if (hash.startsWith('mv/')) { S.goto = { k: 'mv', id: hash.slice(3) }; view = 'zonas'; }
     if (hash.startsWith('enf/')) { S.goto = { k: 'enf', id: hash.slice(4) }; view = 'enfrentar'; }
     if (hash.startsWith('puesto/')) { S.goto = { k: 'puesto', id: hash.slice(7) }; view = 'puestos'; }
+    if (hash.startsWith('sesiones/')) view = 'sesiones';
     if (hash === 'buscar' || hash.startsWith('buscar/')) view = 'buscar';
     $$('#nav a').forEach(a => a.classList.toggle('on', a.dataset.v === view));
     const on = $('#nav a.on'); if (on && on.offsetParent) on.scrollIntoView({ block: 'nearest', inline: 'nearest' });
@@ -389,7 +390,7 @@
       else if (hash.startsWith('f-') && V.formacion) V.formacion(m, hash.slice(2));
       else if (hash.startsWith('inv-') && window.HZE) HZE.viewFicha(m, hash.slice(4));
       else if (view === 'buscar' && window.HZS) HZS.view(m, hash.startsWith('buscar/') ? hash.slice(7) : '');
-      else if (view === 'abp' || view === 'zonas' || view === 'enfrentar' || view === 'puestos') V[view](m);
+      else if (view === 'abp' || view === 'zonas' || view === 'enfrentar' || view === 'puestos' || view === 'sesiones') V[view](m);
       else (V[hash] || V.inicio)(m);
     } catch (e) { m.innerHTML = `<div class="empty">Algo falló al mostrar esta sección. ${h(e && e.message)}</div>`; console.error(e); }
     window.scrollTo(0, 0);
@@ -401,7 +402,7 @@
     sel.innerHTML = D.categorias.map(c => `<option value="${h(c.id)}">${h(c.nombre)}</option>`).join('');
     sel.value = S.cat; sel.onchange = () => { S.cat = sel.value; lsSet('cat', S.cat); route(); };
     window.addEventListener('hashchange', route);
-    const GROUPS = [['Aprender', ['inicio', 'academia', 'evaluacion']], ['Táctica', ['pizarra', 'formaciones', 'puestos', 'enfrentar', 'zonas', 'abp']], ['Club', ['modelo', 'laboratorio', 'equipo']], ['Recursos', ['consejos', 'biblioteca', 'videos', 'investigacion', 'colombia', 'asistente', 'proyeccion']]];
+    const GROUPS = [['Aprender', ['inicio', 'academia', 'evaluacion']], ['Táctica', ['pizarra', 'formaciones', 'puestos', 'enfrentar', 'zonas', 'abp']], ['Club', ['sesiones', 'modelo', 'laboratorio', 'equipo']], ['Recursos', ['consejos', 'biblioteca', 'videos', 'investigacion', 'colombia', 'asistente', 'proyeccion']]];
     const names = {}; $$('#nav a').forEach(a => names[a.dataset.v] = a.textContent);
     const dr = $('#drawer'), bg = $('#burger');
     dr.innerHTML = `<div class="dh"><span class="brand">${$('.brand svg') ? $('.brand svg').outerHTML : ''}HZ Training Board</span><button class="x" aria-label="Cerrar menú">×</button></div>` + GROUPS.map(([g, vs]) => `<h4>${g}</h4>` + vs.map(v => `<a href="#${v}" data-v="${v}">${h(names[v] || v)}</a>`).join('')).join('');
@@ -411,7 +412,7 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !dr.classList.contains('hidden')) close(); });
     if (window.HZS) HZS.header(GROUPS, names);
     route();
-    initStore().then(() => { if (!location.hash || location.hash === '#inicio' || location.hash === '#evaluacion' || location.hash === '#academia') route(); });
+    initStore().then(() => { if (!location.hash || location.hash === '#inicio' || location.hash === '#evaluacion' || location.hash === '#academia' || location.hash.startsWith('#sesiones')) route(); });
   }
   let started = false;
   const boot = () => { if (started) return; started = true; start(); };
