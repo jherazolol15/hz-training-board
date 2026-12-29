@@ -90,7 +90,7 @@
     "adn": [
      "Libertad en la toma de decisión",
      "Duelo 1v1",
-     "Ocupar las 5 posiciones de remate: primer palo, segundo palo, punto penal, frontal y borde del área",
+     "Ocupar las 5 posiciones de remate: primer palo, segundo palo, punto penal, zona del pase atrás y borde del área",
      "Desmarques y rupturas",
      "Centros y remates",
      "Aparecer, llegar, no estar",
@@ -903,7 +903,7 @@
     "objetivo": "Defender el arco: evitar el remate desde el centro del área, aunque no robemos.",
     "debe": [
      "Marcar de cerca y obligar al delantero a ponerse de espaldas.",
-     "Proteger las cinco posiciones de remate: primer palo, segundo palo, punto penal, frontal y borde.",
+     "Proteger las cinco posiciones de remate: primer palo, segundo palo, punto penal, zona del pase atrás y borde del área.",
      "Cuadrante: un central salta, el otro cubre y el pivote cierra.",
      "Anticipar e interceptar los pases al pie del 9.",
      "Ante el pase atrás del rival, achique coordinado de toda la línea.",
@@ -3124,7 +3124,7 @@
     "debe": [
      "Encarar el 1v1 con libertad cuando el lateral rival está solo.",
      "Llegar a línea de fondo y elegir: centro tenso, pase atrás o remate.",
-     "El área se ocupa con primer palo, segundo palo, punto penal, frontal y borde.",
+     "El área se ocupa con primer palo, segundo palo, punto penal, zona del pase atrás y borde del área.",
      "El lateral desdobla o se queda de equilibrio, según cuántos queden en la vigilancia.",
      "Levantar la cabeza antes de centrar para ver al libre.",
      "Aparecer, llegar, no estar: los rematadores atacan el espacio tarde."

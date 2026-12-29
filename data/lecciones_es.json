@@ -3386,7 +3386,7 @@
    "La FIFA (EFI) cuenta las entradas al último tercio por cinco carriles: dos exteriores, dos interiores (half-spaces) y el central. Un equipo que solo entra por fuera es previsible; los interiores del 1-4-3-3 son la llave para llegar al área por el carril interior.",
    "En la fase de liga de la Champions 2024/25, el 88 % de los goles llegó desde dentro del área y el 27 % tras centro; más de la mitad de esos centros salió desde dentro del área, con unos cuatro atacantes en el área de media. La enseñanza: llegar cerca del fondo y con gente.",
    "Regla práctica: si los defensores corren hacia su portería y tapan el área chica, el pase atrás raso a la frontal o al punto penal da un remate de cara. Si están colocados y hay espacio entre la línea y el portero, el centro tenso al primer palo o al área chica es mejor.",
-   "Cinco zonas de remate: 1 primer palo, 2 segundo palo, 3 punto penal, 4 frontal (pase atrás) y 5 rechace. En el 1-4-3-3: 9 al primer palo, extremo contrario al segundo, interior al punto penal, el otro interior o el extremo del lado del balón a la frontal y el 6 al rechace."
+   "Cinco zonas de remate: 1 primer palo, 2 segundo palo, 3 punto penal, 4 zona del pase atrás y 5 rechace. En el 1-4-3-3: 9 al primer palo, extremo contrario al segundo, interior al punto penal, el otro interior o el extremo del lado del balón a la zona del pase atrás y el 6 al rechace."
   ],
   "claves": [
    "Entrar también por los carriles interiores, no solo por fuera.",
@@ -3657,7 +3657,7 @@
      ]
     },
     {
-     "texto": "El 8 llega a línea de fondo. Ocupación de las 5 zonas: 9 primer palo, EI segundo palo, 10 punto penal, ED frontal (pase atrás) y 6 rechace. LI y centrales quedan de vigilancia.",
+     "texto": "El 8 llega a línea de fondo. Ocupación de las 5 zonas: 9 primer palo, EI segundo palo, 10 punto penal, ED zona del pase atrás y 6 rechace. LI y centrales quedan de vigilancia.",
      "eq": [
       {
        "r": "8",
@@ -3829,7 +3829,7 @@
        "w": 5,
        "h": 9,
        "c": "c",
-       "txt": "4 frontal / pase atrás"
+       "txt": "4 pase atrás"
       },
       {
        "x": 80,

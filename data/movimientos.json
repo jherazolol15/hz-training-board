@@ -5015,7 +5015,7 @@
   "id": "ocupacion-area",
   "nombre": "Ocupación del área (5 posiciones de remate)",
   "fase": "of",
-  "descripcion": "Distribución coordinada de los atacantes en el área ante un centro o pase atrás: primer palo, segundo palo, punto penal, frontal/zona del pase atrás y borde del área. Es contenido explícito del ADN Jaguares para Z3.",
+  "descripcion": "Distribución coordinada de los atacantes en el área ante un centro o pase atrás: primer palo, segundo palo, punto penal, zona del pase atrás y borde del área. Es contenido explícito del ADN Jaguares para Z3.",
   "cuando": [
    "El balón llega a banda o a línea de fondo con opción de centro.",
    "Hay que asegurar remate y segunda jugada a la vez.",
@@ -5112,7 +5112,7 @@
     "flechas": []
    },
    {
-    "texto": "Cinco posiciones de remate: primer palo (9), segundo palo (EI), punto penal (10), frontal o zona del pase atrás (8) y borde del área (6).",
+    "texto": "Cinco posiciones de remate: primer palo (9), segundo palo (EI), punto penal (10), zona del pase atrás (8) y borde del área (6).",
     "eq": [
      {
       "r": "ED",
