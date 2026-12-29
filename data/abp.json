@@ -4517,7 +4517,7 @@
    {
     "r": "10",
     "rol": "lanzador",
-    "tarea": "Centro cerrado y tenso al punto penal, por delante del portero, a la espalda de la línea."
+    "tarea": "Zurdo desde la derecha: centro cerrado y tenso al punto penal, por delante del portero, a la espalda de la línea. Si el 10 es diestro, cobra otro zurdo."
    },
    {
     "r": "DCD",
@@ -5151,7 +5151,7 @@
   "variantes": [
    "Centro al primer palo para que el DCD prolongue.",
    "Tiro libre en dos tiempos: pase corto al ED y centro desde un ángulo distinto.",
-   "Desde la izquierda con lanzador zurdo."
+   "Desde la izquierda, con lanzador diestro para que el balón también se cierre."
   ],
   "categorias": "Sub-12 (Baby Fútbol): centro raso y remate de pie. Sub-13: carreras escalonadas sin oposición. Sub-15: con oposición y cabeceo dosificado. Sub-17 en adelante: completa.",
   "avisoCabeceo": "Cabeceo repetido (Marco UEFA de cabeceo juvenil, nov. 2026): hasta Sub-9 no se entrena; de Sub-10 a Sub-13, ejercicios cortos y sin oposición con balón ligero y tantos cabeceos por semana como años; Sub-14/15 (pico de crecimiento), situaciones más reales con presión pasiva y repeticiones limitadas, sin tope numérico; Sub-16+, integrado con control del volumen. En las categorías menores ensaya la jugada con remate de pie o balón raso.",
