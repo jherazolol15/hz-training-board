@@ -1,0 +1,569 @@
+{
+ "etapas": [
+  {
+   "id": "e1",
+   "nombre": "Dos modelos, un idioma",
+   "corto": "Modelos",
+   "x": 7,
+   "y": 34,
+   "porque": "Primero el idioma. Si tú y tus jugadores llaman igual a las cosas, lo demás se enseña más rápido. Aquí comparas tu modelo con el de Jaguares y ves qué se comparte.",
+   "principal": [
+    {
+     "tipo": "l",
+     "k": "l-m1",
+     "titulo": "Principios fundamentales del juego"
+    },
+    {
+     "tipo": "l",
+     "k": "l-m2",
+     "titulo": "Tarjetas de rol del 1-4-3-3"
+    },
+    {
+     "tipo": "l",
+     "k": "l-m3",
+     "titulo": "Construir el modelo de juego del club"
+    },
+    {
+     "tipo": "f",
+     "k": "modelo",
+     "titulo": "Nuestro modelo: el tuyo y el de Jaguares",
+     "nota": "Mira la tabla que los compara y las voces"
+    },
+    {
+     "tipo": "f",
+     "k": "puestos",
+     "titulo": "Los once puestos, con tu criterio",
+     "nota": "Repasa primero 6, 2 y 9"
+    }
+   ],
+   "extra": [
+    {
+     "tipo": "v",
+     "k": "https://www.youtube.com/watch?v=C_o0j69JUlg",
+     "titulo": "Las claves para crear tu modelo de juego",
+     "nota": "La Pizarra del Entrenador"
+    }
+   ],
+   "cancha": {
+    "k": "l-m1",
+    "texto": "Juega el 3 contra 3 con porteros de la lección. Para tres veces por bloque y pregunta quién da la cobertura. Escoge cinco voces y usa solo esas toda la semana.",
+    "grupos": "Con 25 jugadores: tres canchas de 8 y uno rota."
+   },
+   "dominio": [
+    "Explicas en un minuto qué comparten los dos modelos y qué es solo de cada uno.",
+    "Tus jugadores usan las cinco voces sin que se las recuerdes."
+   ]
+  },
+  {
+   "id": "e2",
+   "nombre": "Tu dibujo contra el del rival",
+   "corto": "Formaciones",
+   "x": 20,
+   "y": 54,
+   "porque": "Tu regla manda: atrás, siempre uno más que los delanteros rivales. Esta etapa te deja lista la respuesta para cada sistema y el paso de línea de 4 a línea de 3.",
+   "principal": [
+    {
+     "tipo": "f",
+     "k": "formaciones",
+     "titulo": "Tabla de compatibilidad",
+     "nota": "Con qué sistema defender a cada rival"
+    },
+    {
+     "tipo": "f",
+     "k": "f-343",
+     "titulo": "1-3-4-3, tu sistema base"
+    },
+    {
+     "tipo": "f",
+     "k": "f-433",
+     "titulo": "1-4-3-3, el de Jaguares"
+    },
+    {
+     "tipo": "l",
+     "k": "l-1-15",
+     "titulo": "Pasar de 4 a 3 en salida"
+    },
+    {
+     "tipo": "f",
+     "k": "mv/carrilero-2",
+     "titulo": "1-3-4-3 con el 6 atrás y el 2 de carrilero",
+     "nota": "Pizarra animada de tu modelo"
+    },
+    {
+     "tipo": "f",
+     "k": "enfrentar",
+     "titulo": "Enfrentar al rival",
+     "nota": "Mira completos los cruces contra 4-2-4 y 4-3-3"
+    }
+   ],
+   "extra": [
+    {
+     "tipo": "f",
+     "k": "f-3412",
+     "titulo": "1-3-4-1-2, cuando tienes un 10 creativo"
+    },
+    {
+     "tipo": "f",
+     "k": "f-4231",
+     "titulo": "1-4-2-3-1"
+    },
+    {
+     "tipo": "l",
+     "k": "l-2-5",
+     "titulo": "Transición defensiva con línea de 3",
+     "nota": "No está prevista para Sub-15; es para ti"
+    }
+   ],
+   "cancha": {
+    "k": "l-1-15",
+    "texto": "Haz la salida contra dos delanteros: primero baja el 6, después se cierra el 2. Pide a los jugadores que cuenten en voz alta cuántos delanteros hay antes de sacar.",
+    "grupos": "Ocupa 14 jugadores; los otros 11 hacen una segunda estación."
+   },
+   "dominio": [
+    "Te dicen un sistema rival y respondes en diez segundos con qué línea defiendes y quién es el tercer central.",
+    "El equipo cambia de línea de 4 a línea de 3 sin que pares el juego."
+   ]
+  },
+  {
+   "id": "e3",
+   "nombre": "Salir jugando",
+   "corto": "Salir",
+   "x": 33,
+   "y": 16,
+   "porque": "La jugada nace en el portero. Se estudia antes que el ataque porque decide cómo recibe el resto del equipo.",
+   "principal": [
+    {
+     "tipo": "l",
+     "k": "l-t1",
+     "titulo": "Percepción, decisión y ejecución: el escaneo"
+    },
+    {
+     "tipo": "l",
+     "k": "l-1-2",
+     "titulo": "Estructuras de salida: 4+1, 3+2, 2+3 y box"
+    },
+    {
+     "tipo": "l",
+     "k": "l-1-4",
+     "titulo": "El portero +1 y el saque de meta"
+    },
+    {
+     "tipo": "l",
+     "k": "l-1-10",
+     "titulo": "El tercer hombre"
+    },
+    {
+     "tipo": "f",
+     "k": "mv/lateralizar-z1",
+     "titulo": "Evitar el pase horizontal entre centrales",
+     "nota": "Pizarra animada de tu modelo"
+    }
+   ],
+   "extra": [
+    {
+     "tipo": "l",
+     "k": "l-1-5",
+     "titulo": "Salida del 1-4-3-3 contra la presión 1-4-4-2"
+    },
+    {
+     "tipo": "l",
+     "k": "l-1-6",
+     "titulo": "Salida del 1-4-3-3 contra el espejo"
+    },
+    {
+     "tipo": "l",
+     "k": "l-1-7",
+     "titulo": "Salida contra la presión hombre a hombre"
+    },
+    {
+     "tipo": "l",
+     "k": "l-5-6",
+     "titulo": "Saque de meta ensayado, saque de centro y jugadas nuevas"
+    },
+    {
+     "tipo": "l",
+     "k": "l-t5",
+     "titulo": "Reglas IFAB con impacto táctico"
+    },
+    {
+     "tipo": "e",
+     "k": "inv-saque-meta-corto-largo-euro2020",
+     "titulo": "Saque de meta: corto o largo",
+     "nota": "Lo que pasó en la Euro 2020"
+    }
+   ],
+   "cancha": {
+    "k": "l-1-4",
+    "texto": "Saque de meta 4 más portero contra 3, y luego contra 5. Antes de cada saque, el portero dice cuántos presionan y si va corto o largo.",
+    "grupos": "Ocupa de 10 a 12: dos grupos, uno en cada arco."
+   },
+   "dominio": [
+    "Ves un saque de meta y sabes cuál era la salida antes de que el portero toque el balón.",
+    "En partido, el equipo sale en corto cuando sobra uno y busca largo cuando no."
+   ]
+  },
+  {
+   "id": "e4",
+   "nombre": "Progresar y llegar al arco",
+   "corto": "Llegar",
+   "x": 47,
+   "y": 50,
+   "porque": "Con la salida lista, toca superar líneas y llenar el área. Aquí están las cinco posiciones de remate, con la zona del pase atrás para el 8.",
+   "principal": [
+    {
+     "tipo": "l",
+     "k": "l-1-8",
+     "titulo": "Carriles interiores y bolsillos entre líneas"
+    },
+    {
+     "tipo": "l",
+     "k": "l-1-9",
+     "titulo": "Sobrecarga y cambio de orientación"
+    },
+    {
+     "tipo": "l",
+     "k": "l-1-13",
+     "titulo": "Último tercio: entradas, centro vs pase atrás y ocupación del área"
+    },
+    {
+     "tipo": "l",
+     "k": "l-1-14",
+     "titulo": "Finalización bajo presión"
+    },
+    {
+     "tipo": "f",
+     "k": "mv/raumdeuter",
+     "titulo": "Raumdeuter: atacar el hueco",
+     "nota": "Pizarra animada de tu modelo"
+    },
+    {
+     "tipo": "f",
+     "k": "mv/ocupacion-area",
+     "titulo": "Ocupación del área",
+     "nota": "Las cinco posiciones de remate"
+    }
+   ],
+   "extra": [
+    {
+     "tipo": "l",
+     "k": "l-1-11",
+     "titulo": "Juego directo y segundas jugadas"
+    },
+    {
+     "tipo": "l",
+     "k": "l-1-3",
+     "titulo": "El lateral invertido"
+    },
+    {
+     "tipo": "l",
+     "k": "l-1-1",
+     "titulo": "Juego posicional vs. juego relacional"
+    },
+    {
+     "tipo": "l",
+     "k": "l-1-12",
+     "titulo": "Jugadores libres entre líneas y movilidad",
+     "nota": "No está prevista para Sub-15; es para ti"
+    },
+    {
+     "tipo": "f",
+     "k": "mv/portero-extremo",
+     "titulo": "Saque rápido del portero al extremo",
+     "nota": "Pizarra animada de tu modelo"
+    }
+   ],
+   "cancha": {
+    "k": "l-1-13",
+    "texto": "6 contra 4 más portero. El gol tras pase atrás raso vale 2, y suma 1 si había tres zonas ocupadas al momento del pase.",
+    "grupos": "Ocupa 11: dos grupos y quedan 3 para rotar."
+   },
+   "dominio": [
+    "Nombras las cinco posiciones y quién llega a cada una según el lado del centro.",
+    "En un partido cuentas cuántas veces hubo tres o más zonas ocupadas."
+   ]
+  },
+  {
+   "id": "e5",
+   "nombre": "El instante del cambio",
+   "corto": "Transición",
+   "x": 60,
+   "y": 20,
+   "porque": "Perder y recuperar son la misma lección vista desde los dos lados. La vigilancia va primero: se prepara mientras se ataca.",
+   "principal": [
+    {
+     "tipo": "l",
+     "k": "l-2-1",
+     "titulo": "Vigilancia (rest defence)"
+    },
+    {
+     "tipo": "l",
+     "k": "l-2-2",
+     "titulo": "Contrapresión y la «regla de los 5 segundos»"
+    },
+    {
+     "tipo": "l",
+     "k": "l-2-3",
+     "titulo": "Repliegue intensivo, temporizar y falta táctica"
+    },
+    {
+     "tipo": "l",
+     "k": "l-4-1",
+     "titulo": "Ataque rápido tras el robo: vertical o seguridad"
+    },
+    {
+     "tipo": "f",
+     "k": "mv/vigilancia",
+     "titulo": "Vigilancia (balance defensivo)",
+     "nota": "Pizarra animada"
+    }
+   ],
+   "extra": [
+    {
+     "tipo": "l",
+     "k": "l-2-4",
+     "titulo": "Defensa del contraataque en inferioridad"
+    },
+    {
+     "tipo": "l",
+     "k": "l-4-2",
+     "titulo": "Contraataque con superioridad numérica"
+    },
+    {
+     "tipo": "l",
+     "k": "l-4-3",
+     "titulo": "Conservar tras el robo"
+    },
+    {
+     "tipo": "e",
+     "k": "inv-contrapresion-rest-defence-premier",
+     "titulo": "Contrapresión y vigilancia",
+     "nota": "Datos de la Premier League"
+    }
+   ],
+   "cancha": {
+    "k": "l-2-2",
+    "texto": "Rondo de 5 contra 5 con 2 comodines. Recuperar antes de 5 segundos vale 2 puntos. Va bien en el día de tensión.",
+    "grupos": "Ocupa 12: dos grupos y uno rota."
+   },
+   "dominio": [
+    "Paras un video en cualquier ataque y dices si la vigilancia está bien armada.",
+    "Al perder, el más cercano aprieta y los demás saben si acompañan o vuelven."
+   ]
+  },
+  {
+   "id": "e6",
+   "nombre": "Defender juntos",
+   "corto": "Defender",
+   "x": 73,
+   "y": 52,
+   "porque": "Primero los principios en pequeño, después los bloques. Cierra con defender el área y con la opción de tu modelo: defenderse sin la pelota.",
+   "principal": [
+    {
+     "tipo": "l",
+     "k": "l-3-5",
+     "titulo": "Principios defensivos: contención, cobertura, permuta y equilibrio"
+    },
+    {
+     "tipo": "l",
+     "k": "l-3-2",
+     "titulo": "Bloque medio 1-4-5-1"
+    },
+    {
+     "tipo": "l",
+     "k": "l-3-1",
+     "titulo": "Presión alta en 1-4-3-3"
+    },
+    {
+     "tipo": "l",
+     "k": "l-3-6",
+     "titulo": "Defensa del área, de los centros y gestión de la línea"
+    },
+    {
+     "tipo": "f",
+     "k": "mv/defender-sin-pelota",
+     "titulo": "Defender sin la pelota",
+     "nota": "Pizarra animada de tu modelo"
+    }
+   ],
+   "extra": [
+    {
+     "tipo": "l",
+     "k": "l-3-4",
+     "titulo": "Bloque bajo"
+    },
+    {
+     "tipo": "l",
+     "k": "l-3-3",
+     "titulo": "Presión hombre a hombre"
+    },
+    {
+     "tipo": "l",
+     "k": "l-3-7",
+     "titulo": "El portero sin balón"
+    },
+    {
+     "tipo": "e",
+     "k": "inv-compacidad-cerca-del-balon",
+     "titulo": "Compacidad: cerrar cerca del balón"
+    }
+   ],
+   "cancha": {
+    "k": "l-3-5",
+    "texto": "Escalera de 1 contra 1, 2 contra 2 y 4 contra 4. El robo después de una permuta bien hecha vale 2.",
+    "grupos": "Ocupa 10 en el 4 contra 4 con porteros: dos canchas y quedan 5 para rotar."
+   },
+   "dominio": [
+    "Ves un gol en contra y señalas qué principio faltó.",
+    "La línea sale junta después de cada despeje, sin que grites."
+   ]
+  },
+  {
+   "id": "e7",
+   "nombre": "Balón parado",
+   "corto": "Balón parado",
+   "x": 86,
+   "y": 22,
+   "porque": "Aquí están tus dos córners nuevos y tu regla para defender: contar cuántos suben y tener superioridad o, al menos, igualdad.",
+   "principal": [
+    {
+     "tipo": "l",
+     "k": "l-5-1",
+     "titulo": "Córner ofensivo: el modelo Arsenal (Nicolas Jover)"
+    },
+    {
+     "tipo": "l",
+     "k": "l-5-2",
+     "titulo": "Córner defensivo: zonal, individual o mixto"
+    },
+    {
+     "tipo": "l",
+     "k": "l-5-4",
+     "titulo": "Tiros libres: ataque y barrera"
+    },
+    {
+     "tipo": "f",
+     "k": "abp/cor-of-5",
+     "titulo": "Córner abierto a la zona vacía",
+     "nota": "Jugada animada"
+    },
+    {
+     "tipo": "f",
+     "k": "abp/cor-of-6",
+     "titulo": "Córner con dos cobradores",
+     "nota": "Jugada animada"
+    },
+    {
+     "tipo": "f",
+     "k": "abp/cor-def-2",
+     "titulo": "Córner defensivo mixto",
+     "nota": "Con tu regla en las claves"
+    }
+   ],
+   "extra": [
+    {
+     "tipo": "l",
+     "k": "l-5-3",
+     "titulo": "Saque de banda largo"
+    },
+    {
+     "tipo": "l",
+     "k": "l-5-5",
+     "titulo": "Penales y tandas"
+    },
+    {
+     "tipo": "e",
+     "k": "inv-corners-revision-sistematica",
+     "titulo": "Córners: qué dicen 21 estudios"
+    },
+    {
+     "tipo": "e",
+     "k": "inv-cabeceo-juveniles-estudio-uefa",
+     "titulo": "Cuánto cabecean los niños y juveniles",
+     "nota": "De la UEFA"
+    }
+   ],
+   "cancha": {
+    "k": "abp/cor-of-5",
+    "texto": "Ensaya la zona vacía sin rival, con rival pasivo y con rival activo. Anota 10 envíos: cuántos caen en la zona y quién toca primero.",
+    "grupos": "Cuida el cabeceo: pocas repeticiones, un solo día y termina atrapando con las manos."
+   },
+   "dominio": [
+    "Dibujas de memoria las dos jugadas y la señal de cada una.",
+    "El equipo se organiza solo en un córner en contra, contando a los que suben."
+   ]
+  },
+  {
+   "id": "e8",
+   "nombre": "Planear y competir",
+   "corto": "Competir",
+   "x": 98.5,
+   "y": 34,
+   "porque": "Todo se junta: diseñar la tarea, cuidar la carga y el calor, y llegar al partido con un plan corto que ya se entrenó.",
+   "principal": [
+    {
+     "tipo": "l",
+     "k": "l-t2",
+     "titulo": "Diseño de tareas con restricciones"
+    },
+    {
+     "tipo": "l",
+     "k": "l-t3",
+     "titulo": "Carga, maduración y pico de crecimiento"
+    },
+    {
+     "tipo": "l",
+     "k": "l-t4",
+     "titulo": "Calor e hidratación en el Caribe"
+    },
+    {
+     "tipo": "l",
+     "k": "l-e1",
+     "titulo": "Plan de partido y análisis del rival"
+    },
+    {
+     "tipo": "f",
+     "k": "sesiones",
+     "titulo": "Sesiones: planea la semana completa",
+     "nota": "De lunes a viernes, según el día del partido"
+    },
+    {
+     "tipo": "f",
+     "k": "laboratorio",
+     "titulo": "Laboratorio: tu primera tarea propia"
+    }
+   ],
+   "extra": [
+    {
+     "tipo": "l",
+     "k": "l-e2",
+     "titulo": "Gestión del marcador, del tiempo y de los cambios"
+    },
+    {
+     "tipo": "l",
+     "k": "l-e3",
+     "titulo": "Jugar con 10 y contra 10"
+    },
+    {
+     "tipo": "e",
+     "k": "inv-crecimiento-maduracion-lesiones-academias",
+     "titulo": "Estirón y lesiones en academias"
+    },
+    {
+     "tipo": "v",
+     "k": "https://www.youtube.com/watch?v=nFRrGzmvZ-8",
+     "titulo": "Cómo analizar a un rival en fútbol",
+     "nota": "La pizarra del profe"
+    }
+   ],
+   "cancha": {
+    "k": "sesiones",
+    "texto": "Planea una semana entera con partido: cinco sesiones y un plan con dos o tres ideas de «si pasa esto, hacemos esto». Ensáyalas antes del partido.",
+    "grupos": "El día después del partido, usa los dos grupos para nivelar cargas."
+   },
+   "dominio": [
+    "Diseñas una tarea tuya, la llevas a la cancha y anotas qué pasó: eso es nivel 5.",
+    "Después del partido puedes decir cuál de tus ideas se vio y cuál no."
+   ]
+  }
+ ]
+}

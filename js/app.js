@@ -209,12 +209,12 @@
     m.innerHTML = `<section class="band"><div class="hero">
       <div><img class="hero-logo" src="img/hz-logo.svg" alt="HZ Training Board" width="1283" height="256"><h1>Táctica que se ve, se entiende y se entrena</h1>
       <p class="lead">Pizarras animadas, deberes por zona del modelo Jaguares, balón parado y evaluación de lectura de juego para el cuerpo técnico. Trabajando en ${h(catName(S.cat))}.</p>
-      <div class="row" style="margin-top:18px">${next ? `<a class="cta" href="#${lid2hash(next.id)}">Seguir mi ruta</a>` : ''}<a class="ghost-d" href="#pizarra">Abrir la pizarra</a></div></div>
+      <div class="row" style="margin-top:18px"><a class="cta" href="#ruta">Seguir mi ruta</a><a class="ghost-d" href="#pizarra">Abrir la pizarra</a></div></div>
       <div class="car"><div class="car-track" id="ct">${slides.map((s, i) => `<div class="car-slide" data-i="${i}"><div class="cs"></div></div>`).join('')}</div>
         <div class="car-foot"><div class="car-n" id="cn"></div><div class="car-t" id="ctx"></div><button class="arrow" id="cpv" aria-label="Anterior">‹</button><button class="arrow" id="cnx" aria-label="Siguiente">›</button></div>
         <div class="car-prog"><i id="cpg"></i></div></div>
     </div></section>
-    <div class="sh"><h2>Tu ruta</h2><a href="#academia">Ver la academia</a></div>
+    <div class="sh"><h2>La academia por vueltas</h2><a href="#academia">Ver la academia</a></div>
     <div class="steps">${[1, 2, 3, 4].map(v => { const ls = vis.filter(l => (l.vuelta || 1) === v); const dn = ls.filter(l => ((S.P.lecciones[l.id] || {}).nivel || 0) >= 4).length; return `<a class="step card" href="#academia" data-vuelta="${v}"><div class="disp" style="font-size:28px">Vuelta ${v}</div><p style="margin:0 0 8px"><strong>${VUELTAS[v]}</strong> · ${ls.length} lecciones · ${dn} dominadas</p><div class="bar"><i style="width:${ls.length ? Math.round(dn / ls.length * 100) : 0}%"></i></div></a>`; }).join('')}</div>
     <div class="sh"><h2>Para seguir</h2><a href="#academia">Todas las lecciones</a></div>
     <div class="grid" id="nx">${vis.filter(l => ((S.P.lecciones[l.id] || {}).nivel || 0) < 4).slice(0, 3).map(lessonTile).join('')}</div>
@@ -382,6 +382,7 @@
     if (hash.startsWith('enf/')) { S.goto = { k: 'enf', id: hash.slice(4) }; view = 'enfrentar'; }
     if (hash.startsWith('puesto/')) { S.goto = { k: 'puesto', id: hash.slice(7) }; view = 'puestos'; }
     if (hash.startsWith('sesiones/')) view = 'sesiones';
+    if (hash.startsWith('ruta/')) view = 'ruta';
     if (hash === 'buscar' || hash.startsWith('buscar/')) view = 'buscar';
     $$('#nav a').forEach(a => a.classList.toggle('on', a.dataset.v === view));
     const on = $('#nav a.on'); if (on && on.offsetParent) on.scrollIntoView({ block: 'nearest', inline: 'nearest' });
@@ -390,7 +391,7 @@
       else if (hash.startsWith('f-') && V.formacion) V.formacion(m, hash.slice(2));
       else if (hash.startsWith('inv-') && window.HZE) HZE.viewFicha(m, hash.slice(4));
       else if (view === 'buscar' && window.HZS) HZS.view(m, hash.startsWith('buscar/') ? hash.slice(7) : '');
-      else if (view === 'abp' || view === 'zonas' || view === 'enfrentar' || view === 'puestos' || view === 'sesiones') V[view](m);
+      else if (view === 'abp' || view === 'zonas' || view === 'enfrentar' || view === 'puestos' || view === 'sesiones' || view === 'ruta') V[view](m);
       else (V[hash] || V.inicio)(m);
     } catch (e) { m.innerHTML = `<div class="empty">Algo falló al mostrar esta sección. ${h(e && e.message)}</div>`; console.error(e); }
     window.scrollTo(0, 0);
@@ -402,7 +403,7 @@
     sel.innerHTML = D.categorias.map(c => `<option value="${h(c.id)}">${h(c.nombre)}</option>`).join('');
     sel.value = S.cat; sel.onchange = () => { S.cat = sel.value; lsSet('cat', S.cat); route(); };
     window.addEventListener('hashchange', route);
-    const GROUPS = [['Aprender', ['inicio', 'academia', 'evaluacion']], ['Táctica', ['pizarra', 'formaciones', 'puestos', 'enfrentar', 'zonas', 'abp']], ['Club', ['sesiones', 'modelo', 'laboratorio', 'equipo']], ['Recursos', ['consejos', 'biblioteca', 'videos', 'investigacion', 'colombia', 'asistente', 'proyeccion']]];
+    const GROUPS = [['Mi perfil', ['perfil', 'ruta']], ['Aprender', ['inicio', 'academia', 'evaluacion']], ['Táctica', ['pizarra', 'formaciones', 'puestos', 'enfrentar', 'zonas', 'abp']], ['Club', ['sesiones', 'modelo', 'laboratorio', 'equipo']], ['Recursos', ['consejos', 'biblioteca', 'videos', 'investigacion', 'colombia', 'asistente', 'proyeccion']]];
     const names = {}; $$('#nav a').forEach(a => names[a.dataset.v] = a.textContent);
     const dr = $('#drawer'), bg = $('#burger');
     dr.innerHTML = `<div class="dh"><span class="brand">${$('.brand svg') ? $('.brand svg').outerHTML : ''}HZ Training Board</span><button class="x" aria-label="Cerrar menú">×</button></div>` + GROUPS.map(([g, vs]) => `<h4>${g}</h4>` + vs.map(v => `<a href="#${v}" data-v="${v}">${h(names[v] || v)}</a>`).join('')).join('');
@@ -413,7 +414,7 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !dr.classList.contains('hidden')) close(); });
     if (window.HZS) HZS.header(GROUPS, names);
     route();
-    initStore().then(() => { if (!location.hash || location.hash === '#inicio' || location.hash === '#evaluacion' || location.hash === '#academia' || location.hash.startsWith('#sesiones')) route(); });
+    initStore().then(() => { if (!location.hash || location.hash === '#inicio' || location.hash === '#evaluacion' || location.hash === '#academia' || /^#(sesiones|perfil|ruta)/.test(location.hash)) route(); });
   }
   let started = false;
   const boot = () => { if (started) return; started = true; start(); };
