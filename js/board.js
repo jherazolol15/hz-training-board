@@ -19,7 +19,7 @@
     balon: (x, y) => `<circle cx="${x}" cy="${y}" r=".65" class="m-balon"/>`,
     peto: (x, y) => `<path d="M${x - .9} ${y - .8} l.5 -.4 h.8 l.5 .4 v1.6 h-1.8 Z" class="m-peto"/>`
   };
-  const MAT_NOMBRES = { cono: 'Cono', pica: 'Pica', valla: 'Valla', aro: 'Aro', escalera: 'Escalera', mini: 'Miniportería', porteria: 'Portería', balon: 'Balón', peto: 'Peto' };
+  const MAT_NOMBRES = { cono: 'Cono', pica: 'Estaca', valla: 'Valla', aro: 'Aro', escalera: 'Escalera', mini: 'Miniarco', porteria: 'Arco', balon: 'Balón', peto: 'Peto' };
 
   /* numeración 1–11 de las fichas (convención: 1 POR, 2 LD, 3 LI, 4 DCD, 5 DCI, 6 volante de recuperación, 7 ED, 8 volante mixto, 9 delantero centro, 10 volante ofensivo, 11 EI).
      Las etiquetas que ya son números se respetan; si un número está ocupado se usa el primero libre. Etiquetas de ejercicio (C1, A1…) no cambian. */

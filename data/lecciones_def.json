@@ -665,9 +665,9 @@
    "duracion": "4 × 5' / 2' rec.",
    "objetivo": "Atacar con muchos sin descuidar la vigilancia: +1 sobre los delanteros rivales y recuperación inmediata.",
    "reglas": [
-    "Los azules atacan la portería grande; DCI, DCD y 6 no pueden pasar la línea de 70 m.",
+    "Los azules atacan el arco grande; DCI, DCD y 6 no pueden pasar la línea de 70 m.",
     "Los dos delanteros rojos esperan en la mitad del campo y no defienden.",
-    "Si los rojos roban, contraatacan 4v3 (los 2 delanteros + 2 defensores que se suman) hacia la portería de la línea de 33 m.",
+    "Si los rojos roban, contraatacan 4v3 (los 2 delanteros + 2 defensores que se suman) hacia el arco de la línea de 33 m.",
     "El entrenador congela la jugada al azar y revisa la vigilancia."
    ],
    "puntuacion": "Gol azul = 1; gol azul con vigilancia correcta en el momento del tiro = 2; contraataque rojo cortado antes de 6 s = 1 punto azul; gol rojo = 2.",
@@ -681,14 +681,14 @@
     "Ataque 6v4 en un campo de 60 × 50 m."
    ],
    "material": [
-    "2 porterías",
+    "2 arcos",
     "8 conos",
     "petos de 2 colores",
-    "balones en la portería grande"
+    "balones en el arco grande"
    ],
    "carga": "media",
    "frame": {
-    "texto": "Ataque 7v5 con vigilancia 2+1 contra dos delanteros rojos que esperan. Si roban, contragolpean hacia la portería de la línea de 33 m.",
+    "texto": "Ataque 7v5 con vigilancia 2+1 contra dos delanteros rojos que esperan. Si roban, contragolpean hacia el arco de la línea de 33 m.",
     "eq": [
      {
       "r": "DCI",
@@ -1756,7 +1756,7 @@
    ],
    "material": [
     "4 conos",
-    "4 picas",
+    "4 estacas",
     "petos de 3 colores",
     "10 balones alrededor"
    ],
@@ -2254,9 +2254,9 @@
    }
   },
   "concepto": [
-   "Cuando el rival supera la contrapresión, la prioridad cambia: primero se protege el centro y la portería, después el balón. El marco de análisis de la FIFA (EFI) trata el repliegue (recovery) como una fase propia del juego sin balón, distinta de la contrapresión y de la transición defensiva.",
+   "Cuando el rival supera la contrapresión, la prioridad cambia: primero se protege el centro y el arco, después el balón. El marco de análisis de la FIFA (EFI) trata el repliegue (recovery) como una fase propia del juego sin balón, distinta de la contrapresión y de la transición defensiva.",
    "El jugador más cercano temporiza: no entra, se coloca de lado a 2–3 m, cierra el pase interior y orienta al poseedor hacia fuera mientras retrocede. La línea defensiva retrocede si el balón no tiene presión y deja de hacerlo cuando la tiene. El resto vuelve a máxima velocidad por rutas interiores, en embudo hacia el carril central.",
-   "La falta táctica es la última alternativa cuando no llegará ayuda y el rival tiene superioridad clara. Tiene un coste reglamentario: cortar un ataque prometedor se castiga con amarilla y evitar una ocasión manifiesta de gol, con roja. En las categorías formativas la explicamos para que se entienda el juego real, pero lo que se entrena es temporizar y replegar (elaboración propia)."
+   "La falta táctica es la última alternativa cuando no llegará ayuda y el rival tiene superioridad clara. Tiene un costo reglamentario: cortar un ataque prometedor se castiga con amarilla y evitar una ocasión manifiesta de gol, con roja. En las categorías formativas la explicamos para que se entienda el juego real, pero lo que se entrena es temporizar y replegar (elaboración propia)."
   ],
   "claves": [
    "Superada la primera presión, cambia el chip: de recuperar a proteger.",
@@ -2768,7 +2768,7 @@
    "duracion": "3 series × 8 repeticiones / 2' rec. entre series",
    "objetivo": "Temporizar en inferioridad y entrar solo cuando llega la ayuda.",
    "reglas": [
-    "Los rojos salen desde la línea de 40 m con balón y atacan la portería grande.",
+    "Los rojos salen desde la línea de 40 m con balón y atacan el arco grande.",
     "DCI y DCD defienden desde 24 m; el 6 sale del cono a 55 m a los 4 s (señal del entrenador).",
     "Si los azules roban, conducen hasta la línea de 40 m.",
     "Rotación de roles tras cada serie."
@@ -2784,7 +2784,7 @@
     "Espacio de 45 × 35 m."
    ],
    "material": [
-    "1 portería grande",
+    "1 arco grande",
     "7 conos",
     "petos",
     "balones en la línea de salida"
@@ -2883,7 +2883,7 @@
    "s17": "Repliegue intensivo, orientación del poseedor y conocimiento reglamentario de la falta táctica.",
    "s20": "Gestión del riesgo disciplinario (amarillas) y repliegue por zonas.",
    "s23": "Referencia: repliegue según marcador y minuto.",
-   "pro": "Repliegue y faltas tácticas como recurso de partido, con su coste."
+   "pro": "Repliegue y faltas tácticas como recurso de partido, con su costo."
   },
   "formaciones": [
    "433",
@@ -3012,7 +3012,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "Sin ayuda, entrar es jugarse el 1v1 con la portería a la espalda. Temporizar gana los segundos que necesita el 6. Hundirse hasta el punto penal regala el tiro desde la frontal.",
+    "explicacion": "Sin ayuda, entrar es jugarse el 1v1 con el arco a la espalda. Temporizar gana los segundos que necesita el 6. Hundirse hasta el punto penal regala el tiro desde la frontal.",
     "nivel": 3
    },
    {
@@ -3117,7 +3117,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "Las rutas de repliegue van hacia dentro, porque lo primero es proteger el centro y la portería. Abrir al DCI rompe la línea y deja solo al DCD con el R9.",
+    "explicacion": "Las rutas de repliegue van hacia dentro, porque lo primero es proteger el centro y el arco. Abrir al DCI rompe la línea y deja solo al DCD con el R9.",
     "nivel": 4
    },
    {
@@ -3129,19 +3129,19 @@
      "Tarjeta roja siempre"
     ],
     "correcta": 0,
-    "explicacion": "Detener un ataque prometedor con falta es amonestable. La roja corresponde a evitar una ocasión manifiesta de gol (o al juego brusco grave). Por eso la falta táctica tiene un coste: la amarilla condiciona el resto del partido.",
+    "explicacion": "Detener un ataque prometedor con falta es amonestable. La roja corresponde a evitar una ocasión manifiesta de gol (o al juego brusco grave). Por eso la falta táctica tiene un costo: la amarilla condiciona el resto del partido.",
     "nivel": 2
    },
    {
     "tipo": "opcion",
-    "enunciado": "¿Cuándo tiene más sentido enseñar a un Sub-17 que la falta táctica existe y cuál es su coste?",
+    "enunciado": "¿Cuándo tiene más sentido enseñar a un Sub-17 que la falta táctica existe y cuál es su costo?",
     "opciones": [
      "Como último recurso, lejos del área, cuando no llegará ayuda y el rival tiene superioridad clara",
      "Siempre que se pierde el balón, para no correr",
      "Dentro del área, porque allí el rival es más peligroso"
     ],
     "correcta": 0,
-    "explicacion": "Es una decisión de último recurso, con coste disciplinario. Dentro del área supone penal. En formación se prioriza temporizar y replegar; la falta se explica para que el jugador entienda el juego real y sus consecuencias.",
+    "explicacion": "Es una decisión de último recurso, con costo disciplinario. Dentro del área supone penal. En formación se prioriza temporizar y replegar; la falta se explica para que el jugador entienda el juego real y sus consecuencias.",
     "nivel": 2
    }
   ],
@@ -3694,7 +3694,7 @@
     "Espacio de 40 × 30 m."
    ],
    "material": [
-    "1 portería grande",
+    "1 arco grande",
     "5 conos",
     "petos",
     "balones"
@@ -4091,7 +4091,7 @@
   "vuelta": 3,
   "ampliacion": false,
   "titulo": "Presión alta en 1-4-3-3",
-  "resumen": "Defender en campo rival con carreras curvas, disparadores claros y un equipo corto para robar cerca de la portería contraria.",
+  "resumen": "Defender en campo rival con carreras curvas, disparadores claros y un equipo corto para robar cerca del arco contrario.",
   "problema": {
    "enunciado": "Tu equipo presiona alto pero el rival siempre encuentra a su lateral libre. ¿Qué cambiarías en la carrera de tu extremo y en la altura de tu línea?",
    "frame": {
@@ -4188,7 +4188,7 @@
    }
   },
   "concepto": [
-   "La presión alta busca robar cerca de la portería rival o forzar el balón largo. Desde el 1-4-3-3 puede adoptar forma de 1-4-3-3 o de 1-4-4-2 (un interior sube junto al 9). En el Mundial de Clubes 2025 hubo un 5 % más de tiempo en presión alta que en Catar 2022, y los saques de meta presionados por dos o más jugadores pasaron del 23 % al 40 %.",
+   "La presión alta busca robar cerca del arco rival o forzar el balón largo. Desde el 1-4-3-3 puede adoptar forma de 1-4-3-3 o de 1-4-4-2 (un interior sube junto al 9). En el Mundial de Clubes 2025 hubo un 5 % más de tiempo en presión alta que en Catar 2022, y los saques de meta presionados por dos o más jugadores pasaron del 23 % al 40 %.",
    "La clave es orientar: el 9 tapa con su sombra al pivote, los extremos hacen carreras curvas que cierran el pase al lateral y el equipo empuja el balón hacia la banda. Se salta con un disparador (pase atrás, pase lento, receptor de espaldas, mal control, receptor pegado a la banda), no por impulso.",
    "Todo el bloque sube: si la línea defensiva se queda, se abre un hueco enorme entre líneas. El City fue el equipo más compacto del Mundial de Clubes 2025 (1.261 m² de media). El portero juega de líbero."
   ],
@@ -4848,7 +4848,7 @@
    "reglas": [
     "Cada acción empieza con saque de meta corto del POR rojo (con cuenta atrás de 5 s, como en la IFAB 2026/27).",
     "Los rojos puntúan cruzando la línea de 70 m conduciendo o con pase controlado.",
-    "Si los azules roban, tienen 8 s para tirar a la portería grande."
+    "Si los azules roban, tienen 8 s para tirar al arco grande."
    ],
    "puntuacion": "Robo + tiro antes de 8 s = 2; robo = 1; balón largo forzado del POR rojo = 1; rojos cruzan la línea = 2.",
    "progresiones": [
@@ -4861,10 +4861,10 @@
     "Los rojos solo pueden jugar a dos toques."
    ],
    "material": [
-    "1 portería grande",
+    "1 arco grande",
     "4 conos",
     "petos",
-    "balones en la portería roja"
+    "balones en el arco rojo"
    ],
    "carga": "alta",
    "frame": {
@@ -5417,7 +5417,7 @@
    }
   },
   "concepto": [
-   "El bloque medio defiende en el tercio central con tres líneas compactas, distancias cortas y saltos solo con disparador. Coaches' Voice señala sus ventajas (orden, espacio controlado) y sus costes: cede la posesión, roba lejos de la portería rival y deja espacio a la espalda para el balón directo.",
+   "El bloque medio defiende en el tercio central con tres líneas compactas, distancias cortas y saltos solo con disparador. Coaches' Voice señala sus ventajas (orden, espacio controlado) y sus costos: cede la posesión, roba lejos del arco rival y deja espacio a la espalda para el balón directo.",
    "Desde el 1-4-3-3, los extremos bajan a la línea de medios (1-4-5-1). El 9 tapa con su sombra el pase al pivote rival y orienta la salida hacia una banda. Cuando el balón llega al lateral pegado a la línea, el bloque bascula y encierra: la banda actúa como un defensor más.",
    "Es la base de la Colombia de Lorenzo: bloque medio y presión desde la mitad de cancha con las líneas juntas. Para un Sub-15 es la estructura defensiva más formativa porque obliga a entender distancias, basculación y saltos."
   ],
@@ -6097,7 +6097,7 @@
     "Los rojos juegan a dos toques."
    ],
    "material": [
-    "1 portería grande",
+    "1 arco grande",
     "2 minipuertas",
     "4 conos",
     "petos"
@@ -7492,7 +7492,7 @@
    "material": [
     "4 conos",
     "2 minipuertas",
-    "1 portería",
+    "1 arco",
     "petos numerados (pareja = mismo número)"
    ],
    "carga": "alta",
@@ -7957,7 +7957,7 @@
    }
   },
   "concepto": [
-   "El bloque bajo defiende cerca de la propia área, normalmente en 1-4-5-1 o 1-5-4-1, cediendo campo y balón para negar los espacios a la espalda y en el centro. Protege el área y no deja espacio detrás, pero el robo queda a más de 70 m de la portería rival y se concede presión constante.",
+   "El bloque bajo defiende cerca de la propia área, normalmente en 1-4-5-1 o 1-5-4-1, cediendo campo y balón para negar los espacios a la espalda y en el centro. Protege el área y no deja espacio detrás, pero el robo queda a más de 70 m del arco rival y se concede presión constante.",
    "En el Mundial de Clubes 2025 el bloque bajo subió al 25,2 % del tiempo sin balón, y los rivales del Manchester City se replegaron así el 46 % del tiempo. Es un recurso real del fútbol de élite, no solo de equipos débiles.",
    "Para un juvenil es un recurso para cerrar partidos o resistir a un rival superior. Requiere dos cosas: reglas de salida de la línea (pase atrás = salir) y un plan de salida tras el robo (9 arriba, primer pase fuera de la presión)."
   ],
@@ -8570,7 +8570,7 @@
    "duracion": "4 × 6' / 2' rec.",
    "objetivo": "Defender el área en bloque bajo y conectar la salida en menos de 6 s.",
    "reglas": [
-    "Los rojos atacan la portería grande desde la línea de 52 m.",
+    "Los rojos atacan el arco grande desde la línea de 52 m.",
     "El 9 azul espera en la zona de la mitad del campo (no defiende).",
     "Tras robar, los azules deben conectar con el 9 en la zona en menos de 6 s."
    ],
@@ -8584,7 +8584,7 @@
     "El 9 tiene 10 s para recibir."
    ],
    "material": [
-    "1 portería",
+    "1 arco",
     "4 conos",
     "petos",
     "balones en la línea de 52 m"
@@ -9521,12 +9521,12 @@
    ],
    "material": [
     "4 conos",
-    "2 porterías pequeñas o grandes",
+    "2 arcos pequeños o grandes",
     "petos"
    ],
    "carga": "media",
    "frame": {
-    "texto": "4v4 a porterías con regla de principios: el entrenador congela y pregunta quién contiene, quién cubre y quién equilibra.",
+    "texto": "4v4 a arcos con regla de principios: el entrenador congela y pregunta quién contiene, quién cubre y quién equilibra.",
     "eq": [
      {
       "r": "POR",
@@ -10630,7 +10630,7 @@
     "Centros sin oposición para el portero (comunicación)."
    ],
    "material": [
-    "1 portería",
+    "1 arco",
     "2 minipuertas",
     "6 conos",
     "balones para los centradores"
@@ -10941,7 +10941,7 @@
       ]
      },
      {
-      "texto": "Se queda en el área chica protegiendo la portería",
+      "texto": "Se queda en el área chica protegiendo el arco",
       "marca": [
        6,
        34
@@ -11052,7 +11052,7 @@
     "tipo": "opcion",
     "enunciado": "¿En cuál de estas reanudaciones NO existe el fuera de juego (Regla 11)?",
     "opciones": [
-     "Saque de banda, saque de esquina y saque de meta",
+     "Saque de banda, tiro de esquina y saque de meta",
      "Tiro libre indirecto",
      "Pase con la mano del portero"
     ],
@@ -11623,7 +11623,7 @@
      "material": []
     },
     {
-     "texto": "Los centrales rivales se hunden hacia su portería: pase atrás raso al 8, que llega de cara. Finalización en menos de 10 s desde el robo.",
+     "texto": "Los centrales rivales se hunden hacia su arco: pase atrás raso al 8, que llega de cara. Finalización en menos de 10 s desde el robo.",
      "eq": [
       {
        "r": "6",
@@ -11749,8 +11749,8 @@
    "duracion": "4 × 4' / 2' rec.",
    "objetivo": "Decidir en el robo entre vertical y seguridad y finalizar rápido.",
    "reglas": [
-    "Los rojos atacan 4v3 la portería de x = 22,5.",
-    "Si los azules roban, salen 3v2 contra la portería de x = 82,5 y tienen 8 s.",
+    "Los rojos atacan 4v3 el arco de x = 22,5.",
+    "Si los azules roban, salen 3v2 contra el arco de x = 82,5 y tienen 8 s.",
     "Si el robo es con el rival organizado, se permite un pase de seguridad al POR (cuenta como inicio)."
    ],
    "puntuacion": "Azules: gol en transición antes de 8 s = 3; tiro = 1. Rojos: gol = 1; recuperar en 5 s tras perder = 1.",
@@ -11763,14 +11763,14 @@
     "10 s para finalizar."
    ],
    "material": [
-    "2 porterías",
+    "2 arcos",
     "4 conos",
     "petos",
-    "balones en ambas porterías"
+    "balones en ambos arcos"
    ],
    "carga": "alta",
    "frame": {
-    "texto": "Transición 4v3 → 3v2: los rojos atacan 4v3; si los azules roban, salen 3v2 contra la otra portería y tienen 8 s.",
+    "texto": "Transición 4v3 → 3v2: los rojos atacan 4v3; si los azules roban, salen 3v2 contra el otro arco y tienen 8 s.",
     "eq": [
      {
       "r": "POR",
@@ -11871,7 +11871,7 @@
    }
   },
   "categorias": {
-   "bf": "\"Robo y voy a portería\".",
+   "bf": "\"Robo y voy al arco\".",
    "s13": "Decisión vertical o apoyo en juegos reducidos.",
    "s15": "Roles en el robo: profundidad y apoyo.",
    "s17": "Roles fijos y lectura del desorden rival.",
@@ -11901,7 +11901,7 @@
   "consejos": [
    {
     "autor": "Arne Slot (CV)",
-    "idea": "Los primeros segundos tras recuperar son de ataque: busca la portería enseguida.",
+    "idea": "Los primeros segundos tras recuperar son de ataque: busca el arco enseguida.",
     "url": "https://learning.coachesvoice.com/cv/arne-slot-liverpool-tactics/",
     "estado": "verificado"
    },
@@ -12788,7 +12788,7 @@
     "Sin recuperador."
    ],
    "material": [
-    "1 portería",
+    "1 arco",
     "5 conos",
     "petos",
     "balones en la línea de salida"
@@ -12916,7 +12916,7 @@
    },
    {
     "autor": "Arne Slot (CV)",
-    "idea": "Los primeros segundos tras recuperar son de ataque: busca la portería enseguida.",
+    "idea": "Los primeros segundos tras recuperar son de ataque: busca el arco enseguida.",
     "url": "https://learning.coachesvoice.com/cv/arne-slot-liverpool-tactics/",
     "estado": "verificado"
    },
@@ -12930,7 +12930,7 @@
   "evaluacion": [
    {
     "tipo": "situacion",
-    "enunciado": "3v2: el 10 conduce y el RDCI sale a buscar él; el RDCD se queda entre el 9 y la portería. ¿Qué hace el 10?",
+    "enunciado": "3v2: el 10 conduce y el RDCI sale a buscar él; el RDCD se queda entre el 9 y el arco. ¿Qué hace el 10?",
     "frame": {
      "texto": "Defensor comprometido.",
      "eq": [
@@ -15337,7 +15337,7 @@
     },
     "opciones": [
      {
-      "texto": "En la frontal, a unos 18–20 m de la portería",
+      "texto": "En la frontal, a unos 18–20 m del arco",
       "marca": [
        86,
        34
@@ -17064,7 +17064,7 @@
   },
   "concepto": [
    "El saque de banda largo es un saque lanzado como un centro al área, normalmente desde el último tercio. En la Premier League 2025-26 la media llegó a 3,03 saques largos al área por partido, casi el doble del máximo anterior en 10 años, con el xG por partido más alto registrado (Opta).",
-   "La estructura más común: un jugador alto prolonga en el primer palo, dos rematadores atacan el segundo palo, alguien ocupa al portero, uno espera el rechace y dos vigilan la contra. Como no hay fuera de juego en el saque de banda, los atacantes pueden colocarse cerca de la portería.",
+   "La estructura más común: un jugador alto prolonga en el primer palo, dos rematadores atacan el segundo palo, alguien ocupa al portero, uno espera el rechace y dos vigilan la contra. Como no hay fuera de juego en el saque de banda, los atacantes pueden colocarse cerca del arco.",
    "Desde 2026/27 la IFAB aplica una cuenta atrás de 5 s al saque de banda demorado: si no se saca a tiempo, pasa al rival. En Sub-15 hay que dosificar el cabeceo; el saque largo solo tiene sentido si hay un lanzador con alcance real."
   ],
   "claves": [
@@ -17990,7 +17990,7 @@
       ]
      },
      {
-      "texto": "Rematar de espaldas a la portería",
+      "texto": "Rematar de espaldas al arco",
       "marca": [
        104,
        28
@@ -18920,7 +18920,7 @@
    "duracion": "Fase 1: 12'; fase 2: 3 × 5' / 2' rec.",
    "objetivo": "Automatizar la rutina de ataque (directo y lateral) y la colocación defensiva.",
    "reglas": [
-    "Fase 1: picas como barrera a 9,15 m; cada lanzador alterna directo y centro.",
+    "Fase 1: estacas como barrera a 9,15 m; cada lanzador alterna directo y centro.",
     "Fase 2: barrera real; el portero coloca la barrera en menos de 10 s.",
     "En los laterales, la línea defensiva se coloca entre el punto penal y el borde del área."
    ],
@@ -18934,7 +18934,7 @@
     "Distancias de 18–20 m."
    ],
    "material": [
-    "4 picas o maniquíes",
+    "4 estacas o maniquíes",
     "conos",
     "balones"
    ],
@@ -20926,10 +20926,10 @@
     "Sin cuenta atrás."
    ],
    "material": [
-    "2 porterías",
+    "2 arcos",
     "4 conos",
     "petos",
-    "balones en la portería azul"
+    "balones en el arco azul"
    ],
    "carga": "media",
    "frame": {

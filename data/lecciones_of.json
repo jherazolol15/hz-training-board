@@ -1099,7 +1099,7 @@
    ],
    "puntuacion": "Fase A: 1 punto por pase que supere una línea de defensores. Fase B: pared + pase al tercer jugador = 2 puntos.",
    "progresiones": [
-    "Miniporterías en las líneas finales en lugar de comodines.",
+    "Miniarcos en las líneas finales en lugar de comodines.",
     "Máximo dos toques.",
     "Fase C libre: el equipo elige el modelo, pero debe haber siempre un jugador en el carril más alejado del balón."
    ],
@@ -2501,7 +2501,7 @@
    "reglas": [
     "Cada acción empieza con saque de meta del POR.",
     "Azules: POR, DCI, DCD, 6, LI, LD, 10 y 8. Rojos: 2 delanteros, 1 mediapunta y 2 volantes.",
-    "Si los rojos roban, atacan la portería grande con 8 s para finalizar.",
+    "Si los rojos roban, atacan el arco grande con 8 s para finalizar.",
     "Fuera de juego desde la franja de recepción."
    ],
    "puntuacion": "Azules: 1 punto si un interior recibe de cara en la franja x 35–52,5; 2 puntos si cruzan la mitad de campo conduciendo. Rojos: gol = 2 puntos.",
@@ -2516,14 +2516,14 @@
     "Permitir al POR conducir fuera del área."
    ],
    "material": [
-    "Portería grande",
+    "Arco grande",
     "5 conos",
     "petos",
     "balones junto al poste"
    ],
    "carga": "media",
    "frame": {
-    "texto": "Medio campo. Franja de puntuación x 35–52,5 (conos). Rojos atacan la portería grande si roban.",
+    "texto": "Medio campo. Franja de puntuación x 35–52,5 (conos). Rojos atacan el arco grande si roban.",
     "eq": [
      {
       "r": "POR",
@@ -2827,7 +2827,7 @@
    },
    {
     "tipo": "situacion",
-    "enunciado": "El LI se ha metido por dentro junto al 6 (box). ¿Dónde debe estar el EI?",
+    "enunciado": "El LI se metió por dentro junto al 6 (box). ¿Dónde debe estar el EI?",
     "frame": {
      "texto": "Estructura 3-2-2-3 en construcción.",
      "eq": [
@@ -3895,7 +3895,7 @@
    ],
    "puntuacion": "1 punto por 8 pases; 2 puntos si el lateral invertido recibe de cara y juega a la franja 3.",
    "progresiones": [
-    "Transición a dos porterías.",
+    "Transición a dos arcos.",
     "Quitar un comodín.",
     "Máximo dos toques para el lateral invertido."
    ],
@@ -4411,7 +4411,7 @@
   "problema": {
    "enunciado": "Saque de meta. El rival presiona con tres jugadores en el borde del área. Antes de ver la teoría: ¿cuántos son abajo contando al portero y quién debería quedar libre?",
    "frame": {
-    "texto": "Saque de meta. El rival presiona con tres jugadores en el borde del área. ¿Cuántos sois abajo contando al portero, y quién quedará libre?",
+    "texto": "Saque de meta. El rival presiona con tres jugadores en el borde del área. ¿Cuántos jugadores tienes abajo contando al portero, y quién quedará libre?",
     "eq": [
      {
       "r": "POR",
@@ -5277,7 +5277,7 @@
     "Cada acción empieza con saque de meta; los rojos esperan fuera del área hasta que el balón está en juego.",
     "Cuenta de 5 s para sacar desde que el portero tiene el balón (regla 2026/27); si no saca, punto para los rojos.",
     "Si el portero bloca con las manos, tiene 8 s para soltar.",
-    "Si los rojos roban, tienen 6 s para marcar en la portería grande."
+    "Si los rojos roban, tienen 6 s para marcar en el arco grande."
    ],
    "puntuacion": "Azules: 1 punto si conducen o pasan a la franja de llegada. Rojos: gol = 2 puntos.",
    "progresiones": [
@@ -5290,10 +5290,10 @@
     "Quitar la cuenta de 5 s."
    ],
    "material": [
-    "Portería grande",
+    "Arco grande",
     "6 conos",
     "petos",
-    "balones junto a la portería"
+    "balones junto al arco"
    ],
    "carga": "media",
    "frame": {
@@ -5459,7 +5459,7 @@
     "enunciado": "Tu portero atrapa un centro y, para calmar el partido, retiene el balón con las manos 9 segundos. ¿Qué decide el árbitro (Reglas 2025/26)?",
     "opciones": [
      "Tiro libre indirecto en el área",
-     "Saque de esquina para el rival",
+     "Tiro de esquina para el rival",
      "Nada: solo una advertencia verbal"
     ],
     "correcta": 1,
@@ -6895,10 +6895,10 @@
    "reglas": [
     "El rival presiona alto en 1-4-4-2 sin laterales.",
     "Bloque 1: salida lavolpiana. Bloque 2: rotación del interior a la banda. Bloque 3: centrales abiertos y 6 libre.",
-    "Si el rival roba, tiene 8 s para finalizar en la portería grande.",
-    "Los azules atacan dos miniporterías en la línea final."
+    "Si el rival roba, tiene 8 s para finalizar en el arco grande.",
+    "Los azules atacan dos miniarcos en la línea final."
    ],
-   "puntuacion": "Azules: gol en miniportería = 1; si nace de la solución del bloque = 2. Rival: gol = 2.",
+   "puntuacion": "Azules: gol en miniarco = 1; si nace de la solución del bloque = 2. Rival: gol = 2.",
    "progresiones": [
     "Último bloque libre: el equipo elige la solución.",
     "El rival puede ajustar (adelantar un mediocentro sobre el 6)."
@@ -6908,8 +6908,8 @@
     "El rival presiona solo con los dos delanteros los primeros 2'."
    ],
    "material": [
-    "Portería grande",
-    "2 miniporterías",
+    "Arco grande",
+    "2 miniarcos",
     "petos",
     "balones"
    ],
@@ -8366,7 +8366,7 @@
    "objetivo": "Encontrar al libre tras cada salto de la presión en espejo.",
    "reglas": [
     "Saque de meta del POR; los rojos presionan en 1-4-3-3 (tres delanteros + tres medios + un central que sigue al 9).",
-    "Si los rojos roban, tienen 8 s para marcar en la portería grande.",
+    "Si los rojos roban, tienen 8 s para marcar en el arco grande.",
     "Fuera de juego en la franja de llegada."
    ],
    "puntuacion": "Azules: 1 punto si un jugador recibe de cara en la franja de llegada; 2 si la jugada incluye un tercer hombre. Rojos: gol = 2.",
@@ -8379,7 +8379,7 @@
     "Rojos sin carrera curva: presionan recto."
    ],
    "material": [
-    "Portería grande",
+    "Arco grande",
     "4 conos",
     "petos",
     "balones"
@@ -9010,7 +9010,7 @@
    },
    {
     "tipo": "opcion",
-    "enunciado": "Juegas contra un 1-4-3-3 que presiona con tres y empareja los medios. Llevas 10' y has perdido tres balones en tu salida. ¿Qué haces?",
+    "enunciado": "Juegas contra un 1-4-3-3 que presiona con tres y empareja los medios. Llevas 10' y ya perdiste tres balones en tu salida. ¿Qué haces?",
     "opciones": [
      "Insistir igual: la salida corta es innegociable",
      "Alternar con el largo planificado al 9 y a la espalda de los laterales, con segundas jugadas",
@@ -9909,7 +9909,7 @@
    "progresiones": [
     "El 9 comodín juega 1v1 con un central rojo.",
     "Los rojos pueden intercambiar marcas.",
-    "Añadir portería grande al final."
+    "Añadir arco grande al final."
    ],
    "regresiones": [
     "Añadir un comodín interior para los azules.",
@@ -10665,7 +10665,7 @@
    }
   },
   "concepto": [
-   "El carril interior es el carril entre el centro y la banda (en nuestro campo, y 13,84–24,84 y 43,16–54,16). Desde ahí se tiene ángulo de pase hacia los dos lados, visión de portería y pases difíciles de leer para el rival. El término viene del alemán Halbraum.",
+   "El carril interior es el carril entre el centro y la banda (en nuestro campo, y 13,84–24,84 y 43,16–54,16). Desde ahí se tiene ángulo de pase hacia los dos lados, visión del arco y pases difíciles de leer para el rival. El término viene del alemán Halbraum.",
    "El bolsillo (pocket) es un espacio pequeño entre la línea de medios y la de defensas rivales, casi siempre en el carril interior, donde un jugador recibe sin marca directa. Contra un 1-4-4-2 está entre el volante, el mediocentro, el lateral y el central del mismo lado.",
    "Recibir en el bolsillo obliga al rival a decidir: si sale un central, queda su espalda; si sale un medio, se abre el pase al siguiente compañero; si nadie sale, el receptor gira y encara. Por eso el perfil corporal al recibir es tan importante como la posición."
   ],
@@ -11324,13 +11324,13 @@
    ],
    "material": [
     "10 conos",
-    "portería con portero",
+    "arco con portero",
     "petos",
     "balones"
    ],
    "carga": "media",
    "frame": {
-    "texto": "50 × 40 m en tres zonas: salida (18 m), bolsillos (12 m) y final (20 m) con portería.",
+    "texto": "50 × 40 m en tres zonas: salida (18 m), bolsillos (12 m) y final (20 m) con arco.",
     "eq": [
      {
       "r": "DCI",
@@ -11504,7 +11504,7 @@
    "tecnica": "Recepción de lado con el pie lejano al rival.",
    "fisico": "≈133 m²/jugador (15 en 2.000 m²); RPE 5-6.",
    "cognitivo": "Escanear antes de recibir: ¿sale el central o el medio?",
-   "consigna": "Recibe de lado, mirando la portería, lejos del rival."
+   "consigna": "Recibe de lado, mirando el arco, lejos del rival."
   },
   "colombia": "Lorenzo quiere a Luis Díaz por dentro, rodeado de compañeros, y en la Copa América 2024 James jugó de enganche: dos ejemplos de la Selección recibiendo en los carriles interiores y entre líneas. Sirven como referencia cercana para los interiores del juvenil.",
   "consejos": [
@@ -12001,7 +12001,7 @@
   "titulo": "Sobrecarga y cambio de orientación",
   "resumen": "Acumular jugadores en un lado para atraer al rival y cambiar al lado débil, donde un compañero aislado ataca con espacio.",
   "problema": {
-   "enunciado": "Atacas con cinco jugadores por la izquierda y el rival se ha desplazado con todos los suyos. Antes de ver la teoría: ¿dónde está ahora la ventaja y cómo llegas a ella?",
+   "enunciado": "Atacas con cinco jugadores por la izquierda y el rival se desplazó con todos los suyos. Antes de ver la teoría: ¿dónde está ahora la ventaja y cómo llegas a ella?",
    "frame": {
     "texto": "Sobrecarga en la izquierda.",
     "eq": [
@@ -12797,7 +12797,7 @@
    ],
    "material": [
     "10 conos",
-    "portería grande",
+    "arco grande",
     "petos",
     "balones"
    ],
@@ -13295,7 +13295,7 @@
    },
    {
     "tipo": "situacion",
-    "enunciado": "Diagnóstico: atacas por la izquierda y tu ED se ha metido por dentro. ¿Dónde debería estar?",
+    "enunciado": "Diagnóstico: atacas por la izquierda y tu ED se metió por dentro. ¿Dónde debería estar?",
     "frame": {
      "texto": "El ED cerrado hacia el centro.",
      "eq": [
@@ -13601,7 +13601,7 @@
    }
   },
   "concepto": [
-   "El tercer hombre es una combinación de tres jugadores: A pasa a B; B devuelve o descarga de primera; C, que se movió sin balón, recibe de cara y supera la línea. FIFA lo describe en cuatro fases: pase inicial vertical, pase de apoyo, carrera del tercero y pase final de cara a portería.",
+   "El tercer hombre es una combinación de tres jugadores: A pasa a B; B devuelve o descarga de primera; C, que se movió sin balón, recibe de cara y supera la línea. FIFA lo describe en cuatro fases: pase inicial vertical, pase de apoyo, carrera del tercero y pase final de cara al arco.",
    "Su fuerza está en que el rival defiende al receptor directo (B) y no al que llega (C). Guardiola lo resume así: pasar a quien puede dar el pase que tú no puedes. Sirve en la salida (POR → DCD → 6 → lateral), en la progresión (central → 9 que baja → interior) y en el último tercio.",
    "La clave es el tiempo: C arranca cuando el balón sale del pie de A, no antes; B descarga de primera; y A juega tenso al pie que facilita la descarga."
   ],
@@ -13616,7 +13616,7 @@
    "B controla el balón en lugar de descargar de primera. Corrección: escanear antes y descargar al primer toque.",
    "C corre antes de tiempo y queda en fuera de juego o marcado. Corrección: arrancar con el pase de A.",
    "El pase inicial es flojo y el defensor anticipa. Corrección: pase tenso al pie lejano del defensor.",
-   "C llega parado o de espaldas. Corrección: llegar en carrera y perfilado hacia portería."
+   "C llega parado o de espaldas. Corrección: llegar en carrera y perfilado hacia el arco."
   ],
   "pizarra": {
    "titulo": "DCI → 9 → 10 → EI",
@@ -14048,7 +14048,7 @@
      "material": []
     },
     {
-     "texto": "El 10, de cara a portería, rompe la línea con un pase al EI a la espalda del lateral. A pasó a B, B descargó y C recibió de cara.",
+     "texto": "El 10, de cara al arco, rompe la línea con un pase al EI a la espalda del lateral. A pasó a B, B descargó y C recibió de cara.",
      "eq": [
       {
        "r": "POR",
@@ -14205,7 +14205,7 @@
    ],
    "puntuacion": "Cada tercer hombre que cambia de zona = 1 punto; si B descarga de primera = 2.",
    "progresiones": [
-    "Añadir porterías en los extremos.",
+    "Añadir arcos en los extremos.",
     "B solo puede jugar a un toque.",
     "Reducir a 25 × 18 m."
    ],
@@ -14448,7 +14448,7 @@
       ]
      },
      {
-      "texto": "Girarse hacia la portería",
+      "texto": "Girarse hacia el arco",
       "marca": [
        60,
        34
@@ -14673,7 +14673,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "El tercer hombre debe llegar de cara y en movimiento. El 10, quieto dentro del área, no está conectado con la descarga; el LD recibiría lejos de portería.",
+    "explicacion": "El tercer hombre debe llegar de cara y en movimiento. El 10, quieto dentro del área, no está conectado con la descarga; el LD recibiría lejos del arco.",
     "nivel": 3
    }
   ],
@@ -15481,9 +15481,9 @@
    "reglas": [
     "Un portero o central lanza largo a la zona de 15 × 15 m.",
     "Dentro, el 9 azul contra un central rojo; alrededor, dos interiores azules contra dos medios rojos.",
-    "Quien gane el segundo balón ataca la portería contraria."
+    "Quien gane el segundo balón ataca el arco contrario."
    ],
-   "puntuacion": "Azules: ganar el segundo balón y finalizar antes de 8 s = 2 puntos; gol normal = 1. Rojos: recuperar y meter un pase a la portería del lanzador = 1.",
+   "puntuacion": "Azules: ganar el segundo balón y finalizar antes de 8 s = 2 puntos; gol normal = 1. Rojos: recuperar y meter un pase al arco del lanzador = 1.",
    "progresiones": [
     "Añadir extremos azules y un lateral rojo.",
     "El lanzador elige zona (centro o banda) según dónde gana el duelo."
@@ -15493,7 +15493,7 @@
     "Interiores sin oposición los primeros 2'."
    ],
    "material": [
-    "2 porterías",
+    "2 arcos",
     "4 conos",
     "petos",
     "balones de talla adecuada"
@@ -16786,7 +16786,7 @@
     "Ampliar a 65 × 50 m."
    ],
    "material": [
-    "2 porterías",
+    "2 arcos",
     "4 conos",
     "petos de 3 colores",
     "balones"

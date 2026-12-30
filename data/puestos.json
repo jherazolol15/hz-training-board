@@ -230,7 +230,7 @@
     "duracion": "4 × 4' / 2' rec.",
     "objetivo": "Fijar y soltar con superioridad abajo.",
     "reglas": [
-     "Los azules salen desde el saque de meta; los rojos presionan y, si roban, atacan la portería.",
+     "Los azules salen desde el saque de meta; los rojos presionan y, si roban, atacan el arco.",
      "Cuenta de 5 s desde que el portero tiene el balón (regla 2026/27).",
      "El portero debe fijar al menos a un presionador antes de pasar."
     ],
@@ -244,7 +244,7 @@
      "Sin cuenta de tiempo."
     ],
     "material": [
-     "porterías",
+     "arcos",
      "conos",
      "petos de 2 colores",
      "balones"
@@ -576,11 +576,11 @@
     "duracion": "4 × 4' / 2' rec.",
     "objetivo": "Decidir cuándo sube el 2 y cuándo mantiene la vigilancia.",
     "reglas": [
-     "Los azules atacan una portería; los rojos contraatacan hacia dos mini-porterías en la línea de medio campo.",
+     "Los azules atacan un arco; los rojos contraatacan hacia dos miniarcos en la línea de medio campo.",
      "Si el 2 pasa la línea de medio campo, el 5 o el 6 deben quedar con el 4 detrás del balón.",
      "El entrenador grita «pérdida» al azar: el 2 tiene 5 s para volver a su posición o cerrar por dentro."
     ],
-    "puntuacion": "Gol azul = 1; gol azul con vigilancia correcta = 2; contragolpe rojo que llega a una mini-portería = 2 puntos rojos.",
+    "puntuacion": "Gol azul = 1; gol azul con vigilancia correcta = 2; contragolpe rojo que llega a un miniarco = 2 puntos rojos.",
     "progresiones": [
      "Los rojos añaden un extremo muy abierto por la izquierda.",
      "Regla de Juan: si el balón va por el centro pueden subir los dos laterales; si va por una banda, solo el de ese lado."
@@ -590,8 +590,8 @@
      "Sin límite de 5 s para volver."
     ],
     "material": [
-     "2 porterías",
-     "2 mini-porterías",
+     "2 arcos",
+     "2 miniarcos",
      "conos",
      "petos de 2 colores",
      "balones"
@@ -889,11 +889,11 @@
     "duracion": "4 × 4' / 2' rec.",
     "objetivo": "Decidir cuándo sube el 3 y cuándo mantiene la vigilancia.",
     "reglas": [
-     "Los azules atacan una portería; los rojos contraatacan hacia dos mini-porterías en la línea de medio campo.",
+     "Los azules atacan un arco; los rojos contraatacan hacia dos miniarcos en la línea de medio campo.",
      "Si el 3 pasa la línea de medio campo, el 2 o el 6 deben quedar con el 4 y el 5 detrás del balón.",
      "El entrenador grita «pérdida» al azar: el 3 tiene 5 s para volver o cerrar por dentro."
     ],
-    "puntuacion": "Gol azul = 1; gol azul con vigilancia correcta = 2; contragolpe rojo que llega a una mini-portería = 2 para los rojos.",
+    "puntuacion": "Gol azul = 1; gol azul con vigilancia correcta = 2; contragolpe rojo que llega a un miniarco = 2 para los rojos.",
     "progresiones": [
      "Los rojos añaden un extremo muy abierto por la derecha.",
      "Regla de Juan: si el balón va por el centro pueden subir los dos laterales; si va por una banda, solo el de ese lado."
@@ -903,11 +903,11 @@
      "Sin límite de 5 s."
     ],
     "material": [
-     "porterías",
+     "arcos",
      "conos",
      "petos de 2 colores",
      "balones",
-     "mini-porterías"
+     "miniarcos"
     ],
     "nota": "Propuesta de ejercicio, sin validar en campo."
    },
@@ -1210,11 +1210,11 @@
      40,
      30
     ],
-    "jugadores": "6 azules (POR, 4, 5, 2, 3 y 6) contra 4 rojos (2 delanteros y 2 apoyos) y portería",
+    "jugadores": "6 azules (POR, 4, 5, 2, 3 y 6) contra 4 rojos (2 delanteros y 2 apoyos) y arco",
     "duracion": "4 × 4' / 2' rec.",
     "objetivo": "Decidir con el 5 quién achica y quién cubre.",
     "reglas": [
-     "Los rojos atacan una portería; los azules defienden y salen jugando.",
+     "Los rojos atacan un arco; los azules defienden y salen jugando.",
      "Si un delantero recibe de espaldas, uno de los centrales sale a presionar y el otro cubre.",
      "El central que cubre debe nombrar su acción antes de que el delantero reciba."
     ],
@@ -1228,7 +1228,7 @@
      "Sin límite de tiempo en la decisión."
     ],
     "material": [
-     "porterías",
+     "arcos",
      "conos",
      "petos de 2 colores",
      "balones"
@@ -1553,7 +1553,7 @@
      "Sin mínimo de conducción."
     ],
     "material": [
-     "porterías",
+     "arcos",
      "conos",
      "petos de 2 colores",
      "balones"
@@ -1874,7 +1874,7 @@
      "Si las dos puntas presionan a los centrales, el 6 se ofrece entre ellas; si no, se incrusta.",
      "El 6 tiene dos toques como máximo."
     ],
-    "puntuacion": "Cruce con control = 1; cruce con pase al 8 desde el 6 = 2; pérdida y gol rojo en mini-portería = 2 para los rojos.",
+    "puntuacion": "Cruce con control = 1; cruce con pase al 8 desde el 6 = 2; pérdida y gol rojo en miniarco = 2 para los rojos.",
     "progresiones": [
      "Un tercer rojo presiona al 6 por detrás.",
      "El 8 también tiene dos toques."
@@ -1884,11 +1884,11 @@
      "Solo dos rojos presionan."
     ],
     "material": [
-     "porterías",
+     "arcos",
      "conos",
      "petos de 2 colores",
      "balones",
-     "mini-porterías"
+     "miniarcos"
     ],
     "nota": "Propuesta de ejercicio, sin validar en campo."
    },
@@ -2197,7 +2197,7 @@
      "Sin límite de toques."
     ],
     "material": [
-     "porterías",
+     "arcos",
      "conos",
      "petos de 2 colores",
      "balones"
@@ -2512,7 +2512,7 @@
      "Sin límite de toques."
     ],
     "material": [
-     "porterías",
+     "arcos",
      "conos",
      "petos de 2 colores",
      "balones"
@@ -2808,7 +2808,7 @@
      "Sin límite de toques."
     ],
     "material": [
-     "porterías",
+     "arcos",
      "conos",
      "petos de 2 colores",
      "balones"
@@ -3109,7 +3109,7 @@
      "Sin límite de toques."
     ],
     "material": [
-     "porterías",
+     "arcos",
      "conos",
      "petos de 2 colores",
      "balones"
@@ -3411,7 +3411,7 @@
      "Sin límite de toques."
     ],
     "material": [
-     "porterías",
+     "arcos",
      "conos",
      "petos de 2 colores",
      "balones"

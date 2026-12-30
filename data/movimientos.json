@@ -3776,7 +3776,7 @@
     ]
    },
    {
-    "texto": "El LD recibe libre y conduce hacia campo rival; el ED fija al lateral. Hemos alejado el balón de la presión.",
+    "texto": "El LD recibe libre y conduce hacia campo rival; el ED fija al lateral. Alejamos el balón de la presión.",
     "eq": [
      {
       "r": "LI",
@@ -4041,7 +4041,7 @@
     ]
    },
    {
-    "texto": "El RLI salta a frenar al 8 y deja solo al ED: el defensor ha quedado fijado.",
+    "texto": "El RLI salta a frenar al 8 y deja solo al ED: el defensor quedó fijado.",
     "eq": [
      {
       "r": "8",
@@ -4637,7 +4637,7 @@
   "id": "llegada-segunda-linea",
   "nombre": "Llegada de segunda línea",
   "fase": "of",
-  "descripcion": "Los medios entran al área desde atrás en el momento justo, cuando la defensa rival ya fue arrastrada hacia su portería. Resume el principio del ADN Jaguares para Z3: 'aparecer, llegar, no estar'.",
+  "descripcion": "Los medios entran al área desde atrás en el momento justo, cuando la defensa rival ya fue arrastrada hacia su arco. Resume el principio del ADN Jaguares para Z3: 'aparecer, llegar, no estar'.",
   "cuando": [
    "El balón está en banda o en línea de fondo y va a llegar un centro o un pase atrás.",
    "Los delanteros fijan a los centrales.",
@@ -4647,7 +4647,7 @@
    "Llegar, no estar: entrar en carrera en el último momento.",
    "Ocupar los espacios que dejan los defensores que retroceden (frontal, punto penal).",
    "Sincronizar con el centrador: arrancar cuando levanta la cabeza.",
-   "Rematar de primera, colocado y a portería."
+   "Rematar de primera, colocado y al arco."
   ],
   "errores": [
    "Estar quieto en el área desde antes: el defensor ya lo marcó.",
@@ -4729,7 +4729,7 @@
     "flechas": []
    },
    {
-    "texto": "El 9 ataca el primer palo y arrastra a los dos centrales hacia su portería. El 8 y el 10 aún no entran.",
+    "texto": "El 9 ataca el primer palo y arrastra a los dos centrales hacia su arco. El 8 y el 10 aún no entran.",
     "eq": [
      {
       "r": "ED",
@@ -5375,7 +5375,7 @@
   "descripcion": "Finalización desde banda: el centrador elige entre el centro al área y el pase atrás raso a la zona que dejan libre los defensores que retroceden. El pase atrás desde línea de fondo es una de las acciones de más peligro en el último tercio.",
   "cuando": [
    "El extremo o el lateral llega a línea de fondo o a la altura del área.",
-   "La defensa rival corre hacia su portería.",
+   "La defensa rival corre hacia su arco.",
    "Hay compañeros llegando de segunda línea."
   ],
   "claves": [
@@ -5465,7 +5465,7 @@
     "flechas": []
    },
    {
-    "texto": "Los defensores rojos corren hacia su portería para cerrar el primer palo y el segundo palo: el espacio queda detrás de ellos.",
+    "texto": "Los defensores rojos corren hacia su arco para cerrar el primer palo y el segundo palo: el espacio queda detrás de ellos.",
     "eq": [
      {
       "r": "ED",
@@ -6162,7 +6162,7 @@
    "Cobertura a una distancia que permita llegar (5–8 m), detrás y por dentro.",
    "El que cubre sale antes de que el atacante entre en zona de remate.",
    "Permuta en cadena: el siguiente ocupa el espacio del que salió.",
-   "El defensor superado vuelve por dentro, hacia su portería."
+   "El defensor superado vuelve por dentro, hacia su arco."
   ],
   "errores": [
    "Cobertura demasiado lejana o en la misma línea que el compañero.",
@@ -7243,7 +7243,7 @@
   "id": "achique",
   "nombre": "Achique (salida de la línea)",
   "fase": "def",
-  "descripcion": "La línea defensiva sale hacia adelante de forma coordinada para reducir el espacio entre líneas y alejar al rival de la portería. El ADN Jaguares lo fija para Z1: ante un pase atrás del rival, achique.",
+  "descripcion": "La línea defensiva sale hacia adelante de forma coordinada para reducir el espacio entre líneas y alejar al rival del arco. El ADN Jaguares lo fija para Z1: ante un pase atrás del rival, achique.",
   "cuando": [
    "Pase atrás del rival (señal principal).",
    "Balón despejado lejos del área.",
@@ -8655,7 +8655,7 @@
    "Pérdida en Z2A o con el equipo muy desplegado."
   ],
   "claves": [
-   "Correr hacia la portería propia, por dentro, no hacia el balón.",
+   "Correr hacia el arco propio, por dentro, no hacia el balón.",
    "Pasar todos la línea del balón y luego reorganizar.",
    "Los más cercanos al balón frenan (temporizan); los demás cierran el centro.",
    "Recolocarse por zonas, no buscando a 'su' marca."
@@ -8748,7 +8748,7 @@
     "flechas": []
    },
    {
-    "texto": "Todos corren hacia nuestra portería por el camino más corto, por dentro, hacia el carril central. El 6 cierra el pasillo del R6; los centrales retroceden temporizando.",
+    "texto": "Todos corren hacia nuestro arco por el camino más corto, por dentro, hacia el carril central. El 6 cierra el pasillo del R6; los centrales retroceden temporizando.",
     "eq": [
      {
       "r": "8",

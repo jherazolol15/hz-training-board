@@ -7,7 +7,7 @@
   "titulo": "Principios fundamentales del juego",
   "resumen": "Los 10 principios tácticos (5 ofensivos y 5 defensivos) y las escalas atacante/defensor 1 y 2: el idioma de base de toda la Academia.",
   "concepto": [
-   "El Manual juvenil de CONMEBOL ordena los principios en niveles: generales (buscar superioridad y evitar inferioridad o igualdad), operativos (conservar, construir, crear y finalizar; recuperar, impedir la progresión y proteger la portería), fundamentales y específicos (los que dicta nuestro modelo de juego).",
+   "El Manual juvenil de CONMEBOL ordena los principios en niveles: generales (buscar superioridad y evitar inferioridad o igualdad), operativos (conservar, construir, crear y finalizar; recuperar, impedir la progresión y proteger el arco), fundamentales y específicos (los que dicta nuestro modelo de juego).",
    "Los fundamentales son 10 y son los que mide el test FUT-SAT. Ofensivos: penetración, cobertura ofensiva, movilidad, espacio y unidad ofensiva. Defensivos: contención, cobertura defensiva, equilibrio, concentración y unidad defensiva. Algunas versiones recientes añaden la amplitud con y sin balón.",
    "La FIFA (Talent Coach Programme) los baja a la escala del jugador: Atacante 1 es el portador y Atacante 2 los apoyos cercanos; Defensor 1 es quien presiona y Defensor 2 quien cubre. Los roles cambian con cada pase: el jugador debe reubicarse en cada instante."
   ],
@@ -30,7 +30,7 @@
    "titulo": "3v3 + POR: los roles cambian con el balón",
    "frames": [
     {
-     "texto": "El 8 conduce hacia la portería (A1, penetración). R6 sale a contener (D1), RDCI cubre en diagonal (D2) y RDCD equilibra cerrando el centro.",
+     "texto": "El 8 conduce hacia el arco (A1, penetración). R6 sale a contener (D1), RDCI cubre en diagonal (D2) y RDCD equilibra cerrando el centro.",
      "eq": [
       {
        "r": "8",
@@ -447,10 +447,10 @@
    "duracion": "3 × 4' / 2' rec. (el test original es 1 × 4')",
    "objetivo": "Reconocer y aplicar los 10 principios en la escala jugador (A1/A2, D1/D2).",
    "reglas": [
-    "Porterías reglamentarias o de 5 m con portero.",
+    "Arcos reglamentarios o de 5 m con portero.",
     "Saque del portero tras gol o balón fuera.",
     "El entrenador congela 3 veces por bloque y pregunta '¿quién es el D2?' o '¿quién da cobertura ofensiva?'.",
-    "Grabar en vídeo si se quiere codificar el test (IRT)."
+    "Grabar en video si se quiere codificar el test (IRT)."
    ],
    "puntuacion": "Gol = 1. Robo con D1 que temporiza y D2 que cubre = 1 punto extra para el equipo que defiende.",
    "progresiones": [
@@ -462,14 +462,14 @@
     "Espacio 30×22 m."
    ],
    "material": [
-    "2 porterías",
+    "2 arcos",
     "4 conos",
     "petos de 2 colores",
     "balones"
    ],
    "carga": "media",
    "frame": {
-    "texto": "FUT-SAT: GR+3 vs 3+GR en 36×27 m (porterías en los fondos).",
+    "texto": "FUT-SAT: GR+3 vs 3+GR en 36×27 m (arcos en los fondos).",
     "eq": [
      {
       "r": "POR",
@@ -558,7 +558,7 @@
    "bf": "Solo atacante 1/defensor 1 en 1v1 y 2v1 jugados; sin nombres técnicos.",
    "s13": "Los 10 principios con juegos 3v3 y preguntas; FUT-SAT como juego-test.",
    "s15": "Núcleo: principios + escalas A1/A2/D1/D2 en 4v4 a 7v7; vocabulario común.",
-   "s17": "Principios ligados a subprincipios del modelo 1-4-3-3; diagnóstico con vídeo.",
+   "s17": "Principios ligados a subprincipios del modelo 1-4-3-3; diagnóstico con video.",
    "s20": "Repaso exprés y uso como código de corrección en partido.",
    "s23": "Referencia: lectura de partidos por principios.",
    "pro": "Referencia: análisis del rival y del propio equipo por principios."
@@ -582,7 +582,7 @@
    "cognitivo": "Reasignar el rol tras cada pase; responder preguntas en las congelaciones.",
    "consigna": "Si no tienes ayuda, frena al rival y espera a tu compañero."
   },
-  "colombia": "La Sub-17 campeona sudamericana 2026 (4-0 a Argentina) es apenas mayor que la categoría 2011 de Jaguares: sus duelos y coberturas son un buen material para pausar vídeo y nombrar D1/D2.",
+  "colombia": "La Sub-17 campeona sudamericana 2026 (4-0 a Argentina) es apenas mayor que la categoría 2011 de Jaguares: sus duelos y coberturas son un buen material para pausar video y nombrar D1/D2.",
   "consejos": [
    {
     "autor": "La Masia (FC Barcelona)",
@@ -704,7 +704,7 @@
     "tipo": "situacion",
     "enunciado": "El 8 conduce y R6 le sale. ¿Dónde se coloca el 10 para dar cobertura ofensiva?",
     "frame": {
-     "texto": "El 8 conduce hacia la portería (A1, penetración). R6 sale a contener (D1), RDCI cubre en diagonal (D2) y RDCD equilibra cerrando el centro.",
+     "texto": "El 8 conduce hacia el arco (A1, penetración). R6 sale a contener (D1), RDCI cubre en diagonal (D2) y RDCD equilibra cerrando el centro.",
      "eq": [
       {
        "r": "8",
@@ -1493,7 +1493,7 @@
     ],
     "defensa": [
      "Uno mide y manda la línea; el otro cubre.",
-     "Defienden el área: posición entre rival y portería."
+     "Defienden el área: posición entre rival y arco."
     ],
     "transiciones": [
      "En ataque propio forman la vigilancia con el 6.",
@@ -1748,9 +1748,9 @@
    ],
    "material": [
     "conos",
-    "picas",
+    "estacas",
     "petos",
-    "1 portería",
+    "1 arco",
     "tarjetas impresas por puesto"
    ],
    "carga": "media",
@@ -2974,7 +2974,7 @@
     "Antes de cada pase a un compañero de espaldas alguien debe dar voz ('¡solo!' o '¡hombre!').",
     "Si se roba tras una voz equivocada, cambio de roles.",
     "Los 4 defensores ganan punto con 5 s de presión que provoque balón fuera.",
-    "Taller: el cuerpo técnico rellena la plantilla 'Modelo vs Diseño' (5 momentos × 3 principios)."
+    "Taller: el cuerpo técnico llena la plantilla 'Modelo vs Diseño' (5 momentos × 3 principios)."
    ],
    "puntuacion": "10 pases = 1 punto; giro tras '¡solo!' y pase adelante = 1 punto extra.",
    "progresiones": [
@@ -3093,7 +3093,7 @@
    "s13": "Voces + 1 principio por momento.",
    "s15": "Modelo simplificado (3 principios por momento) y las 4 voces.",
    "s17": "Modelo completo con subprincipios por puesto; diseño semanal según rival.",
-   "s20": "Diseño de juego por rival y vídeo del propio modelo.",
+   "s20": "Diseño de juego por rival y video del propio modelo.",
    "s23": "Referencia.",
    "pro": "Referencia: modelo de club y diseño por partido."
   },
@@ -3126,7 +3126,7 @@
    },
    {
     "autor": "Joaquín Papa (Independiente del Valle)",
-    "idea": "Explica la idea con recursos variados (vídeo, consignas): cada jugador asimila a su ritmo.",
+    "idea": "Explica la idea con recursos variados (video, consignas): cada jugador asimila a su ritmo.",
     "url": "https://www.primicias.ec/deportes/ligapro/independiente-del-valle/joaquin-papa-objetivos-metodologia-estructura-idea-juego-115645/",
     "estado": "verificado"
    },
@@ -3385,13 +3385,13 @@
   "concepto": [
    "La FIFA (EFI) cuenta las entradas al último tercio por cinco carriles: dos exteriores, dos interiores (half-spaces) y el central. Un equipo que solo entra por fuera es previsible; los interiores del 1-4-3-3 son la llave para llegar al área por el carril interior.",
    "En la fase de liga de la Champions 2024/25, el 88 % de los goles llegó desde dentro del área y el 27 % tras centro; más de la mitad de esos centros salió desde dentro del área, con unos cuatro atacantes en el área de media. La enseñanza: llegar cerca del fondo y con gente.",
-   "Regla práctica: si los defensores corren hacia su portería y tapan el área chica, el pase atrás raso a la frontal o al punto penal da un remate de cara. Si están colocados y hay espacio entre la línea y el portero, el centro tenso al primer palo o al área chica es mejor.",
+   "Regla práctica: si los defensores corren hacia su arco y tapan el área chica, el pase atrás raso a la frontal o al punto penal da un remate de cara. Si están colocados y hay espacio entre la línea y el portero, el centro tenso al primer palo o al área chica es mejor.",
    "Cinco zonas de remate: 1 primer palo, 2 segundo palo, 3 punto penal, 4 zona del pase atrás y 5 rechace. En el 1-4-3-3: 9 al primer palo, extremo contrario al segundo, interior al punto penal, el otro interior o el extremo del lado del balón a la zona del pase atrás y el 6 al rechace."
   ],
   "claves": [
    "Entrar también por los carriles interiores, no solo por fuera.",
    "Fijar al lateral (extremo abierto) para que el interior ataque su espalda.",
-   "Leer a los defensores: corren a su portería → pase atrás; están colocados → centro tenso.",
+   "Leer a los defensores: corren a su arco → pase atrás; están colocados → centro tenso.",
    "Ocupar 3+ zonas en el momento del pase; llegar en movimiento, no esperar parado.",
    "Rechace y vigilancia: el 6 y los centrales no entran al área."
   ],
@@ -3842,7 +3842,7 @@
      ]
     },
     {
-     "texto": "Los defensores corren hacia su portería y tapan el área chica: el centro alto no tiene ventaja. Pase atrás raso al ED en la frontal y remate al primer toque.",
+     "texto": "Los defensores corren hacia su arco y tapan el área chica: el centro alto no tiene ventaja. Pase atrás raso al ED en la frontal y remate al primer toque.",
      "eq": [
       {
        "r": "8",
@@ -4062,7 +4062,7 @@
    "reglas": [
     "Inicio desde el 8 en el carril interior o desde un lateral.",
     "Máximo 12 s para finalizar.",
-    "Si los rojos roban, atacan 2 miniporterías en la línea de 35 m.",
+    "Si los rojos roban, atacan 2 miniarcos en la línea de 35 m.",
     "El entrenador anota remates y goles (eficacia)."
    ],
    "puntuacion": "Gol tras pase atrás raso = 2; gol con 3+ zonas ocupadas en el momento del pase = +1; gol de los rojos en mini = 1.",
@@ -4075,14 +4075,14 @@
     "Pase de servicio del entrenador."
    ],
    "material": [
-    "1 portería",
-    "2 miniporterías",
+    "1 arco",
+    "2 miniarcos",
     "conos",
     "petos"
    ],
    "carga": "alta",
    "frame": {
-    "texto": "6v4 + POR en el último tercio (35×50 m); si roban, los rojos atacan 2 miniporterías.",
+    "texto": "6v4 + POR en el último tercio (35×50 m); si roban, los rojos atacan 2 miniarcos.",
     "eq": [
      {
       "r": "8",
@@ -4211,7 +4211,7 @@
    "tecnica": "Pase atrás raso con el interior y remate de primera.",
    "fisico": "≈150 m²/jugador; RPE previsto 7–8.",
    "cognitivo": "Mirar la línea rival antes de decidir el último pase.",
-   "consigna": "Si corren hacia su portería, pásala atrás y rasa."
+   "consigna": "Si corren hacia su arco, pásala atrás y rasa."
   },
   "colombia": "La Selección mayor, la Sub-20 y la Sub-17 compartieron el déficit de definición (ver 1.14). Llegar con más gente y mejores zonas de remate es la otra mitad del problema: mide en tus partidos cuántas zonas ocupas al centrar.",
   "consejos": [
@@ -4432,7 +4432,7 @@
      }
     ],
     "correcta": 1,
-    "explicacion": "Con los defensores corriendo hacia su portería y el área chica tapada, el pase atrás raso encuentra a un rematador de cara y sin marca. Centrar alto 'por centrar' es el error típico.",
+    "explicacion": "Con los defensores corriendo hacia su arco y el área chica tapada, el pase atrás raso encuentra a un rematador de cara y sin marca. Centrar alto 'por centrar' es el error típico.",
     "nivel": 3
    },
    {
@@ -4541,7 +4541,7 @@
    },
    {
     "tipo": "opcion",
-    "enunciado": "El ED llega siempre a línea de fondo y centra alto, aunque la línea rival corre hacia su portería y el área chica está llena. ¿Qué tipo de error es?",
+    "enunciado": "El ED llega siempre a línea de fondo y centra alto, aunque la línea rival corre hacia su arco y el área chica está llena. ¿Qué tipo de error es?",
     "opciones": [
      "Percepción: no ve a sus compañeros",
      "Decisión: ve la situación pero elige el centro alto en lugar del pase atrás",
@@ -4580,19 +4580,19 @@
    "Es la prioridad nacional. En el Mundial 2026 Colombia remató 69 veces y marcó 5 goles; ante Suiza tuvo 15 remates y tres al palo, y cayó en penales (3-4). La Sub-20 tercera en Chile 2025 sufrió ansiedad en los últimos metros y a la Sub-17 de Qatar 2025 se le criticó la poca eficacia.",
    "Finalizar bajo presión tiene tres partes: el primer toque (lejos de la presión y dentro del rango de tiro), la ventana de tiro (rematar antes de que el defensor cierre, con el menor número de toques) y la elección del remate (raso, al palo lejano, colocado antes que potente).",
    "La FIFA lo entrena con secuencias de 1v1 a 3v3 con defensores que recuperan: el atacante decide con un rival llegando. A eso se suma lo emocional: rutina breve, respiración y tolerancia al fallo para que el siguiente remate no salga con miedo.",
-   "Finalizar no es solo chutar: también es dar el pase al compañero mejor situado y seguir la jugada al rechace."
+   "Finalizar no es solo rematar: también es dar el pase al compañero mejor situado y seguir la jugada al rechace."
   ],
   "claves": [
-   "Primer toque lejos de la presión y hacia la portería.",
+   "Primer toque lejos de la presión y hacia el arco.",
    "Rematar en la primera ventana; menos toques, menos bloqueos.",
    "Raso y al palo lejano; precisión antes que potencia.",
-   "Si un compañero ve mejor la portería, el pase también es finalizar.",
+   "Si un compañero ve mejor el arco, el pase también es finalizar.",
    "Siempre alguien al rechace."
   ],
   "errores": [
    "Controlar hacia el defensor → consigna 'tu control huye del rival'.",
    "Demasiados toques antes de rematar → regla de máximo 2–3 toques en el área.",
-   "Rematar fuerte al centro o al cuerpo del portero → objetivos en los palos (conos/picas).",
+   "Rematar fuerte al centro o al cuerpo del portero → objetivos en los palos (conos/estacas).",
    "Tiro forzado por ansiedad con un compañero solo → premiar la asistencia.",
    "Nadie sigue la jugada → punto extra por gol de rechace."
   ],
@@ -4676,7 +4676,7 @@
      "zonas": []
     },
     {
-     "texto": "Primer toque lejos de la presión y hacia la portería: el 9 se saca a RDCD de encima y queda en rango de tiro antes de que llegue RDCI.",
+     "texto": "Primer toque lejos de la presión y hacia el arco: el 9 se saca a RDCD de encima y queda en rango de tiro antes de que llegue RDCI.",
      "eq": [
       {
        "r": "10",
@@ -4937,7 +4937,7 @@
    ]
   },
   "problema": {
-   "enunciado": "Tu 9 llega mucho pero sus remates salen bloqueados. En la pizarra: ¿qué hace mal antes de chutar?",
+   "enunciado": "Tu 9 llega mucho pero sus remates salen bloqueados. En la pizarra: ¿qué hace mal antes de rematar?",
    "frame": {
     "texto": "El 9 controla hacia el defensor, da tres toques y el tiro sale bloqueado.",
     "eq": [
@@ -5004,7 +5004,7 @@
    "reglas": [
     "1v1: el atacante tiene 3 toques para rematar tras el pase del entrenador.",
     "2v2 y 3v3: un defensor entra desde atrás cuando el atacante recibe.",
-    "Si los defensores roban, atacan 2 miniporterías.",
+    "Si los defensores roban, atacan 2 miniarcos.",
     "Contador de remates y goles por jugador.",
     "Último bloque con 'marcador en contra': se pierde 0-1 y quedan 3'."
    ],
@@ -5018,15 +5018,15 @@
     "Sin límite de toques."
    ],
    "material": [
-    "1 portería",
-    "2 miniporterías",
+    "1 arco",
+    "2 miniarcos",
     "conos",
-    "picas para palos",
+    "estacas para palos",
     "balones"
    ],
    "carga": "alta",
    "frame": {
-    "texto": "Finalización 1v1 → 3v3 con defensor que recupera (30×30 m frente a portería).",
+    "texto": "Finalización 1v1 → 3v3 con defensor que recupera (30×30 m frente al arco).",
     "eq": [
      {
       "r": "9",
@@ -5106,7 +5106,7 @@
    "s13": "1v1 y 2v1 con defensor que recupera.",
    "s15": "Primer toque y ventana de tiro; rutina emocional sencilla.",
    "s17": "Bajo presión de tiempo y marcador; registro de eficacia.",
-   "s20": "Perfiles de remate por puesto; análisis de vídeo propio.",
+   "s20": "Perfiles de remate por puesto; análisis de video propio.",
    "s23": "Referencia.",
    "pro": "Referencia: xG vs goles."
   },
@@ -5188,7 +5188,7 @@
     },
     "opciones": [
      {
-      "texto": "Lejos del defensor y hacia la portería",
+      "texto": "Lejos del defensor y hacia el arco",
       "marca": [
        90,
        37
@@ -5278,12 +5278,12 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "Raso y al palo lejano es el remate de mayor probabilidad: el portero se estira más y el rechace queda para quien llega. Chutar al cuerpo o devolverla a un compañero tapado son los errores típicos bajo ansiedad.",
+    "explicacion": "Raso y al palo lejano es el remate de mayor probabilidad: el portero se estira más y el rechace queda para quien llega. Rematar al cuerpo o devolverla a un compañero tapado son los errores típicos bajo ansiedad.",
     "nivel": 3
    },
    {
     "tipo": "situacion",
-    "enunciado": "Transferencia, minuto 88 y 0-0: el EI recibe en el carril interior (half-space) izquierdo con presión y el 9 está solo frente a la portería. ¿Qué decide?",
+    "enunciado": "Transferencia, minuto 88 y 0-0: el EI recibe en el carril interior (half-space) izquierdo con presión y el 9 está solo frente al arco. ¿Qué decide?",
     "frame": {
      "texto": "EI presionado; 9 libre.",
      "eq": [
@@ -5346,7 +5346,7 @@
      }
     ],
     "correcta": 1,
-    "explicacion": "Finalizar bajo presión también es elegir al mejor rematador. La ansiedad por el marcador empuja al tiro forzado; la consigna es 'el que mejor ve la portería remata'.",
+    "explicacion": "Finalizar bajo presión también es elegir al mejor rematador. La ansiedad por el marcador empuja al tiro forzado; la consigna es 'el que mejor ve el arco remata'.",
     "nivel": 3,
     "transferencia": true
    },
@@ -6183,7 +6183,7 @@
     "Cada acción empieza en el POR.",
     "Los rojos alternan presión con 2 y con 3 a la señal del entrenador.",
     "Azules: llegar a la franja controlando o conducir a través de ella.",
-    "Rojos: si roban, 8 s para marcar en la portería del POR."
+    "Rojos: si roban, 8 s para marcar en el arco del POR."
    ],
    "puntuacion": "Llegar a la franja = 1; llegar tras conducción del central libre = 2; gol rojo = 2.",
    "progresiones": [
@@ -6195,7 +6195,7 @@
     "Rojos al 70 % de intensidad."
    ],
    "material": [
-    "1 portería",
+    "1 arco",
     "conos",
     "petos"
    ],
@@ -6370,7 +6370,7 @@
   "evaluacion": [
    {
     "tipo": "situacion",
-    "enunciado": "Has incrustado al 6, pero el rival presiona con 3: R9 sobre el 6 y sus extremos sobre los centrales abiertos. ¿Dónde está el hombre libre?",
+    "enunciado": "Incrustaste al 6, pero el rival presiona con 3: R9 sobre el 6 y sus extremos sobre los centrales abiertos. ¿Dónde está el hombre libre?",
     "frame": {
      "texto": "Presión de 3 sobre la línea de 3.",
      "eq": [
@@ -7486,9 +7486,9 @@
    "duracion": "4 × 6' / 2' rec.",
    "objetivo": "Ejecutar el salto del central exterior, la cobertura del DC y la vuelta del carrilero del lado débil.",
    "reglas": [
-    "Los azules atacan la portería grande con 7 contra 5 defensores + R6.",
+    "Los azules atacan el arco grande con 7 contra 5 defensores + R6.",
     "Tres atacantes rojos esperan en la mitad propia, vigilados por los 3 centrales azules y los 2 pivotes.",
-    "Si los rojos roban, contraatacan en 10 s a una de las 2 miniporterías situadas en los costados (espalda de los carrileros).",
+    "Si los rojos roban, contraatacan en 10 s a uno de los 2 miniarcos situados en los costados (espalda de los carrileros).",
     "Los carrileros azules deben empezar cada ataque por encima de x=75."
    ],
    "puntuacion": "Gol azul = 1; robo azul en < 6 s tras pérdida = 1; gol rojo en mini = 2.",
@@ -7501,14 +7501,14 @@
     "Contraataque de 2 rojos en vez de 3."
    ],
    "material": [
-    "1 portería",
-    "2 miniporterías",
+    "1 arco",
+    "2 miniarcos",
     "conos",
     "petos"
    ],
    "carga": "alta",
    "frame": {
-    "texto": "10 v 9 + POR: 7v6 arriba, 3v3 atrás; si roban, los rojos contraatacan a 2 miniporterías en los costados.",
+    "texto": "10 v 9 + POR: 7v6 arriba, 3v3 atrás; si roban, los rojos contraatacan a 2 miniarcos en los costados.",
     "eq": [
      {
       "r": "DCI",
@@ -7996,7 +7996,7 @@
   "titulo": "El portero sin balón",
   "resumen": "Altura según la línea, defensa de la espalda, centros, 1v1, comunicación y primera acción tras atajar.",
   "concepto": [
-   "El portero defiende la portería y también el espacio. Su altura depende de la línea: con bloque alto se adelanta para barrer los balones a la espalda; con bloque bajo vuelve a ser portero de área. La FIFA analiza la distancia entre portero y línea como una pareja que se mueve junta.",
+   "El portero defiende el arco y también el espacio. Su altura depende de la línea: con bloque alto se adelanta para barrer los balones a la espalda; con bloque bajo vuelve a ser portero de área. La FIFA analiza la distancia entre portero y línea como una pareja que se mueve junta.",
    "En los centros decide por la trayectoria: si el balón cae en su zona (área chica, borde) y puede llegar, sale y lo anuncia ('¡mía!'); si no, se queda y orienta a los defensores. En el 1v1 acorta en línea recta hacia el balón, se detiene antes del remate en posición baja y obliga al atacante a decidir.",
    "Es el organizador de la línea: corrige alturas, avisa de rivales a la espalda y ordena el balón parado. Tras atajar, su primera acción inicia la transición: mira antes de atrapar quién está libre y saca rápido si el rival está desordenado. Desde 2025/26, retener el balón más de 8 s se sanciona con córner."
   ],
@@ -8207,7 +8207,7 @@
      ]
     },
     {
-     "texto": "Otra situación, bloque bajo: centro desde nuestra derecha. El POR se coloca algo adelantado y hacia el centro de la portería; el balón cae al borde del área chica y sale a atacarlo.",
+     "texto": "Otra situación, bloque bajo: centro desde nuestra derecha. El POR se coloca algo adelantado y hacia el centro del arco; el balón cae al borde del área chica y sale a atacarlo.",
      "eq": [
       {
        "r": "POR",
@@ -8578,7 +8578,7 @@
     "Bloque 1: el pasador lanza a la espalda de una línea alta; el POR decide salir, quedarse o dejar al central.",
     "Bloque 2: centros desde 3 zonas con 2 rematadores; voz obligatoria.",
     "Bloque 3: 1v1 desde distintos ángulos.",
-    "Tras cada atajada, el POR debe poner el balón en una de las 2 miniporterías laterales (con la mano o el pie) en menos de 6 s."
+    "Tras cada atajada, el POR debe poner el balón en uno de los 2 miniarcos laterales (con la mano o el pie) en menos de 6 s."
    ],
    "puntuacion": "Balón ganado por el POR o la línea = 1; salida a mini en < 6 s = 1; gol atacante = 2.",
    "progresiones": [
@@ -8590,14 +8590,14 @@
     "Centros servidos con la mano."
    ],
    "material": [
-    "1 portería",
-    "2 miniporterías",
+    "1 arco",
+    "2 miniarcos",
     "conos",
     "balones"
    ],
    "carga": "media",
    "frame": {
-    "texto": "Balones a la espalda de una línea alta: el POR decide salir, quedarse o ceder; después, salida rápida a 2 miniporterías.",
+    "texto": "Balones a la espalda de una línea alta: el POR decide salir, quedarse o ceder; después, salida rápida a 2 miniarcos.",
     "eq": [
      {
       "r": "POR",
@@ -8976,7 +8976,7 @@
       ]
      },
      {
-      "texto": "Se queda en el centro de la portería",
+      "texto": "Se queda en el centro del arco",
       "marca": [
        2,
        34
@@ -8991,7 +8991,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "La misma idea del 1v1 en otro ángulo: acortar sobre la línea balón-centro de la portería, más cerca del palo del lado del balón, y llegar quieto al remate. Salir demasiado lejos permite el regate o la vaselina.",
+    "explicacion": "La misma idea del 1v1 en otro ángulo: acortar sobre la línea balón-centro del arco, más cerca del palo del lado del balón, y llegar quieto al remate. Salir demasiado lejos permite el regate o la vaselina.",
     "nivel": 3,
     "transferencia": true
    },
@@ -9054,7 +9054,7 @@
   "resumen": "Convertir lo observado del rival en un informe de una página y en 3–5 decisiones 'si… entonces…' entrenadas durante la semana.",
   "concepto": [
    "El plan de partido es el diseño de juego de esa semana: el modelo del club no cambia, pero se adapta al rival, a nuestros jugadores disponibles y al contexto (cancha, calor, horario).",
-   "Informe del rival en una página, ordenado por las fases que usa la FIFA: cómo construye (¿presiona nuestro saque de meta? ¿juega directo?), cómo defiende (altura de bloque, presión zonal o al hombre), sus transiciones, su balón parado y 3 fortalezas y 3 debilidades. Para la Liga de Córdoba basta una 'radiografía' sencilla que rellene el cuerpo técnico tras ver un partido.",
+   "Informe del rival en una página, ordenado por las fases que usa la FIFA: cómo construye (¿presiona nuestro saque de meta? ¿juega directo?), cómo defiende (altura de bloque, presión zonal o al hombre), sus transiciones, su balón parado y 3 fortalezas y 3 debilidades. Para la Liga de Córdoba basta una 'radiografía' sencilla que llene el cuerpo técnico tras ver un partido.",
    "El plan se escribe como reglas 'si… entonces…': 'si presionan con dos puntas, el 6 se incrusta'; 'si presionan al hombre, balón largo al 9 y segunda jugada'; 'si su lateral izquierdo sube, atacamos su espalda tras robo'. Máximo 3–5 reglas, ensayadas en la semana con una oposición que imite al rival.",
    "Cambiar de sistema por el rival se entrena semanas antes, no el día del partido (Peirano)."
   ],
@@ -9721,7 +9721,7 @@
     "Los rojos solo pueden reanudar en largo desde su portero.",
     "Su lateral izquierdo debe sumarse a cada ataque.",
     "Tras ganar la segunda jugada, los azules tienen 10 s para finalizar.",
-    "Antes de empezar, el cuerpo técnico rellena el informe de una página del próximo rival."
+    "Antes de empezar, el cuerpo técnico llena el informe de una página del próximo rival."
    ],
    "puntuacion": "Segunda jugada ganada = 1; gol tras ataque a la espalda del lateral = 3; gol normal = 1.",
    "progresiones": [
@@ -9733,7 +9733,7 @@
     "Sin presión rival tras la segunda jugada."
    ],
    "material": [
-    "2 porterías",
+    "2 arcos",
     "conos",
     "petos",
     "plantilla del informe"
@@ -9869,7 +9869,7 @@
    "s13": "Solo un objetivo de partido sencillo y comunicado en positivo.",
    "s15": "Plan con 2–3 ideas y su ensayo en la semana.",
    "s17": "Plan si/entonces completo y revisión tras el partido.",
-   "s20": "Plan por rival con vídeo y ajustes en el descanso.",
+   "s20": "Plan por rival con video y ajustes en el descanso.",
    "s23": "Referencia: plan por rival y ajustes en partido.",
    "pro": "Referencia: estrategia de partido completa."
   },
@@ -9892,7 +9892,7 @@
    "cognitivo": "Reconocer el patrón rival y aplicar la regla acordada.",
    "consigna": "Si saca largo, todos a la zona del rebote."
   },
-  "colombia": "En la Liga de Córdoba casi no hay vídeo de rivales: una 'radiografía' de una página tras verlos una vez (si presionan el saque de meta, si juegan directo, su balón parado) ya mejora el plan. Lorenzo defendía un plan B con balón largo y segunda jugada cuando presionan muy arriba.",
+  "colombia": "En la Liga de Córdoba casi no hay video de rivales: una 'radiografía' de una página tras verlos una vez (si presionan el saque de meta, si juegan directo, su balón parado) ya mejora el plan. Lorenzo defendía un plan B con balón largo y segunda jugada cuando presionan muy arriba.",
   "consejos": [
    {
     "autor": "Pablo Peirano (Bucaramanga)",
@@ -10850,7 +10850,7 @@
     "Sin límite de ventanas."
    ],
    "material": [
-    "2 porterías",
+    "2 arcos",
     "conos",
     "petos",
     "cronómetro",
@@ -11224,7 +11224,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "Con el marcador a favor y el tiempo agotándose, proteger el balón lejos de tu portería gestiona el tiempo y obliga al rival a defender lejos. Centrar regala una transición; el pase largo atrás arriesga una pérdida.",
+    "explicacion": "Con el marcador a favor y el tiempo agotándose, proteger el balón lejos de tu arco gestiona el tiempo y obliga al rival a defender lejos. Centrar regala una transición; el pase largo atrás arriesga una pérdida.",
     "nivel": 3
    },
    {
@@ -12103,7 +12103,7 @@
     "El equipo en inferioridad debe adoptar el dibujo acordado en menos de 10 s (el capitán lo grita).",
     "El equipo en superioridad debe atacar por el lado del jugador que falta."
    ],
-   "puntuacion": "Gol en superioridad = 1; mantener la portería a cero durante la inferioridad = 1; gol en inferioridad = 2.",
+   "puntuacion": "Gol en superioridad = 1; mantener el arco en cero durante la inferioridad = 1; gol en inferioridad = 2.",
    "progresiones": [
     "Inferioridad de 2 minutos y con marcador fijado.",
     "11v11 con expulsión simulada en un momento concreto."
@@ -12113,7 +12113,7 @@
     "6v6 en espacio menor."
    ],
    "material": [
-    "2 porterías",
+    "2 arcos",
     "conos",
     "petos"
    ],
@@ -12636,7 +12636,7 @@
    },
    {
     "tipo": "situacion",
-    "enunciado": "Transferencia, contra 10: al rival le falta su lateral izquierdo (RLI, nuestra derecha) y no lo ha reemplazado. ¿Por dónde atacas?",
+    "enunciado": "Transferencia, contra 10: al rival le falta su lateral izquierdo (RLI, nuestra derecha) y no lo reemplazó. ¿Por dónde atacas?",
     "frame": {
      "texto": "Al rival le falta el RLI.",
      "eq": [

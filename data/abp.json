@@ -50,7 +50,7 @@
    {
     "r": "LI",
     "rol": "vigilancia",
-    "tarea": "Vigila al RED por dentro, siempre más cerca de nuestra portería que él."
+    "tarea": "Vigila al RED por dentro, siempre más cerca de nuestro arco que él."
    },
    {
     "r": "LD",
@@ -2288,7 +2288,7 @@
    {
     "r": "6",
     "rol": "vigilancia",
-    "tarea": "Por delante del R9, más cerca de nuestra portería que él."
+    "tarea": "Por delante del R9, más cerca de nuestro arco que él."
    },
    {
     "r": "LI",
@@ -6687,7 +6687,7 @@
       "w": 5.5,
       "h": 7.32,
       "c": "a",
-      "txt": "portería"
+      "txt": "arco"
      }
     ],
     "material": []
@@ -7766,7 +7766,7 @@
    {
     "r": "6",
     "rol": "vigilancia",
-    "tarea": "Vigila al R9 por delante, más cerca de nuestra portería."
+    "tarea": "Vigila al R9 por delante, más cerca de nuestro arco."
    },
    {
     "r": "LI",
@@ -12892,7 +12892,7 @@
    {
     "r": "DCI",
     "rol": "marca",
-    "tarea": "Marca al mejor cabeceador (RDCD), del lado de la portería, viendo balón y rival."
+    "tarea": "Marca al mejor cabeceador (RDCD), del lado del arco, viendo balón y rival."
    },
    {
     "r": "LI",
@@ -12923,7 +12923,7 @@
   "claves": [
    "Regla del club: contar cuántos atacantes suben y tener siempre superioridad numérica, o al menos igualdad. Por eso no hay un número fijo de marcadores: si suben más, bajan más.",
    "Elegir el sistema según el rival: los zonales protegen el espacio y las marcas, a los cabeceadores.",
-   "Los marcadores están del lado de la portería, con el cuerpo abierto: balón y hombre a la vez.",
+   "Los marcadores están del lado del arco, con el cuerpo abierto: balón y hombre a la vez.",
    "Los zonales atacan el balón; los marcadores no dejan rematar a su hombre.",
    "Despeje fuera y alto; la línea sale junta.",
    "Uno en el rechace y uno arriba para la contra."
@@ -13562,7 +13562,7 @@
   "tipo": "def",
   "clase": "corner",
   "nombre": "Córner defensivo individual",
-  "resumen": "Cada defensor sigue a un rematador desde el lado de la portería; solo el primer palo queda en zona. Exige concentración y duelos ganados.",
+  "resumen": "Cada defensor sigue a un rematador desde el lado del arco; solo el primer palo queda en zona. Exige concentración y duelos ganados.",
   "senal": "Capitán: \"¡al hombre!\" y cada uno toca a su rival antes del saque",
   "roles": [
    {
@@ -13583,7 +13583,7 @@
    {
     "r": "DCD",
     "rol": "marca",
-    "tarea": "Marca al RDCD (mejor cabeceador): cuerpo entre rival y portería."
+    "tarea": "Marca al RDCD (mejor cabeceador): cuerpo entre rival y arco."
    },
    {
     "r": "DCI",
@@ -13624,7 +13624,7 @@
   "claves": [
    "Regla del club: contar cuántos atacantes suben y tener siempre superioridad numérica, o al menos igualdad. Por eso no hay un número fijo de marcadores: si suben más, bajan más.",
    "Cada marcador sabe a quién marca antes del saque y lo toca.",
-   "Posición: entre el rival y la portería, un poco por dentro, viendo balón y hombre.",
+   "Posición: entre el rival y el arco, un poco por dentro, viendo balón y hombre.",
    "Seguir al rival en el cruce; si hay bloqueo, cambio de marca avisado (\"¡cambio!\").",
    "El portero queda libre para salir; el primer palo, en zona.",
    "Despeje fuera y salida inmediata de la línea."
@@ -13637,7 +13637,7 @@
   ],
   "frames": [
    {
-    "texto": "Córner rival desde nuestra izquierda. Seis marcadores sobre seis rematadores, del lado de la portería. Zonas solo en el primer palo (9 y EI). 10 en el rechace, ED arriba.",
+    "texto": "Córner rival desde nuestra izquierda. Seis marcadores sobre seis rematadores, del lado del arco. Zonas solo en el primer palo (9 y EI). 10 en el rechace, ED arriba.",
     "eq": [
      {
       "r": "POR",
@@ -15147,7 +15147,7 @@
       "w": 1.5,
       "h": 7.32,
       "c": "c",
-      "txt": "portería"
+      "txt": "arco"
      }
     ],
     "material": []
@@ -15507,7 +15507,7 @@
    {
     "r": "POR",
     "rol": "portero",
-    "tarea": "Se queda en la portería: el saque largo cae en una zona llena de cuerpos."
+    "tarea": "Se queda en el arco: el saque largo cae en una zona llena de cuerpos."
    },
    {
     "r": "DCD",

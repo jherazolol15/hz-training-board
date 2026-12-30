@@ -7662,7 +7662,7 @@
    "lid": "t2",
    "titulo": "Ejercicio sin rivales ni dirección",
    "error": "Los siete azules se pasan el balón en el espacio sin oposición ni arco. Repiten pases, pero no tienen nada que leer ni decidir.",
-   "correccion": "Se añaden cuatro rivales y una miniportería. Ahora cada pase depende de dónde presiona el rival y el juego tiene un objetivo, como en el partido.",
+   "correccion": "Se añaden cuatro rivales y un miniarco. Ahora cada pase depende de dónde presiona el rival y el juego tiene un objetivo, como en el partido.",
    "framesError": [
     {
      "texto": "Circulación sin rivales ni arco: el 6 pasa al 10 sin nadie que lo presione.",
@@ -7838,7 +7838,7 @@
    ],
    "framesCorreccion": [
     {
-     "texto": "Misma tarea con 4 rivales y miniportería: el 6 pasa al 10 y el R8 sale a presionarlo por dentro. El 9 se desmarca.",
+     "texto": "Misma tarea con 4 rivales y miniarco: el 6 pasa al 10 y el R8 sale a presionarlo por dentro. El 9 se desmarca.",
      "eq": [
       {
        "r": "6",
@@ -8074,7 +8074,7 @@
      ]
     },
     {
-     "texto": "El 9 recibe y remata a la miniportería: hubo rival, decisión y dirección.",
+     "texto": "El 9 recibe y remata al miniarco: hubo rival, decisión y dirección.",
      "eq": [
       {
        "r": "6",
@@ -8158,7 +8158,7 @@
        "w": 12.5,
        "h": 30,
        "c": "a",
-       "txt": "atacar la miniportería"
+       "txt": "atacar el miniarco"
       }
      ],
      "material": [

@@ -969,7 +969,7 @@
       ]
      },
      {
-      "texto": "Hacia atrás, hacia su portería",
+      "texto": "Hacia atrás, hacia su arco",
       "marca": [
        10,
        44
@@ -1022,7 +1022,7 @@
   "problema": {
    "enunciado": "Tu juego reducido de salida no produce lo que buscas: nadie usa al pivote y todo acaba en carreras largas. Sin dar instrucciones nuevas, ¿qué variable de la tarea cambiarías primero?",
    "frame": {
-    "texto": "Tu juego reducido de salida no 'sale': los jugadores conducen y chutan sin usar al pivote, y la tarea termina en carreras largas.",
+    "texto": "Tu juego reducido de salida no 'sale': los jugadores conducen y rematan sin usar al pivote, y la tarea termina en carreras largas.",
     "eq": [
      {
       "r": "6",
@@ -1130,7 +1130,7 @@
    }
   },
   "concepto": [
-   "El enfoque basado en restricciones parte de que la conducta surge de la interacción entre jugador, tarea y entorno. El entrenador manipula las variables de la tarea (espacio, número, tiempo, reglas, puntuación, porterías e información) para que el comportamiento buscado aparezca, con un diseño representativo: rivales, porterías y dirección como en el partido.",
+   "El enfoque basado en restricciones parte de que la conducta surge de la interacción entre jugador, tarea y entorno. El entrenador manipula las variables de la tarea (espacio, número, tiempo, reglas, puntuación, arcos e información) para que el comportamiento buscado aparezca, con un diseño representativo: rivales, arcos y dirección como en el partido.",
    "Las variables cambian la carga. Según la revisión de Rumpf et al. (2025), más área por jugador sube la percepción de esfuerzo, la distancia y los sprints, y reduce toques y regates; menos área da más contactos y pérdidas. Menos jugadores suele aumentar la intensidad, la mayoría de las reglas cambian poco la carga y el ánimo constante del entrenador la sube (Hill-Haas et al., 2011). Los comodines cambian la táctica, no la carga física (Praça et al., 2020).",
    "Como referencia orientativa de uso común (no es un dato de esos estudios): unos 50–100 m² por jugador para posesión técnica, 150–200 para carga física y alrededor de 300 o más para situaciones parecidas al partido. La regla de Frade sirve de brújula: reducir sin empobrecer."
   ],
@@ -1138,13 +1138,13 @@
    "Empieza por el problema de juego, no por el ejercicio.",
    "La puntuación es la restricción más potente para dirigir la intención.",
    "Calcula los m² por jugador: decide si buscas técnica o carga física.",
-   "Mantén el diseño representativo: rivales, porterías y dirección.",
+   "Mantén el diseño representativo: rivales, arcos y dirección.",
    "Progresa o regresa tocando una variable cada vez."
   ],
   "errores": [
    "Explicar la solución en vez de diseñarla → cambiar la puntuación para que la conducta valga más.",
    "Cambiar tres variables a la vez y no saber qué funcionó → tocar una sola variable por serie.",
-   "Ejercicio sin rivales ni dirección que no transfiere → añadir oposición y portería.",
+   "Ejercicio sin rivales ni dirección que no transfiere → añadir oposición y arco.",
    "Espacio demasiado grande para trabajar técnica → reducir el área por jugador.",
    "Muchas reglas simultáneas que confunden → una regla clave por tarea."
   ],
@@ -1152,7 +1152,7 @@
    "titulo": "Tres variables, tres conductas distintas",
    "frames": [
     {
-     "texto": "Organización base: 4 contra 4 + 3 comodines (C1 y C2 en las bandas, C3 detrás) en 40 × 30 m. Atacan hacia la miniportería. 1200 m² / 11 ≈ 109 m² por jugador.",
+     "texto": "Organización base: 4 contra 4 + 3 comodines (C1 y C2 en las bandas, C3 detrás) en 40 × 30 m. Atacan hacia el miniarco. 1200 m² / 11 ≈ 109 m² por jugador.",
      "eq": [
       {
        "r": "6",
@@ -1489,7 +1489,7 @@
      ]
     },
     {
-     "texto": "Restricción de transición: si el equipo azul pierde el balón, tiene 5 segundos para recuperarlo; si no, el rojo puede marcar en una miniportería propia. Así aparece la contrapresión.",
+     "texto": "Restricción de transición: si el equipo azul pierde el balón, tiene 5 segundos para recuperarlo; si no, el rojo puede marcar en un miniarco propio. Así aparece la contrapresión.",
      "eq": [
       {
        "r": "6",
@@ -1625,7 +1625,7 @@
    ]
   },
   "ejercicio": {
-   "nombre": "Juego de posición 4 contra 4 + 3 comodines hacia miniportería",
+   "nombre": "Juego de posición 4 contra 4 + 3 comodines hacia miniarco",
    "espacio": [
     40,
     30
@@ -1635,7 +1635,7 @@
    "objetivo": "Progresar por dentro usando al pivote y reaccionar tras pérdida.",
    "reglas": [
     "Los comodines juegan siempre con el equipo que tiene el balón, a dos toques.",
-    "Gol en miniportería solo desde la mitad de ataque.",
+    "Gol en miniarco solo desde la mitad de ataque.",
     "Tras pérdida, 5 segundos para recuperar antes de que el rival pueda contraatacar."
    ],
    "puntuacion": "Gol = 1; gol tras pase del C3 al 6 de cara = 2; recuperar en menos de 5 s = 1.",
@@ -1651,13 +1651,13 @@
    ],
    "material": [
     "4 conos",
-    "1–2 miniporterías",
+    "1–2 miniarcos",
     "Petos de 3 colores",
     "Balones de reserva"
    ],
    "carga": "media",
    "frame": {
-    "texto": "Juego de posición 4 contra 4 + 3 comodines hacia miniportería, 40 × 30 m.",
+    "texto": "Juego de posición 4 contra 4 + 3 comodines hacia miniarco, 40 × 30 m.",
     "eq": [
      {
       "r": "6",
@@ -1788,7 +1788,7 @@
    "tecnica": "Pase al pie del pivote y recepción de cara",
    "fisico": "40 × 30 m = 1200 m² / 11 ≈ 109 m²/jugador; RPE previsto 6",
    "cognitivo": "Media-alta: reconocer cuándo pasa por el comodín para puntuar doble",
-   "consigna": "Busca al 6 de cara antes de mirar la portería."
+   "consigna": "Busca al 6 de cara antes de mirar el arco."
   },
   "colombia": "Juan Carlos Osorio entrena en situaciones reales de partido (9 contra 9, 13 contra 13): es el mismo principio de diseño representativo aplicado a un equipo profesional colombiano.",
   "consejos": [
@@ -1826,7 +1826,7 @@
     "nivel": 3,
     "enunciado": "En este 4v4+3 nadie juega por el pivote. ¿Qué jugador es el objetivo de la regla de puntuación que pondrías?",
     "frame": {
-     "texto": "Organización base: 4 contra 4 + 3 comodines (C1 y C2 en las bandas, C3 detrás) en 40 × 30 m. Atacan hacia la miniportería. 1200 m² / 11 ≈ 109 m² por jugador.",
+     "texto": "Organización base: 4 contra 4 + 3 comodines (C1 y C2 en las bandas, C3 detrás) en 40 × 30 m. Atacan hacia el miniarco. 1200 m² / 11 ≈ 109 m² por jugador.",
      "eq": [
       {
        "r": "6",
@@ -1936,7 +1936,7 @@
       ]
      },
      {
-      "texto": "El 9, para que chute antes",
+      "texto": "El 9, para que remate antes",
       "marca": [
        66,
        34
@@ -1951,7 +1951,7 @@
     "nivel": 4,
     "enunciado": "Diagnóstico: tras perder, tus jugadores se quedan quietos y el rival contraataca siempre. ¿Qué zona y qué regla añadirías?",
     "frame": {
-     "texto": "Restricción de transición: si el equipo azul pierde el balón, tiene 5 segundos para recuperarlo; si no, el rojo puede marcar en una miniportería propia. Así aparece la contrapresión.",
+     "texto": "Restricción de transición: si el equipo azul pierde el balón, tiene 5 segundos para recuperarlo; si no, el rojo puede marcar en un miniarco propio. Así aparece la contrapresión.",
      "eq": [
       {
        "r": "6",
@@ -2100,7 +2100,7 @@
       ]
      },
      {
-      "texto": "Retirar la miniportería rival",
+      "texto": "Retirar el miniarco rival",
       "marca": [
        32.5,
        34
@@ -2108,7 +2108,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "La reacción tras pérdida aparece cuando la tarea la premia y castiga su ausencia; quitar la portería rival elimina la transición en vez de entrenarla."
+    "explicacion": "La reacción tras pérdida aparece cuando la tarea la premia y castiga su ausencia; quitar el arco rival elimina la transición en vez de entrenarla."
    },
    {
     "tipo": "opcion",
@@ -2769,13 +2769,13 @@
    ],
    "material": [
     "4 conos",
-    "2 porterías pequeñas o miniporterías",
+    "2 arcos pequeños o miniarcos",
     "Petos de 2 colores",
     "Planilla de RPE"
    ],
    "carga": "media",
    "frame": {
-    "texto": "4 contra 4 + 2 porteros en 30 × 20 m, agrupados por maduración. Porterías reglamentarias reducidas o miniporterías.",
+    "texto": "4 contra 4 + 2 porteros en 30 × 20 m, agrupados por maduración. Arcos reglamentarios reducidos o miniarcos.",
     "eq": [
      {
       "r": "POR",
@@ -4061,7 +4061,7 @@
    ],
    "material": [
     "4 conos",
-    "2 porterías",
+    "2 arcos",
     "Petos de 2 colores",
     "Botellas individuales y nevera",
     "Báscula para peso antes y después (opcional)"
@@ -5277,7 +5277,7 @@
     "Saque de meta desde el área: los rojos fuera del área hasta que el balón se mueva con claridad.",
     "Si el entrenador considera que el saque se retrasa, cuenta 5 s en voz alta; si no se saca, córner para los rojos.",
     "Cuando el POR atrapa con las manos tiene 8 s (el entrenador cuenta los últimos 5); si se pasa, córner para los rojos.",
-    "Los rojos que roban atacan la portería."
+    "Los rojos que roban atacan el arco."
    ],
    "puntuacion": "Azules: superar la línea de medio campo conduciendo o con pase = 1. Rojos: gol = 2; córner ganado por tiempo = 1.",
    "progresiones": [
@@ -5289,14 +5289,14 @@
     "Un comodín azul en el medio."
    ],
    "material": [
-    "1 portería",
+    "1 arco",
     "4 conos para la línea de medio campo",
     "Petos de 2 colores",
-    "Balones de reserva junto a la portería"
+    "Balones de reserva junto al arco"
    ],
    "carga": "media",
    "frame": {
-    "texto": "POR + 6 contra 4 en media cancha (52 × 68 m). Los azules salen desde saque de meta; los rojos presionan y, si roban, atacan la portería.",
+    "texto": "POR + 6 contra 4 en media cancha (52 × 68 m). Los azules salen desde saque de meta; los rojos presionan y, si roban, atacan el arco.",
     "eq": [
      {
       "r": "POR",

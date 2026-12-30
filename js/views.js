@@ -7,7 +7,7 @@
   const mirror = list => (list || []).map(p => ({ r: 'R' + String(p.r).replace(/^R/, ''), x: +(105 - p.x).toFixed(1), y: +(68 - p.y).toFixed(1) }));
   const VIEWN = { nominal: 'Nominal', ataque: 'Con balón', defensa: 'Sin balón' };
   const OPP = { nominal: 'nominal', ataque: 'defensa', defensa: 'ataque' };
-  /* Bloques alto, medio y bajo: sube o baja todas las líneas (distancia de la línea defensiva a su propia portería) y el rival se acomoda en sentido contrario.
+  /* Bloques alto, medio y bajo: sube o baja todas las líneas (distancia de la línea defensiva a su propio arco) y el rival se acomoda en sentido contrario.
      Cifras de referencia aproximadas; la compactación de unos 30–32 m entre la defensa y el 9 sale del ADN Jaguares. */
   const BLOQUES = { orig: 'Original', alto: 'Alto', medio: 'Medio', bajo: 'Bajo' };
   const BLQ = {
@@ -17,10 +17,10 @@
   };
   const BTXT = {
     alto: 'Bloque alto: la línea defensiva sube hasta cerca del medio campo y las líneas quedan juntas para presionar arriba. El rival se acomoda: su delantero queda sobre nuestros defensores y sus volantes frente a los nuestros. El riesgo es la espalda de la defensa.',
-    medio: 'Bloque medio: la línea defensiva se coloca alrededor de los 30 m de nuestra portería, con unos 30–32 m entre la defensa y el 9. El rival se acomoda en su campo, con su delantero referenciado a nuestros defensores; el espacio está entre líneas.',
+    medio: 'Bloque medio: la línea defensiva se coloca alrededor de los 30 m de nuestro arco, con unos 30–32 m entre la defensa y el 9. El rival se acomoda en su campo, con su delantero referenciado a nuestros defensores; el espacio está entre líneas.',
     bajo: 'Bloque bajo: todas las líneas bajan cerca del área. El rival sube con su delantero sobre nuestros defensores y domina el balón; el espacio está a la espalda de su línea para el contraataque.'
   };
-  // d = distancia a la propia portería. Las líneas propias suben o bajan con el bloque (el portero no se mueve).
+  // d = distancia al propio arco. Las líneas propias suben o bajan con el bloque (el portero no se mueve).
   // El rival se acomoda al bloque propio: su jugador más adelantado queda referenciado a nuestra línea defensiva (nunca en fuera de juego),
   // conserva su estructura y, por tanto, sus líneas medias quedan frente a las nuestras.
   const isGk = q => /POR$|^R?1$/.test(String(q.r));
@@ -435,7 +435,7 @@
     ];
     const sys = () => `Eres el asistente táctico de "HZ Training Board", para Juan Pablo Herazo (entrenador colombiano; entrena a diario la categoría 2011 de Jaguares de Córdoba, cuyo modelo de juego sigue este sitio; también es presidente y coordinador deportivo de la escuela Los Calidosos, en Montería, donde construyó su modelo propio: 1-3-4-3 según perfiles, alternancia de juego directo y tenencia, volumen de ataque y presión asfixiante; la sección Nuestro modelo lo compara con el ADN Jaguares) y su cuerpo técnico. Regla del club para defender: atrás siempre uno más que los delanteros rivales (línea de 4 contra tres delanteros, línea de 3 contra dos); nunca recomiendes línea de 3 contra tres delanteros, como 1-3-4-3 contra 1-3-4-3, salvo con los carrileros bajados en línea de 5. Categoría activa: ${catName(S.cat)}.
 ${window.HZI && HZI.en ? 'Responde siempre en inglés, aunque estas reglas estén en español. ' : ''}En los córners en contra la regla del club es tener superioridad numérica o al menos igualdad: se cuentan los atacantes que suben y no hay un número fijo de marcadores.
-Reglas: responde en ${window.HZI && HZI.en ? 'inglés' : 'español'}, claro y práctico, de entrenador a entrenador, en texto plano sin markdown pesado (máx. ~250 palabras salvo que pidan más). Antes de afirmar algo táctico, usa las herramientas para buscar en el contenido de la plataforma y nombra la lección o fuente que usas. Si un dato está marcado como no verificado o "a confirmar", dilo. Propón siempre al menos dos alternativas y termina recordando que la decisión es del entrenador. Convención del campo: 105×68 m, atacamos hacia x=105, y=0 es nuestra banda izquierda; el modelo Jaguares divide la cancha en Zona 1 (inicio), 2A y 2B (elaboración) y 3 (finalización) por 5 carriles; no inventes coordenadas fuera de esa convención. Ten en cuenta el contexto: calor y humedad del Caribe, canchas sintéticas o irregulares, recursos limitados, jugadores en pico de crecimiento (Sub-15: cuidado con cabeceo y carga). No inventes estadísticas ni citas.`;
+Reglas: responde en ${window.HZI && HZI.en ? 'inglés' : 'español de Colombia (ustedes, nunca vosotros; arco, no portería)'}, claro y práctico, de entrenador a entrenador, en texto plano sin markdown pesado (máx. ~250 palabras salvo que pidan más). Antes de afirmar algo táctico, usa las herramientas para buscar en el contenido de la plataforma y nombra la lección o fuente que usas. Si un dato está marcado como no verificado o "a confirmar", dilo. Propón siempre al menos dos alternativas y termina recordando que la decisión es del entrenador. Convención del campo: 105×68 m, atacamos hacia x=105, y=0 es nuestra banda izquierda; el modelo Jaguares divide la cancha en Zona 1 (inicio), 2A y 2B (elaboración) y 3 (finalización) por 5 carriles; no inventes coordenadas fuera de esa convención. Ten en cuenta el contexto: calor y humedad del Caribe, canchas sintéticas o irregulares, recursos limitados, jugadores en pico de crecimiento (Sub-15: cuidado con cabeceo y carga). No inventes estadísticas ni citas.`;
     $('#fm', m).onsubmit = async e => {
       e.preventDefault();
       if (busy) { if (ctl) ctl.abort(); return; }
