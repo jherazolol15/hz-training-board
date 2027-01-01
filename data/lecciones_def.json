@@ -2256,7 +2256,7 @@
   "concepto": [
    "Cuando el rival supera la contrapresión, la prioridad cambia: primero se protege el centro y el arco, después el balón. El marco de análisis de la FIFA (EFI) trata el repliegue (recovery) como una fase propia del juego sin balón, distinta de la contrapresión y de la transición defensiva.",
    "El jugador más cercano temporiza: no entra, se coloca de lado a 2–3 m, cierra el pase interior y orienta al poseedor hacia fuera mientras retrocede. La línea defensiva retrocede si el balón no tiene presión y deja de hacerlo cuando la tiene. El resto vuelve a máxima velocidad por rutas interiores, en embudo hacia el carril central.",
-   "La falta táctica es la última alternativa cuando no llegará ayuda y el rival tiene superioridad clara. Tiene un costo reglamentario: cortar un ataque prometedor se castiga con amarilla y evitar una ocasión manifiesta de gol, con roja. En las categorías formativas la explicamos para que se entienda el juego real, pero lo que se entrena es temporizar y replegar (elaboración propia)."
+   "La falta táctica es la última alternativa cuando no llegará ayuda y el rival tiene superioridad clara. Tiene un costo reglamentario: cortar un ataque prometedor se castiga con amarilla y evitar una ocasión manifiesta de gol, con roja. También cuenta cómo se hace: una falta temeraria también es amarilla y una con uso de fuerza excesiva es roja. En las categorías formativas la explicamos para que se entienda el juego real, pero lo que se entrena es temporizar y replegar (elaboración propia)."
   ],
   "claves": [
    "Superada la primera presión, cambia el chip: de recuperar a proteger.",
@@ -2271,7 +2271,7 @@
    "Replegar por la banda hacia la posición propia → ruta interior hacia el centro.",
    "Línea que sigue subiendo con el balón sin presión → retroceder hasta que alguien presione.",
    "Trotar en el repliegue \"porque ya no llego\" → los 3 primeros segundos deciden la jugada.",
-   "Falta táctica dentro o cerca del área, o temeraria → nunca: penal, tiro libre peligroso o roja."
+   "Falta táctica dentro o cerca del área, o con fuerza excesiva → nunca: penal, tiro libre peligroso o roja."
   ],
   "pizarra": {
    "titulo": "Contrapresión superada: temporizar, embudo y 2v1",
@@ -3122,7 +3122,7 @@
    },
    {
     "tipo": "opcion",
-    "enunciado": "Un jugador corta con falta un contraataque prometedor en el medio campo, con una falta que no es temeraria. ¿Qué sanción prevén las Reglas de Juego?",
+    "enunciado": "Un jugador corta con falta un contraataque prometedor en el medio campo, sin fuerza excesiva. ¿Qué sanción prevén las Reglas de Juego?",
     "opciones": [
      "Tarjeta amarilla (cortar un ataque prometedor)",
      "Nada: solo se sanciona dentro del área",
@@ -4189,12 +4189,12 @@
   },
   "concepto": [
    "La presión alta busca robar cerca del arco rival o forzar el balón largo. Desde el 1-4-3-3 puede adoptar forma de 1-4-3-3 o de 1-4-4-2 (un interior sube junto al 9). En el Mundial de Clubes 2025 hubo un 5 % más de tiempo en presión alta que en Catar 2022, y los saques de meta presionados por dos o más jugadores pasaron del 23 % al 40 %.",
-   "La clave es orientar: el 9 tapa con su sombra al pivote, los extremos hacen carreras curvas que cierran el pase al lateral y el equipo empuja el balón hacia la banda. Se salta con un disparador (pase atrás, pase lento, receptor de espaldas, mal control, receptor pegado a la banda), no por impulso.",
+   "La clave es orientar: el 9 tapa con su sombra al pivote y los extremos hacen carreras curvas que tapan el pase directo y cómodo al lateral. Si el rival igual lo busca, el pase tiene que ir lento y por fuera del extremo, hacia la banda, y ese pase es el disparador: ahí lo encerramos. Se salta con un disparador (pase atrás, pase lento, receptor de espaldas, mal control, receptor pegado a la banda), no por impulso.",
    "Todo el bloque sube: si la línea defensiva se queda, se abre un hueco enorme entre líneas. El City fue el equipo más compacto del Mundial de Clubes 2025 (1.261 m² de media). El portero juega de líbero."
   ],
   "claves": [
    "El 9 es el primer defensor: sombra sobre el pivote y orientación hacia fuera.",
-   "Carrera curva del extremo: de fuera hacia dentro, tapando al lateral con la espalda.",
+   "Carrera curva del extremo: de fuera hacia dentro, tapando con la espalda el pase cómodo al lateral. Si sale igual, va lento y a la banda: se salta.",
    "Saltar con disparador; sin disparador, esperar compactos.",
    "Banda = defensor extra: encerrar y doblar.",
    "La línea sube con la presión; el POR, de líbero.",
@@ -4517,7 +4517,7 @@
      "material": []
     },
     {
-     "texto": "Disparador: el RDCI juega al RLI, pegado a la banda. Salta el LD, el ED cierra por detrás (doble presión) y el 8 tapa el pase interior al R10; el 6 y la línea suben.",
+     "texto": "Disparador: con el pase directo tapado, al RDCI solo le queda el pase lento por fuera del ED hacia el RLI, pegado a la banda. Salta el LD, el ED cierra por detrás (doble presión) y el 8 tapa el pase interior al R10; el 6 y la línea suben.",
      "eq": [
       {
        "r": "9",
