@@ -8922,7 +8922,7 @@
       ]
      },
      {
-      "texto": "El DCD sale del área a buscar él",
+      "texto": "El DCD sale del área a buscarlo",
       "marca": [
        24,
        36
@@ -9076,7 +9076,7 @@
    "Cobertura en la misma línea que el compañero → diagonal por detrás.",
    "El superado se queda persiguiendo por detrás → permuta inmediata.",
    "El lateral del lado débil se queda abierto → cerrarse (equilibrio).",
-   "Cobertura demasiado lejos → llega tarde; demasiado cerca → la superan los dos."
+   "Cobertura demasiado lejos → llega tarde; demasiado cerca → superan a los dos."
   ],
   "pizarra": {
    "titulo": "Contención, cobertura, permuta y equilibrio en la banda derecha",
@@ -10505,7 +10505,7 @@
      "material": []
     },
     {
-     "texto": "El R10 gana el rechace y la devuelve al área, pero el R9 y el RED se quedaron dentro: fuera de juego. La línea salió a tiempo.",
+     "texto": "El R10 gana el rechace y lo devuelve al área, pero el R9 y el RED se quedaron dentro: fuera de juego. La línea salió a tiempo.",
      "eq": [
       {
        "r": "POR",
@@ -12880,7 +12880,7 @@
    }
   },
   "categorias": {
-   "bf": "2v1 y 3v2 en juego libre: \"si sale a buscar ti, pásala\".",
+   "bf": "2v1 y 3v2 en juego libre: \"si sale a buscarte, pásala\".",
    "s13": "2v1 y 3v2 con carriles marcados.",
    "s15": "3v2 con fijación y pase en el momento justo.",
    "s17": "4v3 con el que llega desde atrás y finalización bajo presión.",
@@ -12930,7 +12930,7 @@
   "evaluacion": [
    {
     "tipo": "situacion",
-    "enunciado": "3v2: el 10 conduce y el RDCI sale a buscar él; el RDCD se queda entre el 9 y el arco. ¿Qué hace el 10?",
+    "enunciado": "3v2: el 10 conduce y el RDCI sale a buscarlo; el RDCD se queda entre el 9 y el arco. ¿Qué hace el 10?",
     "frame": {
      "texto": "Defensor comprometido.",
      "eq": [

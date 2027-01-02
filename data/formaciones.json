@@ -6728,7 +6728,7 @@
  {
   "id": "4231",
   "nombre": "1-4-2-3-1",
-  "resumen": "Cuatro defensas, doble pivote (5 y 6), una línea de tres mediapuntas (EI, 10, ED) y un 9. Es uno de los dos sistemas de línea de 4 del ADN Jaguares: el doble pivote da equilibrio para atacar con mucha gente y presionar tras pérdida, y el 10 vive entre líneas.",
+  "resumen": "Cuatro defensas, doble pivote (6 y 8), una línea de tres mediapuntas (EI, 10, ED) y un 9. Es uno de los dos sistemas de línea de 4 del ADN Jaguares: el doble pivote da equilibrio para atacar con mucha gente y presionar tras pérdida, y el 10 vive entre líneas.",
   "posiciones": {
    "nominal": [
     {
@@ -6921,7 +6921,7 @@
    "4231": "Espejo: pivote contra pivote y 10 contra 10. Atacar: el que libere a su 10 gana; un pivote baja para hacer 3 contra 2 a su 9 + 10 que presionan y el otro arrastra al 10 rival. Defender: un pivote toma al 10 rival y el 10 propio tapa a su pivote más avanzado; duelos de extremo contra lateral en las bandas.",
    "433": "Atacar: su 9 y sus extremos presionan la salida, así que el POR se suma o un pivote baja (3+1). El 10 fija a su 6 y nuestros pivotes reciben contra sus interiores. Defender: su 6 queda libre si el 10 no le hace sombra; nuestros pivotes van a sus interiores y los extremos vigilan las subidas de sus laterales.",
    "442": "Cruce favorable: el 10 queda entre sus dos líneas de cuatro y sus MC no pueden cubrirlo sin dejar a nuestros pivotes. Atacar: contra sus dos puntas, un pivote baja (3 contra 2) o los laterales se abren bajos. Defender: sus dos puntas contra nuestros DC (2 contra 2); un pivote se queda cerca y el otro salta a su MC.",
-   "451": "Atacar: sus tres medios (pivote + dos interiores) contra nuestro 5, 6 y 10: el 10 se mueve para sacar de sitio a su pivote. Salida cómoda: dos centrales contra una punta. Sobrecargar una banda con lateral, extremo y 10 y cambiar al opuesto. Defender: el 10 tapa a su pivote y los extremos vigilan a sus laterales.",
+   "451": "Atacar: sus tres medios (pivote + dos interiores) contra nuestro 6, 8 y 10: el 10 se mueve para sacar de sitio a su pivote. Salida cómoda: dos centrales contra una punta. Sobrecargar una banda con lateral, extremo y 10 y cambiar al opuesto. Defender: el 10 tapa a su pivote y los extremos vigilan a sus laterales.",
    "343": "Atacar: sus tres centrales contra nuestro 9 (sobra uno). Los extremos fijan a sus carrileros y los laterales quedan libres por fuera; el 10 ataca el canal entre carrilero y central exterior. Defender: sus tres delanteros contra nuestros dos DC (3 contra 2): un pivote baja o el lateral contrario cierra por dentro.",
    "3412": "Atacar: tienen poca amplitud, así que lateral + extremo contra carrilero (2 contra 1) y cambio de orientación rápido. Defender: sus dos puntas contra nuestros dos DC y su 10 entre nuestros pivotes: un pivote se queda con el 10 y el otro equilibra.",
    "4141": "Atacar: su 6 vigila al 10, así que el 9 baja a arrastrarlo o el 10 sale del pocket hacia el carril interior. Dos centrales contra una punta: salida limpia. Defender: el 10 tapa a su 6 y nuestros pivotes saltan sobre sus interiores.",
@@ -8084,7 +8084,7 @@
    {
     "tipo": "opcion",
     "nivel": 4,
-    "enunciado": "Diagnóstico: nos roban en Z2B y la contra rival entra por el centro. Al perder, el 5 y el 6 estaban en la misma línea, a 4 m uno del otro, y el 10 había bajado a su altura. ¿Dónde está el error principal?",
+    "enunciado": "Diagnóstico: nos roban en Z2B y la contra rival entra por el centro. Al perder, el 6 y el 8 estaban en la misma línea, a 4 m uno del otro, y el 10 había bajado a su altura. ¿Dónde está el error principal?",
     "opciones": [
      "Ubicación (decisión): tres jugadores en la misma línea y sin escalonar; un pivote debía quedar detrás del balón y el 10 por delante",
      "Ejecución: el pase que perdimos fue flojo",
