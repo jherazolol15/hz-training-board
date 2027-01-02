@@ -2000,7 +2000,7 @@
     },
     "opciones": [
      {
-      "texto": "El 8, en la misma línea del 6 y del 10",
+      "texto": "El 8 y el 10, en la misma línea del 6",
       "marca": [
        36,
        42
@@ -2022,7 +2022,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "El 8 debe escalonarse entre líneas (half-space) para formar triángulo con 6 y 10. Error de rol: 'medios en línea'. Es una decisión de ubicación: consigna 'vive a la espalda de sus medios'.",
+    "explicacion": "El 8 y el 10 deben escalonarse entre líneas, en los carriles interiores (half-spaces), para formar triángulo con el 6. Error de rol: 'medios en línea'. Es una decisión de ubicación: consigna 'vive entre líneas'.",
     "nivel": 4,
     "diagnostico": true
    },
@@ -2312,7 +2312,7 @@
      }
     ],
     "correcta": 0,
-    "explicacion": "Contra 3 delanteros que saltan a centrales y 6, los laterales quedan libres. La tarjeta del LAT: 'da amplitud y ofrécete por fuera cuando el extremo rival salta por dentro'.",
+    "explicacion": "Contra 3 delanteros que saltan a centrales y 6, los laterales quedan libres. La tarjeta del LAT: 'ofrecerse libre cuando el extremo rival salta por dentro'.",
     "nivel": 3,
     "transferencia": true
    },
@@ -3966,7 +3966,7 @@
   "problema": {
    "enunciado": "Tu equipo llega mucho a línea de fondo y centra, pero casi no remata. Mira quién está en el área cuando sale el balón: ¿qué cambiarías antes de ver la teoría?",
    "frame": {
-    "texto": "Mucho centro, poco remate: solo el 9 está en el área cuando llega el balón.",
+    "texto": "Mucho centro, poco remate: solo el 9 espera el centro dentro del área.",
     "eq": [
      {
       "r": "8",
@@ -8489,7 +8489,7 @@
   "problema": {
    "enunciado": "Tu equipo presiona alto, pero te marcan con balones largos a la espalda de los centrales. Mira dónde está tu portero: ¿qué cambiarías?",
    "frame": {
-    "texto": "Línea en x≈40 y el portero en su línea de gol: 37 m de espacio a la espalda.",
+    "texto": "Línea en x≈40 y el portero en su línea de gol: unos 37 m entre el portero y la línea.",
     "eq": [
      {
       "r": "POR",

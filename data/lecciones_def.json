@@ -21129,7 +21129,7 @@
     "tipo": "situacion",
     "enunciado": "Tras mandar el saque de centro fuera, el rival saca de banda en (92, 0). Eres el 9. ¿Dónde te colocas?",
     "frame": {
-     "texto": "Saque de banda rival en su último tercio.",
+     "texto": "Saque de banda rival en su propio tercio defensivo.",
      "eq": [
       {
        "r": "9",
