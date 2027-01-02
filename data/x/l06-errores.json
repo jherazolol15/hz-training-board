@@ -2759,7 +2759,7 @@
    "lid": "1.13",
    "titulo": "Centro alto 'por centrar'",
    "error": "El LD llega a línea de fondo y manda el centro alto aunque los defensores ya están metidos en el área chica. El balón cae donde el rival tiene superioridad.",
-   "correccion": "Si el área chica está llena, el LD levanta la cabeza y da el pase atrás raso. El 8, que llega a la frontal, remata de primera.",
+   "correccion": "Si el área chica está llena, el LD levanta la cabeza y da el pase atrás raso. El 8, que llega a la zona del pase atrás, remata de primera.",
    "framesError": [
     {
      "texto": "El ED habilita al LD en su carrera por fuera. Los defensores rivales corren hacia su arco.",
@@ -2951,7 +2951,7 @@
      "zonas": []
     },
     {
-     "texto": "Área chica llena de defensores, pero el LD centra alto igual. El 8 está solo en la frontal y nadie lo mira.",
+     "texto": "Área chica llena de defensores, pero el LD centra alto igual. El 8 está solo en la zona del pase atrás y nadie lo mira.",
      "eq": [
       {
        "r": "ED",
@@ -5800,7 +5800,7 @@
        "y": 50
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 60,
        "y": 30
       },
@@ -5932,7 +5932,7 @@
        "y": 50
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 60,
        "y": 30
       },
@@ -6044,7 +6044,7 @@
        "y": 50
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 60,
        "y": 30
       },
@@ -6175,7 +6175,7 @@
      ]
     },
     {
-     "texto": "El DCD sale al REI mientras viaja el balón; el DC cubre su espalda y el centro sigue protegido con el 5 y el 6.",
+     "texto": "El DCD sale al REI mientras viaja el balón; el DC cubre su espalda y el centro sigue protegido con el 10 y el 6.",
      "eq": [
       {
        "r": "POR",
@@ -6198,7 +6198,7 @@
        "y": 55
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 60,
        "y": 30
       },
@@ -6319,7 +6319,7 @@
        "y": 59
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 60,
        "y": 30
       },
@@ -6387,11 +6387,11 @@
   {
    "lid": "2.5",
    "titulo": "Los dos pivotes van al balón",
-   "error": "Tras la pérdida, el 5 y el 6 corren juntos hacia el poseedor. El pase hacia dentro queda libre y el rival juega de frente entre líneas.",
+   "error": "Tras la pérdida, el 10 y el 6 corren juntos hacia el poseedor. El pase hacia dentro queda libre y el rival juega de frente entre líneas.",
    "correccion": "Uno de los pivotes salta cerrando el pase interior y el otro se queda protegiendo el centro delante de los centrales.",
    "framesError": [
     {
-     "texto": "El REI ya tiene el balón a la espalda del CAD. Los dos pivotes (5 y 6) corren a la vez hacia él.",
+     "texto": "El REI ya tiene el balón a la espalda del CAD. Los dos pivotes (10 y 6) corren a la vez hacia él.",
      "eq": [
       {
        "r": "POR",
@@ -6414,7 +6414,7 @@
        "y": 50
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 60,
        "y": 30
       },
@@ -6568,7 +6568,7 @@
        "y": 50
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 58,
        "y": 41
       },
@@ -6657,7 +6657,7 @@
    ],
    "framesCorreccion": [
     {
-     "texto": "Mismo momento. Solo el 6 sale, y lo hace por dentro; el 5 se queda delante de la defensa.",
+     "texto": "Mismo momento. Solo el 6 sale, y lo hace por dentro; el 10 se queda delante de la defensa.",
      "eq": [
       {
        "r": "POR",
@@ -6680,7 +6680,7 @@
        "y": 50
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 60,
        "y": 30
       },
@@ -6811,7 +6811,7 @@
      ]
     },
     {
-     "texto": "El 6 tapa la línea de pase hacia el R10 y el 5 vigila al R9 por delante de los centrales.",
+     "texto": "El 6 tapa la línea de pase hacia el R10 y el 10 vigila al R9 por delante de los centrales.",
      "eq": [
       {
        "r": "POR",
@@ -6834,7 +6834,7 @@
        "y": 50
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 53,
        "y": 35
       },
@@ -6955,7 +6955,7 @@
        "y": 50
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 53,
        "y": 35
       },

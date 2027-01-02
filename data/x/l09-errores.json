@@ -8947,7 +8947,7 @@
    "lid": "t3",
    "titulo": "Saltarse el calentamiento preventivo",
    "error": "Como falta tiempo, el grupo pasa directo al 4 contra 4 + porteros y la estación del FIFA 11+ queda vacía.",
-   "correccion": "El calentamiento preventivo es la primera parte fija de la sesión: FIFA 11+ (u 11+ Kids en menores de 13), unos 15–20 min, y después el 4 contra 4. Si falta tiempo se recorta otra parte.",
+   "correccion": "El calentamiento preventivo es la primera parte fija de la sesión: FIFA 11+ (u 11+ Kids hasta los 13 años), unos 15–20 min, y después el 4 contra 4. Si falta tiempo se recorta otra parte.",
    "framesError": [
     {
      "texto": "Sin calentamiento: el 4 contra 4 + porteros arranca a máxima intensidad y nadie pasa por la estación del 11+.",
@@ -9168,7 +9168,7 @@
    ],
    "framesCorreccion": [
     {
-     "texto": "Misma sesión: los diez empiezan por la estación del 11+ (u 11+ Kids si son menores de 13).",
+     "texto": "Misma sesión: los diez empiezan por la estación del 11+ (u 11+ Kids si tienen 13 años o menos).",
      "eq": [
       {
        "r": "A1",

@@ -6083,10 +6083,10 @@
    "reglas": [
     "Los rojos inician desde la línea de 70 m.",
     "Los rojos puntúan si un jugador recibe y controla orientado en la zona entre líneas (x 25–35) o marcan gol.",
-    "Los azules, al robar, atacan las dos minipuertas de la línea de 70 m en 10 s.",
+    "Los azules, al robar, atacan los dos miniarcos de la línea de 70 m en 10 s.",
     "El entrenador congela la jugada y mide distancias entre líneas."
    ],
-   "puntuacion": "Rojos: recepción orientada entre líneas = 1; gol = 3. Azules: robo + minipuerta = 2; robo en la jaula de banda = 1 extra.",
+   "puntuacion": "Rojos: recepción orientada entre líneas = 1; gol = 3. Azules: robo + miniarco = 2; robo en la jaula de banda = 1 extra.",
    "progresiones": [
     "Añadir al 9 azul haciendo sombra (11 v 8).",
     "Rojos con 9 vs 10 en número (más pases).",
@@ -6098,13 +6098,13 @@
    ],
    "material": [
     "1 arco grande",
-    "2 minipuertas",
+    "2 miniarcos",
     "4 conos",
     "petos"
    ],
    "carga": "media",
    "frame": {
-    "texto": "Bloque medio 10 + POR v 8: los rojos construyen desde la línea de 70 m y puntúan recibiendo entre líneas; los azules roban y atacan las minipuertas.",
+    "texto": "Bloque medio 10 + POR v 8: los rojos construyen desde la línea de 70 m y puntúan recibiendo entre líneas; los azules roban y atacan los miniarcos.",
     "eq": [
      {
       "r": "POR",
@@ -7478,9 +7478,9 @@
     "Fase 1: 1v1 en pasillo de 15 × 10 m; el atacante puntúa cruzando la línea.",
     "Fase 2 (40 × 30 m): marcas asignadas; si un defensor pierde a su marca, el entrenador congela y se analiza.",
     "Fase 3 (60 × 50 m): hombre a hombre con cambio de marcas solo con \"¡cambio!\".",
-    "Los defensores, al robar, atacan dos minipuertas."
+    "Los defensores, al robar, atacan dos miniarcos."
    ],
-   "puntuacion": "Atacantes: gol = 1. Defensores: robo = 1; robo + minipuerta = 2.",
+   "puntuacion": "Atacantes: gol = 1. Defensores: robo = 1; robo + miniarco = 2.",
    "progresiones": [
     "Atacantes con libertad de rotación (obliga a comunicar).",
     "Defensores en inferioridad (+1 atacante comodín)."
@@ -7491,13 +7491,13 @@
    ],
    "material": [
     "4 conos",
-    "2 minipuertas",
+    "2 miniarcos",
     "1 arco",
     "petos numerados (pareja = mismo número)"
    ],
    "carga": "alta",
    "frame": {
-    "texto": "Duelos en cadena, fase 2: 4v4 + POR con marcas asignadas en 40 × 30 m; los azules contraatacan a dos minipuertas.",
+    "texto": "Duelos en cadena, fase 2: 4v4 + POR con marcas asignadas en 40 × 30 m; los azules contraatacan a dos miniarcos.",
     "eq": [
      {
       "r": "POR",
@@ -10618,9 +10618,9 @@
    "reglas": [
     "Centros alternos desde la derecha y la izquierda (centradores en los conos de banda).",
     "Tras el despeje, la línea debe superar x = 16 en menos de 3 s.",
-    "Si los defensores controlan el despeje, atacan dos minipuertas en la línea de 35 m."
+    "Si los defensores controlan el despeje, atacan dos miniarcos en la línea de 35 m."
    ],
-   "puntuacion": "Defensores: despeje más allá de 25 m + línea fuera en 3 s = 1; balón a minipuerta = 2. Atacantes: gol = 2, remate a puerta = 1.",
+   "puntuacion": "Defensores: despeje más allá de 25 m + línea fuera en 3 s = 1; balón a miniarco = 2. Atacantes: gol = 2, remate al arco = 1.",
    "progresiones": [
     "Añadir un atacante en la zona del pase atrás.",
     "Centros rasos y pases atrás, no solo bombeados."
@@ -10631,13 +10631,13 @@
    ],
    "material": [
     "1 arco",
-    "2 minipuertas",
+    "2 miniarcos",
     "6 conos",
     "balones para los centradores"
    ],
    "carga": "media",
    "frame": {
-    "texto": "Centros desde ambas bandas: 4 defensores + POR contra 4–5 atacantes; tras el despeje, la línea sube y los defensores pueden atacar dos minipuertas.",
+    "texto": "Centros desde ambas bandas: 4 defensores + POR contra 4–5 atacantes; tras el despeje, la línea sube y los defensores pueden atacar dos miniarcos.",
     "eq": [
      {
       "r": "POR",
@@ -13830,9 +13830,9 @@
    "reglas": [
     "El entrenador entrega el balón a un azul dentro de la zona A rodeado de rojos (simula el robo).",
     "Los azules deben llevar el balón a la zona B en un máximo de 3 pases.",
-    "Los rojos contrapresionan 5 s; si roban, atacan una minipuerta."
+    "Los rojos contrapresionan 5 s; si roban, atacan un miniarco."
    ],
-   "puntuacion": "Azules: zona B en ≤ 3 pases = 2; en más pases = 1. Rojos: robo = 1; robo + minipuerta = 2.",
+   "puntuacion": "Azules: zona B en ≤ 3 pases = 2; en más pases = 1. Rojos: robo = 1; robo + miniarco = 2.",
    "progresiones": [
     "Máximo 2 toques por jugador.",
     "Rojos con 6 s de contrapresión y un jugador más."
@@ -13843,7 +13843,7 @@
    ],
    "material": [
     "4 conos",
-    "1 minipuerta",
+    "1 miniarco",
     "petos de 3 colores",
     "balones con el entrenador"
    ],
@@ -15040,9 +15040,9 @@
    "reglas": [
     "Cada atacante lleva un peto con su rol (rematador, bloqueador, pantalla, primer palo, rechace, vigilancia).",
     "El lanzador indica la variante con la mano.",
-    "Si los defensores despejan y conectan con una minipuerta en la línea de 65 m, puntúan ellos."
+    "Si los defensores despejan y conectan con un miniarco en la línea de 65 m, puntúan ellos."
    ],
-   "puntuacion": "Gol = 3; remate a puerta = 1; defensores: despeje + minipuerta = 2.",
+   "puntuacion": "Gol = 3; remate al arco = 1; defensores: despeje + miniarco = 2.",
    "progresiones": [
     "Defensores con el sistema del próximo rival.",
     "El lanzador elige la variante según cómo se coloca el rival."
@@ -15054,7 +15054,7 @@
    "material": [
     "Petos de rol",
     "1 aro (punto de caída)",
-    "2 minipuertas",
+    "2 miniarcos",
     "10 balones en el banderín"
    ],
    "carga": "baja",
@@ -16453,9 +16453,9 @@
    "reglas": [
     "Córners alternos desde ambos lados.",
     "Tras el despeje, la línea debe superar x = 16 en 3 s.",
-    "El ED espera arriba; si recibe, ataca una de las dos minipuertas."
+    "El ED espera arriba; si recibe, ataca uno de los dos miniarcos."
    ],
-   "puntuacion": "Despeje más allá de 25 m = 1; despeje + conexión con el ED en una minipuerta = 2; gol rival = −2.",
+   "puntuacion": "Despeje más allá de 25 m = 1; despeje + conexión con el ED en un miniarco = 2; gol rival = −2.",
    "progresiones": [
     "Atacantes con bloqueos y pantalla sobre el portero.",
     "Cambiar de sistema (zonal → mixto) y comparar."
@@ -16465,13 +16465,13 @@
     "Lanzamientos con la mano del entrenador."
    ],
    "material": [
-    "2 minipuertas",
+    "2 miniarcos",
     "2 conos",
     "10 balones en el banderín"
    ],
    "carga": "baja",
    "frame": {
-    "texto": "Series de 10 córners contra 6–8 atacantes. Despejar más allá de 25 m = 1 punto; despejar y conectar con el ED en una minipuerta = 2.",
+    "texto": "Series de 10 córners contra 6–8 atacantes. Despejar más allá de 25 m = 1 punto; despejar y conectar con el ED en un miniarco = 2.",
     "eq": [
      {
       "r": "POR",

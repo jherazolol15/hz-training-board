@@ -3385,7 +3385,7 @@
   "concepto": [
    "La FIFA (EFI) cuenta las entradas al último tercio por cinco carriles: dos exteriores, dos interiores (half-spaces) y el central. Un equipo que solo entra por fuera es previsible; los interiores del 1-4-3-3 son la llave para llegar al área por el carril interior.",
    "En la fase de liga de la Champions 2024/25, el 88 % de los goles llegó desde dentro del área y el 27 % tras centro; más de la mitad de esos centros salió desde dentro del área, con unos cuatro atacantes en el área de media. La enseñanza: llegar cerca del fondo y con gente.",
-   "Regla práctica: si los defensores corren hacia su arco y tapan el área chica, el pase atrás raso a la frontal o al punto penal da un remate de cara. Si están colocados y hay espacio entre la línea y el portero, el centro tenso al primer palo o al área chica es mejor.",
+   "Regla práctica: si los defensores corren hacia su arco y tapan el área chica, el pase atrás raso a la zona del pase atrás o al punto penal da un remate de cara. Si están colocados y hay espacio entre la línea y el portero, el centro tenso al primer palo o al área chica es mejor.",
    "Cinco zonas de remate: 1 primer palo, 2 segundo palo, 3 punto penal, 4 zona del pase atrás y 5 rechace. En el 1-4-3-3: 9 al primer palo, extremo contrario al segundo, interior al punto penal, el otro interior o el extremo del lado del balón a la zona del pase atrás y el 6 al rechace."
   ],
   "claves": [
@@ -3842,7 +3842,7 @@
      ]
     },
     {
-     "texto": "Los defensores corren hacia su arco y tapan el área chica: el centro alto no tiene ventaja. Pase atrás raso al ED en la frontal y remate al primer toque.",
+     "texto": "Los defensores corren hacia su arco y tapan el área chica: el centro alto no tiene ventaja. Pase atrás raso al ED en la zona del pase atrás y remate al primer toque.",
      "eq": [
       {
        "r": "8",
@@ -4349,7 +4349,7 @@
    },
    {
     "tipo": "situacion",
-    "enunciado": "Los defensores han caído sobre el área chica y el 10 está libre en la frontal. ¿Qué hace el 8?",
+    "enunciado": "Los defensores han caído sobre el área chica y el 10 está libre en la zona del pase atrás. ¿Qué hace el 8?",
     "frame": {
      "texto": "Línea rival hundida; R6 llega tarde.",
      "eq": [
@@ -6789,7 +6789,7 @@
    "titulo": "Pérdida con el carrilero alto",
    "frames": [
     {
-     "texto": "1-3-4-3 atacando. El CAD pierde el balón en el carril derecho alto y el RLI roba. Vigilancia 3+2: DCI, DC, DCD + 5 y 6.",
+     "texto": "1-3-4-3 atacando. El CAD pierde el balón en el carril derecho alto y el RLI roba. Vigilancia 3+2: DCI, DC, DCD + 10 y 6.",
      "eq": [
       {
        "r": "POR",
@@ -6812,7 +6812,7 @@
        "y": 50
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 60,
        "y": 30
       },
@@ -6950,7 +6950,7 @@
        "y": 50
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 60,
        "y": 30
       },
@@ -7057,7 +7057,7 @@
      ]
     },
     {
-     "texto": "Mecanismo: el DCD salta al REI y temporiza orientándolo hacia fuera; el DC se desliza a cubrir y el DCI cierra dentro. El 6 tapa el pase interior, el 5 protege el centro y el CAI vuelve en diagonal: línea de 4 temporal.",
+     "texto": "Mecanismo: el DCD salta al REI y temporiza orientándolo hacia fuera; el DC se desliza a cubrir y el DCI cierra dentro. El 6 tapa el pase interior, el 10 protege el centro y el CAI vuelve en diagonal: línea de 4 temporal.",
      "eq": [
       {
        "r": "POR",
@@ -7080,7 +7080,7 @@
        "y": 58
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 54,
        "y": 36
       },
@@ -7265,7 +7265,7 @@
        "y": 58
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 54,
        "y": 36
       },
@@ -7401,7 +7401,7 @@
       "y": 58
      },
      {
-      "r": "5",
+      "r": "10",
       "x": 60,
       "y": 50
      },
@@ -7526,7 +7526,7 @@
       "y": 50
      },
      {
-      "r": "5",
+      "r": "10",
       "x": 62,
       "y": 30
      },
@@ -7716,7 +7716,7 @@
        "y": 50
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 60,
        "y": 30
       },
@@ -7844,7 +7844,7 @@
        "y": 58
       },
       {
-       "r": "5",
+       "r": "10",
        "x": 54,
        "y": 36
       },
