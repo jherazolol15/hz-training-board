@@ -1,0 +1,70 @@
+/* HZ Training Board - nube de Juan Pablo.
+   Guarda el progreso de la app en una hoja de calculo de tu propio Google Drive.
+   La clave de abajo es solo tuya: no compartas este codigo. */
+var CLAVE = '__CLAVE__';
+var NOMBRE = 'HZ Training Board · Base de datos';
+var TROZO = 45000; // una celda admite hasta 50.000 caracteres
+
+function doGet() {
+  return ContentService.createTextOutput('HZ Training Board: la nube funciona. Copia este enlace y pégalo en la app.');
+}
+
+function doPost(e) {
+  var r;
+  try {
+    var q = JSON.parse(e.postData.contents);
+    if (CLAVE.length < 20 || q.clave !== CLAVE) r = { error: 'clave' };
+    else {
+      var llave = LockService.getScriptLock();
+      llave.waitLock(20000);
+      try { r = q.accion === 'guardar' ? guardar(q) : leer(); } finally { llave.releaseLock(); }
+    }
+  } catch (x) { r = { error: 'servidor', detalle: String(x).slice(0, 200) }; }
+  return ContentService.createTextOutput(JSON.stringify(r)).setMimeType(ContentService.MimeType.JSON);
+}
+
+function libro() {
+  var P = PropertiesService.getScriptProperties(), id = P.getProperty('hoja');
+  if (id) return SpreadsheetApp.openById(id);
+  var s = SpreadsheetApp.create(NOMBRE);
+  s.getSheets()[0].setName('progreso');
+  P.setProperty('hoja', s.getId());
+  return s;
+}
+
+function leer() {
+  var L = libro(), h = L.getSheetByName('progreso'), n = h.getLastRow(), m = h.getLastColumn(), datos = {}, v = 0;
+  if (n > 1) h.getRange(1, 1, n, m).getValues().slice(1).forEach(function (f) {
+    var k = String(f[0]); if (!k) return;
+    // cada trozo empieza con ~ para que la hoja no lo convierta en numero, fecha o formula
+    var t = f.slice(2).map(function (x) { return String(x).replace(/^~/, ''); }).join('');
+    if (k === '_version') v = Number(t) || 0; else datos[k] = JSON.parse(t);
+  });
+  return { ok: true, v: v, datos: datos, hoja: L.getUrl() };
+}
+
+function guardar(q) {
+  var a = leer();
+  if (Number(q.v) !== a.v) { a.conflicto = true; return a; }
+  if (!q.datos || typeof q.datos !== 'object') return { error: 'datos' };
+  var hoy = new Date().toISOString(), v = a.v + 1;
+  var filas = [['ruta', 'actualizado', 'json'], ['_version', hoy, '~' + v]];
+  Object.keys(q.datos).sort().forEach(function (k) {
+    var t = JSON.stringify(q.datos[k]), f = [k, hoy], i = 0;
+    while (i < t.length) {
+      var j = Math.min(i + TROZO, t.length), c = t.charCodeAt(j - 1);
+      if (j < t.length && c >= 0xD800 && c <= 0xDBFF) j--; // no partir un emoji
+      f.push('~' + t.slice(i, j)); i = j;
+    }
+    filas.push(f);
+  });
+  var h = libro().getSheetByName('progreso');
+  var n = Math.max(filas.length, h.getLastRow()), m = Math.max.apply(null, filas.map(function (f) { return f.length; }).concat(h.getLastColumn()));
+  while (filas.length < n) filas.push([]);
+  filas.forEach(function (f) { while (f.length < m) f.push(''); });
+  if (h.getMaxColumns() < m) h.insertColumnsAfter(h.getMaxColumns(), m - h.getMaxColumns());
+  if (h.getMaxRows() < n) h.insertRowsAfter(h.getMaxRows(), n - h.getMaxRows());
+  h.getRange(1, 1, n, m).setValues(filas); // una sola escritura: o queda todo o no queda nada
+  SpreadsheetApp.flush();
+  return { ok: true, v: v, hoja: a.hoja };
+}

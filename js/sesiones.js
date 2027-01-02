@@ -116,7 +116,7 @@
   /* ---------- guardado: compartido en Claude, en el dispositivo en la app ---------- */
   const nube = () => !!(S.db && S.uid);
   const limpio = o => JSON.parse(JSON.stringify(o));
-  const guardaLocal = (k, id, v) => { const o = lsGet(k, {}); if (v == null) delete o[id]; else o[id] = v; try { localStorage.setItem('hz:' + k, JSON.stringify(o)); return true; } catch { return false; } };
+  const guardaLocal = (k, id, v) => { const o = lsGet(k, {}); if (v == null) delete o[id]; else o[id] = v; try { localStorage.setItem('hz:' + k, JSON.stringify(o)); dispatchEvent(new CustomEvent('hz:guardado', { detail: k })); return true; } catch { return false; } };
   const leer = async (col, id) => { if (nube()) { try { const s = await S.db.doc(col + '/' + id).get(); return s.exists ? limpio(s.data()) : null; } catch { return undefined; } } return lsGet(col, {})[id] || null; };
   const escribir = async (col, id, v) => { if (nube()) { try { await S.db.doc(col + '/' + id).set(limpio(v)); return true; } catch { return false; } } return guardaLocal(col, id, limpio(v)); };
   const borrar = async (col, id) => { if (nube()) { try { await S.db.doc(col + '/' + id).delete(); return true; } catch { return false; } } return guardaLocal(col, id, null); };

@@ -5,7 +5,7 @@
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const url = u => (typeof u === 'string' && /^https:\/\//.test(u)) ? u : '';
   const lsGet = (k, d) => { try { const v = localStorage.getItem('hz:' + k); return v ? JSON.parse(v) : d; } catch { return d; } };
-  const lsSet = (k, v) => { try { localStorage.setItem('hz:' + k, JSON.stringify(v)); } catch { } };
+  const lsSet = (k, v) => { try { localStorage.setItem('hz:' + k, JSON.stringify(v)); dispatchEvent(new CustomEvent('hz:guardado', { detail: k })); } catch { } };
 
   const CATS = [
     { id: 'bf', nombre: 'Baby Fútbol', n: 12 }, { id: 's13', nombre: 'Sub-13', n: 13 }, { id: 's15', nombre: 'Sub-15', n: 15 },

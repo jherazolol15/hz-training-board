@@ -97,7 +97,7 @@
   const subs = [];
   window.addEventListener('hashchange', () => { while (subs.length) { try { subs.pop()(); } catch { } } });
   function listen(q, cb, el) {
-    if (!S.db) { if (el) el.innerHTML = enApp() ? `<div class="empty">En la app esto se guarda solo en este dispositivo. Para compartirlo con el cuerpo técnico usa la ${linkClaude('versión en Claude')}.</div>` : '<div class="empty">Para guardar y compartir con el cuerpo técnico abre la plataforma con tu cuenta.</div>'; return; }
+    if (!S.db) { if (el) el.innerHTML = enApp() ? `<div class="empty">${window.HZN && HZN.on() ? 'En la app esto se guarda en tu nube.' : 'En la app esto se guarda solo en este dispositivo.'} Para compartirlo con el cuerpo técnico usa la ${linkClaude('versión en Claude')}.</div>` : '<div class="empty">Para guardar y compartir con el cuerpo técnico abre la plataforma con tu cuenta.</div>'; return; }
     let timer = setTimeout(() => { if (el) el.insertAdjacentHTML('afterbegin', '<p class="muted">Los datos aún no responden; puede que la lista esté desactualizada.</p>'); }, 10000);
     try { subs.push(q.onSnapshot(s => { clearTimeout(timer); cb(s); }, () => { clearTimeout(timer); if (el) el.innerHTML = '<div class="empty">No se pudo leer la lista compartida.</div>'; })); } catch { clearTimeout(timer); }
   }
@@ -468,12 +468,12 @@ Reglas: responde en ${window.HZI && HZI.en ? 'inglés' : 'español de Colombia (
       const L = S.P.lecciones || {}, ids = Object.keys(L);
       tb.innerHTML = `<div class="card"><h2>Mi progreso en este dispositivo</h2>
         <p>${ids.length} lecciones vistas · ${ids.filter(k => (L[k].nivel || 0) >= 4).length} dominadas · ${(S.P.fallos || []).length} preguntas en repaso.</p>
-        <p class="muted">En la app tu progreso, tus pizarras, tareas, rivales y ABP se guardan en este celular o computador. Exporta una copia para pasarla a otro dispositivo o para no perderla si borras los datos del navegador.</p>
+        <p class="muted">${window.HZN && HZN.on() ? 'Tu progreso se guarda solo en tu nube. Puedes exportar una copia si la quieres aparte.' : 'En la app tu progreso, tus pizarras, tareas, rivales y ABP se guardan en este celular o computador. Conecta tu nube en <a href="#perfil">Mi perfil</a> para que se guarden solos en tu Google Drive, o exporta una copia.'}</p>
         <div class="row"><button class="btn" id="exp">Exportar mi progreso</button><label class="btn ghost" for="imp" style="cursor:pointer">Importar copia</label><input type="file" id="imp" accept="application/json,.json" hidden></div><p class="muted" id="pm"></p></div>
         <div class="note">El tablero compartido del cuerpo técnico funciona en la ${linkClaude('versión en Claude')}.</div>`;
-      const KEYS = ['P', 'pizarras', 'tareas', 'rivales', 'abpMias', 'sesiones', 'semanas', 'nombre', 'cat', 'year'];
+      const KEYS = HZN.KEYS;
       $('#exp', tb).onclick = () => { const o = { app: 'hz-training-board', v: 1, t: Date.now(), datos: {} }; KEYS.forEach(k => { const v = lsGet(k, null); if (v != null) o.datos[k] = v; }); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(o)], { type: 'application/json' })); a.download = 'hz-progreso-' + new Date().toISOString().slice(0, 10) + '.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); $('#pm', tb).textContent = 'Copia descargada.'; };
-      $('#imp', tb).onchange = async e => { const f = e.target.files[0]; if (!f) return; try { const o = JSON.parse(await f.text()); if (!o || o.app !== 'hz-training-board' || typeof o.datos !== 'object') throw 0; if (!confirm('Esto reemplaza los datos guardados en este dispositivo. ¿Continuar?')) return; KEYS.forEach(k => { if (k in o.datos) lsSet(k, o.datos[k]); }); location.reload(); } catch { $('#pm', tb).textContent = 'Ese archivo no es una copia de HZ Training Board.'; } };
+      $('#imp', tb).onchange = async e => { const f = e.target.files[0]; if (!f) return; try { const o = JSON.parse(await f.text()); if (!o || o.app !== 'hz-training-board' || typeof o.datos !== 'object') throw 0; if (!confirm('La copia se suma a lo que ya tienes en este dispositivo. ¿Continuar?')) return; const a = HZN.local(); HZN.ponerLocal(HZN.unirTodo({}, a, o.datos), a); await HZN.sync(); location.reload(); } catch { $('#pm', tb).textContent = 'Ese archivo no es una copia de HZ Training Board.'; } };
       return;
     }
     listen(S.db.collection('progreso'), async snap => {

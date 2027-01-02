@@ -72,7 +72,8 @@
       <h2>Por momento del juego</h2><p class="muted">Lecciones dominadas en cada momento. El más vacío te dice por dónde seguir.</p>
       <div class="ru-niv">${MOM_ORDER.map(k => { const q = L.filter(l => l.momento === k), d = q.filter(l => nivel(l) >= 4).length; return q.length ? `<div><span>${h(MOM[k])}</span>${barra(d, q.length)}<b>${d}/${q.length}</b></div>` : ''; }).join('')}</div>
       <h2>Lo mío</h2><div class="grid">${[['sesiones', 'Sesiones', 'Tus semanas y entrenamientos planeados.'], ['pizarra', 'Pizarra', 'Tus pizarras guardadas.'], ['laboratorio', 'Laboratorio', 'Tus tareas y sus registros de campo.'], ['modelo', 'Nuestro modelo', 'El modelo del club y tu modelo propio.']].map(([k, a, b]) => `<a class="card" href="#${k}"><h3>${a}</h3><p>${b}</p></a>`).join('')}</div>
-      <p class="muted" style="margin-top:14px">${enApp() ? 'Tu perfil y tu avance se guardan en este dispositivo. Para pasarlos a otro, exporta una copia en <a href="#equipo">Cuerpo técnico</a>.' : 'Tu perfil y tu avance se guardan en tu cuenta. En la app de celular se llevan aparte.'}</p>`;
+      ${enApp() ? '<div id="nube"></div>' : '<p class="muted" style="margin-top:14px">Tu perfil y tu avance se guardan en tu cuenta. En la app de celular se llevan aparte.</p>'}`;
+    if (window.HZN && enApp()) HZN.tarjeta($('#nube', m));
     const i = $('#pfN', m); if (i) i.onchange = () => { lsSet('nombre', i.value.trim()); $('h1', m).textContent = i.value.trim() || 'Mi perfil'; };
   };
 }

@@ -394,7 +394,6 @@
  "El avance de cada entrenador en la ruta, para repartir lecciones y preparar reuniones de staff.": "Each coach's progress along the path, to share out lessons and prepare staff meetings.",
  "Mi progreso en este dispositivo": "My progress on this device",
  "# lecciones vistas · # dominadas · # preguntas en repaso.": "# lessons seen · # mastered · # questions under review.",
- "En la app tu progreso, tus pizarras, tareas, rivales y ABP se guardan en este celular o computador. Exporta una copia para pasarla a otro dispositivo o para no perderla si borras los datos del navegador.": "In the app, your progress, boards, exercises, opponents and set pieces are saved on this phone or computer. Export a copy to move them to another device or to avoid losing them if you clear the browser data.",
  "Exportar mi progreso": "Export my progress",
  "Importar copia": "Import copy",
  "El tablero compartido del cuerpo técnico funciona en la": "The shared coaching staff board works in the",
@@ -909,7 +908,6 @@
  "Tus pizarras guardadas.": "Your saved boards.",
  "Tus tareas y sus registros de campo.": "Your exercises and their pitch notes.",
  "El modelo del club y tu modelo propio.": "The club model and your own model.",
- "Tu perfil y tu avance se guardan en este dispositivo. Para pasarlos a otro, exporta una copia en": "Your profile and progress are saved on this device. To move them to another one, export a copy in",
  "Tu perfil y tu avance se guardan en tu cuenta. En la app de celular se llevan aparte.": "Your profile and progress are saved in your account. The phone app keeps its own.",
  "_reglas": [
   [
@@ -1044,5 +1042,36 @@
    "^Marcar: ",
    "Tick: "
   ]
- ]
+ ],
+ "Mi nube": "My cloud",
+ "Guardar ahora": "Save now",
+ "Conectar otro dispositivo": "Connect another device",
+ "Ver la hoja": "View the sheet",
+ "Desconectar": "Disconnect",
+ "Conectar": "Connect",
+ "Conectando…": "Connecting…",
+ "Conectada.": "Connected.",
+ "Guardado en tu Google Drive": "Saved to your Google Drive",
+ "Lo que estudias, tus sesiones, pizarras, tareas, rivales y balón parado se guardan solos en una hoja de tu Google Drive.": "What you study, your sessions, boards, exercises, opponents and set pieces are saved automatically to a sheet in your Google Drive.",
+ "Ahora tu avance está solo en este dispositivo. Conéctalo una vez a tu Google Drive y se guardará solo. Es más cómodo hacerlo en un computador.": "Right now your progress is only on this device. Connect it once to your Google Drive and it will save automatically. It is easier to do on a computer.",
+ "Copiar el código": "Copy the code",
+ "Abre": "Open",
+ "un proyecto nuevo de Google Apps Script": "a new Google Apps Script project",
+ ", borra lo que trae, pega el código y guarda.": ", delete what is there, paste the code and save.",
+ "Toca «Implementar», «Nueva implementación» y elige el tipo «Aplicación web». En «Ejecutar como» deja «Yo» y en «Quién tiene acceso» elige «Cualquier persona».": "Tap “Deploy”, “New deployment” and choose the “Web app” type. Leave “Execute as” on “Me” and set “Who has access” to “Anyone”.",
+ "Toca «Implementar» y autoriza con tu cuenta. Google avisa que no verificó la app: es tu propio código. Entra por «Configuración avanzada» y continúa.": "Tap “Deploy” and authorize with your account. Google warns that it has not verified the app: it is your own code. Go through “Advanced” and continue.",
+ "Copia la URL de la aplicación web y pégala aquí": "Copy the web app URL and paste it here",
+ "Sin conexión. Tu avance está en este dispositivo y subirá solo cuando vuelva internet.": "Offline. Your progress is on this device and will upload when the internet is back.",
+ "No se pudo llegar a tu hoja. Revisa internet y que la implementación diga «Cualquier persona» en quién tiene acceso.": "Could not reach your sheet. Check your internet and that the deployment says “Anyone” under who has access.",
+ "La clave no coincide con la del código que pegaste en Google. Desconecta y vuelve a conectar.": "The key does not match the one in the code you pasted in Google. Disconnect and connect again.",
+ "Google respondió con un error. Se intentará de nuevo en un minuto.": "Google returned an error. It will try again in a minute.",
+ "Enlace copiado. Ábrelo en el otro dispositivo. Es como tu llave: mándatelo solo a ti.": "Link copied. Open it on the other device. It works like your key: send it only to yourself.",
+ "Este dispositivo dejará de guardar en la nube; lo guardado no se borra. Toca otra vez para confirmar.": "This device will stop saving to the cloud; what is saved is not deleted. Tap again to confirm.",
+ "Código copiado, con tu clave adentro. No lo compartas.": "Code copied, with your key inside. Do not share it.",
+ "No se pudo copiar el código. Revisa la conexión e inténtalo de nuevo.": "Could not copy the code. Check the connection and try again.",
+ "Ese no es el enlace. Debe empezar por https://script.google.com y terminar en /exec.": "That is not the link. It must start with https://script.google.com and end in /exec.",
+ "La clave no coincide: copia el código otra vez con el botón, pégalo completo y crea una implementación nueva.": "The key does not match: copy the code again with the button, paste all of it and create a new deployment.",
+ "Tu progreso se guarda solo en tu nube. Puedes exportar una copia si la quieres aparte.": "Your progress is saved automatically to your cloud. You can export a copy if you want a separate one.",
+ "En la app tu progreso, tus pizarras, tareas, rivales y ABP se guardan en este celular o computador. Conecta tu nube en": "In the app, your progress, boards, exercises, opponents and set pieces are saved on this phone or computer. Connect your cloud in",
+ "para que se guarden solos en tu Google Drive, o exporta una copia.": "so they save automatically to your Google Drive, or export a copy."
 }
